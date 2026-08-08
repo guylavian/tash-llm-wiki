@@ -1,0 +1,95 @@
+{{- if not .Values.git.branch }}
+{{- fail "git.branch is required (SPEC-deploy D-10): the branch the service pushes content commits to is an operator decision and has no default. Without it the pod would boot, harvest, and have nowhere it is allowed to persist the result." }}
+{{- end }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}
+  labels:
+    app: {{ .Release.Name }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  strategy:
+    # D-4: Recreate, never RollingUpdate. A rolling update starts the new pod before the old
+    # one terminates — two pods, one RWO volume, two concurrent builders. The rollout would
+    # either deadlock on the volume or, worse, succeed and interleave writes.
+    type: Recreate
+  selector:
+    matchLabels:
+      app: {{ .Release.Name }}
+  template:
+    metadata:
+      labels:
+        app: {{ .Release.Name }}
+    spec:
+      serviceAccountName: {{ .Values.serviceAccount.name }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        # fsGroup is what makes the mounted PVC writable by the non-root uid. Without it the
+        # volume mounts root-owned and boot fails on its first git write — presenting as a
+        # confusing git error rather than a permissions one.
+        fsGroup: 10001
+      # Time to finish an in-flight build before SIGKILL. The 30s default is exactly how you
+      # produce the dirty tree that reconcile then has to repair on the next boot (D-13).
+      terminationGracePeriodSeconds: 120
+      containers:
+        - name: wikikb
+          image: "{{ required "image.repository is required" .Values.image.repository }}:{{ required "image.tag is required (never `latest` — the deploy is tag-pinned)" .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - containerPort: 8642
+              name: http
+          env:
+            - name: WIKIKB_MODE
+              value: {{ .Values.env.mode | quote }}
+            - name: WIKIKB_GIT_BRANCH
+              value: {{ .Values.git.branch | quote }}
+            - name: WIKIKB_GIT_URL
+              value: {{ .Values.git.url | quote }}
+            - name: WIKIKB_GIT_NAME
+              value: {{ .Values.git.name | quote }}
+            - name: WIKIKB_GIT_EMAIL
+              value: {{ .Values.git.email | quote }}
+            - name: WIKIKB_RECONCILE_MAX
+              value: {{ .Values.env.reconcileMax | quote }}
+            - name: WIKIKB_ALLOW_UPLOAD
+              value: {{ .Values.env.allowUpload | quote }}
+            - name: WIKIKB_VAULT_ROOT
+              value: /data/vault
+            - name: WIKIKB_API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.secrets.staticToken }}
+                  key: token
+          volumeMounts:
+            - name: vault
+              mountPath: /data
+            - name: deploy-key
+              mountPath: /etc/wikikb/deploy-key
+              readOnly: true
+          readinessProbe:
+            # D-12: ready = vault + git pulled + /health answering. Reconcile is NOT gated on —
+            # a pod with a backlog would never go ready, get killed by this probe, and restart
+            # into the same backlog.
+            httpGet: { path: /health, port: http }
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet: { path: /health, port: http }
+            initialDelaySeconds: 60
+            periodSeconds: 20
+            # Deliberately slacker than readiness: a long reconcile or a large build must not
+            # look like a hung process and trigger a restart loop.
+            failureThreshold: 12
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+      volumes:
+        - name: vault
+          persistentVolumeClaim:
+            claimName: {{ .Release.Name }}-vault
+        - name: deploy-key
+          secret:
+            secretName: {{ .Values.secrets.deployKey }}
+            defaultMode: 0400
