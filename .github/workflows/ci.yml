@@ -1,0 +1,53 @@
+# GitHub Actions — the status-check surface (SPEC-ci CI-3).
+#
+# Woodpecker is canonical; this exists because the repo lives on GitHub and branch protection
+# can only require statuses it can see. Same rule applies: no logic in YAML. Every step calls
+# `python3 -m wikikb.ci`, which is where the behaviour is defined and probed.
+
+name: CI
+
+on:
+  push:
+    branches: [main, factory]
+  pull_request:
+
+jobs:
+  l0:
+    name: L0 — deterministic gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # CI-7/CI-8/CI-9 walk base..head commit by commit, so the shallow default clone
+          # (depth 1) would hide every commit the gate is meant to inspect.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # No dependency install step: the toolchain is stdlib-only, which is also the L0
+      # determinism contract (CI-2) — no network, no model, nothing to pin or cache.
+      - name: L0
+        env:
+          PYTHONPATH: _meta
+        run: python3 -m wikikb.ci l0 --range "origin/${{ github.event.pull_request.base.ref || 'main' }}..HEAD"
+
+  l1:
+    name: L1 — model eval + baseline ratchet
+    runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: L1 + ratchet
+        env:
+          PYTHONPATH: _meta
+          WIKI_LLM_API_KEY: ${{ secrets.WIKI_LLM_API_KEY }}
+          WIKI_LLM_API_BASE: ${{ secrets.WIKI_LLM_API_BASE }}
+          WIKI_LLM_MODEL: ${{ secrets.WIKI_LLM_MODEL }}
+        run: |
+          python3 -m wikikb.ci l1 | tee /tmp/eval-report.txt
+          python3 -m wikikb.ci ratchet --report /tmp/eval-report.txt --range origin/main..HEAD
