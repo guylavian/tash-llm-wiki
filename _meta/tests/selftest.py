@@ -351,6 +351,15 @@ _rc_fp, _out_fp = run("fabrication_probe.py")
 check("fabrication_probe passes (answer-side identifier grounding, query/context exemptions)",
       _rc_fp == 0, _out_fp[-300:])
 
+# 18c. Phase-0 (CI gate): the merge gate's own tests. Asserts every clause in
+# _meta/specs/SPEC-ci.md — the pure checks over literal path lists and commit messages, the
+# exit-code contract over the real CLI, golden citation integrity against this vault, and the
+# spec/probe completeness loop (a clause with no assertion fails the probe). Same
+# probe-as-a-subprocess pattern as cost_probe/gate_probe above.
+_rc_ci, _out_ci = run("ci_probe.py")
+check("ci_probe passes (separation, grammar, sign-off, artifacts, ratchet, goldens, exit codes)",
+      _rc_ci == 0, _out_ci[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])
