@@ -360,6 +360,15 @@ _rc_ci, _out_ci = run("ci_probe.py")
 check("ci_probe passes (separation, grammar, sign-off, artifacts, ratchet, goldens, exit codes)",
       _rc_ci == 0, _out_ci[-300:])
 
+# 18d. Phase-2 (deploy/persistence): the ops layer. Runs entirely on temp git repos and temp
+# vaults — no AWS, no cluster, no network — so it can exercise the cases a real deployment
+# cannot stage: a push rejected twice, a build that must NOT push, a stale instance marker that
+# must not brick a restart. Asserts every clause in _meta/specs/SPEC-deploy.md that is logic
+# rather than wiring (the rest are the drills in _meta/deploy/drills/).
+_rc_ops, _out_ops = run("ops_probe.py")
+check("ops_probe passes (gitsync push policy, reconcile bounds, boot ordering, image posture)",
+      _rc_ops == 0, _out_ops[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

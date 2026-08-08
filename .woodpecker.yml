@@ -42,3 +42,23 @@ steps:
     when:
       - event: [cron, manual]
       - branch: [main, factory]
+
+  # Image build (Phase 2). Runs in PARALLEL with l0 — it is slow and L0's < 5 min budget is a
+  # promise about feedback latency, not about total pipeline time. Without registry credentials
+  # it builds and does NOT push, reporting SKIPPED in the same shape L1 uses for missing model
+  # credentials: never a silent success.
+  - name: image
+    image: docker:27-cli
+    environment:
+      ECR_REPO:
+        from_secret: ecr_repository_url
+    commands:
+      - docker build -t wikikb:${CI_COMMIT_SHA} .
+      - |
+        if [ -z "$ECR_REPO" ]; then
+          echo "SKIPPED: no credentials — ECR_REPO unset; image built, not pushed."
+          exit 0
+        fi
+        docker tag wikikb:${CI_COMMIT_SHA} "$ECR_REPO:${CI_COMMIT_SHA}"
+        docker push "$ECR_REPO:${CI_COMMIT_SHA}"
+    depends_on: []
