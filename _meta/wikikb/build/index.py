@@ -21,6 +21,7 @@ import re
 import sys
 
 from wikikb import paths
+from wikikb.build import domains          # NAME_RE — the ONE definition of a legal domain name
 META = str(paths.META)
 WIKI = str(paths.WIKI)
 REF = str(paths.REFERENCE)
@@ -279,8 +280,15 @@ def indexable(pages, declared):
     cannot disagree about what a domain is. Without it, a page whose `domain:` is a YAML LIST
     (`domain: [windows-server, active-directory]`) reaches the write loop as that literal string
     and mints `index.[windows-server, active-directory].md`, which is exactly what happened.
+
+    The SHAPE test is unconditional, the DECLARED test is not. `not declared` (an unparsed or
+    freshly-bootstrapped taxonomy with no `## Domains` entries yet) means "no signal about which
+    domains are legitimate" — but it never means "`[windows-server, active-directory]` might be
+    one". A name that cannot be a domain is rejected whether or not a taxonomy was parsed;
+    otherwise the bug survives on exactly the vaults that have no taxonomy to protect them.
     """
-    return {d: v for d, v in pages.items() if d != "unfiled" and (not declared or d in declared)}
+    return {d: v for d, v in pages.items()
+            if d != "unfiled" and domains.NAME_RE.match(d) and (not declared or d in declared)}
 
 
 def orphan_indexes(declared):
@@ -288,15 +296,20 @@ def orphan_indexes(declared):
 
     `index.md` is the vault's home note and the documented entry point: it is excluded up front
     by name, not left to fail the declared-set test. A prune that can reach it is a bug.
+
+    Two independent reasons to prune, mirroring indexable()'s two tests: the name cannot be a
+    domain at all (always pruned — a file this tool would never write today), or it is a legal
+    name that is simply not declared (pruned only when a taxonomy was actually parsed, so a
+    missing/unreadable taxonomy can't sweep away every real index).
     """
-    if not declared:
-        return []                                   # no taxonomy parsed — never prune on no signal
     out = []
     for fn in sorted(os.listdir(WIKI)):
         if fn == "index.md" or not (fn.startswith("index.") and fn.endswith(".md")):
             continue
         dom = fn[len("index."):-len(".md")]
-        if dom and dom not in declared:
+        if not dom:
+            continue
+        if not domains.NAME_RE.match(dom) or (declared and dom not in declared):
             out.append(fn)
     return out
 
