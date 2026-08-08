@@ -1,0 +1,16 @@
+{{- if .Values.git.knownHosts }}
+# SSH host keys for the git remote (SPEC-deploy D-6). gitsync's GIT_SSH_COMMAND keeps
+# StrictHostKeyChecking ON and its comment says "the known_hosts entry is the chart's job" —
+# this is that job. Without it the pod's first action, `git clone`, dies with
+# "Host key verification failed" before anything else in the boot sequence runs.
+#
+# A ConfigMap, not a Secret: public host keys are public. Putting them in a Secret would imply
+# they need protecting and would hide them from exactly the review that should check them.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-known-hosts
+data:
+  known_hosts: |
+{{ .Values.git.knownHosts | indent 4 }}
+{{- end }}

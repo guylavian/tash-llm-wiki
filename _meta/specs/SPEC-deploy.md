@@ -65,6 +65,19 @@ to machine-authored commits exactly as it does to human ones — and pushed with
 key. A **failed build pushes nothing**: a half-generated index set in git is worse than no
 update, because the next pod to clone it starts from corruption and cannot tell.
 
+*How it is wired, and why that is part of the clause.* The build runs inside the serve
+process's job runner, which the ops layer may not modify. `ops/watcher.py` therefore polls the
+runner's own `GET /jobs` view and calls `gitsync.sync()` when a job reaches a successful
+terminal state — the same wrap-from-outside rule the rest of the layer follows. It pushes only
+when **no** job is still running (the tree would be one another process is mid-write on), never
+for a failed job, and reports each finished job exactly once.
+
+This paragraph exists because the clause shipped without it. `gitsync.sync()` was written,
+specced and unit-probed, and **nothing called it** — found on the live cluster, 2026-08-09, by
+`grep`, not by the probe suite. A clause is not implemented until something reaches it, so
+`ops_probe` now asserts the *call path* (`boot` starts the watcher; the watcher calls `sync`;
+sync-watch sits after readiness) alongside the behaviour.
+
 **D-8 (commits are content-only).** A gitsync commit contains only paths under `vault/`.
 This is not a style rule: it is CI-7 (content/code separation), and it means the service
 can never author a commit that touches its own code. `ops_probe` asserts a synthesized

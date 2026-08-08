@@ -60,7 +60,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build
-        run: docker build -t wikikb:${{ github.sha }} .
+        run: docker buildx build --platform linux/amd64 -t wikikb:${{ github.sha }} --load .
       - name: Push
         env:
           ECR_REPO: ${{ secrets.ECR_REPOSITORY_URL }}

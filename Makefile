@@ -34,7 +34,11 @@ ops-probe:            ## the deploy layer's tests (no AWS, no cluster)
 	$(PY) _meta/tests/ops_probe.py
 
 image:                ## build the service image locally (code only — no vault, D-2)
-	docker build -t wikikb:local .
+	# --platform is NOT optional, and deliberately NOT pinned in the Dockerfile's FROM: the
+	# cluster nodes are amd64 and a developer Mac is arm64, so a bare `docker build` yields an
+	# image that pulls fine and then dies with `exec format error` — which reads like a broken
+	# entrypoint rather than a wrong architecture. Pin at the invocation; keep the file portable.
+	docker buildx build --platform linux/amd64 -t wikikb:local --load .
 
 tf-validate:          ## terraform validate; no init against a backend, no apply
 	cd _meta/deploy/terraform && terraform init -backend=false -input=false >/dev/null && terraform validate

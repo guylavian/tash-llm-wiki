@@ -13,7 +13,6 @@ This is the cheap, no-model half of "does the recorded answer still stand". It c
 tell you the answer is still *right* — that is L1's job. It can tell you a citation has
 gone dangling, which is the moment a recorded answer starts fabricating provenance.
 """
-import json
 import os
 import re
 
@@ -91,13 +90,3 @@ def verify(extra=()):
                    % (len(unresolved),
                       "\n".join("  %s (domain %s) at %s" % t for t in unresolved[:20])))
 
-
-def load_jsonl(path):
-    """Case banks are JSONL with `#` comment lines — used by callers that want the records."""
-    out = []
-    with open(path, encoding="utf-8") as fh:
-        for line in fh:
-            line = line.strip()
-            if line and not line.startswith("#"):
-                out.append(json.loads(line))
-    return out

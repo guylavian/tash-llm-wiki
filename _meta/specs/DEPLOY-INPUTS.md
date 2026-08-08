@@ -11,7 +11,7 @@ Contract: `SPEC-deploy.md`. Clause IDs in brackets.
 
 | Field | Value | Clause | Notes |
 |---|---|---|---|
-| `git_branch` | **UNRECORDED** | D-10 | The branch the SERVICE pushes `content(...)` commits to. No default exists; gitsync fails closed. Expected `factory` now, `main` after the Gorlik merge — but record the decision, don't inherit the expectation. |
+| `git_branch` | **`factory`** (recorded 2026-08-09, @guylavian) | D-10 | The branch the SERVICE pushes `content(...)` commits to. No default exists; gitsync fails closed. Revisit after the Gorlik merge — moving it to `main` is a deliberate second decision, not an automatic consequence. |
 | `git_push_url` | | D-6 | e.g. `git@github.com:<org>/tash-llm-wiki.git` |
 | `aws_account_id` | | — | |
 | `aws_region` | `il-central-1` | — | |

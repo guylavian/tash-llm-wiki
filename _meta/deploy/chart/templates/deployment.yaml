@@ -57,6 +57,14 @@ spec:
               value: {{ .Values.env.allowUpload | quote }}
             - name: WIKIKB_VAULT_ROOT
               value: /data/vault
+            {{- if .Values.git.knownHosts }}
+            # Point ssh at BOTH the mounted deploy key and the pinned host keys. The default in
+            # gitsync.GIT_ENV names only the key, which leaves UserKnownHostsFile at ~/.ssh —
+            # a path that does not exist in this image and cannot, since the vault volume is the
+            # only writable mount.
+            - name: WIKIKB_GIT_SSH_COMMAND
+              value: "ssh -i /etc/wikikb/deploy-key/id_ed25519 -o IdentitiesOnly=yes -o UserKnownHostsFile=/etc/wikikb/ssh/known_hosts"
+            {{- end }}
             - name: WIKIKB_API_TOKEN
               valueFrom:
                 secretKeyRef:
@@ -68,6 +76,11 @@ spec:
             - name: deploy-key
               mountPath: /etc/wikikb/deploy-key
               readOnly: true
+            {{- if .Values.git.knownHosts }}
+            - name: known-hosts
+              mountPath: /etc/wikikb/ssh
+              readOnly: true
+            {{- end }}
           readinessProbe:
             # D-12: ready = vault + git pulled + /health answering. Reconcile is NOT gated on —
             # a pod with a backlog would never go ready, get killed by this probe, and restart
@@ -93,3 +106,8 @@ spec:
           secret:
             secretName: {{ .Values.secrets.deployKey }}
             defaultMode: 0400
+        {{- if .Values.git.knownHosts }}
+        - name: known-hosts
+          configMap:
+            name: {{ .Release.Name }}-known-hosts
+        {{- end }}
