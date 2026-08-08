@@ -1,0 +1,17 @@
+#!/bin/sh
+# pre-commit — local mirror of CI-7/CI-10 (SPEC-ci §5).
+#
+# CONVENIENCE, NOT ENFORCEMENT — see commit-msg. Both checks here are pure functions over the
+# staged path list, so this hook costs milliseconds and never touches the network.
+#
+# Note the existing post-commit hook (Graphify sync) shares this directory: `make hooks` points
+# core.hooksPath at _meta/hooks, which enables all three at once. That is intentional — one
+# hooks directory, tracked in the repo, rather than per-clone copies that silently diverge.
+set -e
+ROOT=$(git rev-parse --show-toplevel)
+PATHS=$(git diff --cached --name-only)
+[ -z "$PATHS" ] && exit 0
+
+export PYTHONPATH="$ROOT/_meta"
+python3 -m wikikb.ci separation --paths $PATHS
+python3 -m wikikb.ci artifacts  --paths $PATHS
