@@ -1,0 +1,57 @@
+# ArgoCD Application. Fill the four REPLACE values from DEPLOY-INPUTS + terraform outputs.
+#
+# targetRevision is the branch ArgoCD READS the chart from. It is not necessarily the branch
+# the SERVICE PUSHES to (values.git.branch, SPEC-deploy D-10) — they are usually the same and
+# will diverge the moment someone tests a chart change from a feature branch. Two fields,
+# because conflating them means a chart experiment silently redirects production's writes.
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: wikikb
+  namespace: argocd
+spec:
+  project: default
+
+  source:
+    repoURL: REPLACE-git-url
+    targetRevision: REPLACE-chart-branch
+    path: _meta/deploy/chart
+    helm:
+      values: |
+        image:
+          repository: REPLACE-ecr-repository-url
+          tag: REPLACE-immutable-tag
+        git:
+          branch: REPLACE-service-push-branch      # D-10 — the operator's recorded decision
+          url: REPLACE-git-ssh-url
+        serviceAccount:
+          roleArn: REPLACE-irsa-role-arn
+        ingress:
+          corpCidrs:
+            - REPLACE-corp-cidr                    # D-17
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: wikikb
+
+  syncPolicy:
+    automated:
+      prune: true
+      # selfHeal is OFF, deliberately. This service WRITES to its own volume and to git; a
+      # controller that reverts drift every three minutes would fight an operator who is
+      # mid-incident on the volume. Drift here is a signal to look, not something to
+      # automatically erase.
+      selfHeal: false
+    syncOptions:
+      - CreateNamespace=true
+      # The two Secrets (D-19) are created by hand and are NOT in this repo. Without this,
+      # a prune would delete the operator-managed secrets as "not in the desired state".
+      - RespectIgnoreDifferences=true
+
+  ignoreDifferences:
+    - group: ""
+      kind: PersistentVolumeClaim
+      # A bound PVC's requested size is mutated by the resizer; syncing it back is a no-op at
+      # best and a rejected update at worst.
+      jsonPointers:
+        - /spec/resources/requests/storage

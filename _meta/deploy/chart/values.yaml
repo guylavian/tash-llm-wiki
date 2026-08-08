@@ -1,0 +1,51 @@
+# Values. The ones with no default are the ones a wrong guess would get wrong QUIETLY —
+# see _meta/specs/DEPLOY-INPUTS.md.
+
+image:
+  repository: ""            # ECR repo URL from terraform output `ecr_repository_url`
+  tag: ""                   # immutable tag; GitOps pins this, never `latest`
+  pullPolicy: IfNotPresent
+
+# D-4: replicas is a CORRECTNESS constraint, not a capacity knob. `wikikb build` regenerates
+# whole-vault artifacts and two builders interleave writes. Raising this does not scale the
+# service, it corrupts the vault — and boot refuses to start beside a live instance (D-5), so
+# the second pod CrashLoopBackOffs rather than doing damage. Left here, visible, on purpose.
+replicaCount: 1
+
+git:
+  # D-10: NO DEFAULT. The branch the service pushes content commits to is an operator
+  # decision; boot exits 2 when this is empty rather than guessing.
+  branch: ""
+  url: ""                   # ssh push URL, e.g. git@github.com:<org>/tash-llm-wiki.git
+  name: wikikb
+  email: wikikb@localhost
+
+env:
+  mode: online              # D-18
+  reconcileMax: 25          # D-14
+  allowUpload: "1"
+
+secrets:
+  # D-19: created by the operator, referenced by name. Never generated, never templated.
+  deployKey: wikikb-deploy-key
+  staticToken: wikikb-static-token
+
+persistence:
+  storageClass: gp3
+  size: 50Gi
+
+serviceAccount:
+  name: wikikb
+  roleArn: ""               # terraform output `irsa_role_arn`
+
+ingress:
+  enabled: true
+  corpCidrs: []             # D-17: source restriction on the INTERNAL ALB
+  certificateArn: ""
+
+resources:
+  requests:
+    cpu: 500m
+    memory: 2Gi
+  limits:
+    memory: 6Gi             # no CPU limit: throttling a build makes it slower, never safer
