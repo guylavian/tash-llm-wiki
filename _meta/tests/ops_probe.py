@@ -21,7 +21,7 @@ PY = sys.executable
 sys.path.insert(0, META)
 
 from wikikb import ci                                       # noqa: E402
-from wikikb.ops import boot, gitsync, reconcile             # noqa: E402
+from wikikb.ops import boot, gitsync, reconcile, watcher             # noqa: E402
 
 checks = []
 seen = set()
@@ -113,6 +113,54 @@ with tempfile.TemporaryDirectory() as tmp:
     check("D-9", "…and BOTH sides survive the rebase (no clobber)",
           "vault/topics/ours.md" in remote_files and "vault/topics/theirs.md" in remote_files)
 
+# D-7 WIRING. The bug this exists to catch, found on a live cluster 2026-08-09: gitsync.sync()
+# was correct, probed, and CALLED BY NOTHING, so "push after a successful build" never happened
+# and the PVC silently became the only copy. Testing that a function is right is not testing that
+# it runs. Every assertion below is about REACHABILITY, not correctness.
+_boot_src = open(os.path.join(META, "wikikb", "ops", "boot.py"), encoding="utf-8").read()
+check("D-7", "boot starts the sync watcher (the clause has a live call path)",
+      "watcher.start(" in _boot_src)
+check("D-7", "the watcher is the thing that calls gitsync.sync()",
+      "gitsync.sync(" in open(os.path.join(META, "wikikb", "ops", "watcher.py"),
+                              encoding="utf-8").read())
+check("D-7", "sync runs AFTER readiness (never gates it — D-12)",
+      boot.ORDER.index("sync-watch") > boot.ORDER.index("readiness"))
+
+_seen = set()
+_JOBS_OK = [{"id": "j1", "state": "done", "kind": "ingest", "domain": "keycloak", "steps": ["build"]}]
+_JOBS_FAIL = [{"id": "j2", "state": "failed", "kind": "ingest", "domain": "keycloak", "steps": ["build"]}]
+_JOBS_MIXED = [{"id": "j3", "state": "done", "kind": "ingest", "domain": "keycloak"},
+               {"id": "j4", "state": "running", "kind": "scrape", "domain": "keycloak"}]
+
+_ok, _failed, _active = watcher.newly_finished(list(_JOBS_OK), _seen)
+check("D-7", "a finished job is reported once", len(_ok) == 1 and not _active)
+_ok2, _, _ = watcher.newly_finished(list(_JOBS_OK), _seen)
+check("D-7", "…and never twice (no empty re-commit on the next poll)", not _ok2)
+
+_ok3, _failed3, _ = watcher.newly_finished(list(_JOBS_FAIL), set())
+check("D-7", "a FAILED job is never a push candidate", not _ok3 and len(_failed3) == 1)
+_ok4, _, _active4 = watcher.newly_finished(list(_JOBS_MIXED), set())
+check("D-7", "a still-running job marks the tree active", _active4 and len(_ok4) == 1)
+
+_calls = []
+check("D-7", "sync_once does NOT push while another job is running",
+      watcher.sync_once("/nonexistent", "trunk", list(_JOBS_MIXED), set(),
+                        log=_calls.append) is None)
+check("D-7", "…and does NOT push for a failed job",
+      watcher.sync_once("/nonexistent", "trunk", list(_JOBS_FAIL), set(),
+                        log=_calls.append) is None)
+check("D-7", "…and says why, both times", len(_calls) >= 2 and any("FAILED" in c for c in _calls))
+
+with tempfile.TemporaryDirectory() as tmp:
+    bare, work = make_repo_pair(tmp)
+    touch_page(work, "watched.md")
+    _r = watcher.sync_once(work, "trunk", list(_JOBS_OK), set(), log=lambda _m: None)
+    check("D-7", "a completed build DOES push, end to end through the watcher",
+          _r is not None and _r.ok and _r.pushed, _r.message[:160] if _r else "None")
+    check("D-7", "…and the commit it wrote passes the Phase-0 grammar gate",
+          ci.grammar(git(bare, "log", "-1", "--format=%s", "trunk")).ok,
+          git(bare, "log", "-1", "--format=%s", "trunk"))
+
 check("D-9", "no force-push anywhere in the ops layer",
       not any("--force" in l or "-f " in l
               for l in open(os.path.join(META, "wikikb", "ops", "gitsync.py"),
@@ -175,8 +223,9 @@ with tempfile.TemporaryDirectory() as tmp:
 # =================================================================================================
 # D-5 / D-11 / D-12 — boot ordering and the instance marker
 # =================================================================================================
-check("D-11", "boot order is pull -> marker -> dirty-check -> serve -> ready -> reconcile",
-      boot.ORDER == ("pull", "instance-marker", "dirty-check", "serve", "readiness", "reconcile"),
+check("D-11", "boot order is pull -> marker -> dirty-check -> serve -> ready -> sync-watch -> reconcile",
+      boot.ORDER == ("pull", "instance-marker", "dirty-check", "serve", "readiness",
+                     "sync-watch", "reconcile"),
       str(boot.ORDER))
 check("D-12", "reconcile comes strictly after readiness",
       boot.ORDER.index("reconcile") > boot.ORDER.index("readiness"))

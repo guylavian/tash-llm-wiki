@@ -8,7 +8,8 @@ flow buried in a function. Each step exists because of a specific way this can g
   3. dirty-check     a dirty tree means the last pod died mid-build (D-11)
   4. serve           start the HTTP surface
   5. readiness       /health answers — and this is where "ready" ENDS (D-12)
-  6. reconcile       repair work, after ready, never gating it
+  6. sync-watch      watch the job runner; push each completed build to git (D-7)
+  7. reconcile       repair work, after ready, never gating it
 
 The subprocess seams (git, serve, the build chain) are injected, so ops_probe exercises the
 ordering and the marker logic with nothing running.
@@ -24,12 +25,12 @@ import time
 from collections import namedtuple
 
 from wikikb import paths
-from wikikb.ops import gitsync, reconcile
+from wikikb.ops import gitsync, reconcile, watcher
 
 Verdict = namedtuple("Verdict", "ok message")
 
 # D-11: the boot sequence, as assertable data.
-ORDER = ("pull", "instance-marker", "dirty-check", "serve", "readiness", "reconcile")
+ORDER = ("pull", "instance-marker", "dirty-check", "serve", "readiness", "sync-watch", "reconcile")
 
 # D-12: what "ready" means, exhaustively. Reconcile is NOT in here, and that omission is the
 # clause: gating readiness on repair work means a pod with a backlog never goes ready, gets
@@ -172,7 +173,13 @@ def main(argv=None):
         proc.terminate()
         return 1
 
-    # 6. reconcile — after ready, bounded (D-13/D-14)
+    # 6a. the push watcher (D-7). Started BEFORE reconcile, because reconcile's own re-queued work
+    # is exactly the work whose output must reach git — starting it after would miss the first
+    # round. Daemon thread; it can never hold the process open past serve's exit.
+    watcher.start(vault, branch, _env("WIKIKB_PORT", "8642"), token=_env("WIKIKB_API_TOKEN"),
+                  log=lambda m: log("sync", m))
+
+    # 6b. reconcile — after ready, bounded (D-13/D-14)
     plan = reconcile.plan(vault, dirty=dirty, cap=int(_env("WIKIKB_RECONCILE_MAX", "25")))
     if plan.is_noop:
         log("reconcile", "nothing to repair")

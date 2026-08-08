@@ -17,6 +17,16 @@
 # ───────────────────────────────────────────────────────────────────────────────────────────
 FROM python:3.12-slim
 
+# git is a RUNTIME dependency here, not a build one: the volume holds a real clone and the ops
+# layer pulls, commits and pushes from it (SPEC-deploy D-6).
+#
+# LAYER ORDER IS DELIBERATE. This ~25 MB step depends on nothing below it, so it goes FIRST. It
+# used to sit *after* the ~1.5 GB pip layers, and on 2026-08-09 a full Docker disk made it fail —
+# after seven minutes of torch download, with nothing cached to resume from. Cheap and
+# independent goes first, so a failure there costs seconds instead of the expensive layer.
+RUN apt-get update && apt-get install -y --no-install-recommends git openssh-client \
+ && rm -rf /var/lib/apt/lists/*
+
 # The pins live in the requirements files, not inline — see their headers for WHY each version.
 # Copied before the code so a code change doesn't invalidate the pip layers.
 COPY requirements.txt requirements-torch-cpu.txt /app/
@@ -26,11 +36,6 @@ COPY requirements.txt requirements-torch-cpu.txt /app/
 # — it must NOT apply to the pins below (litellm/langgraph aren't on download.pytorch.org).
 RUN pip install --no-cache-dir -r /app/requirements-torch-cpu.txt \
  && pip install --no-cache-dir -r /app/requirements.txt
-
-# git is a RUNTIME dependency here, not a build one: the volume holds a real clone and the ops
-# layer pulls, commits and pushes from it (SPEC-deploy D-6).
-RUN apt-get update && apt-get install -y --no-install-recommends git openssh-client \
- && rm -rf /var/lib/apt/lists/*
 
 # D-2: the code, and ONLY the code. There is no `COPY . ` here; .dockerignore is a second line
 # of defence, not the mechanism.

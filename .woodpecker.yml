@@ -53,7 +53,9 @@ steps:
       ECR_REPO:
         from_secret: ecr_repository_url
     commands:
-      - docker build -t wikikb:${CI_COMMIT_SHA} .
+      # --platform: the cluster nodes are amd64. See the Makefile `image` target for why this
+      # is pinned at the invocation and not in the Dockerfile's FROM.
+      - docker buildx build --platform linux/amd64 -t wikikb:${CI_COMMIT_SHA} --load .
       - |
         if [ -z "$ECR_REPO" ]; then
           echo "SKIPPED: no credentials — ECR_REPO unset; image built, not pushed."
