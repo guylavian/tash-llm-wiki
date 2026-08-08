@@ -1,0 +1,18 @@
+#!/bin/sh
+# commit-msg — local mirror of CI-8/CI-9 (SPEC-ci §5).
+#
+# CONVENIENCE, NOT ENFORCEMENT. Hooks are per-clone, opt-in, and one --no-verify away from
+# being skipped; CI is what actually gates. This exists to move a five-second failure off the
+# CI queue and onto your terminal, while the message is still in your editor's undo buffer.
+#
+# It calls the same wikikb.ci entrypoint the runners call, so it cannot drift from the gate.
+set -e
+ROOT=$(git rev-parse --show-toplevel)
+SUBJECT=$(head -n 1 "$1")
+BODY=$(tail -n +2 "$1")
+
+# Staged paths, so the CI-9 sign-off rule (an eval commit re-recording a golden) fires here too.
+PATHS=$(git diff --cached --name-only)
+
+PYTHONPATH="$ROOT/_meta" python3 -m wikikb.ci grammar \
+  --subject "$SUBJECT" --body "$BODY" --paths $PATHS

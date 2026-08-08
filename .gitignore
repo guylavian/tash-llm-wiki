@@ -65,3 +65,5 @@ log/
 # ...EXCEPT the committed eval goldens, which happen to use the .out extension and are
 # asserted byte-identical by _meta/tests/selftest.py. Never ignore these.
 !_meta/eval/*.out
+# CI scratch — L0 writes its eval report here; the durable record is BASELINE.md
+_meta/eval/*.report.txt
