@@ -1,6 +1,6 @@
 # Makefile — the handful of verbs worth not retyping. The toolchain itself is
 # `python3 -m wikikb <tool>`; this adds nothing on top of it and hides nothing behind it.
-.PHONY: hooks unhooks l0 ci-probe selftest build lint
+.PHONY: hooks unhooks l0 ci-probe ops-probe selftest build lint image tf-validate chart-lint
 
 PY ?= python3
 export PYTHONPATH := _meta
@@ -29,3 +29,16 @@ build:
 
 lint:
 	$(PY) -m wikikb lint --strict
+
+ops-probe:            ## the deploy layer's tests (no AWS, no cluster)
+	$(PY) _meta/tests/ops_probe.py
+
+image:                ## build the service image locally (code only — no vault, D-2)
+	docker build -t wikikb:local .
+
+tf-validate:          ## terraform validate; no init against a backend, no apply
+	cd _meta/deploy/terraform && terraform init -backend=false -input=false >/dev/null && terraform validate
+
+chart-lint:           ## helm lint with the required values filled by placeholders
+	helm lint _meta/deploy/chart --set image.repository=x --set image.tag=v1 \
+	  --set git.branch=REPLACE --set ingress.corpCidrs={10.0.0.0/8}
