@@ -125,9 +125,12 @@ check("D-8", "synthesized subject passes the Phase-0 grammar (CI-8)", ci.grammar
 check("D-8", "…and is content-typed", _subject.startswith("content("))
 check("D-8", "synthesized commit passes separation (CI-7): vault paths only",
       ci.separation(["vault/topics/a.md", "vault/index.md"]).ok
-      and not ci.separation(gitsync.STAGE_PATHS + ["_meta/x.py"]).ok)
-check("D-8", "gitsync stages ONLY vault paths",
-      all(p.startswith("vault") for p in gitsync.STAGE_PATHS), str(gitsync.STAGE_PATHS))
+      and not ci.separation(["vault/topics/a.md", "_meta/x.py"]).ok)
+# STAGE_PATHS is a git PATHSPEC, not a path list: `git add -- vault` can only ever stage files
+# under vault/, which is what makes the separation guarantee structural rather than hopeful.
+# `git add -A` would stage a _meta/ change too, and that is the mistake this constant prevents.
+check("D-8", "gitsync's stage pathspec is confined to the content tier",
+      gitsync.STAGE_PATHS == ["vault"], str(gitsync.STAGE_PATHS))
 
 # =================================================================================================
 # D-13 / D-14 — reconcile
