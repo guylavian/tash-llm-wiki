@@ -1,0 +1,44 @@
+# Woodpecker CI — the canonical runner for this repo (SPEC-ci CI-3).
+#
+# There is no logic in this file, by rule: every step is a call into `python3 -m wikikb.ci`,
+# whose behaviour is defined in _meta/specs/SPEC-ci.md and tested by _meta/tests/ci_probe.py.
+# Logic expressed in YAML cannot be probed, so it is not allowed to exist here. If a step
+# needs a condition, the condition belongs in wikikb/ci/ where a probe can reach it.
+#
+# The image is a bare python — the toolchain is stdlib-only and needs no pip install. That is
+# also the L0 determinism contract (CI-2): no network, no model, no installs.
+
+when:
+  - event: [push, pull_request]
+
+steps:
+  - name: l0
+    image: python:3.12-slim
+    environment:
+      PYTHONPATH: _meta
+      # CI-7/CI-8/CI-9 compare against the merge base. Woodpecker exposes the target branch;
+      # the range is data, not logic — wikikb.ci decides what to do with it.
+      CI_RANGE: origin/${CI_COMMIT_TARGET_BRANCH:-main}..HEAD
+    commands:
+      - git fetch origin ${CI_COMMIT_TARGET_BRANCH:-main}
+      - python3 -m wikikb.ci l0 --range "$CI_RANGE"
+
+  # L1 needs model credentials (CI-11). Without them it prints SKIPPED and exits 2 rather than
+  # passing silently, which is why it is a separate step: a required-context L0 stays green on
+  # every PR while L1 is honestly red until the secrets are wired.
+  - name: l1
+    image: python:3.12-slim
+    environment:
+      PYTHONPATH: _meta
+      WIKI_LLM_API_KEY:
+        from_secret: wiki_llm_api_key
+      WIKI_LLM_API_BASE:
+        from_secret: wiki_llm_api_base
+      WIKI_LLM_MODEL:
+        from_secret: wiki_llm_model
+    commands:
+      - python3 -m wikikb.ci l1 | tee /tmp/eval-report.txt
+      - python3 -m wikikb.ci ratchet --report /tmp/eval-report.txt --range "origin/main..HEAD"
+    when:
+      - event: [cron, manual]
+      - branch: [main, factory]
