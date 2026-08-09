@@ -85,6 +85,7 @@ export function toStrip(job) {
 
 export default function WikikbConsole() {
   const [token, setToken] = useState(tokenSource.get());
+  const [tokenDraft, setTokenDraft] = useState("");
   const [bay, setBay] = useState("ingest");
   const [jobs, setJobs] = useState([]);
   const [domains, setDomains] = useState([]);
@@ -102,6 +103,14 @@ export default function WikikbConsole() {
   const [busy, setBusy] = useState(false);
   const fileRef = useRef(null);
   const backoff = useRef(POLL_MS);
+
+  const signIn = useCallback(() => {
+    const v = tokenDraft.trim();
+    if (!v) return;
+    tokenSource.set(v);
+    setToken(v);
+    setErr("");
+  }, [tokenDraft]);
 
   // U-4: a 401 is terminal for the session. Clear, show the token screen, do NOT retry —
   // retrying an unauthorised call in a loop turns one expired token into a self-inflicted outage.
@@ -192,8 +201,11 @@ export default function WikikbConsole() {
     try {
       const a = await api("ask", { query: { q: q.trim(), domain: domain || undefined } });
       setAnswer(a);
+      // /search returns a bare ARRAY of reference notes: {id, title, score, snippet}. They are
+      // corpus notes, NOT synthesis pages, so they are deliberately not /page links — inventing
+      // a slug for them would produce a dead click and imply a page that does not exist.
       const s = await api("search", { query: { q: q.trim(), domain: domain || undefined } });
-      setHits(s.results || s.hits || []);
+      setHits(Array.isArray(s) ? s : (s.results || s.hits || []));
     } catch { /* surfaced */ } finally { setBusy(false); }
   }, [q, domain, api]);
 
@@ -226,13 +238,10 @@ export default function WikikbConsole() {
             <label style={S.fieldLabel} htmlFor="tok">API token</label>
             <input id="tok" className="txt" type="password" autoFocus
                    placeholder="WIKIKB_API_TOKEN"
-                   onKeyDown={(e) => {
-                     if (e.key === "Enter" && e.currentTarget.value.trim()) {
-                       tokenSource.set(e.currentTarget.value.trim());
-                       setToken(e.currentTarget.value.trim());
-                       setErr("");
-                     }
-                   }} />
+                   value={tokenDraft}
+                   onChange={(e) => setTokenDraft(e.target.value)}
+                   onKeyDown={(e) => { if (e.key === "Enter") signIn(); }} />
+            <button className="go solid" onClick={signIn} disabled={!tokenDraft.trim()}>Sign in</button>
             <div style={S.urlHint}>
               Scaffold posture: a shared static token, held in sessionStorage for this tab only.
               Replaced by OIDC in phase 1 — this screen is the seam.
@@ -244,7 +253,7 @@ export default function WikikbConsole() {
     );
   }
 
-  const stats = health?.counts || {};
+  const pages = health?.pages;
   const mode = (health?.mode || "—").toUpperCase();
 
   return (
@@ -261,7 +270,7 @@ export default function WikikbConsole() {
         <div style={S.annunciators}>
           <Ann label="MODE" value={mode} tone={mode === "ONLINE" ? "amber" : "dim"} blink={mode === "ONLINE"} />
           <Ann label="GATE" value={health ? "ARMED" : "—"} tone={health ? "green" : "dim"} />
-          <Ann label="VAULT" value={stats.pages ? `${stats.pages}p · ${(stats.links || 0).toLocaleString()} links` : "—"} tone="dim" />
+          <Ann label="VAULT" value={pages ? `${pages} pages` : "—"} tone="dim" />
           <Ann label="CRON" value={cron ? (cron.enabled ? (cron.schedule || "on") : "OFF") : "—"} tone="dim" />
         </div>
       </header>
@@ -282,7 +291,7 @@ export default function WikikbConsole() {
             </button>
           ))}
           <div style={S.railFoot}>
-            <div style={S.railFootRow}>{health?.vault || "vault: —"}</div>
+            <div style={S.railFootRow}>{health ? `uploads ${health.uploads ? "on" : "off"}` : "—"}</div>
             <div style={S.railFootRow}>{domains.length} domains</div>
             <button className="tog" onClick={() => { tokenSource.clear(); setToken(""); }}>sign out</button>
           </div>
@@ -360,33 +369,33 @@ export default function WikikbConsole() {
                       <span style={S.answerDomain}>{answer.domain || domain || "—"}</span>
                       {/* U-7: the stamp reports the API's own gate verdict. A bannered answer is
                           shown AS bannered — never quietly upgraded to PASS. */}
-                      <Stamp verdict={(answer.banners && answer.banners.length) ? "BANNER" : "PASS"}
-                             note={(answer.banners && answer.banners[0]) || `${(answer.sources || []).length} source(s)`} />
+                      <Stamp verdict={(answer.banner && answer.banner.length) ? "BANNER" : "PASS"}
+                             note={(answer.banner && answer.banner[0]) || `${(answer.cited || []).length} cited`} />
                     </div>
                     <p style={S.answerText}>
-                      {parse(answer.answer || answer.text || "").map((tok, i) =>
+                      {parse(answer.answer || "").map((tok, i) =>
                         tok.type === "link"
                           ? <a key={i} className="wikilink" onClick={() => openPage(tok.slug)}>{tok.label}</a>
                           : <span key={i}>{tok.value}</span>
                       )}
                     </p>
-                    {(answer.sources || []).length > 0 && (
+                    {(answer.cited || []).length > 0 && (
                       <div style={S.srcBlock}>
                         <div style={S.srcHead}>CITED</div>
-                        {(answer.sources || []).map((s) => (
+                        {(answer.cited || []).map((s) => (
                           <div key={String(s)} style={S.srcRow}><cite className="kbcite">{String(s)}</cite></div>
                         ))}
                       </div>
                     )}
                   </div>
 
-                  <div style={S.hitsHead}>ROUTED PAGES · GET /search</div>
+                  <div style={S.hitsHead}>REFERENCE NOTES · GET /search</div>
                   {hits.map((h) => (
-                    <button key={h.slug || h.id} className="hit" onClick={() => openPage(h.slug)}>
-                      <span className="hitTier">{h.type || h.tier || "page"}</span>
-                      <span className="hitTitle">{h.title || h.slug}</span>
-                      <span className="hitSum">{h.summary || h.sum || ""}</span>
-                    </button>
+                    <div key={h.id} className="hit" style={{ cursor: "default" }}>
+                      <span className="hitTier">{h.score ? h.score.toFixed(1) : "note"}</span>
+                      <span className="hitTitle">{h.title || h.id}</span>
+                      <span className="hitSum">{h.snippet || ""}</span>
+                    </div>
                   ))}
                 </div>
               )}
@@ -398,10 +407,10 @@ export default function WikikbConsole() {
               <button className="crumb" onClick={() => setPage(null)}>← back to results</button>
               <article style={S.page}>
                 <div style={S.pageHead}>
-                  <h1 style={S.pageTitle}>{page.slug || page.title}</h1>
+                  <h1 style={S.pageTitle}>{(page.frontmatter && page.frontmatter.title) || page.slug}</h1>
                   <div style={S.pageMeta}>
-                    <span>domain: {page.domain || "—"}</span>
-                    <span>updated {page.updated || "—"}</span>
+                    <span>domain: {(page.frontmatter && page.frontmatter.domain) || "—"}</span>
+                    <span>updated {(page.frontmatter && page.frontmatter.updated) || "—"}</span>
                     <span>GET /page/{page.slug}</span>
                   </div>
                 </div>
@@ -409,7 +418,7 @@ export default function WikikbConsole() {
                     wikilinks. The vault ingests scraped pages, so this content is
                     attacker-influenced; it must render inert. Never innerHTML. */}
                 <p style={S.pagePara}>
-                  {parse(page.body || page.text || "").map((tok, i) =>
+                  {parse(page.body || "").map((tok, i) =>
                     tok.type === "link"
                       ? <a key={i} className="wikilink" onClick={() => openPage(tok.slug)}>{tok.label}</a>
                       : <span key={i}>{tok.value}</span>
@@ -417,7 +426,8 @@ export default function WikikbConsole() {
                 </p>
                 <div style={S.srcBlock}>
                   <div style={S.srcHead}>SOURCES</div>
-                  {(page.sources || []).map((s) => <div key={String(s)} style={S.srcRow}>{String(s)}</div>)}
+                  {(((page.frontmatter || {}).sources) || []).map((s) => <div key={String(s)} style={S.srcRow}>{String(s)}</div>)}
+                  {page.truncated && <div style={S.srcRow}>… body truncated at {page.body_total_chars} chars (GET /page?offset={page.next_offset})</div>}
                 </div>
               </article>
             </>
@@ -531,6 +541,15 @@ function Strip({ j }) {
 // ————— styles —————
 
 const S = {
+  tokenWrap: { display: "flex", alignItems: "center", justifyContent: "center", minHeight: "100vh" },
+  tokenCard: { width: 380, border: "1px solid #26303F", borderRadius: 6, padding: "26px 24px",
+               background: "#1B2432", display: "flex", flexDirection: "column", gap: 10 },
+  errBar: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12,
+            padding: "8px 22px", background: "#3A2320", borderBottom: "1px solid #6B3B33",
+            color: "#F0B9AE", fontSize: 12.5, fontFamily: "'IBM Plex Mono',monospace",
+            whiteSpace: "pre-wrap" },
+  errRow: { color: "#F0B9AE", fontSize: 12, fontFamily: "'IBM Plex Mono',monospace" },
+  emptyRow: { color: "#66707F", fontSize: 12.5, padding: "14px 2px" },
   app: { minHeight: "100vh", background: "#151C27", color: "#DCE3EC", fontFamily: "'Barlow','Segoe UI',system-ui,sans-serif" },
   header: { display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 22px", borderBottom: "1px solid #26303F", flexWrap: "wrap", gap: 12 },
   brand: { display: "flex", alignItems: "baseline", gap: 10 },
