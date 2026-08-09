@@ -76,6 +76,11 @@
       "path": "/scrape"
     },
     {
+      "id": "scrapeCron",
+      "method": "GET",
+      "path": "/scrape/cron"
+    },
+    {
       "id": "domains",
       "method": "GET",
       "path": "/domains"

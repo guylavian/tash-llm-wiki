@@ -7,6 +7,14 @@ spec:
   selector:
     app: {{ .Release.Name }}
   ports:
+    # With the console enabled, port 80 must reach NGINX, not the API. nginx serves the SPA and
+    # proxies /api/ to the API on localhost — pointing 80 at the API instead would hand a browser
+    # JSON at "/" and make the console unreachable while everything looked healthy.
     - port: 80
-      targetPort: http
+      targetPort: {{ if .Values.ui.enabled }}ui{{ else }}http{{ end }}
       name: http
+    # The API stays directly addressable regardless, so `kubectl port-forward svc/wikikb 8642`
+    # and any in-cluster client keep working without going through the UI container.
+    - port: 8642
+      targetPort: http
+      name: api
