@@ -75,3 +75,9 @@ growth:
   # G-3: the INBOX branch, never the branch the service serves. Machine pages are proposals.
   branch: growth-inbox
   maxPages: 30
+
+ui:
+  # The console sidecar (SPEC-ui U-1). Off until the screens land — serving an empty bundle
+  # would put a broken page behind the ALB and make "is the UI up?" ambiguous.
+  enabled: false
+  image: nginx:1.27-alpine

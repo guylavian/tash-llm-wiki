@@ -417,6 +417,15 @@ _rc_gr, _out_gr = run("growth_probe.py")
 check("growth_probe passes (gate-fail never filed, inbox branch, dedupe, dual brakes)",
       _rc_gr == 0, _out_gr[-300:])
 
+# 18h. Phase-6 (console). The UI's DRIFT ALARM: every path+method the console calls is listed in
+# a generated manifest and checked against the spec openapi.py actually builds — so when serve's
+# API moves, the suite fails here rather than the UI failing in a browser, later, for a user.
+# Also asserts the renderer never reaches innerHTML, which is the guarantee that keeps a scraped
+# (i.e. attacker-influenced) vault page inert.
+_rc_ui, _out_ui = run("ui_contract_probe.py")
+check("ui_contract_probe passes (API contract, mode-awareness, token seam, inert rendering)",
+      _rc_ui == 0, _out_ui[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

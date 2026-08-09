@@ -1,0 +1,39 @@
+{{- if .Values.ui.enabled }}
+# nginx config for the console sidecar (SPEC-ui U-1/U-2).
+#
+# SAME ORIGIN COMES FROM HERE, not from CORS in serve/. A CORS policy would be a security
+# decision taken inside the API to satisfy a UI — the wrong place for it, and one that outlives
+# whatever UI prompted it. The sidecar makes the browser see one origin, so serve/ needs no diff.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-ui-nginx
+data:
+  default.conf: |
+    server {
+      listen 8080;
+      server_name _;
+
+      # No CDN, ever: this bundle has to run unchanged inside the sealed network, where an
+      # external reference is not a slow load, it is a blank page.
+      root /usr/share/nginx/html;
+      index index.html;
+
+      location /api/ {
+        proxy_pass http://127.0.0.1:8642/;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        # The upload path streams whole PDFs; the default 1m body cap would reject them with a
+        # 413 that looks like an application error rather than a proxy limit.
+        client_max_body_size 64m;
+        proxy_read_timeout 300s;
+      }
+
+      # SPA routing: unknown paths are the app's, not 404s — but /api/ is matched first above,
+      # so a mistyped API call still fails as an API call instead of silently returning the
+      # index page (which is how a fetch ends up parsing HTML as JSON).
+      location / {
+        try_files $uri $uri/ /index.html;
+      }
+    }
+{{- end }}

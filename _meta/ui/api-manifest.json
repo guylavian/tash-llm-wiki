@@ -1,0 +1,84 @@
+{
+  "endpoints": [
+    {
+      "id": "health",
+      "method": "GET",
+      "path": "/health"
+    },
+    {
+      "id": "route",
+      "method": "GET",
+      "path": "/route"
+    },
+    {
+      "id": "search",
+      "method": "GET",
+      "path": "/search"
+    },
+    {
+      "id": "ask",
+      "method": "GET",
+      "path": "/ask"
+    },
+    {
+      "id": "expand",
+      "method": "GET",
+      "path": "/expand"
+    },
+    {
+      "id": "page",
+      "method": "GET",
+      "path": "/page/{slug}"
+    },
+    {
+      "id": "jobs",
+      "method": "GET",
+      "path": "/jobs"
+    },
+    {
+      "id": "job",
+      "method": "GET",
+      "path": "/jobs/{id}"
+    },
+    {
+      "id": "upload",
+      "method": "PUT",
+      "path": "/upload/{domain}/{filename}"
+    },
+    {
+      "id": "ingest",
+      "method": "POST",
+      "path": "/ingest/{domain}"
+    },
+    {
+      "id": "scrapeSources",
+      "method": "GET",
+      "path": "/scrape/sources"
+    },
+    {
+      "id": "scrapeAdd",
+      "method": "POST",
+      "path": "/scrape/sources"
+    },
+    {
+      "id": "scrapeUpdate",
+      "method": "PATCH",
+      "path": "/scrape/sources"
+    },
+    {
+      "id": "scrapeRemove",
+      "method": "DELETE",
+      "path": "/scrape/sources"
+    },
+    {
+      "id": "scrapeRun",
+      "method": "POST",
+      "path": "/scrape"
+    },
+    {
+      "id": "domains",
+      "method": "GET",
+      "path": "/domains"
+    }
+  ]
+}
