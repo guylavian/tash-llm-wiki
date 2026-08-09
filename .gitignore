@@ -84,3 +84,4 @@ OVERNIGHT-REPORT.md
 # docker build time; node_modules is never content.
 _meta/ui/node_modules/
 _meta/ui/dist/
+_meta/ui/test/.toStrip.generated.mjs
