@@ -22,6 +22,15 @@ spec:
       labels:
         app: {{ .Release.Name }}
     spec:
+      # Kubernetes injects Docker-link-style env vars for every Service in the namespace:
+      # a Service named `wikikb` becomes WIKIKB_PORT=tcp://<clusterIP>:80, WIKIKB_SERVICE_HOST,
+      # and friends — and those OVERRIDE the image's own ENV. Our entire configuration namespace
+      # is WIKIKB_*, so the Service and the config collided: the container came up with
+      # WIKIKB_PORT="tcp://172.20.165.115:80" and died on int() before serving a byte.
+      # Nothing here consumes service links (the ops layer talks to 127.0.0.1 and to the git
+      # remote by DNS), so the whole legacy mechanism is switched off rather than worked around
+      # by renaming one variable — the next colliding name would be a fresh outage.
+      enableServiceLinks: false
       serviceAccountName: {{ .Values.serviceAccount.name }}
       securityContext:
         runAsNonRoot: true

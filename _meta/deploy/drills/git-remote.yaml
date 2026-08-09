@@ -73,8 +73,13 @@ spec:
             initialDelaySeconds: 2
             periodSeconds: 3
           resources:
-            requests: { cpu: 50m, memory: 64Mi }
-            limits: { memory: 256Mi }
+            requests: { cpu: 50m, memory: 128Mi }
+            # 2Gi, not the 256Mi this started with: `git index-pack` on the seed bundle (81 MB,
+            # ~36k files) exceeded 256Mi and was OOM-killed. Because it runs under `kubectl exec`
+            # rather than as PID 1, the kill shows up as `fatal: early EOF / index-pack died` with
+            # the container never restarting — which reads like a corrupt bundle, not a memory
+            # limit. Serving is cheap; the one-off clone is what needs the headroom.
+            limits: { memory: 2Gi }
       volumes:
         - name: repos
           persistentVolumeClaim:

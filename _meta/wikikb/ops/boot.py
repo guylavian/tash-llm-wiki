@@ -20,6 +20,7 @@ import json
 import os
 import signal
 import subprocess
+import threading
 import sys
 import time
 from collections import namedtuple
@@ -42,32 +43,64 @@ MARKER = ".wikikb-instance"
 
 # --- D-5: the instance marker -------------------------------------------------------------------
 
-def _pid_alive(pid):
-    try:
-        os.kill(pid, 0)
-    except (OSError, TypeError):
-        return False
-    return True
+# How long a marker may go un-refreshed before the holder is presumed dead, and how often the
+# holder refreshes it. The gap is deliberately wide (4x): a refresh that is merely slow — a busy
+# node, a stalled write to a network-backed volume — must never look like a dead pod, because the
+# penalty for guessing "dead" wrongly is two writers on one vault.
+HEARTBEAT_SECONDS = 15.0
+STALE_AFTER_SECONDS = 60.0
 
 
-def write_marker(vault, pod=None, pid=None):
+def write_marker(vault, pod=None, pid=None, now=None):
     data = {"pod": pod or os.environ.get("HOSTNAME", "unknown"),
-            "pid": pid if pid is not None else os.getpid(),
-            "booted": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-    with open(os.path.join(vault, MARKER), "w", encoding="utf-8") as fh:
+            "pid": pid if pid is not None else os.getpid(),   # diagnostics only — see marker_check
+            "booted": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "heartbeat": now if now is not None else time.time()}
+    tmp = os.path.join(vault, MARKER + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as fh:
         json.dump(data, fh)
+    # Atomic replace: a reader that catches a half-written marker would parse it as unreadable and
+    # take the volume, which is the one outcome this file exists to prevent.
+    os.replace(tmp, os.path.join(vault, MARKER))
     return data
 
 
-def marker_check(vault, pod=None, pid_alive=_pid_alive):
-    """D-5 — refuse to boot beside a LIVE instance; tolerate a stale marker.
+def touch_marker(vault, pod=None, now=None):
+    """Refresh the heartbeat. Called on a timer by the holder; failure is non-fatal."""
+    try:
+        return write_marker(vault, pod=pod, now=now)
+    except OSError:
+        return None
 
-    Liveness, not existence, is the test. A marker left by a crashed pod is the normal case
-    after any hard kill, and treating it as a conflict would turn every crash into a
-    permanent CrashLoopBackOff that only a human deleting a file can clear — converting a
-    recoverable fault into an outage.
+
+def start_heartbeat(vault, pod=None, interval=HEARTBEAT_SECONDS):
+    """Daemon thread keeping this instance's claim fresh for as long as the process lives."""
+    def _beat():
+        while True:
+            time.sleep(interval)
+            touch_marker(vault, pod=pod)
+    t = threading.Thread(target=_beat, name="wikikb-marker-heartbeat", daemon=True)
+    t.start()
+    return t
+
+
+def marker_check(vault, pod=None, now=None, stale_after=STALE_AFTER_SECONDS):
+    """D-5 — refuse to boot beside a LIVE instance; tolerate a marker whose holder is gone.
+
+    LIVENESS IS A HEARTBEAT, NOT A PID. This used to call os.kill(pid, 0), which is meaningless
+    across pods and actively wrong inside one: PIDs are namespaced, and the boot process is PID 1
+    in *every* container. `os.kill(1, 0)` therefore succeeds in the pod doing the asking, so a
+    marker left by a long-dead pod always looked alive and the service could never restart after
+    a crash — a permanent CrashLoopBackOff clearable only by a human deleting the file. That is
+    the exact outage the docstring claimed the liveness test prevented. Found on a live cluster,
+    2026-08-09; the temp-dir probe missed it because host PIDs really do die.
+
+    A heartbeat is the only signal that crosses a pod boundary: the holder rewrites its timestamp
+    on a timer, so "recently refreshed" means a process is genuinely running somewhere with this
+    volume mounted, and silence means it is not.
     """
     pod = pod or os.environ.get("HOSTNAME", "unknown")
+    now = time.time() if now is None else now
     path = os.path.join(vault, MARKER)
     if not os.path.exists(path):
         return Verdict(True, "no instance marker — first boot on this volume")
@@ -79,17 +112,27 @@ def marker_check(vault, pod=None, pid_alive=_pid_alive):
 
     if data.get("pod") == pod:
         return Verdict(True, "our own marker (restart in place)")
-    if not pid_alive(data.get("pid")):
-        return Verdict(True, "stale marker from %s (pid %s not alive) — proceeding"
-                             % (data.get("pod"), data.get("pid")))
+
+    beat = data.get("heartbeat")
+    if not isinstance(beat, (int, float)):
+        # Written by a version that had no heartbeat, so its liveness is unknowable. Treat it as
+        # stale: RWO plus the Recreate strategy already make two live mounts hard, and refusing
+        # forever on an un-upgradable marker is the worse failure.
+        return Verdict(True, "marker from %s predates heartbeats — treating as stale"
+                             % data.get("pod"))
+    age = now - beat
+    if age > stale_after:
+        return Verdict(True, "stale marker from %s (last heartbeat %.0fs ago) — proceeding"
+                             % (data.get("pod"), age))
     return Verdict(False,
                    "REFUSING TO BOOT: another live instance holds this volume — pod %s "
-                   "(pid %s, booted %s).\n"
+                   "(booted %s, heartbeat %.0fs ago).\n"
                    "replicas MUST be 1 (SPEC-deploy D-4): `wikikb build` regenerates "
                    "whole-vault artifacts, and two builders interleave writes to the same "
                    "files. This is a correctness constraint, not a capacity one. Scale back "
-                   "to 1; do not delete this marker to work around it."
-                   % (data.get("pod"), data.get("pid"), data.get("booted")))
+                   "to 1; do not delete this marker to work around it — if the holder is "
+                   "genuinely gone, this clears itself after %.0fs."
+                   % (data.get("pod"), data.get("booted"), age, stale_after))
 
 
 # --- the run ------------------------------------------------------------------------------------
@@ -143,6 +186,7 @@ def main(argv=None):
     if not v.ok:
         return 2                       # a posture error, not a transient failure
     write_marker(vault)
+    start_heartbeat(vault)          # keeps this instance's claim fresh while it lives (D-5)
 
     # 3. dirty-tree check — decided here, acted on in reconcile (D-11 step 3 feeds step 6)
     dirty = gitsync.is_dirty(vault)

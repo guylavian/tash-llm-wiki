@@ -235,15 +235,53 @@ check("D-12", "readiness requires vault + git pull + health",
       set(boot.READY_REQUIRES) == {"vault", "pull", "health"}, str(boot.READY_REQUIRES))
 
 with tempfile.TemporaryDirectory() as tmp:
-    check("D-5", "no marker: boot proceeds", boot.marker_check(tmp, pid_alive=lambda _p: False).ok)
-    boot.write_marker(tmp, pod="pod-a", pid=4242)
-    v = boot.marker_check(tmp, pod="pod-b", pid_alive=lambda _p: True)
-    check("D-5", "live marker from ANOTHER pod: refuse, loudly",
+    # D-5 liveness is a HEARTBEAT, not a pid. The pid version passed this probe and still bricked
+    # the service on a real cluster: PIDs are namespaced and the boot process is PID 1 in EVERY
+    # container, so os.kill(1, 0) succeeds in the pod doing the asking and a marker from a
+    # long-dead pod always read as live. Time is passed in explicitly so the stale/fresh boundary
+    # is tested exactly rather than by sleeping.
+    T0 = 1_000_000.0
+    check("D-5", "no marker: boot proceeds", boot.marker_check(tmp, now=T0).ok)
+
+    boot.write_marker(tmp, pod="pod-a", pid=1, now=T0)
+    v = boot.marker_check(tmp, pod="pod-b", now=T0 + 5)
+    check("D-5", "FRESH marker from another pod: refuse, loudly",
           (not v.ok) and "pod-a" in v.message and "D-4" in v.message, v.message[:200])
-    v = boot.marker_check(tmp, pod="pod-a", pid_alive=lambda _p: True)
+
+    v = boot.marker_check(tmp, pod="pod-a", now=T0 + 5)
     check("D-5", "our OWN marker (restart in place) does not block us", v.ok, v.message[:120])
-    v = boot.marker_check(tmp, pod="pod-b", pid_alive=lambda _p: False)
-    check("D-5", "STALE marker from a crashed pod does not brick the restart", v.ok, v.message[:160])
+
+    v = boot.marker_check(tmp, pod="pod-b", now=T0 + boot.STALE_AFTER_SECONDS + 1)
+    check("D-5", "marker whose holder stopped beating: restart is NOT bricked",
+          v.ok and "stale" in v.message, v.message[:160])
+
+    # THE REGRESSION. Same pid in both pods (always 1 in a container) must not imply "alive".
+    boot.write_marker(tmp, pod="pod-a", pid=1, now=T0)
+    v = boot.marker_check(tmp, pod="pod-b", now=T0 + 3600)
+    check("D-5", "pid 1 in both pods does not mean the other pod is alive (the live-cluster bug)",
+          v.ok, v.message[:160])
+
+    # A heartbeat keeps a claim alive across a check that would otherwise call it stale.
+    boot.touch_marker(tmp, pod="pod-a", now=T0 + 3600)
+    v = boot.marker_check(tmp, pod="pod-b", now=T0 + 3605)
+    check("D-5", "a refreshed heartbeat re-asserts the claim", not v.ok, v.message[:120])
+
+    check("D-5", "the refusal tells the operator it self-clears", "clears itself" in v.message)
+    check("D-5", "heartbeat interval leaves ample margin under the stale threshold",
+          boot.STALE_AFTER_SECONDS >= 3 * boot.HEARTBEAT_SECONDS,
+          "%s vs %s" % (boot.STALE_AFTER_SECONDS, boot.HEARTBEAT_SECONDS))
+
+    # A marker written before heartbeats existed must not brick a rollout.
+    import json as _json
+    with open(os.path.join(tmp, boot.MARKER), "w") as _fh:
+        _json.dump({"pod": "old-pod", "pid": 1, "booted": "2026-01-01T00:00:00Z"}, _fh)
+    check("D-5", "a pre-heartbeat marker is treated as stale, not as a blocker",
+          boot.marker_check(tmp, pod="pod-b", now=T0).ok)
+
+    # Atomic write: no reader can observe a half-written marker.
+    boot.write_marker(tmp, pod="pod-a", now=T0)
+    check("D-5", "marker writes are atomic (no .tmp left behind)",
+          not os.path.exists(os.path.join(tmp, boot.MARKER + ".tmp")))
 
 # =================================================================================================
 # D-2 — the image carries no content
@@ -258,6 +296,15 @@ check("D-2", "Dockerfile copies _meta/, not the repo root",
       "COPY _meta" in _df and "\nCOPY . " not in _df)
 check("D-2", "runs as non-root", "USER " in _df and "USER root" not in _df)
 check("D-2", "entrypoint is the ops boot sequence", "wikikb.ops.boot" in _df)
+
+# Live-cluster finding, 2026-08-09: k8s injects Docker-link env vars for every Service in the
+# namespace, so a Service named `wikikb` sets WIKIKB_PORT=tcp://<ip>:80 and OVERRIDES the image's
+# own value. The container died on int("tcp://...") before serving anything. The whole config
+# namespace is WIKIKB_*, so any Service name that matches a config prefix is a live outage.
+_dep = open(os.path.join(META, "deploy", "chart", "templates", "deployment.yaml"),
+            encoding="utf-8").read()
+check("D-18", "the chart disables k8s service-link env injection (WIKIKB_* collision)",
+      "enableServiceLinks: false" in _dep)
 
 # =================================================================================================
 # D-16 — the egress allowlist matches what the code actually contacts

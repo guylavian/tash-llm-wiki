@@ -20,7 +20,18 @@ BRANCH="${1:-$(awk '/^  branch:/{gsub(/[",]/,"",$2); print $2; exit}' "$here/../
 git -C "$repo" rev-parse --verify "$BRANCH" >/dev/null 2>&1 \
   || { echo "local branch '$BRANCH' does not exist" >&2; exit 2; }
 
-IMAGE="${IMAGE:-$(terraform -chdir="$tf" output -raw ecr_repository_url):$(git -C "$repo" rev-parse --short "$BRANCH")}"
+# The fixture reuses the SERVICE's own image (it already contains git, and it pulls through the
+# ECR VPC endpoint so this needs no internet egress). Take the tag from the deployed service
+# rather than from the local HEAD: a commit does not imply a pushed image, and deriving the tag
+# from `git rev-parse` produced an ImagePullBackOff on a tag that had never been built.
+IMAGE="${IMAGE:-$(kubectl -n "$NS" get deploy wikikb -o jsonpath='{.spec.template.spec.containers[0].image}' 2>/dev/null)}"
+if [ -z "$IMAGE" ]; then
+  repo_url="$(terraform -chdir="$tf" output -raw ecr_repository_url)"
+  tag="$(aws ecr describe-images --repository-name "${repo_url##*/}" --region "$(terraform -chdir="$tf" output -raw aws_region)" \
+          --query 'sort_by(imageDetails,&imagePushedAt)[-1].imageTags[0]' --output text 2>/dev/null)"
+  [ -n "$tag" ] && [ "$tag" != "None" ] || { echo "no image in ECR to run the fixture with" >&2; exit 2; }
+  IMAGE="$repo_url:$tag"
+fi
 echo "== fixture image: $IMAGE"
 echo "== seeding branch: $BRANCH"
 
