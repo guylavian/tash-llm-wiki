@@ -75,3 +75,7 @@ _meta/deploy/terraform/*.tfstate*
 _meta/deploy/terraform/*.tfvars
 !_meta/deploy/terraform/example.tfvars
 _meta/specs/DEPLOY-INPUTS.local.md
+
+# Overnight session bookkeeping — status/resume anchors, not content
+OVERNIGHT-STATUS.md
+OVERNIGHT-REPORT.md
