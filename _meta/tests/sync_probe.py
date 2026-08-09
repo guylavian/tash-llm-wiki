@@ -188,7 +188,11 @@ with tempfile.TemporaryDirectory() as tmp:
     check("S-2", "…and the refusal names the commit and the path",
           "leak.md" in r.message and "acme-internal" in r.message)
 
-    # export-side ownership refusal
+    # export-side ownership refusal. A fresh offending commit, because the full export above
+    # advanced this repo's last-sync tag — with nothing new to ship, the empty-range no-op would
+    # (correctly) return before ownership is ever consulted.
+    commit(bad_repo, "vault/_sources/acme-internal/leak2.md", "# leak2\n",
+           "content(sources): another factory write to a sealed path")
     e = sync.export_delta(bad_repo, xfer, peer="sealed", branch="trunk", check_owner="factory")
     check("S-2", "EXPORT refuses to ship a commit touching foreign paths", not e.ok,
           e.message[:180])
@@ -200,6 +204,12 @@ with tempfile.TemporaryDirectory() as tmp:
            "content(sources): another")
     git(sealed, "tag", "-f", "last-sync/factory", "HEAD~2")   # pretend peer state is behind
     fp = fingerprint(sealed)
+    # An export with nothing new is a no-op success, not a git error (the empty-bundle case).
+    nothing = sync.export_delta(factory, xfer, peer="sealed", branch="trunk")
+    check("S-5", "export with nothing new is a no-op SUCCESS, not an error",
+          nothing.ok and nothing.bundle is None, nothing.message[:140])
+
+    commit(factory, "vault/topics/third.md", "# third\n", "content(topics): third page")
     diverged = sync.export_delta(factory, xfer, peer="sealed", branch="trunk")
     r = sync.import_bundle(sealed, diverged.bundle, peer="factory", branch="trunk")
     check("S-6", "a diverged peer is refused, not merged", not r.ok, r.message[:200])
@@ -218,7 +228,7 @@ with tempfile.TemporaryDirectory() as tmp:
           e.manifest_data.get("classification_signed_off_by") == "A. Operator")
 
     # S-10: nothing but commits travels
-    listing = sync.bundle_paths(e.bundle)
+    listing = sync.bundle_paths(e.bundle, sealed)
     check("S-10", "bundle carries no ignored/computed artifacts",
           not [p for p in listing if p.startswith(("_meta/embeddings/", "_meta/tkg/"))
                or p.endswith((".log", ".err", ".out"))],
