@@ -1,0 +1,94 @@
+# DRILL FIXTURE — an in-cluster git remote, so D1/D3/D4 can run without publishing anything.
+#
+# WHY THIS EXISTS. The service's first boot step is `git clone` (SPEC-deploy D-6), so the drills
+# need *a* reachable remote. Pushing the `factory` branch to GitHub is the real answer, but it is
+# an operator decision that was declined; this fixture provides a remote that never leaves the
+# cluster, seeded from a `git bundle` carried in by hand.
+#
+# IT IS A FIXTURE, NOT INFRASTRUCTURE. `git daemon --enable=receive-pack` accepts ANONYMOUS PUSH
+# from anything that can reach port 9418 in this namespace. That is acceptable for a drill in a
+# namespace holding no secrets of its own, and unacceptable anywhere else. Delete it when the
+# drills are done: kubectl -n wikikb delete -f git-remote.yaml
+#
+# ITS OWN PVC IS THE LOAD-BEARING PART. Drill D3 deletes the *service's* PVC and asserts the vault
+# comes back from git. If the remote lived on that same volume, D3 would delete the thing it is
+# testing recovery from and prove nothing. A separate claim is what keeps git an independent
+# backstop, which is the entire claim D-3 makes.
+#
+# THE IMAGE IS OUR OWN. It already contains git, and it pulls through the ECR VPC endpoint — so
+# this fixture needs no internet egress and does not depend on the allowlist question (D-16) that
+# is still open for the real git host.
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: git-remote
+  labels: { app: git-remote, role: drill-fixture }
+spec:
+  accessModes: ["ReadWriteOnce"]
+  storageClassName: gp3
+  resources:
+    requests:
+      storage: 5Gi
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: git-remote
+  labels: { app: git-remote, role: drill-fixture }
+spec:
+  replicas: 1
+  strategy: { type: Recreate }        # RWO volume — same reason the service uses Recreate
+  selector:
+    matchLabels: { app: git-remote }
+  template:
+    metadata:
+      labels: { app: git-remote, role: drill-fixture }
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001                # makes the mounted PVC writable by the non-root uid
+      containers:
+        - name: git-daemon
+          image: IMAGE_PLACEHOLDER    # substituted by d0-git-remote-setup.sh from terraform output
+          command: ["git"]
+          args:
+            - daemon
+            - --base-path=/srv
+            - --export-all
+            - --enable=receive-pack   # drill-only: anonymous push. See the header.
+            - --reuseaddr
+            - --verbose
+            - --listen=0.0.0.0
+            - --port=9418
+          ports:
+            - containerPort: 9418
+              name: git
+          volumeMounts:
+            - name: repos
+              mountPath: /srv
+          readinessProbe:
+            tcpSocket: { port: git }
+            initialDelaySeconds: 2
+            periodSeconds: 3
+          resources:
+            requests: { cpu: 50m, memory: 64Mi }
+            limits: { memory: 256Mi }
+      volumes:
+        - name: repos
+          persistentVolumeClaim:
+            claimName: git-remote
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: git-remote
+  labels: { app: git-remote, role: drill-fixture }
+spec:
+  type: ClusterIP
+  selector: { app: git-remote }
+  ports:
+    - port: 9418
+      targetPort: git
+      name: git
