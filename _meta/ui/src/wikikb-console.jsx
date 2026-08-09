@@ -45,14 +45,24 @@ export function toStrip(job) {
   const done = new Set(results.filter((r) => r.exit === 0).map((r) => r.step));
   const failedStep = (results.find((r) => r.exit !== 0) || {}).step;
 
+  // The FAILING BAY comes from the failed STEP, not from wherever counting stopped. Deriving it
+  // from progress blamed the wrong bay on real data: a PDF job's steps are
+  // pdf_to_corpus/corpus_to_vault/build — none of which map to RAW, because the upload already
+  // happened before the job existed — so a failure at pdf_to_corpus painted RAW as the culprit
+  // and sent the reader looking at the upload instead of the extraction.
+  const failedBay = failedStep ? STAGES.indexOf(STEP_BAY[failedStep]) : -1;
+
   let reached = 0;
   STAGES.forEach((bay, i) => {
     const stepsForBay = steps.filter((s) => STEP_BAY[s] === bay);
-    if (stepsForBay.length && stepsForBay.every((s) => done.has(s))) reached = i + 1;
+    if (stepsForBay.length === 0) {
+      // No step maps to this bay for this job kind. RAW is the case that matters: the material
+      // is on disk — that is what created the job — so the bay is complete by definition.
+      if (i === reached) reached = i + 1;
+      return;
+    }
+    if (stepsForBay.every((s) => done.has(s))) reached = i + 1;
   });
-  // A queued/running job has at least cleared RAW: the upload or scrape request that created it
-  // is what put the material on disk.
-  if (reached === 0 && job.state !== "failed") reached = 1;
 
   const last = results[results.length - 1] || {};
   const logLines = last.log || [];
@@ -66,10 +76,10 @@ export function toStrip(job) {
     stage: reached,
     status: job.state === "done" ? "done" : job.state === "failed" ? "failed" : "running",
     t: job.created ? new Date(job.created * 1000).toISOString().slice(11, 16) : "--:--",
-    failedStep,
-    // U-8: the real tail, verbatim. "Something went wrong" is the sentence that costs an
-    // operator twenty minutes.
-    log: logLines.length ? logLines.slice(-3) : [job.state],
+    failedBay,
+    // U-8: the runner's own tail, verbatim. "Something went wrong" is the sentence that costs an
+    // operator twenty minutes; `--src not found: …` is the one that saves them.
+    log: logLines.length ? logLines.slice(-3) : [job.error || job.state],
   };
 }
 
@@ -496,9 +506,9 @@ function Strip({ j }) {
           {STAGES.map((s, i) => {
             // Derived from the job's completed steps (see toStrip). A bay is only "done" when
             // the runner says its steps exited 0 — nothing here advances on a timer.
-            const st = i < j.stage ? "done"
-              : i === j.stage && failed ? "fail"
-              : i === j.stage && !done ? "run"
+            const st = i === j.failedBay ? "fail"
+              : i < j.stage ? "done"
+              : i === j.stage && !done && !failed ? "run"
               : "wait";
             return (
               <span key={s} className="stage" data-st={st}>
