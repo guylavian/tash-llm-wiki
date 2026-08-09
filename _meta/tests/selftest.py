@@ -376,6 +376,14 @@ _rc_sy, _out_sy = run("sync_probe.py")
 check("sync_probe passes (round trip, tamper, ownership, divergence, sign-off, DR)",
       _rc_sy == 0, _out_sy[-300:])
 
+# 18f. Phase-3 (Bedrock model layer). Runs entirely in BUILD-ONLY: the org SCP denies
+# bedrock:InvokeModel, so the layer is designed to be decidable without invocation — tiers,
+# config rendering, batch planning and budgets are pure, and the one impure seam is a Backend
+# interface the stub implements identically. No live call is made; the probe asserts that too.
+_rc_llm2, _out_llm2 = run("llm_probe.py")
+check("llm_probe passes (tiers, airgapped raise, batch floor/caps, budgets, no profile ids)",
+      _rc_llm2 == 0, _out_llm2[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

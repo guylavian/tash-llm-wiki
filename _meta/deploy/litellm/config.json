@@ -1,0 +1,40 @@
+{
+  "general_settings": {
+    "master_key_env": "WIKIKB_LLM_MASTER_KEY"
+  },
+  "model_list": [
+    {
+      "litellm_params": {
+        "aws_region_name": "il-central-1",
+        "model": "bedrock/anthropic.claude-haiku-4-5-20251001-v1:0"
+      },
+      "model_info": {
+        "family": "anthropic",
+        "tier": "synth"
+      },
+      "model_name": "wikikb-synth"
+    },
+    {
+      "litellm_params": {
+        "aws_region_name": "il-central-1",
+        "model": "bedrock/anthropic.claude-haiku-4-5-20251001-v1:0"
+      },
+      "model_info": {
+        "family": "anthropic",
+        "tier": "ingest"
+      },
+      "model_name": "wikikb-ingest"
+    },
+    {
+      "litellm_params": {
+        "aws_region_name": "il-central-1",
+        "model": "bedrock/amazon.nova-pro-v1:0"
+      },
+      "model_info": {
+        "family": "amazon",
+        "tier": "judge"
+      },
+      "model_name": "wikikb-judge"
+    }
+  ]
+}
