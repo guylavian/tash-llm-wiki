@@ -106,13 +106,13 @@ check("L-10", "the chosen path is stated in the plan's reason, not left implicit
 check("L-10", "an empty queue is a no-op, not a batch of nothing",
       llm.plan_batch([]).path == "none")
 
-big = [{"i": i, "payload": "x" * 64} for i in range(100_100)]
+big = [{"i": i} for i in range(100_100)]
 p = llm.plan_batch(big)
 check("L-11", "over 100k records splits into multiple jobs",
       p.path == "batch" and len(p.jobs) > 1, "%s jobs" % len(p.jobs))
 check("L-11", "…and no job exceeds the record cap",
       all(len(j) <= llm.MAX_RECORDS_PER_JOB for j in p.jobs))
-huge = [{"i": i, "payload": "y" * 20_000} for i in range(60_000)]   # ~1.2 GB of payload
+huge = [{"i": i, "payload": "y" * 200_000} for i in range(6_000)]   # ~1.2 GB of payload
 p2 = llm.plan_batch(huge)
 check("L-11", "…and no job exceeds the 1 GB input cap",
       all(llm.estimate_bytes(j) <= llm.MAX_BYTES_PER_JOB for j in p2.jobs),
