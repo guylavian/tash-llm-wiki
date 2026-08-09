@@ -52,6 +52,22 @@ jobs:
           python3 -m wikikb.ci l1 | tee /tmp/eval-report.txt
           python3 -m wikikb.ci ratchet --report /tmp/eval-report.txt --range origin/main..HEAD
 
+  ui:
+    name: UI build + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install --no-audit --no-fund
+        working-directory: _meta/ui
+      - run: npm test
+        working-directory: _meta/ui
+      # The no-external-resource assertion (SPEC-ui U-2) runs as part of the build.
+      - run: npm run build
+        working-directory: _meta/ui
+
   image:
     name: Image build
     runs-on: ubuntu-latest
