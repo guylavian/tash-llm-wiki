@@ -395,6 +395,13 @@ _rc_ops, _out_ops = run("ops_probe.py")
 check("ops_probe passes (gitsync push policy, reconcile bounds, boot ordering, image posture)",
       _rc_ops == 0, _out_ops[-300:])
 
+# 18e. Phase-5 (cross-network sync): the git-bundle protocol between the cloud factory and the
+# sealed network. Two temp repos and a transfer directory; no network, no AWS. Every refusal path
+# asserts the target repo is bit-identical afterwards — the property the protocol is built around.
+_rc_sy, _out_sy = run("sync_probe.py")
+check("sync_probe passes (round trip, tamper, ownership, divergence, sign-off, DR)",
+      _rc_sy == 0, _out_sy[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

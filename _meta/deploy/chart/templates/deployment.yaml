@@ -90,6 +90,16 @@ spec:
               mountPath: /etc/wikikb/ssh
               readOnly: true
             {{- end }}
+            # The DERIVED stores. paths.py puts them inside the package (_meta/tkg,
+            # _meta/embeddings), which is root-owned in the image while the process runs as
+            # 10001 — so `build` died on `PermissionError: /app/_meta/tkg` at the tkg step and
+            # took the whole rebuild with it. emptyDir is the honest shape rather than a
+            # workaround: both stores are regenerable and already gitignored, so they are
+            # exactly the kind of state that should not survive a pod.
+            - name: tkg
+              mountPath: /app/_meta/tkg
+            - name: embeddings
+              mountPath: /app/_meta/embeddings
           readinessProbe:
             # D-12: ready = vault + git pulled + /health answering. Reconcile is NOT gated on —
             # a pod with a backlog would never go ready, get killed by this probe, and restart
@@ -120,3 +130,7 @@ spec:
           configMap:
             name: {{ .Release.Name }}-known-hosts
         {{- end }}
+        - name: tkg
+          emptyDir: {}
+        - name: embeddings
+          emptyDir: {}
