@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "manifest": "node tools/gen-manifest.mjs",
-    "build": "npm run manifest && esbuild src/main.jsx --bundle --format=esm --minify --outfile=dist/assets/console.js --loader:.jsx=jsx --jsx=automatic && cp index.html dist/ && npm run check",
+    "build": "npm run manifest && node tools/build.mjs && npm run check",
     "check": "node tools/check-bundle.mjs",
     "test": "node --test test/"
   },
@@ -13,6 +13,7 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
-    "esbuild": "^0.24.0"
+    "esbuild": "^0.24.0",
+    "jsdom": "^29.1.1"
   }
 }

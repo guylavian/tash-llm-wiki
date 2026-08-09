@@ -84,6 +84,26 @@
       "id": "domains",
       "method": "GET",
       "path": "/domains"
+    },
+    {
+      "id": "domainAdd",
+      "method": "POST",
+      "path": "/domains"
+    },
+    {
+      "id": "domainRead",
+      "method": "GET",
+      "path": "/domains/{domain}"
+    },
+    {
+      "id": "domainUpdate",
+      "method": "PATCH",
+      "path": "/domains/{domain}"
+    },
+    {
+      "id": "domainRemove",
+      "method": "DELETE",
+      "path": "/domains/{domain}"
     }
   ]
 }
