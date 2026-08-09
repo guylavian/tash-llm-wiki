@@ -97,6 +97,10 @@ export default function WikikbConsole() {
   const [hits, setHits] = useState([]);
   const [page, setPage] = useState(null);
   const [sources, setSources] = useState([]);
+  const [domainMeta, setDomainMeta] = useState(null);      // full GET /domains payload
+  const [newDomain, setNewDomain] = useState("");
+  const [newAreas, setNewAreas] = useState([]);
+  const [confirmRemove, setConfirmRemove] = useState(null); // {domain, pages} after a 409
   const [health, setHealth] = useState(null);
   const [cron, setCron] = useState(null);
   const [err, setErr] = useState("");
@@ -170,6 +174,43 @@ export default function WikikbConsole() {
       .catch(() => {});
     return () => { alive = false; };
   }, [token, bay, api]);
+
+  // --- domains ----------------------------------------------------------------------------
+  const loadDomains = useCallback(async () => {
+    try { setDomainMeta(await api("domains")); } catch { /* surfaced */ }
+  }, [api]);
+
+  useEffect(() => { if (token && bay === "domains") loadDomains(); }, [token, bay, loadDomains]);
+
+  const addDomain = useCallback(async () => {
+    const name = newDomain.trim();
+    if (!name || !newAreas.length) return;
+    setBusy(true); setErr("");
+    try {
+      // Every rule lives in the API — kebab-case identity, areas that must already exist in the
+      // flat union, name-consistency across the four readers of taxonomy.md. The UI does not
+      // pre-validate beyond "something is filled in": a second copy of those rules here would be
+      // one that drifts.
+      await api("domainAdd", { body: { domain: name, areas: newAreas } });
+      setNewDomain(""); setNewAreas([]);
+      await loadDomains();
+    } catch { /* surfaced verbatim */ } finally { setBusy(false); }
+  }, [newDomain, newAreas, api, loadDomains]);
+
+  const removeDomain = useCallback(async (name, force = false) => {
+    setBusy(true); setErr("");
+    try {
+      await api("domainRemove", { params: { domain: name }, query: force ? { force: "true" } : {} });
+      setConfirmRemove(null);
+      await loadDomains();
+    } catch (e) {
+      // U-5b: a 409 means pages still declare this domain. Surface the refusal and offer force as
+      // a SEPARATE, labelled act — never route around it silently.
+      if (String(e.message || "").includes("409") || String(e.message || "").includes("still in use")) {
+        setConfirmRemove({ domain: name, message: String(e.message) });
+      }
+    } finally { setBusy(false); }
+  }, [api, loadDomains]);
 
   // --- actions: real requests, real job ids -----------------------------------------------
   const uploadPdf = useCallback(async (file) => {
@@ -247,6 +288,9 @@ export default function WikikbConsole() {
               Replaced by OIDC in phase 1 — this screen is the seam.
             </div>
             {err && <div style={S.errRow}>{err}</div>}
+            <div style={{ ...S.urlHint, marginTop: 14, opacity: 0.7 }}>
+              build {typeof __BUILD__ === "string" ? __BUILD__ : "dev"}
+            </div>
           </div>
         </div>
       </div>
@@ -284,6 +328,7 @@ export default function WikikbConsole() {
             ["ingest", "INGEST", "feed the raw tier"],
             ["wiki", "ASK / BROWSE", "gated, cited answers"],
             ["watchlist", "WATCHLIST", "scheduled harvests"],
+            ["domains", "DOMAINS", "declare what the wiki knows"],
           ].map(([k, name, sub]) => (
             <button key={k} className="bay" data-on={bay === k} onClick={() => { setBay(k); setPage(null); }}>
               <span className="bayName">{name}</span>
@@ -433,6 +478,78 @@ export default function WikikbConsole() {
             </>
           )}
 
+          {bay === "domains" && (
+            <>
+              <SectionTitle k="01" t="Declared domains" s="GET /domains — what every page's `domain:` is validated against, what the router routes to, what the gate reads tiers-covered from" />
+              <div style={S.table}>
+                <div className="tr th">
+                  <span>domain</span><span>shape</span><span>tiers covered</span><span>areas</span><span></span>
+                </div>
+                {(domainMeta?.domains || []).map((d) => (
+                  <div className="tr" key={d.domain}>
+                    <span className="mono">{d.domain}</span>
+                    <span className="mono dim">{d.shape}</span>
+                    <span className="mono">{(d["tiers-covered"] || []).join(", ")}</span>
+                    <span className="mono dim">{(d.areas || []).length}</span>
+                    <button className="tog" onClick={() => removeDomain(d.domain)} disabled={busy}>REMOVE</button>
+                  </div>
+                ))}
+              </div>
+
+              {confirmRemove && (
+                <div style={S.errBar}>
+                  {confirmRemove.message}
+                  <button className="tog" onClick={() => removeDomain(confirmRemove.domain, true)}>
+                    force — drops the declaration, KEEPS every page and note
+                  </button>
+                  <button className="tog" onClick={() => setConfirmRemove(null)}>cancel</button>
+                </div>
+              )}
+
+              <SectionTitle k="02" t="Declare a domain" s="POST /domains — writes the taxonomy block and _sources/<domain>/. It writes no pages and no index: seeding the synthesis is an authored act." />
+              <div style={S.urlPanel}>
+                <label style={S.fieldLabel} htmlFor="domName">Name</label>
+                <input id="domName" className="txt" placeholder="kebab-case, e.g. vmware-vsphere"
+                       value={newDomain} onChange={(e) => setNewDomain(e.target.value)} />
+                <div style={S.urlHint}>
+                  The name is identity: it becomes every page's `domain:`, the reference/&lt;domain&gt;/
+                  directory and the index.&lt;domain&gt;.md stem. It is not patchable later — a rename is
+                  DELETE + POST plus a deliberate pass over the pages.
+                </div>
+
+                <label style={{ ...S.fieldLabel, marginTop: 18 }}>
+                  Areas — {newAreas.length} selected (the router's keyword profile)
+                </label>
+                <div style={S.areaGrid}>
+                  {(domainMeta?.areas || []).map((a) => {
+                    const on = newAreas.includes(a);
+                    return (
+                      <button key={a} className="tog" data-on={on}
+                              onClick={() => setNewAreas(on ? newAreas.filter((x) => x !== a) : [...newAreas, a])}>
+                        {a}
+                      </button>
+                    );
+                  })}
+                </div>
+                <div style={S.urlHint}>
+                  Only existing areas are offered. A genuinely new one needs a description and is an
+                  edit to taxonomy.md's `## Areas` union — an undescribed area routes nothing and is
+                  indistinguishable from a typo of a real one.
+                </div>
+
+                <button className="go" disabled={busy || !newDomain.trim() || !newAreas.length}
+                        onClick={addDomain}>
+                  {busy ? "Declaring…" : "Declare domain"}
+                </button>
+              </div>
+              <div style={S.footNote}>
+                After declaring: seed an overview topic, its first entity and the
+                &lt;domain&gt;-implementation-review MOC, then run `wikikb build`. The API deliberately
+                creates none of those — pages are authored under the citation contract.
+              </div>
+            </>
+          )}
+
           {bay === "watchlist" && (
             <>
               <SectionTitle k="01" t="Harvest watchlist" s="GET/PATCH /scrape/sources · cron runs through the same job queue" />
@@ -541,6 +658,8 @@ function Strip({ j }) {
 // ————— styles —————
 
 const S = {
+  areaGrid: { display: "flex", flexWrap: "wrap", gap: 6, marginTop: 8, maxHeight: 220,
+              overflowY: "auto", padding: "8px 0" },
   tokenWrap: { display: "flex", alignItems: "center", justifyContent: "center", minHeight: "100vh" },
   tokenCard: { width: 380, border: "1px solid #26303F", borderRadius: 6, padding: "26px 24px",
                background: "#1B2432", display: "flex", flexDirection: "column", gap: 10 },

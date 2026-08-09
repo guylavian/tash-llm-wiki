@@ -24,6 +24,10 @@ export const ENDPOINTS = [
   { id: "scrapeRun",      method: "POST",   path: "/scrape" },
   { id: "scrapeCron",     method: "GET",    path: "/scrape/cron" },
   { id: "domains",        method: "GET",    path: "/domains" },
+  { id: "domainAdd",      method: "POST",   path: "/domains" },
+  { id: "domainRead",     method: "GET",    path: "/domains/{domain}" },
+  { id: "domainUpdate",   method: "PATCH",  path: "/domains/{domain}" },
+  { id: "domainRemove",   method: "DELETE", path: "/domains/{domain}" },
 ];
 
 // U-3: the ONE token seam. Phase 1's oauth2-proxy replaces this object and nothing else — a

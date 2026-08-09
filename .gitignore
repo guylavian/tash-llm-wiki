@@ -85,3 +85,4 @@ OVERNIGHT-REPORT.md
 _meta/ui/node_modules/
 _meta/ui/dist/
 _meta/ui/test/.toStrip.generated.mjs
+_meta/ui/test/.console.generated.mjs
