@@ -410,6 +410,13 @@ _rc_llm2, _out_llm2 = run("llm_probe.py")
 check("llm_probe passes (tiers, airgapped raise, batch floor/caps, budgets, no profile ids)",
       _rc_llm2 == 0, _out_llm2[-300:])
 
+# 18g. Phase-4 (growth). Stub backend only — the live run waits on the SCP. The probe leads with
+# the REJECT path: a gate-FAIL must reach no disk at all, including any "review later" pile,
+# because a rejected page parked somewhere is a page someone eventually reads without its banner.
+_rc_gr, _out_gr = run("growth_probe.py")
+check("growth_probe passes (gate-fail never filed, inbox branch, dedupe, dual brakes)",
+      _rc_gr == 0, _out_gr[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

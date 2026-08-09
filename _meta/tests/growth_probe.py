@@ -187,9 +187,12 @@ check("G-9", "an unseeded bank is reported as unseeded, not as an empty pass",
 cron = os.path.join(META, "deploy", "chart", "templates", "growth-cronjob.yaml")
 cron_src = open(cron, encoding="utf-8").read() if os.path.exists(cron) else ""
 check("G-11", "the nightly CronJob exists", bool(cron_src))
-check("G-11", "…and ships suspended", "suspend:" in cron_src and "growthSuspend" in cron_src)
-check("G-11", "…invoking the growth CLI, with zero serve changes",
-      "wikikb.growth" in cron_src and "serve" not in cron_src)
+check("G-11", "…and ships suspended by default",
+      "suspend: {{ .Values.growth.suspend }}" in cron_src
+      and "suspend: true" in open(os.path.join(META, "deploy", "chart", "values.yaml"),
+                                  encoding="utf-8").read())
+check("G-11", "…invoking the growth CLI, not the serve process",
+      '"wikikb.growth"' in cron_src and '"serve"' not in cron_src)
 
 # --- spec/probe completeness --------------------------------------------------------------------
 import re                                                   # noqa: E402
