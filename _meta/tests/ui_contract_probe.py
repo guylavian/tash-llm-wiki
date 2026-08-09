@@ -137,11 +137,48 @@ check("U-6", "the renderer uses no innerHTML in code",
 check("U-6", "…and validates slugs rather than sanitising them",
       "safeSlug" in render_src)
 
+# U-5/U-7/U-8 — the screens exist now, so the honesty rules are assertable. These are
+# regression guards: the prototype shipped mock hits, a mock answer, a mock page, a hard-coded
+# watchlist and a setInterval that advanced strips on a timer. If any of that returns, the board
+# starts telling a story the API never told.
+console_src = open(os.path.join(META, "ui", "src", "wikikb-console.jsx"), encoding="utf-8").read()
+console_code = re.sub(r"/\*[\s\S]*?\*/", "", console_src)
+console_code = "\n".join(l for l in console_code.splitlines() if not l.strip().startswith("//"))
+
+check("U-5", "the console renders all three bays", all(
+    b in console_src for b in ('"ingest"', '"wiki"', '"watchlist"')))
+check("U-5", "…and calls the API for each one",
+    all(c in console_code for c in ('api("jobs")', 'api("ask"', 'api("scrapeSources")')))
+check("U-7", "no simulated job progression (the prototype's setInterval is gone)",
+      "setInterval" not in console_code)
+check("U-7", "no mock data constants survive",
+      not any(k in console_code for k in ("MOCK_", "seedJobs", "const WATCHLIST")))
+check("U-7", "MERGED is reported only from the job's own state",
+      'done ? "MERGED"' in console_code and 'j.status === "done"' in console_code)
+check("U-7", "the strip stage is DERIVED from completed steps, not incremented",
+      "toStrip" in console_code and "r.exit === 0" in console_code)
+check("U-7", "polling backs off instead of hammering a failing API",
+      "POLL_MAX_MS" in console_code and "backoff" in console_code)
+check("U-8", "job failure surfaces the runner's own log tail",
+      "last.log" in console_code or "logLines" in console_code)
+check("U-6", "page and answer bodies go through the safe parser",
+      console_code.count("parse(") >= 2 and "innerHTML" not in console_code)
+
+# U-2 is enforced at BUILD time over the bundle; assert the check exists and is wired to it.
+bundle_check = os.path.join(META, "ui", "tools", "check-bundle.mjs")
+pkg = os.path.join(META, "ui", "package.json")
+check("U-2", "the build asserts no external resource load in the bundle",
+      os.path.exists(bundle_check)
+      and "check-bundle" in open(pkg, encoding="utf-8").read())
+check("U-2", "…and every exclusion is named and reported, not silent",
+      "EXCLUDE" in open(bundle_check, encoding="utf-8").read()
+      and "why" in open(bundle_check, encoding="utf-8").read())
+
 # --- spec/probe completeness --------------------------------------------------------------------
 SPEC = os.path.join(META, "specs", "SPEC-ui.md")
 _spec = set(re.findall(r"\*\*(U-\d+)", open(SPEC, encoding="utf-8").read()))
-# Clauses that need the SCREENS, which did not land tonight (SPEC-ui §8 records this):
-_UNBUILT = {"U-5", "U-7", "U-8", "U-11"}
+# U-11 (the four sabotage cases) needs a browser harness; the rest now have screens.
+_UNBUILT = {"U-11"}
 check("spec", "every SPEC-ui clause is asserted or explicitly recorded as unbuilt",
       not (_spec - seen - _UNBUILT), "unasserted: %s" % sorted(_spec - seen - _UNBUILT))
 check("spec", "no probe cites a clause the spec doesn't define",

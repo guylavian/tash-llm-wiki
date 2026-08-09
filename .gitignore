@@ -79,3 +79,8 @@ _meta/specs/DEPLOY-INPUTS.local.md
 # Overnight session bookkeeping — status/resume anchors, not content
 OVERNIGHT-STATUS.md
 OVERNIGHT-REPORT.md
+
+# UI build outputs. dist/ is rebuilt by `npm run build` and baked into the image at
+# docker build time; node_modules is never content.
+_meta/ui/node_modules/
+_meta/ui/dist/

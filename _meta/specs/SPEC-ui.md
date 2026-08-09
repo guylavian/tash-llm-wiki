@@ -96,18 +96,28 @@ screen, no retry storm; a job that never completes → shows RUNNING honestly wi
 
 ---
 
-## 8. What landed tonight, and what did not
+## 8. State
 
-Recorded here rather than in a report, because a spec that describes unbuilt things as built is
-the most expensive kind of documentation.
+> The `wikikb-console.jsx` prototype arrived after the first pass and is now wired: its
+> flight-strip design, screens and CSS are unchanged, and its entire mock layer is gone.
 
-**Landed:** this spec · the typed API client and its generated manifest (U-9) · the contract
-probe, wired into the suite · the wikilink/text renderer and its hostile-input tests (U-6) · the
-nginx sidecar and configmap (U-1, U-2) · sabotage U-S1 and U-S2 demonstrated.
+**Built and verified:** all three bays driven by the live API (U-5) · typed client and generated
+manifest (U-9) · contract probe in the suite, mode-aware (U-9) · token screen with a terminal 401
+(U-3, U-4) · answer and page bodies through the safe parser (U-6) · strip state derived from the
+job runner's completed steps, with poll backoff (U-7) · verbatim log tails (U-8) · nginx sidecar
+and initContainer, `ui.enabled: true` (U-1) · bundle build asserting no external resource load,
+with every exclusion named and counted (U-2).
 
-**Not landed:** the React screens (U-5), the Vitest suite, the Playwright e2e against a mock, and
-sabotage U-S3/U-S4 — those need the screens to exist. The live analyst drill (§7 of the brief) is
-gated on Phase 2's A-checks, which did not complete.
+**The prototype's simulation is removed, and the probe guards against its return**: no
+`setInterval` progression, no `MOCK_*` constants, no hard-coded watchlist. `MERGED` now appears
+only when `GET /jobs` reports `done`.
 
-The pieces that landed are the ones that keep working when the API moves and the ones that fail
-loudly if it does; the screens are the part that a prototype was supposed to supply.
+**Not built:** the Vitest suite and the Playwright e2e against a mock server, and therefore
+sabotage cases U-S3 (401 mid-session) and U-S4 (a job that never completes) — both need a browser
+harness. U-S1 and U-S2 are demonstrated. The live analyst drill (brief §7) is still gated on
+Phase 2's A-checks.
+
+**Typography note:** the prototype's Google Fonts `@import` was removed for U-2. The CSS keeps
+its local fallback stacks, so the console renders in system condensed/mono rather than Barlow.
+Vendor the woff2 files into `_meta/ui/assets/` if exact typography matters — that is the one
+visual difference from the prototype.

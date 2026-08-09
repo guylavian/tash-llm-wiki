@@ -42,6 +42,18 @@ spec:
       # Time to finish an in-flight build before SIGKILL. The 30s default is exactly how you
       # produce the dirty tree that reconcile then has to repair on the next boot (D-13).
       terminationGracePeriodSeconds: 120
+      {{- if .Values.ui.enabled }}
+      initContainers:
+        # The bundle is baked into the APP image (dist/ sits under _meta/, already COPYed), so it
+        # is versioned with the code that serves it. Copying it into a shared emptyDir is what
+        # lets a stock nginx image serve it without a second image to build, tag and push.
+        - name: ui-assets
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          command: ["sh", "-c", "cp -a /app/_meta/ui/dist/. /ui/"]
+          volumeMounts:
+            - name: ui-assets
+              mountPath: /ui
+      {{- end }}
       containers:
         - name: wikikb
           image: "{{ required "image.repository is required" .Values.image.repository }}:{{ required "image.tag is required (never `latest` — the deploy is tag-pinned)" .Values.image.tag }}"
@@ -117,6 +129,30 @@ spec:
             failureThreshold: 12
           resources:
             {{- toYaml .Values.resources | nindent 12 }}
+        {{- if .Values.ui.enabled }}
+        # U-1: same origin comes from HERE. nginx serves the SPA and proxies /api/ to the API on
+        # localhost inside this pod, so the browser sees one origin and serve/ needs no CORS —
+        # a CORS policy would be a security decision taken in the API to satisfy a UI.
+        - name: ui
+          image: {{ .Values.ui.image | quote }}
+          ports:
+            - containerPort: 8080
+              name: ui
+          volumeMounts:
+            - name: ui-assets
+              mountPath: /usr/share/nginx/html
+              readOnly: true
+            - name: ui-nginx
+              mountPath: /etc/nginx/conf.d
+              readOnly: true
+          readinessProbe:
+            httpGet: { path: /index.html, port: ui }
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 10m, memory: 32Mi }
+            limits: { memory: 128Mi }
+        {{- end }}
       volumes:
         - name: vault
           persistentVolumeClaim:
@@ -134,3 +170,10 @@ spec:
           emptyDir: {}
         - name: embeddings
           emptyDir: {}
+        {{- if .Values.ui.enabled }}
+        - name: ui-assets
+          emptyDir: {}
+        - name: ui-nginx
+          configMap:
+            name: {{ .Release.Name }}-ui-nginx
+        {{- end }}

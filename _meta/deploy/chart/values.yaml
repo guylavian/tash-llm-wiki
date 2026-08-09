@@ -77,7 +77,7 @@ growth:
   maxPages: 30
 
 ui:
-  # The console sidecar (SPEC-ui U-1). Off until the screens land — serving an empty bundle
-  # would put a broken page behind the ALB and make "is the UI up?" ambiguous.
-  enabled: false
+  # The console sidecar (SPEC-ui U-1). ON — the screens landed, the bundle builds, and the
+  # no-external-URL assertion passes, so there is something real to serve.
+  enabled: true
   image: nginx:1.27-alpine

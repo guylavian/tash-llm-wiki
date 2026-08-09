@@ -22,6 +22,7 @@ export const ENDPOINTS = [
   { id: "scrapeUpdate",   method: "PATCH",  path: "/scrape/sources" },
   { id: "scrapeRemove",   method: "DELETE", path: "/scrape/sources" },
   { id: "scrapeRun",      method: "POST",   path: "/scrape" },
+  { id: "scrapeCron",     method: "GET",    path: "/scrape/cron" },
   { id: "domains",        method: "GET",    path: "/domains" },
 ];
 
