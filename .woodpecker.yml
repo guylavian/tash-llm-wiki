@@ -43,6 +43,17 @@ steps:
       - event: [cron, manual]
       - branch: [main, factory]
 
+  # UI build + tests (Phase 6). Fast and dependency-light, so it runs on every PR: the bundle
+  # assertion (no external resource load) is what keeps the console runnable in the sealed
+  # network, and it is only meaningful if it runs before the image is built.
+  - name: ui
+    image: node:20-slim
+    commands:
+      - cd _meta/ui && npm install --no-audit --no-fund
+      - npm test
+      - npm run build
+    depends_on: []
+
   # Image build (Phase 2). Runs in PARALLEL with l0 — it is slow and L0's < 5 min budget is a
   # promise about feedback latency, not about total pipeline time. Without registry credentials
   # it builds and does NOT push, reporting SKIPPED in the same shape L1 uses for missing model

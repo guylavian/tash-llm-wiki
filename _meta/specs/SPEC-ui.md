@@ -1,13 +1,8 @@
 # SPEC-ui — the console
 
-Status: adopted 2026-08-09 · Phase 6 · branch `factory` · **partial** (see §8)
-Clause IDs are `U-n`; `_meta/tests/ui_contract_probe.py` asserts the ones that are checkable
-from Python, and `_meta/ui/test/` covers the renderer.
-
-> **MISSING INPUT.** The brief says to wire "the existing flight-strip console
-> (`wikikb-console.jsx` prototype)". That file does not exist anywhere in the repo. This phase
-> therefore builds from the contract rather than wiring a prototype, and §8 records honestly
-> which parts landed.
+Status: adopted 2026-08-09 · Phase 6 · branch `factory` · **wired to the live API** (see §8)
+Clause IDs are `U-n`; `_meta/tests/ui_contract_probe.py` asserts the ones checkable from Python,
+`_meta/ui/test/` covers the renderer, and the bundle check enforces U-2 at build time.
 
 ---
 

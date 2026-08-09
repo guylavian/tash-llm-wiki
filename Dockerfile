@@ -15,6 +15,19 @@
 # bootstrapped into a valid but contentless vault (CLAUDE.md, "Startup bootstrap"), so seed it
 # first if you want the shipped content:  cp -a ./vault/. /srv/llm-wiki/vault/
 # ───────────────────────────────────────────────────────────────────────────────────────────
+# --- the console bundle -------------------------------------------------------------------------
+# Built INSIDE the image rather than copied from the host. _meta/ui/dist is gitignored (it is a
+# build output), so relying on a local `npm run build` means a fresh clone produces an image with
+# no assets — and the UI initContainer then crashloops on a missing directory, which reads as a
+# broken deployment rather than a skipped step. Building here makes the image self-contained.
+FROM node:20-slim AS ui
+WORKDIR /ui
+COPY _meta/ui/package.json _meta/ui/package-lock.json* ./
+RUN npm install --no-audit --no-fund
+COPY _meta/ui/ ./
+RUN npm run build            # includes the no-external-URL assertion (SPEC-ui U-2)
+
+# --- the service --------------------------------------------------------------------------------
 FROM python:3.12-slim
 
 # git is a RUNTIME dependency here, not a build one: the volume holds a real clone and the ops
@@ -40,6 +53,8 @@ RUN pip install --no-cache-dir -r /app/requirements-torch-cpu.txt \
 # D-2: the code, and ONLY the code. There is no `COPY . ` here; .dockerignore is a second line
 # of defence, not the mechanism.
 COPY _meta /app/_meta
+# The built console, from the stage above. The initContainer hands this to nginx.
+COPY --from=ui /ui/dist /app/_meta/ui/dist
 
 # Non-root. The vault is a mounted volume whose ownership the chart sets via fsGroup —
 # deliberately not chowned here, because baking a uid into the image would fight the
