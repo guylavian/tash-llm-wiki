@@ -39,11 +39,31 @@ token into a denial of service against its own API.
 
 **U-5.** Ingest (PDF upload, URL harvest, a strip board polling `GET /jobs`), Ask/Browse (verdict
 stamp, `kb:` citations, wikilinks resolving through `/page/{slug}`, expand), Watchlist CRUD,
-health annunciators.
+**Domains** (declare, inspect coverage, remove), health annunciators.
 
-**Explicitly out of scope**: page editing, taxonomy management, anything per-user. The vault is
-edited by the pipeline and by Obsidian; a web editor would be a second write path into content
-whose provenance rules the UI does not enforce.
+**U-5a (the line between config and content).** The original wording put "taxonomy management"
+out of scope alongside page editing. That conflated two different things, and the distinction is
+what decides every future screen:
+
+- **Content editing stays out.** A page carries `sources:`, `provenance:` counts and a status the
+  Confidence gate reads. A web editor would have to enforce that contract and cannot, so it would
+  become a second write path into content whose rules the UI does not know. The vault is edited by
+  the pipeline and by Obsidian.
+- **Domain declaration comes in.** `POST/PATCH/DELETE /domains` already enforces every rule
+  itself: kebab-case identity, areas that must exist in the flat union, name-consistency across
+  the four readers that parse `taxonomy.md`, and a refusal to remove a domain pages still declare.
+  A button here calls the same guarded endpoint `wikikb domains` calls. Nothing is bypassed, so
+  there is nothing for the UI to get wrong.
+
+The test for any future screen is that sentence: does the API enforce the rule, or would the UI
+have to? The first is a screen; the second is a second source of truth.
+
+**U-5b (removal shows its refusal, never routes around it).** `DELETE /domains/<name>` answers
+409 while pages still declare the domain. The UI surfaces that refusal and the page count
+verbatim; `?force=true` is offered only as an explicit second action, labelled with what it
+leaves behind. Withdrawing what a domain *knows* is Operation: RETRACT, not a config edit.
+
+**Still out of scope**: page editing, anything per-user.
 
 ---
 
