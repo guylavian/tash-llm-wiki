@@ -65,3 +65,13 @@ resources:
     memory: 2Gi
   limits:
     memory: 6Gi             # no CPU limit: throttling a build makes it slower, never safer
+
+growth:
+  # SPEC-growth G-11: rendered but suspended. Flip `suspend: false` only when the model layer is
+  # live — a nightly run against a stub backend files empty pages on a schedule.
+  enabled: true
+  suspend: true
+  schedule: "0 2 * * *"
+  # G-3: the INBOX branch, never the branch the service serves. Machine pages are proposals.
+  branch: growth-inbox
+  maxPages: 30
