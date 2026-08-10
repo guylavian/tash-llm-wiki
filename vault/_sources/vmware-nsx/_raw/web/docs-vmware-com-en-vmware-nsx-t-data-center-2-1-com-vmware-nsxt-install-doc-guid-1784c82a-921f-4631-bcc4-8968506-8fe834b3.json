@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.install.doc/GUID-1784C82A-921F-4631-BCC4-8968506F62BE.html",
+  "domain": "vmware-nsx",
+  "title": "TCP Ports Used by Key Manager",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-09",
+  "captured_ts": "20210509143403",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UKDH3UWMJG2NNSSAY4V6DJWHBE6QNGWO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2f84426039ad34a44bf504c4f7464348277ce2527a31a49e71bd667599ec3b01",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-install-doc-guid-1784c82a-921f-4631-bcc4-8968506-8fe834b3.md",
+  "harvested": "2026-08-10"
+}

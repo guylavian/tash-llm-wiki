@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/32k-pages-optional-feature",
+  "domain": "active-directory",
+  "title": "Database 32k pages for Active Directory on Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-12",
+  "captured_ts": "20260312075514",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AINCLMU2G5AVMR6TVUKAUGB2PGYZH2AZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3c9d375a46dfd83907d2c2978494d0426b1778b6acfb578f8f8922e015add5af",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-32k-pages-optional-feature.md",
+  "harvested": "2026-08-10"
+}

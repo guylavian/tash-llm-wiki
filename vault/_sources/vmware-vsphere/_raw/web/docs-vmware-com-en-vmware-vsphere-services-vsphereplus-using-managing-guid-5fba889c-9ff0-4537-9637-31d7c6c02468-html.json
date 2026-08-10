@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-5FBA889C-9FF0-4537-9637-31D7C6C02468.html",
+  "domain": "vmware-vsphere",
+  "title": "Manage Protection in Virtual Machines",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218065453",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JKO4UIBQ3C4A2HWJWJBFEZZ5PULU53GP",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a1a13e2eb9760d73f02d593b5d9b7d76d08922fc31cdbacaf9268e57d31a3217",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-5fba889c-9ff0-4537-9637-31d7c6c02468-html.md",
+  "harvested": "2026-08-10"
+}

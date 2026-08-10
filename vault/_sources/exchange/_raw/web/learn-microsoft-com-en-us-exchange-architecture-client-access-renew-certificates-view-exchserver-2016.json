@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/renew-certificates?view=exchserver-2016",
+  "domain": "exchange",
+  "title": "Renew an Exchange Server certificate | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610094329",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572575.51/warc/CC-MAIN-20260610082535-20260610112535-00026.warc.gz",
+  "warc_digest": "WMRWOK3YB3KYR3FBUAT7EZLSGXAYY7WG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d565323d3757438ee6d31f79b01aa7d7e0ddb5ec84cca3d6009df95e8da8b3fe",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-renew-certificates-view-exchserver-2016.md",
+  "harvested": "2026-08-10"
+}

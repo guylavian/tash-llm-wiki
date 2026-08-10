@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.4/administration/GUID-9AB0E35C-8A7D-48B5-9B91-1757B0481488.html",
+  "domain": "vmware-nsx",
+  "title": "Add a Role Assignment or Principal Identity",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-03-09",
+  "captured_ts": "20220309182326",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LRWG2ZMLUCTF5N74ME2AM2KIBSY3U4GP",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "18668b4a3a9b737c140c38b2cd917878ef99e4dc211a50101534f8a89a68aba2",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-4-administration-guid-9ab0e35c-8a7d-48b5-9b91-1757b0481488-html.md",
+  "harvested": "2026-08-10"
+}

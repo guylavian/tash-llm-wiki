@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/context-persistence?view=azps-15.5.0&viewFallbackFrom=azps-7.3.2",
+  "domain": "powershell",
+  "title": "Azure contexts and sign-in credentials | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412220945",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908715.64/warc/CC-MAIN-20260412215615-20260413005615-00016.warc.gz",
+  "warc_digest": "45SUED5HR7WTVFP2ENR42W2NTIYN33L6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cbbb3ec6cc61d7e96293d73a9a897355e2f3355a02eb99c3d25cbdba5cf5a91c",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-context-persistence-view-azps-15-5-0-viewfallbackfrom-azps-7-3-2.md",
+  "harvested": "2026-08-10"
+}

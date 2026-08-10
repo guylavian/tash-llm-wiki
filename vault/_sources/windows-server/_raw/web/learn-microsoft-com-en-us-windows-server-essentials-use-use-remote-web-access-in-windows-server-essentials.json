@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/use/use-remote-web-access-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Use Remote Web Access in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-03-25",
+  "captured_ts": "20230325090345",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OKHRDTCCHXMZJHV32PQFKCVWJLZ47PAB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f3b8533537f34955ee2404556e804bfdf326b5a7c566f8a2ef1e03dd73a9ed17",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-use-use-remote-web-access-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/automating_system_administration_by_using_rhel_system_roles/index",
+  "domain": "rhel",
+  "title": "Automating system administration by using RHEL system roles Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-06-20",
+  "captured_ts": "20240620071813",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SWETXTOMWLMD2Z3Y3JM5WUPEDMMV5UDG",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fe08d49ed63fae9b2f7ee2429df0425608d2c041316fe24556219f80bb5f5ff2",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-automating-system-administration-by-397dd08b.md",
+  "harvested": "2026-08-10"
+}

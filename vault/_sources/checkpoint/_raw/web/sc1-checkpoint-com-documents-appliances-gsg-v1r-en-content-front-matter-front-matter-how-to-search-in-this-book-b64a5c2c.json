@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1R/EN/Content/Front-Matter/Front-Matter-How-to-Search-in-this-Book.htm?TocPath=_____15",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1R/EN/Content/Front-Matter/Front-Matter-How-to-Search-in-this-Book.htm?TocPath=_____15",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609212427",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VS7OROGS72H4OLQSDS3ICTNI7TE6ZDIR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1a97eece2207ee3a125099fef82ff966eb5863c211fc92e77ce74d59f41df018",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v1r-en-content-front-matter-front-matter-how-to-search-in-this-book-b64a5c2c.md",
+  "harvested": "2026-08-10"
+}

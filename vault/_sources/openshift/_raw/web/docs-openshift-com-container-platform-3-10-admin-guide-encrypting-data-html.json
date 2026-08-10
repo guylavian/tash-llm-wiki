@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/encrypting_data.html",
+  "domain": "openshift",
+  "title": "Encrypting Data at Datastore Layer | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-23",
+  "captured_ts": "20211023181107",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SHYPER4MGD4RUIOC6RP44TXCEIQN3NBI",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "45ce6bbee1098b41a90f871f60d398a7902b0fb7314aa8652ba81ad220a29939",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-encrypting-data-html.md",
+  "harvested": "2026-08-10"
+}

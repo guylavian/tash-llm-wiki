@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-3s/ce-xe-3s-book/ce-g8032-ering-pro.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Release 3S - ITU-T G.8032 Ethernet Ring Protection Switching [Cisco IOS XE 3S] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-01-23",
+  "captured_ts": "20230123123536",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AFCUE2RHR4JFBHGTBTFJLX2KMUUTZEZX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddcd19bfa528efe11f9b76ccb1134dbe340c254f933e4072399a10159e50e734",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-3s-ce-xe-3s-book-ce-g8032-ering-pro-html.md",
+  "harvested": "2026-08-10"
+}

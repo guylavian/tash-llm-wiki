@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_the_mapi_ao.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting the MAPI AO - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610063300",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572537.33/warc/CC-MAIN-20260610052232-20260610082232-00224.warc.gz",
+  "warc_digest": "UR3PANK5FW2KB2S6QUANCUTYG2W7AUCD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "53904a1f3e8ab92552e4200f595bdd844323dfb0beede4265d1413afa92101d4",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-dacd8498.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/configuration/xe-16-11/bba-xe-16-11-book/bba-cfg-sss-pol-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Broadband Access Aggregation and DSL Configuration Guide, Cisco IOS XE Gibraltar 16.11.x - Configuring Cisco Subscriber Service Switch Policies [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414003448",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908781.62/warc/CC-MAIN-20260413224816-20260414014816-00540.warc.gz",
+  "warc_digest": "AJXANWEVETGU3P33QUDE3UGDFB4XXDCJ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "33d6779fa24da1ebabb34667d22413b018e6ccb59d382cadb736b3b9563fbb1e",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bbdsl-configuration-xe-16-11-bba-xe-16-11-book-bba-cfg-sss-pol-xe-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/AWS/Troubleshooting-AWS-Onboarding.htm",
+  "domain": "checkpoint",
+  "title": "Troubleshooting AWS Onboarding",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309150954",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00096.warc.gz",
+  "warc_digest": "PPRFO5ZREKBHM4NKI3W2OY2ZKBC3LAJS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "030fa0179129633fd36a55b5c4b212175349fa3ffdf4456cd96f6e0eef39dbc7",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-aws-troubleshooting-aws-onboarding-htm.md",
+  "harvested": "2026-08-10"
+}

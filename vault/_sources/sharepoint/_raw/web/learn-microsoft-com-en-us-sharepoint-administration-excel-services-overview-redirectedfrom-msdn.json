@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/excel-services-overview?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Overview of Excel Services in SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610094643",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572575.51/warc/CC-MAIN-20260610082535-20260610112535-00299.warc.gz",
+  "warc_digest": "YRN6E6YGWWQBLUTMGDYRWN6XXPANIWWR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fd4bf10bab1744fca162b55d0d01629399bb8569576381467da8f98e39a9f647",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-excel-services-overview-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

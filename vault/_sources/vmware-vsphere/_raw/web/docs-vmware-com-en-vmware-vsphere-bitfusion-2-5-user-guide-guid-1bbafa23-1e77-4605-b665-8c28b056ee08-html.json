@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-1BBAFA23-1E77-4605-B665-8C28B056EE08.html",
+  "domain": "vmware-vsphere",
+  "title": "Back Up and Restore a vSphere Bitfusion Cluster",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-10-19",
+  "captured_ts": "20211019224057",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FTMCKONREPILL47UUUABUUCLUI6XDLM3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c0e14ada475dd475c5fe5306636b089fde24560fd83d256559a3fbd2dac70dbf",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-1bbafa23-1e77-4605-b665-8c28b056ee08-html.md",
+  "harvested": "2026-08-10"
+}

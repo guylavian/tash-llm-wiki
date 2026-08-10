@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/5000_GSG/English/toc17130111.htm",
+  "domain": "checkpoint",
+  "title": "Contents",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2025-05-04",
+  "captured_ts": "20250504210914",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "V7MQI53L2YNVZWI5GTKJ5RXUINEFFTTT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "26ee3c81be43776bb27fcb7cff085b51b554422213bea7a42d37f0b88ed1a353",
+  "body_file": "sc1-checkpoint-com-documents-5000-gsg-english-toc17130111-htm.md",
+  "harvested": "2026-08-10"
+}

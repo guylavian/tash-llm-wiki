@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/configuring-security-policy-blocking.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Configuring Security Policy Blocking",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-12",
+  "captured_ts": "20210512022221",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DU66CVLNHBZD73G2TKODBCW7CJS3BJFL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3e63e173fc0a5f702a73391a58a3a22b68472b347fa937f99d3ff12fde3add16",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-configuring-security-policy-blocking-html.md",
+  "harvested": "2026-08-10"
+}

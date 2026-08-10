@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/AWS/AWS-Resources-Serverless-CFT.htm",
+  "domain": "checkpoint",
+  "title": "AWS Resources and Permissions for Serverless Runtime Protection",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219085243",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866930.93/warc/CC-MAIN-20260219082733-20260219112733-00586.warc.gz",
+  "warc_digest": "OWX6NRN5IMSE7A3FJ4FEL62XQO3DVVNS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4913888167198739c23bb95bc54d8893fa3991af622e3b8994bafcb7b25b5734",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-aws-aws-resources-serverless-cft-htm.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/manage/manage-client-computer-backup-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Manage Client Computer Backup in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-03-22",
+  "captured_ts": "20230322010726",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OFNXXKFAJEPFKOUGELITMBM3AFT2UR3O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0dd84eb2ff7c046b1d69b7ebc4d0ba454c919668f70f2f195002e47df2339bef",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-manage-client-computer-backup-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

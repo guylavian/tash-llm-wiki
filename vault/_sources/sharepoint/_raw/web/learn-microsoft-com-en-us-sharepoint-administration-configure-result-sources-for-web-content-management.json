@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-result-sources-for-web-content-management",
+  "domain": "sharepoint",
+  "title": "Configure result sources for web content management in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219015521",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866101.97/warc/CC-MAIN-20260218231914-20260219021914-00610.warc.gz",
+  "warc_digest": "MKR5LZIYOBSGJDVELP5KCKMZJL2HPMTF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ddeca25d6b8489a64e07e23e05aa0ae9764d59c9d5f14e76b3a9102c3d335c79",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-result-sources-for-web-content-management.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/managing_pods.html",
+  "domain": "openshift",
+  "title": "Managing Pods | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-25",
+  "captured_ts": "20211025142917",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NU2T2X6ONMITDRWRQAY5CVQC267PYLZJ",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "14686491ab582005a30c4ccf073def7613b996ed2e43061ec7d022624765ebd7",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-managing-pods-html.md",
+  "harvested": "2026-08-10"
+}

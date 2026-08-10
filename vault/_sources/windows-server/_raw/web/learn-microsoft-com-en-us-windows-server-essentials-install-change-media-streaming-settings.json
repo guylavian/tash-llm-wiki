@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/change-media-streaming-settings",
+  "domain": "windows-server",
+  "title": "Change Media Streaming Settings | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2022-11-28",
+  "captured_ts": "20221128114725",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IDG6WR5WWBNFG6SEN5CVYMPCZLUQQK4Y",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f1e766c2a0cf3920de5528793d3bfdbc07ff9096892708a5b3e34b598c681fa5",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-change-media-streaming-settings.md",
+  "harvested": "2026-08-10"
+}

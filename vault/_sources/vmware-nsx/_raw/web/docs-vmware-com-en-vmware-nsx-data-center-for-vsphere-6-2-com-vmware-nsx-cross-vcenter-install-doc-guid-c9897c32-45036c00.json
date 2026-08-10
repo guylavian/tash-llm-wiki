@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx-cross-vcenter-install.doc/GUID-C9897C32-4EB7-4F67-9EAC-11B92AA23E38.html",
+  "domain": "vmware-nsx",
+  "title": "Add a Secondary NSX Manager",
+  "label": "VMware NSX documentation",
+  "captured": "2021-10-25",
+  "captured_ts": "20211025004653",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FEWKYE7LQXI7Z62JCEGHCBHMVLFSA6EI",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c97de8e46686770d3b6d138464d0ba3d402b9a07005a17605920cd16db596b20",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-cross-vcenter-install-doc-guid-c9897c32-45036c00.md",
+  "harvested": "2026-08-10"
+}

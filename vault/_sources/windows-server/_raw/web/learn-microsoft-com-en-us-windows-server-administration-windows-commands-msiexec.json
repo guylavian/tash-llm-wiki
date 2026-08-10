@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msiexec",
+  "domain": "windows-server",
+  "title": "msiexec | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417183258",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909160.40/warc/CC-MAIN-20260417173955-20260417203955-00875.warc.gz",
+  "warc_digest": "ICGMAUNNX3ASI3E5YCXHKGHNCXEWJEGF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6499b1eb55ef34ef34312e34d624cbcbee7a65e5c92566dada17571f39cdbaa1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-msiexec.md",
+  "harvested": "2026-08-10"
+}

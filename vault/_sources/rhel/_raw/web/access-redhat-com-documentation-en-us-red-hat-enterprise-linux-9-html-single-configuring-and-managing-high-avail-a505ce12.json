@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_and_managing_high_availability_clusters/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Configuring and managing high availability clusters Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-09-28",
+  "captured_ts": "20230928234723",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TC2NT6GETW65CKISH4XUYSZSXEOZDL3C",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "be08d16c3f52ea995d54596dc4daa1f8abd8a9de966813f24561ea2651bb3d87",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-and-managing-high-avail-a505ce12.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/10449-ilmi.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding ILMI on ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-08-21",
+  "captured_ts": "20250821163641",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UNKPQO25J6JES3K2PFWYX4JKYKISAOXX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "783bdb6891f67f792d68f307cf595d014677d6717efc765e83dad9178b4e400b",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-10449-ilmi-html.md",
+  "harvested": "2026-08-10"
+}

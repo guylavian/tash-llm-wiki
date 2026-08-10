@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-global-conditions",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-global-conditions",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-14",
+  "captured_ts": "20250314085826",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "K7VLM2PXZSK2FPABMWENSIJOJDG7ZSMT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9d3a2c00bb13f62be234abf22a0c7a038beff09a3ae1c3b3b6bac31b6a76483d",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-create-global-conditions.md",
+  "harvested": "2026-08-10"
+}

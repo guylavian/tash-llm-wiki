@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Getting-Started/OnboardAlibaba.htm",
+  "domain": "checkpoint",
+  "title": "Onboarding Alibaba Cloud Accounts",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313203213",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278790.46/warc/CC-MAIN-20260313192625-20260313222625-00534.warc.gz",
+  "warc_digest": "GL5WRO3HFITYPKWGAGPEEADNXO4LLZGR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b376209106a63b1803fb064d0542510a11662806f7060370046d3403d793db47",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-getting-started-onboardalibaba-htm.md",
+  "harvested": "2026-08-10"
+}

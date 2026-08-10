@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-lists/address-lists",
+  "domain": "exchange",
+  "title": "Address lists in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616044245",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687574777.24/warc/CC-MAIN-20260616015835-20260616045835-00532.warc.gz",
+  "warc_digest": "ODJZH5JVY3UXXMXU4Y5Z5YEUBI7NYV5E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "592583d59b5ea025ca74a80a388b8d3ba5d399b1700f5d814d1cc16694a51558",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-lists-address-lists.md",
+  "harvested": "2026-08-10"
+}

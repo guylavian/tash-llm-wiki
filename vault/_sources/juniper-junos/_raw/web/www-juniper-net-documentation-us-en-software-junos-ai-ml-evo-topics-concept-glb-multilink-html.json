@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/concept/glb-multilink.html",
+  "domain": "juniper-junos",
+  "title": "Configure GLB on 3-Clos IP Fabric with Multilinks | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616064357",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687855752.48/warc/CC-MAIN-20260616050644-20260616080644-00744.warc.gz",
+  "warc_digest": "RQW4OB5USZWB5IXPCGTQBWYX6OCHKVNM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1afd101f603795d9b539709215483b6c38af1809a98a9b1cf1e7f140dd3cd9d8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-concept-glb-multilink-html.md",
+  "harvested": "2026-08-10"
+}

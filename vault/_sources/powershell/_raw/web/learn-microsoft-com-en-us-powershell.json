@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/",
+  "domain": "powershell",
+  "title": "PowerShell Documentation - PowerShell | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-08-01",
+  "captured_ts": "20260801130445",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IB74V7WEB2ETFFB25MFBNS4GNV3YGWXL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "07b0c6d5407da555ab74f1751d91ac1b33e2fc013af0547ff1a27a0c69b30af3",
+  "body_file": "learn-microsoft-com-en-us-powershell.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/mem/configmgr/apps/plan-design/plan-for-software-center?source=recommendations",
+  "domain": "sccm",
+  "title": "Plan for Software Center - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2023-05-07",
+  "captured_ts": "20230507213005",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B3ETT2BDM7N23Z5V66STCVCOMJ4NPD3U",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bb3a134622cca9ce109868d9fc04adf50e105d9121a279970af119f8f36948ea",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-plan-design-plan-for-software-center-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

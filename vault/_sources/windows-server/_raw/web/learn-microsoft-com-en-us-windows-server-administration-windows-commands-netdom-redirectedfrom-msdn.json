@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netdom?redirectedfrom=MSDN",
+  "domain": "windows-server",
+  "title": "Netdom | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412172047",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908696.60/warc/CC-MAIN-20260412153740-20260412183740-00831.warc.gz",
+  "warc_digest": "WVZ3FWFBACS4ZJRJVEB7SWWGWI2S2R5O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "aed7cc9e584edc4a456086bc5554ab441905f47c867faf7282f747a534e8a18d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-netdom-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

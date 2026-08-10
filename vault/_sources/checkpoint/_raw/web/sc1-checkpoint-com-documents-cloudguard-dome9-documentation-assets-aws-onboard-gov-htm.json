@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/AWS-Onboard-GOV.htm",
+  "domain": "checkpoint",
+  "title": "Onboard an AWS GovCloud or AWS China Environment",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-10-16",
+  "captured_ts": "20211016182028",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SUMMDQUAWBKUKTDZ7ASEC2VOXIHL42RP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "47945fbe1faf8ffd1bcb8583820fea429b26fd83936cd1c81ee84cabe29bd9ed",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-aws-onboard-gov-htm.md",
+  "harvested": "2026-08-10"
+}

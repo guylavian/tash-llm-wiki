@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-visio-services?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure Visio Services - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717052251",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951878.72/warc/CC-MAIN-20260717042527-20260717072527-00581.warc.gz",
+  "warc_digest": "WCANXOL4WLE54T3HLJYUV3HIUUYUJ727",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5afe2152b507903bdd7a5f477b177887126bdb469ac3e78b2613b9c710108e13",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-visio-services-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

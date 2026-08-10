@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-tables-op-using-textfsm-templates.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ Tables with TextFSM Templates | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-07",
+  "captured_ts": "20260607085037",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LLAK3LTPOQKFMZCM754NXOZW3YAPAPJM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4ab0de0385b01e770ceef0adc0da3b1bd0bbf93bcafe4ebb6038ef2b6bdf8f8a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-tables-op-1fdd4b79.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.install.doc/GUID-3F1F5EF3-A83E-4C8C-896E-C1C1B5E1C6EE.html",
+  "domain": "vmware-nsx",
+  "title": "Install DNE Key Manager on ESXi Using the Command-Line OVF Tool",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-11",
+  "captured_ts": "20210511033904",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QSNXWIFGVFP3RLXG5KDVRKPK6XC2STPV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b833beb6d3fed23de57da618c3377187effa736d11296c53130a61e72e5687e9",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-install-doc-guid-3f1f5ef3-a83e-4c8c-896e-c1c1b5e-a0ba5f84.md",
+  "harvested": "2026-08-10"
+}

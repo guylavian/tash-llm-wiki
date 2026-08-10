@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ancp/configuration/xe-16/ancp-xe-16-book/ancp-msad-coa-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Access Node Control Protocol Configuration Guide - Multiservice Activation and Deactivation in a CoA Message [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606014121",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572081.59/warc/CC-MAIN-20260606005016-20260606035016-00096.warc.gz",
+  "warc_digest": "N5D57BQQRKY3IWHIBJSN3N2W7V4PTTAX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cd80f41c2451422149ab07b5f06c0a49e44a9a3519f762a80acc73c4d7a2d32c",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-ancp-configuration-xe-16-ancp-xe-16-book-ancp-msad-coa-xe-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3/com.vmware.nsxt.install.doc/GUID-F47989B2-2B9D-4214-B3BA-5DDF66A1B0E6.html",
+  "domain": "vmware-nsx",
+  "title": "About Transport Zones",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-03-03",
+  "captured_ts": "20220303092653",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F7PNPOAJ6NIDODRVLBARQAZFNMTTT43W",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e63135733388ed68164f39e500b7eef77c380284efc53bc571d4294917c42619",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-3-com-vmware-nsxt-install-doc-guid-f47989b2-2b9d-4214-b3ba-5ddf66a-e226f162.md",
+  "harvested": "2026-08-10"
+}

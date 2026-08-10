@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-9AE3700D-ECC3-4DEB-AB4C-11549A453439.html",
+  "domain": "vmware-nsx",
+  "title": "Restore the NSX Manager Configuration",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-13",
+  "captured_ts": "20210613080516",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WL6N6IGF2KXIYHNGB5YRAV72ZBOYP2ZH",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "025e56bd0a945b64bc62bee042f008c35fb68756c70892e3295a8a3e63785dbb",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-9ae3700d-ecc3-4deb-ab4c-11549a453439-html.md",
+  "harvested": "2026-08-10"
+}

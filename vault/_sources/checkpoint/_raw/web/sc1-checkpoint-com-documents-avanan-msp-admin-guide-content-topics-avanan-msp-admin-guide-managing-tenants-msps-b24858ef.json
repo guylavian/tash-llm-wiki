@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Avanan_MSP_Admin_Guide/Content/Topics-Avanan-MSP-Admin-Guide/Managing_Tenants_MSPs.htm?TocPath=Managing%20Tenants%20and%20MSPs%7C_____0",
+  "domain": "checkpoint",
+  "title": "Managing Tenants and MSPs",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521130718",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377162.4/warc/CC-MAIN-20260521130052-20260521160052-00307.warc.gz",
+  "warc_digest": "JETCAXSXSE7XB3QKR4DJCSBZDWZTNZDV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c00591abb7e2011c91f067b45462f526de30fcc130d796bd6469fbfed5f40c15",
+  "body_file": "sc1-checkpoint-com-documents-avanan-msp-admin-guide-content-topics-avanan-msp-admin-guide-managing-tenants-msps-b24858ef.md",
+  "harvested": "2026-08-10"
+}

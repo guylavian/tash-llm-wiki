@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/Configuration-on-Quantum-Spark.htm",
+  "domain": "checkpoint",
+  "title": "Skyline Configuration on Quantum Spark Appliances",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309152410",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00618.warc.gz",
+  "warc_digest": "KSMUMV557JMYD5IU6I6WLA3BKQFLUALF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e92f482d9bb060b98f554c9c0b9ceb4d307575dab567879570a68ab49480ea9f",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-configuration-on-quantum-spark-htm.md",
+  "harvested": "2026-08-10"
+}

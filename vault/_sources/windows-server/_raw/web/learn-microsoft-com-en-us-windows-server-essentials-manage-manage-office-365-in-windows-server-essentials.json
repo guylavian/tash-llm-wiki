@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/manage/manage-office-365-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Manage Microsoft 365 in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-01-27",
+  "captured_ts": "20250127181449",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DGE7Z2R4O2IPXTOPGJEJDA5E6TMRGKDY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fee910696fee1e5c88cdc1d6169293cd7345a53cfbadb8ce91048c8db0d757ed",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-manage-office-365-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

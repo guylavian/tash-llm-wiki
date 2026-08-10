@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/member-edit-services-application-identification.html",
+  "domain": "juniper-junos",
+  "title": "member | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-15",
+  "captured_ts": "20260215175112",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506573.55/warc/CC-MAIN-20260215160456-20260215190456-00663.warc.gz",
+  "warc_digest": "H2EMS5PME2RSPIXFR4PMQF4VGML7ISUR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "82f6e0401d32f6c9c1642b3daf5394b998c314e96021631a869e866766b502f7",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-member-edit-services-a-d1f8df18.md",
+  "harvested": "2026-08-10"
+}

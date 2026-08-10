@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-7/atm-xe-16-7-book/atm-pvc-prov-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.7.x - Local Template-Based ATM PVC Provisioning [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615205156",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573478.10/warc/CC-MAIN-20260615194216-20260615224216-00970.warc.gz",
+  "warc_digest": "LRCI6A7MSVRSYGUB4NA6NBSEOTDH5UDC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3ef7ab0d4e4a284a553421e0d09e30dcfcaccbbd68d28bda928b8134dc820bd4",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-7-atm-xe-16-7-book-atm-pvc-prov-xe-html.md",
+  "harvested": "2026-08-10"
+}

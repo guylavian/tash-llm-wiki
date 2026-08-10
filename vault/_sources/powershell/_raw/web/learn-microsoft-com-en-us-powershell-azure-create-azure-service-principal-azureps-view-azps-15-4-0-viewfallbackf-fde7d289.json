@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/create-azure-service-principal-azureps?view=azps-15.4.0&viewFallbackFrom=azps-3.5.0",
+  "domain": "powershell",
+  "title": "Use Azure service principals with Azure PowerShell | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422032355",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209748.93/warc/CC-MAIN-20260422010744-20260422040744-00914.warc.gz",
+  "warc_digest": "72JLWCUNO3NJ2W2TQW5G35IBQV6KGACN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ab973997673a72575160d97f15656cc44a6e022ba5ce7933034cbc64be0072c8",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-create-azure-service-principal-azureps-view-azps-15-4-0-viewfallbackf-fde7d289.md",
+  "harvested": "2026-08-10"
+}

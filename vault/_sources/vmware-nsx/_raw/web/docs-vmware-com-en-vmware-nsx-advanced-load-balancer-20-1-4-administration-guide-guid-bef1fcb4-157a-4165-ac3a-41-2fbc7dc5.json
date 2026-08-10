@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-BEF1FCB4-157A-4165-AC3A-41D6427237FF.html",
+  "domain": "vmware-nsx",
+  "title": "Perform Configuration Audit",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-17",
+  "captured_ts": "20220517182030",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C32KELBYU2POJ4VZHFRUAFJDJC6FZLW5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aa0fe562406250a3721e1c9e9fca6e2481af3f73a95548af61fd75c6fee8be35",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-bef1fcb4-157a-4165-ac3a-41-2fbc7dc5.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/commcell-console/system_requirements_for_virtual_server_agent_with_amazon_ec2.html",
+  "domain": "commvault",
+  "title": "System Requirements for Virtual Server Agent with Amazon EC2",
+  "label": "Commvault product documentation",
+  "captured": "2026-07-15",
+  "captured_ts": "20260715051046",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SWEGV7DYCJW7Q3MPQMT2KNMZRYEP6V6Y",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2bc65b7cd5a05f6c89f8d40299229c00f18e4ab8fd19c0740e470fd383ccafdb",
+  "body_file": "documentation-commvault-com-11-40-commcell-console-system-requirements-for-virtual-server-agent-with-amazon-ec2-html.md",
+  "harvested": "2026-08-10"
+}

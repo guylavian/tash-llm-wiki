@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/automation-scripting-abstract.html",
+  "domain": "juniper-junos",
+  "title": "About This Guide | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515141658",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213378037.67/warc/CC-MAIN-20260515125842-20260515155842-00941.warc.gz",
+  "warc_digest": "Q2EQHZ5QTR52J666QHM4J3BTOAGCZ3XD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fff87cb520c060236a730703ead3c923b4a1c7156f439172fa2ffedc69b6bfb3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-automation-scripting-topics-concept-automation-scripting-abst-e6cf481a.md",
+  "harvested": "2026-08-10"
+}

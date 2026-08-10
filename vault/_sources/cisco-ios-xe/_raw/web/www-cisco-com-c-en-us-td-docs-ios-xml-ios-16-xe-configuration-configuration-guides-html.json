@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/configuration/configuration-guides.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configuration Guides for Access and Edge Routers - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2024-02-19",
+  "captured_ts": "20240219163444",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LP67B4NOO2UOUONT4FLIS6KHIMEPJEGC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "20e09984bb3829a6d9a15c681b842fc271e9b14682f70cb88edf35b91c987ba6",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-configuration-configuration-guides-html.md",
+  "harvested": "2026-08-10"
+}

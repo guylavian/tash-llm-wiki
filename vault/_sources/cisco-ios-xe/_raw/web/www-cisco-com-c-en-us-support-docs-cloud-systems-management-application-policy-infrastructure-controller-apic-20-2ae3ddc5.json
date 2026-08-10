@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/200407-L4-L7-Route-Peering-with-Transit-Fabric.html",
+  "domain": "cisco-ios-xe",
+  "title": "L4-L7 Route Peering with Transit Fabric - Configuration Walkthrough - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-07-15",
+  "captured_ts": "20260715081842",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951751.15/warc/CC-MAIN-20260715063210-20260715093210-00268.warc.gz",
+  "warc_digest": "D5WVTSX24G57DTDK3GFF4XDKTDDPRK5M",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "eb80d379af0f8caf459916af87787f4c30ef7974052859f05b8cfcb24029f783",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-20-2ae3ddc5.md",
+  "harvested": "2026-08-10"
+}

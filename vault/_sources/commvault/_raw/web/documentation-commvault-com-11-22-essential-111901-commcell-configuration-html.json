@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/111901_commcell_configuration.html",
+  "domain": "commvault",
+  "title": "CommCell Configuration",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026223616",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5O2M25MYPY7QSBBCEC5W6QIVQGJ4PZ2F",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6d0a4f4e8f53dbfa13dc21d4ff55f04e9c46b7b598ee66f4e863aedc6748adb8",
+  "body_file": "documentation-commvault-com-11-22-essential-111901-commcell-configuration-html.md",
+  "harvested": "2026-08-10"
+}

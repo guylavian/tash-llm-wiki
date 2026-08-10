@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-5000/hardware/fortigate-5144c-chassis-guide/186539/power-connection-and-configuration",
+  "domain": "fortinet",
+  "title": "Power connection and configuration | FortiGate-5000",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-07-04",
+  "captured_ts": "20250704020608",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TDCH22SMTGIN23GL7BY674CPCJPFKDOT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5ff6c1646e3872d8315452cbd3fb14698240db743fd392fad96164920a1461a8",
+  "body_file": "docs-fortinet-com-document-fortigate-5000-hardware-fortigate-5144c-chassis-guide-186539-power-connection-and-con-23e0cdbe.md",
+  "harvested": "2026-08-10"
+}

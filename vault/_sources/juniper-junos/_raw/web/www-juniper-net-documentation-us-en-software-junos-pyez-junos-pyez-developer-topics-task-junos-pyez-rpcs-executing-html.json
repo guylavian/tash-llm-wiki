@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-rpcs-executing.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ to Execute RPCs on Devices Running Junos OS | Junos PyEZ current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-12-01",
+  "captured_ts": "20211201003844",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4BGDMG2T7RFIRS5R2TFFDQJIUXRCOK2A",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "412ba8d45e05b176116758fd5c5429e8df52319b72fd2dd1abae1d0dc109c8a1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-rpcs-executing-html.md",
+  "harvested": "2026-08-10"
+}

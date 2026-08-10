@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/232917/fortigate-6000-ipsec-vpn",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-12-03",
+  "captured_ts": "20221203225627",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6IWADOTBSIVCF7QNZHUURO2ZD5DSX7Q4",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4d19ede0cefeebf830ebcdce59d1e48ca8e89737db3b4134d220440cbbb71697",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-232917-fortigate-6000-ipsec-vpn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-alternate-access-mappings",
+  "domain": "sharepoint",
+  "title": "Configure alternate access mappings for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218005912",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HCPQIDWO3XADWVKMGVU7JHSPBDKZ7NOA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "efa9ad4489d004b157ad05b037e19c15f8538b2bdc9c172ecbe5510a84966199",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-alternate-access-mappings.md",
+  "harvested": "2026-08-10"
+}

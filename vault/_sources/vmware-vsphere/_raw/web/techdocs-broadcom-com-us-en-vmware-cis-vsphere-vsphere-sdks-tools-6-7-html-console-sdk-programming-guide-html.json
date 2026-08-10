@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/6-7/html-console-sdk-programming-guide.html",
+  "domain": "vmware-vsphere",
+  "title": "HTML Console SDK Programming Guide",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615055730",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KECIU6NIFJRFUID7CGT7CX6UB6ZLA5QE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "568ae43013ad95304d71e2881187da83bc0db78f3110550ef3e6d9d3b0923615",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-6-7-html-console-sdk-programming-guide-html.md",
+  "harvested": "2026-08-10"
+}

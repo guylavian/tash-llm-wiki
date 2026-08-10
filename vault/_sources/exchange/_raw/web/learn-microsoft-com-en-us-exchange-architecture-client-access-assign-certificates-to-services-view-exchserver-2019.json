@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/assign-certificates-to-services?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Assign certificates to Exchange Server services | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2024-05-28",
+  "captured_ts": "20240528112225",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "N3TGJSNNFAHMKNSUL5IYCHXYUACN335C",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "de00104f40a048c684424cdde501f9a1729f075cbe994bfba4d9a9b42b38aae7",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-assign-certificates-to-services-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/configure-search-web-parts",
+  "domain": "sharepoint",
+  "title": "Configure Search Web Parts in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417092612",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00601.warc.gz",
+  "warc_digest": "E4AOV7QJNGBPLZSG7QVHLLPGNGUMGYAI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "462137e048b85c6d408da6570e9ff8f3c3a87f024309fd0c7456bdb1564cdcb3",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-search-web-parts.md",
+  "harvested": "2026-08-10"
+}

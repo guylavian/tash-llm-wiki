@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ancp/configuration/xe-16-6/ancp-xe-16-6-book/ancp-msa-acc-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Access Node Control Protocol Configuration Guide, Cisco IOS XE Everest 16.6 - Multiservice Activation in Access-Accept Message [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-05-29",
+  "captured_ts": "20230529003407",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6RWTE2IJCEOYOVD2Z6PUQTDRA3X7ZODX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "54eca74c95c0cb2330a3bf93cb9c86a1f05c97327f51bb2d8d527974b86299a0",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-ancp-configuration-xe-16-6-ancp-xe-16-6-book-ancp-msa-acc-xe-html.md",
+  "harvested": "2026-08-10"
+}

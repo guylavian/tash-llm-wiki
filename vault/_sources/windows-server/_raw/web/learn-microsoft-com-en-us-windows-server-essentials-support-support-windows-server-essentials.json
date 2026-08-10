@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/support/support-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Support Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-02-10",
+  "captured_ts": "20250210050310",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EWFLEEHUBCN5Z3B4PURXRPL3SWDPPG4T",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "11729ebda0c999c6ef95df14ed8d0ccfd2103d2eda07c520a3e5a9c2ab7fde65",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-support-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

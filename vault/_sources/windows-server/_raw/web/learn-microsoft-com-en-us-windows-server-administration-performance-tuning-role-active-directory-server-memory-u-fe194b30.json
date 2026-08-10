@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server/administration/performance-tuning/role/active-directory-server/memory-usage-considerations",
+  "domain": "windows-server",
+  "title": "Memory usage considerations in AD DS performance tuning | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-07-18",
+  "captured_ts": "20240718115349",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QFSTB5VT3GO32MNWS2VVQSG3YJU7JATB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a1dc527b09cd8e94b821b61bc4e76629c95be427805929d6445b058951cbdcb0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-active-directory-server-memory-u-fe194b30.md",
+  "harvested": "2026-08-10"
+}

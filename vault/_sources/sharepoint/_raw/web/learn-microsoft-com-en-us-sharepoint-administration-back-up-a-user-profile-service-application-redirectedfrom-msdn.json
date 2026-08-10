@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-user-profile-service-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Back up User Profile service applications in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-10",
+  "captured_ts": "20260310193252",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BGMSVGP5KZN5XLINZRMFOMUPANJN2OFT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fe88fb3b22070ee773f50ab409969f49521601801783c5f01a775c60b6a2ad1a",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-a-user-profile-service-application-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

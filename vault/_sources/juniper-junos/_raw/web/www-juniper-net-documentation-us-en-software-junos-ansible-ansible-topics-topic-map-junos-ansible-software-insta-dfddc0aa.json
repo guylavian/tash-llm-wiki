@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-software-installing.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Install Software on Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-01-19",
+  "captured_ts": "20260119121438",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QP5I4EPQXQK3JC2VT4SZJ3L2RTY725SV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0b2e2ddc72296425a54051693f86be68f9976b1ee604a1efbb52aeb03b355e8a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-software-insta-dfddc0aa.md",
+  "harvested": "2026-08-10"
+}

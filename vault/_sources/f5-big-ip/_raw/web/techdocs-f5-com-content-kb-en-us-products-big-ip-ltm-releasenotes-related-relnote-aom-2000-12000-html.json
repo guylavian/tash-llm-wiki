@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/related/relnote-aom-2000-12000.html",
+  "domain": "f5-big-ip",
+  "title": "Always-On Management (AOM) for BIG-IP 2000/4000/5000/7000/10000/12000 and BIG-IQ 7000 platforms",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-04-19",
+  "captured_ts": "20250419020415",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ESZLRP7XGKGKIZSQP5L4WUFQHFOANTPO",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9751012b49bc3e60625f07f72ce80d1da5b0bd3713e04edd7f49d89e32f3fe18",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-related-relnote-aom-2000-12000-html.md",
+  "harvested": "2026-08-10"
+}

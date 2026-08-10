@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/bpa/reference/bpa-user-guide-mongodb-upgrade-v5-1.html",
+  "domain": "cisco-ios-xe",
+  "title": "BPA User Guide MongoDB Upgrade v5.1 - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412231806",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3CTGTPHSQSLZFPJBZHOL6IOXVCFVROOR",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "62a59267af02f5ca081a85b31dfba00b81d5ed9016ab3502b481e7795554084a",
+  "body_file": "www-cisco-com-c-en-us-support-docs-bpa-reference-bpa-user-guide-mongodb-upgrade-v5-1-html.md",
+  "harvested": "2026-08-10"
+}

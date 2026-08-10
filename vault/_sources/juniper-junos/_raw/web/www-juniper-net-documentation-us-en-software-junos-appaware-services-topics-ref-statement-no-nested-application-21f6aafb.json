@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/no-nested-application-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "no-nested-application | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211065535",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506142.80/warc/CC-MAIN-20260211052019-20260211082019-00079.warc.gz",
+  "warc_digest": "7T7LMLOLLH7UPZRIJD2P2FEXDJSIWROA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0eb207732af25e799d17d67b424b6161309763a03dbcfec32b25b09b6d1b6d15",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-no-nested-application-21f6aafb.md",
+  "harvested": "2026-08-10"
+}

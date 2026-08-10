@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/concept/appaware-services-abstract.html",
+  "domain": "juniper-junos",
+  "title": "About This Guide | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511084714",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377345.79/warc/CC-MAIN-20260511075908-20260511105908-00277.warc.gz",
+  "warc_digest": "YJ3AHRDBUZZWFA3BVNSVEY76RSPTV4D3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "735256c3e3599da6d4453ca82d0f57e176a448031e5ac87bbee3c61f609278cc",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-concept-appaware-services-abstract-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/detecting-virtualized-environment-bottlenecks",
+  "domain": "windows-server",
+  "title": "Detecting bottlenecks in a virtualized environment | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210145840",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506102.2/warc/CC-MAIN-20260210135955-20260210165955-00848.warc.gz",
+  "warc_digest": "L5TAXCULU44LC3SVIZR4XKL45QWKT5DT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bd37182a51d9591bfafa9ae9dab07a01307724a951ee4dd5006e794e59207fb0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-detecting-virtual-417eae53.md",
+  "harvested": "2026-08-10"
+}

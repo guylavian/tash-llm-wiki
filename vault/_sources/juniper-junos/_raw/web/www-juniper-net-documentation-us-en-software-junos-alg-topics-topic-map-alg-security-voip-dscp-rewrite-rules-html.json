@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/alg-security-voip-dscp-rewrite-rules.html",
+  "domain": "juniper-junos",
+  "title": "VoIP DSCP Rewrite Rules | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521143457",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377162.4/warc/CC-MAIN-20260521130052-20260521160052-00216.warc.gz",
+  "warc_digest": "SVIP2FU4DMUGYJ4MHROMZQ6JSSNBCP5A",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "09e6e13ec624ca953c3ddfbe900c0bec1fcfc7da50ff54bb59a428e75d0d218d",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-alg-security-voip-dscp-rewrite-rules-html.md",
+  "harvested": "2026-08-10"
+}

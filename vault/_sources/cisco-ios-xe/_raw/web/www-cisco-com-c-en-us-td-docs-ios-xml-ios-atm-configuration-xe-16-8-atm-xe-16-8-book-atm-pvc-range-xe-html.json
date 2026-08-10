@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-8/atm-xe-16-8-book/atm-pvc-range-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.8.x - ATM PVC Range [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-07",
+  "captured_ts": "20260607054816",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "A6MYAVZMLKQMZB5RAVAXWO7EAE7U65GL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f55e63d9711943a845ebf62ffa365f3a60e2ee3122b2a4c8d9b0802ebeca67a4",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-8-atm-xe-16-8-book-atm-pvc-range-xe-html.md",
+  "harvested": "2026-08-10"
+}

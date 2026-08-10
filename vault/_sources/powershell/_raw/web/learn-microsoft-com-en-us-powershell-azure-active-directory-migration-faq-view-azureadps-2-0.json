@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/migration-faq?view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Azure AD PowerShell to Microsoft Graph and Microsoft Entra PowerShell migration FAQ | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713233823",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951671.71/warc/CC-MAIN-20260713205422-20260713235422-00550.warc.gz",
+  "warc_digest": "ZKT2JFWJLA34YBRRM7SOZ5QYYGNSPBC3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "22b51c61a09192b6530563a19a5033fe1c47fedc6e9f3727b9f94922ac1bd148",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-migration-faq-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

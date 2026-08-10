@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/create-query-rules-for-web-content-management?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Create query rules for web content management in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-07",
+  "captured_ts": "20260607022300",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572269.32/warc/CC-MAIN-20260607010616-20260607040616-00913.warc.gz",
+  "warc_digest": "QCPLI5HAGKR5IQ4COUH3NQDKXZBW6WI5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4593776ee208827d17cdba899b61ac894f1154e209854bd683c639d0bb8f2408",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-create-query-rules-for-web-content-management-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-14A4AF48-60CB-46B9-BF23-48E1DF2E9864.html",
+  "domain": "vmware-nsx",
+  "title": "Associate a Custom Profile with a Logical Switch",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-24",
+  "captured_ts": "20210624152535",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6FSVGAZ2DKDUAMGONKQ2FLV3MIOT2YZC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3edcda596e7630129231dd7a341ce1cac2e10f498ca181bac4f8f2910694bdaa",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-14a4af48-60cb-46b9-bf23-48e1df2e9864-html.md",
+  "harvested": "2026-08-10"
+}

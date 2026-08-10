@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/manage-permission-policies-for-a-web-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Manage permission policies for a web application in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209103449",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505971.8/warc/CC-MAIN-20260209102646-20260209132646-00497.warc.gz",
+  "warc_digest": "4VE4PQUXZOHLWROVGINPCRJIROOHGASP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "10fb633b8a13a0c98d6c1f4b629a9aef0b6caf25af254aafa627f6dcf75351f1",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-manage-permission-policies-for-a-web-application-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

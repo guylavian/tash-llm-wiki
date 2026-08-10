@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-8AD89219-B334-426B-9CF4-ECB768C21E0E.html",
+  "domain": "vmware-nsx",
+  "title": "Using NSX Advanced Load Balancer REST API",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-21",
+  "captured_ts": "20220521165752",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WEMPIZH2AHZASLYH6YW5YN2WXJRTEOTC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d76875f0a432ae34f54fba6acbccb8ddaa0488498098430f5dbeef3dd1916bbb",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-8ad89219-b334-426b-9cf4-ec-ab45b833.md",
+  "harvested": "2026-08-10"
+}

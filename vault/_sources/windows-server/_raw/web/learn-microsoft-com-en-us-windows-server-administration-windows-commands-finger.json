@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/finger",
+  "domain": "windows-server",
+  "title": "finger | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518054847",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213679840.86/warc/CC-MAIN-20260518053009-20260518083009-00562.warc.gz",
+  "warc_digest": "5RRT2W2FCKKC47SRLLOAVH3XEXY2DKVS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ee9c7816ba4bcb3e472d8bbae12a7b2be4feb2818842fcc566ea3f8160eeb033",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-finger.md",
+  "harvested": "2026-08-10"
+}

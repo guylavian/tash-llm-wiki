@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-1CAC911E-A224-4521-A9A2-0D668B4BFB61.html",
+  "domain": "vmware-nsx",
+  "title": "Authentication and Authorization",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011247",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HUGIKPWSSBYITQCMC4KF4NGPNTGPLN4K",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fac3b75ab9b6379d52d85eb250d1747fa5765ec881e6b47da3487dcf0a4dee92",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-1cac911e-a224-4521-a9a2-0d668b4bfb61-html.md",
+  "harvested": "2026-08-10"
+}

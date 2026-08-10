@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-dynamic-routing-with-tmsh-and-icontrol-rest/advanced-routing-on-the-big-ip-system/more-documentation-on-zebos-tmsh-and-icontrol-rest.html",
+  "domain": "f5-big-ip",
+  "title": "More documentation on ZebOS, tmsh, and iControl REST",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418233421",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909333.67/warc/CC-MAIN-20260418220012-20260419010012-00186.warc.gz",
+  "warc_digest": "JCD246GDWKN3M2GEV2EROJAMRGQ5DSMA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6d9bc513378272758524152a0419e5b8279ee9dc5925a15e94bc7dac15f3dd1a",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-dynamic-routing-with-tmsh-and-icontrol-rest-advanced-routing-on-the-bi-1ac13aa9.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/1_touch_for_ibm_i_file_system_agent_system_requirements.html",
+  "domain": "commvault",
+  "title": "1-Touch for IBM i File System Agent: System Requirements",
+  "label": "Commvault product documentation",
+  "captured": "2025-04-28",
+  "captured_ts": "20250428131423",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PP7WOVIBR4MBETGZAB34RIYVRFFBRYIC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1aabc05ea2141127bf41de7d65748d0aa30d0676e06470f7486c686383eafe1e",
+  "body_file": "documentation-commvault-com-11-20-1-touch-for-ibm-i-file-system-agent-system-requirements-html.md",
+  "harvested": "2026-08-10"
+}

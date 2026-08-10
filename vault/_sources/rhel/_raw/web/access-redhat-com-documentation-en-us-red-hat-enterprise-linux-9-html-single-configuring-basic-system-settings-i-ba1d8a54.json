@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_basic_system_settings/index?lb_target=production",
+  "domain": "rhel",
+  "title": "Configuring basic system settings Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2022-05-18",
+  "captured_ts": "20220518133622",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JQ6ZVW5PAKFLZA7T5VFOL6KSTSRQVN7H",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a3a4016f04091eab71c10cf9f4cccfb274c01569af99d30ab75f7275f9c3113a",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-basic-system-settings-i-ba1d8a54.md",
+  "harvested": "2026-08-10"
+}

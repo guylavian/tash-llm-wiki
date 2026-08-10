@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/100370",
+  "domain": "checkpoint",
+  "title": "CPinfo build 914000274 - for versions from R80 to R82 on Gaia OS",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718191056",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952023.7/warc/CC-MAIN-20260718171728-20260718201728-00484.warc.gz",
+  "warc_digest": "B2QEAZKY7QTSQ6O4VBKVPGEE4HG3EITI",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "48aa934a3c295c455bfb80d9a7ad155979e731edc293213d0a327162270b2dda",
+  "body_file": "support-checkpoint-com-results-download-100370.md",
+  "harvested": "2026-08-10"
+}

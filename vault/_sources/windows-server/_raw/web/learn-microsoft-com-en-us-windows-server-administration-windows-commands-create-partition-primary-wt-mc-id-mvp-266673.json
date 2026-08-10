@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/create-partition-primary?WT.mc_id=MVP_266673",
+  "domain": "windows-server",
+  "title": "create partition primary | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-14",
+  "captured_ts": "20260514060057",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377631.43/warc/CC-MAIN-20260514032449-20260514062449-00922.warc.gz",
+  "warc_digest": "ZYIATT4HU47JGUPY2BO5HDXJJEUNODXC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d492a517a3cf0ec4787dd9b435d7b6bf10a01bda7d9b74bf956e757634042831",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-create-partition-primary-wt-mc-id-mvp-266673.md",
+  "harvested": "2026-08-10"
+}

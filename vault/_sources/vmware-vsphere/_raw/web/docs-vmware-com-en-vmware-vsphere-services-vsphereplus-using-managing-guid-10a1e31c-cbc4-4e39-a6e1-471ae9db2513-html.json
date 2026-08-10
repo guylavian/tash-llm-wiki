@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-10A1E31C-CBC4-4E39-A6E1-471AE9DB2513.html",
+  "domain": "vmware-vsphere",
+  "title": "Using VMware Tanzu Services",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-14",
+  "captured_ts": "20241214195232",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4HR7HEZRAGRV2BZMU2YRN5RCZAFWR7KQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1046fbff459872c77d29315dedc5968a83e73a3e6a316a08e31ab6656b094484",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-10a1e31c-cbc4-4e39-a6e1-471ae9db2513-html.md",
+  "harvested": "2026-08-10"
+}

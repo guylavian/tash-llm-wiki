@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0",
+  "domain": "keycloak",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-05-06",
+  "captured_ts": "20240506032324",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B5T7VTFU5PD4RV3GD3MC7M3NJ4RA2JYX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e2ea5d3f8e19a7fbfadd1adbf4066ec051a542b5f3d6023ce7303bf6e5664a1d",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-noninteractive?view=azps-15.2.0",
+  "domain": "powershell",
+  "title": "Sign in to Azure PowerShell non-interactively for automation scenarios | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210162456",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506102.2/warc/CC-MAIN-20260210135955-20260210165955-00692.warc.gz",
+  "warc_digest": "CDWXXUBYO4TGMGS2HSQSCSI4MKQIOQKE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a86caf2cdf5e494d0a27d302ff5f4fd2d88454535f93dc5c21417a92d9c6ed20",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-authenticate-noninteractive-view-azps-15-2-0.md",
+  "harvested": "2026-08-10"
+}

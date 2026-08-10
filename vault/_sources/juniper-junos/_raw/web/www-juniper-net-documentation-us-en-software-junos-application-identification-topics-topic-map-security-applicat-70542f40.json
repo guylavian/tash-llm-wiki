@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/security-application-firewall.html",
+  "domain": "juniper-junos",
+  "title": "Application Firewall | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615233619",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573581.17/warc/CC-MAIN-20260615225029-20260616015029-00877.warc.gz",
+  "warc_digest": "7S55ZCF3LVOVLAV3ZNLKUHGG3DERCGX3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bf505db4f1727a888363e5e423ccb015f08ecba54d8ced9f09c3de48cc9bbe6a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-security-applicat-70542f40.md",
+  "harvested": "2026-08-10"
+}

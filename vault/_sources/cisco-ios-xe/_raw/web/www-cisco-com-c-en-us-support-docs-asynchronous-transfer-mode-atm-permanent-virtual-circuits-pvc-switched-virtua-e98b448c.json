@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/permanent-virtual-circuits-pvc-switched-virtual-circuits-svc/10455-ipoveratm.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshooting IP over ATM PVC Connectivity - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418014956",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3B7SZ2AKTFB3UUXBMH2KGDYSO5QWBKEH",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "15f1a0a70e2f25e33cc1eb28b43e1e2a6c8733bacf843e57db65ea4800886e10",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-permanent-virtual-circuits-pvc-switched-virtua-e98b448c.md",
+  "harvested": "2026-08-10"
+}

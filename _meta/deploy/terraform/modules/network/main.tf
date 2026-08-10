@@ -13,6 +13,7 @@ variable "existing_vpc_id" { type = string }
 variable "existing_private_subnet_ids" { type = list(string) }
 variable "egress_allowed_hosts" { type = list(string) }
 variable "aws_region" { type = string }
+variable "manage_vpc_endpoints" { type = bool }
 
 locals {
   create = var.vpc_mode == "create"
@@ -21,10 +22,24 @@ locals {
   # one AZ event into a total outage of a service that already cannot scale horizontally (D-4).
   azs                = local.create ? slice(data.aws_availability_zones.available.names, 0, 2) : []
   private_subnet_ids = local.create ? aws_subnet.private[*].id : var.existing_private_subnet_ids
+  vpc_cidr           = local.create ? var.vpc_cidr : data.aws_vpc.existing[0].cidr_block
+  private_route_table_ids = local.create ? [aws_route_table.private[0].id] : distinct([
+    for route_table in data.aws_route_table.existing_private : route_table.id
+  ])
 }
 
 data "aws_availability_zones" "available" {
   state = "available"
+}
+
+data "aws_vpc" "existing" {
+  count = local.create ? 0 : 1
+  id    = var.existing_vpc_id
+}
+
+data "aws_route_table" "existing_private" {
+  for_each  = local.create ? toset([]) : toset(var.existing_private_subnet_ids)
+  subnet_id = each.value
 }
 
 # --- created VPC ------------------------------------------------------------------------------
@@ -114,7 +129,7 @@ resource "aws_route_table_association" "private" {
 # both the bandwidth bill and a hole in the "egress is only the allowlist" story.
 
 resource "aws_security_group" "endpoints" {
-  count       = local.create ? 1 : 0
+  count       = 1
   name        = "${var.name}-vpce"
   description = "Interface endpoints: HTTPS from the VPC only"
   vpc_id      = local.vpc_id
@@ -123,12 +138,12 @@ resource "aws_security_group" "endpoints" {
     from_port   = 443
     to_port     = 443
     protocol    = "tcp"
-    cidr_blocks = [var.vpc_cidr]
+    cidr_blocks = [local.vpc_cidr]
   }
 }
 
 resource "aws_vpc_endpoint" "ecr_api" {
-  count               = local.create ? 1 : 0
+  count               = var.manage_vpc_endpoints ? 1 : 0
   vpc_id              = local.vpc_id
   service_name        = "com.amazonaws.${var.aws_region}.ecr.api"
   vpc_endpoint_type   = "Interface"
@@ -138,7 +153,7 @@ resource "aws_vpc_endpoint" "ecr_api" {
 }
 
 resource "aws_vpc_endpoint" "ecr_dkr" {
-  count               = local.create ? 1 : 0
+  count               = var.manage_vpc_endpoints ? 1 : 0
   vpc_id              = local.vpc_id
   service_name        = "com.amazonaws.${var.aws_region}.ecr.dkr"
   vpc_endpoint_type   = "Interface"
@@ -148,11 +163,11 @@ resource "aws_vpc_endpoint" "ecr_dkr" {
 }
 
 resource "aws_vpc_endpoint" "s3" {
-  count             = local.create ? 1 : 0
+  count             = var.manage_vpc_endpoints ? 1 : 0
   vpc_id            = local.vpc_id
   service_name      = "com.amazonaws.${var.aws_region}.s3"
   vpc_endpoint_type = "Gateway"
-  route_table_ids   = [aws_route_table.private[0].id]
+  route_table_ids   = local.private_route_table_ids
 }
 
 # --- the egress allowlist (D-16) -----------------------------------------------------------------
@@ -189,3 +204,8 @@ output "egress_allowed_hosts" {
   description = "The allowlist. In existing-VPC mode this is what the network team must apply."
   value       = var.egress_allowed_hosts
 }
+
+output "ecr_api_endpoint_id" { value = try(aws_vpc_endpoint.ecr_api[0].id, null) }
+output "ecr_dkr_endpoint_id" { value = try(aws_vpc_endpoint.ecr_dkr[0].id, null) }
+output "s3_endpoint_id" { value = try(aws_vpc_endpoint.s3[0].id, null) }
+output "endpoint_security_group_id" { value = aws_security_group.endpoints[0].id }

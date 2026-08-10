@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/product/520",
+  "domain": "checkpoint",
+  "title": "Support, Support Requests, Training, Documentation, and Knowledge base for Check Point products and services",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2025-09-14",
+  "captured_ts": "20250914202629",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KHJ3W3LZ7DLEZMGSQYKM5VRNJ253Q5ES",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "48b2541dd8c36693ccb4cc6ae37db4785afcce6c3fcd574dac65abb0e5c22f18",
+  "body_file": "support-checkpoint-com-product-520.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration_API_Reference/Topics-Common-for-HEC/API-Authentication.htm",
+  "domain": "checkpoint",
+  "title": "API Authentication and Authorization",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417090352",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00297.warc.gz",
+  "warc_digest": "RZPB2WE4MQV573YJ36R77BFFNW2B76MC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7fe7487cdf4eb76f9a52ee233fa2cb7803975adb768cdc19fa6a49c1124a015a",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-api-reference-topics-common-for-hec-api-authentication-htm.md",
+  "harvested": "2026-08-10"
+}

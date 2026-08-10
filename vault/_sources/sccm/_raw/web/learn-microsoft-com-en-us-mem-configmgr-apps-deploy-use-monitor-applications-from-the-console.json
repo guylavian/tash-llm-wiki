@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/monitor-applications-from-the-console",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/monitor-applications-from-the-console",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2023-10-25",
+  "captured_ts": "20231025204504",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EZ2NGWRGBGZEPZ4VVKY6CV2XCVOJGBNK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "60b9182055809be883d619f8c235c8464d45747ec5c798142401b9981819ea1f",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-monitor-applications-from-the-console.md",
+  "harvested": "2026-08-10"
+}

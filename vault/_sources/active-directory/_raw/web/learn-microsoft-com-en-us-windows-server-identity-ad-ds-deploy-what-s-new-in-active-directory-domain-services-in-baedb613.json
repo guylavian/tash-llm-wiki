@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/what-s-new-in-active-directory-domain-services-installation-and-removal?WT.mc_id=rramoscabral.com",
+  "domain": "active-directory",
+  "title": "What's New in Active Directory Domain Services Installation and Removal | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613031456",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572801.27/warc/CC-MAIN-20260613020618-20260613050618-00729.warc.gz",
+  "warc_digest": "UG2BNZOXKGDXKYRNVU7HB2HFDQKUBUTY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4dc8a7b8fdca5f6e6afe5653865fc77151da380a3e63bbcf8bc8547ed4abff25",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-what-s-new-in-active-directory-domain-services-in-baedb613.md",
+  "harvested": "2026-08-10"
+}

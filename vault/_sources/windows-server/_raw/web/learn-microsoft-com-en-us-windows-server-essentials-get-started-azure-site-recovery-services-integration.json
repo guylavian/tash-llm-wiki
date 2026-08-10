@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/azure-site-recovery-services-integration",
+  "domain": "windows-server",
+  "title": "Azure Site Recovery Services integration | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-02-10",
+  "captured_ts": "20250210001405",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H5JCM4CJCTSZVSP4MJVVCI5WXH6KNJEV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "79561f2c71f3a3745417da9beec8a58cc5fc721c184ede31be2e0466ef864c2f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-azure-site-recovery-services-integration.md",
+  "harvested": "2026-08-10"
+}

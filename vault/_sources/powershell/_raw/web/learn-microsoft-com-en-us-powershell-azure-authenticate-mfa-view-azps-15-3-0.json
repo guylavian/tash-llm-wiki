@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-mfa?view=azps-15.3.0",
+  "domain": "powershell",
+  "title": "The impact of multifactor authentication on Azure PowerShell in automation scenarios | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306005804",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277331.4/warc/CC-MAIN-20260305223500-20260306013500-00220.warc.gz",
+  "warc_digest": "WUWGIOYFSV6XRCHTONW6LAGA3GA2QGJJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "11dd82e572075a9c653dc35294ad1f83865746e9a89d6855033444855422c6de",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-authenticate-mfa-view-azps-15-3-0.md",
+  "harvested": "2026-08-10"
+}

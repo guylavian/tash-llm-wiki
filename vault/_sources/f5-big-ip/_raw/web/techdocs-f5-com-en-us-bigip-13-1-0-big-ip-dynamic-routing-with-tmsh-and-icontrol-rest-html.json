@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-dynamic-routing-with-tmsh-and-icontrol-rest.html",
+  "domain": "f5-big-ip",
+  "title": "BIG-IPDynamic Routing with tmsh and iControl REST",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513093619",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377589.60/warc/CC-MAIN-20260513090400-20260513120400-00821.warc.gz",
+  "warc_digest": "X6TQ7TMQ4WK6WMKJB5CNPLJS73ZZD3NL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "34b9a98133f590dfe065ecc69fcbd322e680cbb3d64202407b64c48e7279d014",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-dynamic-routing-with-tmsh-and-icontrol-rest-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/garbage_collection.html",
+  "domain": "openshift",
+  "title": "Garbage Collection | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-21",
+  "captured_ts": "20211021171135",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VRFNNWFJY4H3FDA6LTPHQ2E376WPOZWN",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "543368415c6612cdfec2dd80dde74470745901242e19ab4b568f55c885d1405a",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-garbage-collection-html.md",
+  "harvested": "2026-08-10"
+}

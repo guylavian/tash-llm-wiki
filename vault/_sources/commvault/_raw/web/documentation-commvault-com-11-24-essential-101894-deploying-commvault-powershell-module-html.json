@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/101894_deploying_commvault_powershell_module.html",
+  "domain": "commvault",
+  "title": "Deploying the Commvault PowerShell Module",
+  "label": "Commvault product documentation",
+  "captured": "2022-06-29",
+  "captured_ts": "20220629090948",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DWFBLGLOG2FGNJAHFQV5OPNCDC72SJE7",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8496ed251ba0baf1e9afe5021b2253af90f125f3bdf48357aee0f77c63fa8c6d",
+  "body_file": "documentation-commvault-com-11-24-essential-101894-deploying-commvault-powershell-module-html.md",
+  "harvested": "2026-08-10"
+}

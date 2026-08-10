@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/15-mt/atm-15-mt-book/atm-15-mt-book_chapter_01100.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS Release 15M&T - Enhanced Voice and QoS for ADSL and G.SHDSL [Cisco IOS 15.5M&T] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-08",
+  "captured_ts": "20260608031556",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572348.50/warc/CC-MAIN-20260608012144-20260608042144-00968.warc.gz",
+  "warc_digest": "EBNW3XJQBKUWR2HTMK2J2BKE5ZTL2JVU",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dec9bf460f56da605b98d0a813f036bedbec5b4698153ae9c3748832dae02744",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-15-mt-atm-15-mt-book-atm-15-mt-book-chapter-01100-html.md",
+  "harvested": "2026-08-10"
+}

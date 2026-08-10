@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Email-Protection/Configure-Email-Policy/spam-workflow.htm",
+  "domain": "checkpoint",
+  "title": "Spam Protection",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610131321",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00232.warc.gz",
+  "warc_digest": "QJO7Y4BE5WYCSFJ5Y67TVOEFBXCK5SQB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a6cec728db4fe06a8f7c013fdd140d97c76e30c05952e9014b24b26bbd6405a6",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-emai-08acb6d1.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/management-tasks-applications",
+  "domain": "sccm",
+  "title": "Management tasks for applications - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-06-02",
+  "captured_ts": "20240602171354",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QAOE6SZIU7X6R2WW3KAPZTSWPIUBYQ57",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "36dd27b6f2674265d898491dfe0f94a82cff732a30e4dec4c8b0b137e76043e1",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-management-tasks-applications.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-overview.html",
+  "domain": "juniper-junos",
+  "title": "Understanding Junos PyEZ | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520020432",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZIKVF5BIKMC7RPLARYQSMJ3BIFHES5WC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7f5b1569916e1e86b7fe85cd39098648e66d18499aec80893149759857ffa3ec",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-overview-html.md",
+  "harvested": "2026-08-10"
+}

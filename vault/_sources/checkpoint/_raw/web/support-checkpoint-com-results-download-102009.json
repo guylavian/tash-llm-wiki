@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/102009",
+  "domain": "checkpoint",
+  "title": "SmartConsole for Harmony Endpoint Cloud Management R80.20",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-15",
+  "captured_ts": "20260715094645",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951753.28/warc/CC-MAIN-20260715093621-20260715123621-00975.warc.gz",
+  "warc_digest": "WRX6IVXRGZLVGWIEOJASTQR62U5FAH6R",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8a5595ff68936e59d3be91aa803b49a68e2738a99c1ab471e2828d8a84ab93b3",
+  "body_file": "support-checkpoint-com-results-download-102009.md",
+  "harvested": "2026-08-10"
+}

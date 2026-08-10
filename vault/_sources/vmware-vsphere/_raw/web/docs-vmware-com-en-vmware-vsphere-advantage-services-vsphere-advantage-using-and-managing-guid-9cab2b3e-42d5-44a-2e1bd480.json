@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-9CAB2B3E-42D5-44A1-9428-E8FFD22BDD01.html",
+  "domain": "vmware-vsphere",
+  "title": "Account Creation and Management",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-01-25",
+  "captured_ts": "20220125030646",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RECDZOFGE2RNEN2KDVPTVS2HBUHFVDQU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4c1e49bc355540981f349e1d2e3873c1a2e1a0f8c19c80d438723f8e4f559bfb",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-9cab2b3e-42d5-44a-2e1bd480.md",
+  "harvested": "2026-08-10"
+}

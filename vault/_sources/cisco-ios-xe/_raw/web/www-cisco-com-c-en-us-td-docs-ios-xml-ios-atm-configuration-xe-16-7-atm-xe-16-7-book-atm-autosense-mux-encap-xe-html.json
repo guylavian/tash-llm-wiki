@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-7/atm-xe-16-7-book/atm-autosense-mux-encap-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.7.x - Autosense for ATM PVCs and MUX SNAP Encapsulation [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420040839",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YEVJA5QNBHWITJ5S7NSETUTVQEX3VJWL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3d68df22306f5918abb956e94b4834dd73d430a7f75d406d90e531a0acf5b2d1",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-7-atm-xe-16-7-book-atm-autosense-mux-encap-xe-html.md",
+  "harvested": "2026-08-10"
+}

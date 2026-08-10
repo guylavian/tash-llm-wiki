@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/end_user_access.html",
+  "domain": "commvault",
+  "title": "End User Access",
+  "label": "Commvault product documentation",
+  "captured": "2026-02-28",
+  "captured_ts": "20260228011957",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UA3U5H55IKRRHVQ4FYUYOOW3GTQOTO5T",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7eb367ccdda2c56b863743505e737859c30d194fe600dd604159ef397f3f8140",
+  "body_file": "documentation-commvault-com-11-40-software-end-user-access-html.md",
+  "harvested": "2026-08-10"
+}

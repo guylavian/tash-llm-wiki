@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/accessibility/keyboard-shortcuts-in-admin-center",
+  "domain": "exchange",
+  "title": "Keyboard shortcuts for the Exchange admin center in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-01-22",
+  "captured_ts": "20250122152518",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SQILGVYL3Y5KXC3OL3ZU5DBPUYDCNEVP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "37b44c0578c5ac38edba88760f830f4817580a88b0b245022bdd4e7d931f305a",
+  "body_file": "learn-microsoft-com-en-us-exchange-accessibility-keyboard-shortcuts-in-admin-center.md",
+  "harvested": "2026-08-10"
+}

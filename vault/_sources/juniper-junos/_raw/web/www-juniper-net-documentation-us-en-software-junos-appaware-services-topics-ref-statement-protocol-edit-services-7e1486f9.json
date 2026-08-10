@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/protocol-edit-services-application-identification-nested-application.html",
+  "domain": "juniper-junos",
+  "title": "protocol | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-08",
+  "captured_ts": "20260608075356",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572372.38/warc/CC-MAIN-20260608072750-20260608102750-00246.warc.gz",
+  "warc_digest": "MNG4TGGOHMTTNR3S4IH4RAANTG2CEZ5J",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1bc3a6dbeba148b617961b5d0ca9b6aa3f8c760084136b4540e9348f314d8dde",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-protocol-edit-services-7e1486f9.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/configure-server-to-server-authentication-in-sharepoint",
+  "domain": "sharepoint",
+  "title": "Configure server-to-server authentication between publishing and consuming farms - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721173544",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664244948.99/warc/CC-MAIN-20260721154245-20260721184245-00079.warc.gz",
+  "warc_digest": "QRWVCP4RKXTI5IZE4V3KEZJD5HTDWBE7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4c87cd02e35f4060f22f6b22b1fe4e18a741724dc1b417038b5247eee25ecc1a",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-server-to-server-authentication-in-sharepoint.md",
+  "harvested": "2026-08-10"
+}

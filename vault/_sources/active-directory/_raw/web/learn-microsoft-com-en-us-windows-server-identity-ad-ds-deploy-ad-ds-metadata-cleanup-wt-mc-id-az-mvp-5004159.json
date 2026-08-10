@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/ad-ds-metadata-cleanup?WT.mc_id=AZ-MVP-5004159",
+  "domain": "active-directory",
+  "title": "Clean up AD DS server metadata | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-04-05",
+  "captured_ts": "20250405113613",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "S4DY4MW3EHNECPGJ6HCCI7ALR6YHJRES",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "81fd11825866151e2221154b542e7eae1708a1c07bbd10fde78c582184ea44da",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-ad-ds-metadata-cleanup-wt-mc-id-az-mvp-5004159.md",
+  "harvested": "2026-08-10"
+}

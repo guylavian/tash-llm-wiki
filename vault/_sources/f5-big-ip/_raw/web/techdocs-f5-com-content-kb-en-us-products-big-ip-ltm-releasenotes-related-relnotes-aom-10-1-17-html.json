@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/related/relnotes-aom-10-1-17.html",
+  "domain": "f5-big-ip",
+  "title": "Always-On Management 10.1.17",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2024-06-14",
+  "captured_ts": "20240614131048",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FC5C2YPQU57RSZHVGJXEBJZSFAE3BPOA",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b67e25f0ef2595657e728fe80dd237ef3da70ced705ab5384f51491ccc5021ee",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-related-relnotes-aom-10-1-17-html.md",
+  "harvested": "2026-08-10"
+}

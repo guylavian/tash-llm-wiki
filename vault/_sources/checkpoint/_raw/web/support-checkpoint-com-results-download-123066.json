@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/123066",
+  "domain": "checkpoint",
+  "title": "E86.40 Check Point Remote Access VPN Clients for ATMAutomatic Upgrade file",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418135149",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909279.69/warc/CC-MAIN-20260418123419-20260418153419-00991.warc.gz",
+  "warc_digest": "PF47A7CLQCG5KLE25SSU5RVHHOF7YXTA",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6305c8fdc52d6b9bb67aa622c8e0a8562e277760022fe7459e25b84ca1ac6810",
+  "body_file": "support-checkpoint-com-results-download-123066.md",
+  "harvested": "2026-08-10"
+}

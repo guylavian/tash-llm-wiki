@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-6m-and-t/release/notes/15-6m-and-t-book/156TREQS.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-6m-and-t/release/notes/15-6m-and-t-book/156TREQS.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-09-02",
+  "captured_ts": "20250902022229",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H22I4RDKIG3CYOJJX4KUQRBXRAJXDPHJ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "03b0ca1ef764fedd231fba43d43b0f85ce76b83822670255940bc01769b6cd95",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-6m-and-t-release-notes-15-6m-and-t-book-156treqs-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-functional-levels",
+  "domain": "active-directory",
+  "title": "Active Directory Domain Services Functional Levels | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611053708",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OPSH6GS5ER5GIWNNGZQN2OBDE5HHT4MX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "04638fde8241e91e2051e597196d99369d081dafd0665a9a06eac41c120a797b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-active-directory-functional-levels.md",
+  "harvested": "2026-08-10"
+}

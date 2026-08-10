@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-42A6EE55-87BF-4F58-A134-B612C315DB85.html",
+  "domain": "vmware-nsx",
+  "title": "Restore an NSX Controller Cluster",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-13",
+  "captured_ts": "20210613073429",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "U5MJQ7TIALCFHZ6DAGP2B4ZRRHZMBPTR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1b9aa6a34d215521a71c4a745832fdbf41133b11c7545cac23a06a069b1304dd",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-42a6ee55-87bf-4f58-a134-b612c315db85-html.md",
+  "harvested": "2026-08-10"
+}

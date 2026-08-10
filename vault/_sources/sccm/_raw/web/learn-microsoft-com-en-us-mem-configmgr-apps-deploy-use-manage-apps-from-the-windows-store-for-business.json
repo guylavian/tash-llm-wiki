@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/manage-apps-from-the-windows-store-for-business",
+  "domain": "sccm",
+  "title": "Microsoft Store apps - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-02-24",
+  "captured_ts": "20250224030654",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UPFX6CCRJI2ULDBBZAXQ6SXBG4RM4MGM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9d24daf16ed0bf5a3e63fbdd431d86bce352f38acd0d3cd915c76a8aa1edf738",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-manage-apps-from-the-windows-store-for-business.md",
+  "harvested": "2026-08-10"
+}

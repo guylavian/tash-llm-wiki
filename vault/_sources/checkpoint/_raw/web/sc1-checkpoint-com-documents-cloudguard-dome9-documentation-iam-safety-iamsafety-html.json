@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/IAM-Safety/IAMSafety.html",
+  "domain": "checkpoint",
+  "title": "IAM Safety",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-01-17",
+  "captured_ts": "20210117212329",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Y27TGQ523XZ5S3TVAP5HIYMV6J5C5Q26",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6192e7095f7360b754f154f902a41d2e0dab8f5936122d6cd7028e8e8c889c1e",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-iam-safety-iamsafety-html.md",
+  "harvested": "2026-08-10"
+}

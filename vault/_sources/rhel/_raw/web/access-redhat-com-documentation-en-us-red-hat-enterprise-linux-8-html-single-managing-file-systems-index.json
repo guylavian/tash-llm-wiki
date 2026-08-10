@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8//html-single/managing_file_systems/index",
+  "domain": "rhel",
+  "title": "Managing file systems Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2024-04-27",
+  "captured_ts": "20240427142638",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VL5IYHSLNKZUENWYESYV6RZD7UX25D6O",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9c897730eaf794ec25d0207b2ad4f0fe4841ea31082cd957aab981c74cbb2e2a",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-managing-file-systems-index.md",
+  "harvested": "2026-08-10"
+}

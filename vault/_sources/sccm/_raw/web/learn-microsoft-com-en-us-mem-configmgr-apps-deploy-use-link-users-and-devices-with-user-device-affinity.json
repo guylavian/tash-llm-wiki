@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/link-users-and-devices-with-user-device-affinity",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-11-22",
+  "captured_ts": "20241122230618",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MSWBADRWFPBT33CAR7LZCGDQHUQHECVA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "18f35f37da41df99cfd63ce547ee1d551fdce019dad536fd78de847acbac23e5",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-link-users-and-devices-with-user-device-affinity.md",
+  "harvested": "2026-08-10"
+}

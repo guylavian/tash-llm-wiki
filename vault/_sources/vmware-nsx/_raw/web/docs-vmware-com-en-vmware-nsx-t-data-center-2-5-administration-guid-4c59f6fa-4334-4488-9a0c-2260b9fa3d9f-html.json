@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-4C59F6FA-4334-4488-9A0C-2260B9FA3D9F.html",
+  "domain": "vmware-nsx",
+  "title": "Add an L2 VPN Client Session",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-08-14",
+  "captured_ts": "20220814012350",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3HFHP4GD7IBYBMVE4YLYZWKH3RDNYUIK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5fb56cb962042628c7e464ece9de8f7ac376d4e2447aa4b0b78e99dc3f14d866",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-4c59f6fa-4334-4488-9a0c-2260b9fa3d9f-html.md",
+  "harvested": "2026-08-10"
+}

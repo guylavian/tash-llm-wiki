@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/512201/installing-firmware-from-the-bios-after-a-reboot",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-07-29",
+  "captured_ts": "20210729004307",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UOZL3CDXXVDT3UALCMZJWH6L7KUOY5RI",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d96397d8e45e2110943de4969e44579b62da916b274806c7fa0bb85ffa35c966",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-512201-installing-firmware-from-dbcddd1d.md",
+  "harvested": "2026-08-10"
+}

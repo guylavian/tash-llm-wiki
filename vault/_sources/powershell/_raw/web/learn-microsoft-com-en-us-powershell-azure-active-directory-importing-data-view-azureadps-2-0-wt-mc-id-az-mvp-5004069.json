@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/importing-data?view=azureadps-2.0&WT.mc_id=AZ-MVP-5004069",
+  "domain": "powershell",
+  "title": "Import data into my directory | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-10-08",
+  "captured_ts": "20251008025929",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VXMGYIC2XRHXRBAUTOH665YLGY6YOY6D",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1a37f7b7a879da838c591756a0fab5861b186d979313e555b0414f5c2df07ec4",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-importing-data-view-azureadps-2-0-wt-mc-id-az-mvp-5004069.md",
+  "harvested": "2026-08-10"
+}

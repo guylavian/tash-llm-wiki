@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/active-directory-server/capacity-planning-for-active-directory-domain-services",
+  "domain": "windows-server",
+  "title": "Capacity planning for Active Directory Domain Services | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606144516",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572198.16/warc/CC-MAIN-20260606125753-20260606155753-00926.warc.gz",
+  "warc_digest": "C2WURXFQQ32CLFRKBXX4QIBXLP4YSFJJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "51abf1e2c6a6ce3022bb8bad91c1769e1dfca79b917511d3745b49a15354cfd6",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-active-directory-server-capacity-7deba49b.md",
+  "harvested": "2026-08-10"
+}

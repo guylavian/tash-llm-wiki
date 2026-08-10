@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/deploy-edge?toc=%2FDeployEdge%2Ftoc.json&bc=%2FDeployEdge%2Fbreadcrumb%2Ftoc.json",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/deploy-edge?toc=%2FDeployEdge%2Ftoc.json&bc=%2FDeployEdge%2Fbreadcrumb%2Ftoc.json",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-10-02",
+  "captured_ts": "20241002143335",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F3O2V4PUNZFFRXCVTAQFUSY5PW22VJYQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d1825ef7b1427dde3ac6d0375609a7842e625492169106ccaaa2b60d6fcc7bef",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-deploy-edge-toc-2fdeployedge-2ftoc-json-bc-2fdeployedge-1d38899b.md",
+  "harvested": "2026-08-10"
+}

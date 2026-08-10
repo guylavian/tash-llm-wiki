@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/PostureManagement/Posture.htm",
+  "domain": "checkpoint",
+  "title": "Cloud Security Posture Management (CSPM)",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218183212",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00608.warc.gz",
+  "warc_digest": "XSPDGNOKU4WXPYOH4MGGSH5TG5JYZIQB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ba1ed4ab6ffeb60da180abcb0b44f402336bc81c12b1ea697f04b86c80d0f58e",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-posturemanagement-posture-htm.md",
+  "harvested": "2026-08-10"
+}

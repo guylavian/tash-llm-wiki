@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/E88.x/EN/Endpoint_Security_Clients_for_Windows_RN/Content/Topics-Endpoint_Security_Client_for_Windows_RN/What-is-New.htm?tocpath=_____4",
+  "domain": "checkpoint",
+  "title": "What's New",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218192920",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00923.warc.gz",
+  "warc_digest": "IXPRE4NSWFQKWJEZHDHDHGAO7HNNN3PV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "482ea603c29c830de48e0e1c8380e9be9f07686c451bd60b2ade6b4da031ed52",
+  "body_file": "sc1-checkpoint-com-documents-e88-x-en-endpoint-security-clients-for-windows-rn-content-topics-endpoint-security-fbd5d9c8.md",
+  "harvested": "2026-08-10"
+}

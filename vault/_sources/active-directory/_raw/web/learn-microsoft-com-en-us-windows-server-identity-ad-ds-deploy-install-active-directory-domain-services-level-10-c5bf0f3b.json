@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-?WT.mc_id=modinfra-39512-orthomas",
+  "domain": "active-directory",
+  "title": "Install Active Directory Domain Services on Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-11-06",
+  "captured_ts": "20251106203456",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PUGKOQMT53V5H5CAQ7HAAHJNJ2BMRBFH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "adf42d9f69ccf03eea558f0f5594814e1df8215962d76b2509b95a92adb0143d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-active-directory-domain-services-level-10-c5bf0f3b.md",
+  "harvested": "2026-08-10"
+}

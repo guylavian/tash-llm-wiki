@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/3-0/getting-started-with-vmware-vsphere-container-storage-plug-in-3-0/using-vsphere-container-storage-plug-in/using-vsphere-container-storage-plug-in-for-hci-mesh-deployment.html",
+  "domain": "vmware-vsphere",
+  "title": "Using vSphere Container Storage Plug-in for vSAN HCI Deployment",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-06-23",
+  "captured_ts": "20250623070255",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VITCWVBY2MBVNP7CXNW4NJ6TUIIPNQPO",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6b38d95dad990d309e2e1566cb54f7a883ab38b5efc25f5e91e09fd1e6a33013",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-3-0-getting-started-with-vmware-vsphere-fbb0e3fc.md",
+  "harvested": "2026-08-10"
+}

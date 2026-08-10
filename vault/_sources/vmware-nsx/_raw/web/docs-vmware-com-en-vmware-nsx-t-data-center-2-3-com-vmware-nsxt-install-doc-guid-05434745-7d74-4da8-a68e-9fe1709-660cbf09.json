@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3/com.vmware.nsxt.install.doc/GUID-05434745-7D74-4DA8-A68E-9FE17093DA7B.html",
+  "domain": "vmware-nsx",
+  "title": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3/com.vmware.nsxt.install.doc/GUID-05434745-7D74-4DA8-A68E-9FE17093DA7B.html",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-20",
+  "captured_ts": "20220120152043",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KXLPWOE4S2GAX7OLBU6QM4QERQZ7WUQM",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "85918f26e11d07025355f337214324856b027c0def541320da6e07da74d5072d",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-3-com-vmware-nsxt-install-doc-guid-05434745-7d74-4da8-a68e-9fe1709-660cbf09.md",
+  "harvested": "2026-08-10"
+}

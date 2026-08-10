@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/traceoptions-edit-services-local-policy-decision-function.html",
+  "domain": "juniper-junos",
+  "title": "traceoptions (Services Local Policy Decision Function) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711025229",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951438.39/warc/CC-MAIN-20260711012733-20260711042733-00577.warc.gz",
+  "warc_digest": "FTA4AHFAV6B3YGMVFYPBX4YYG2HMTCJ7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e959faf94d0693a1e8f418ed15965a1cab6a8f9e5d5fcceea77c2806c42353a1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-traceoptions-edit-serv-21d153a9.md",
+  "harvested": "2026-08-10"
+}

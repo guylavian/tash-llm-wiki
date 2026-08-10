@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-5896D8CF-20E0-4691-A9EB-83AFD9D36AFD.html",
+  "domain": "vmware-nsx",
+  "title": "Managing NAT Rules",
+  "label": "VMware NSX documentation",
+  "captured": "2021-09-28",
+  "captured_ts": "20210928054258",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4XDA6R72MUKKADRL2AM52TPLTV6D3GRX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2b50ab9766d1274af70f37a949cb393e7c27595b08e01246ed4941a152f086b3",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-5896d8cf-20e0-4691-a9eb-e005fbbe.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/assembly_restore-etcd-quorum.html",
+  "domain": "openshift",
+  "title": "Restoring etcd quorum | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-25",
+  "captured_ts": "20211025140355",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M3YAOWI5G5LOW2ZU6HUSYHUCXNYF36EB",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a1189bd71201e8803de22c3672c5a7919eb08a5035c5fe2881b810f2b35a863c",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-assembly-restore-etcd-quorum-html.md",
+  "harvested": "2026-08-10"
+}

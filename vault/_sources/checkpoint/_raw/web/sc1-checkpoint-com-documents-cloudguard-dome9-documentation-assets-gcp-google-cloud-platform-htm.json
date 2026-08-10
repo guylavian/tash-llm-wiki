@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/GCP/Google-Cloud-Platform.htm",
+  "domain": "checkpoint",
+  "title": "Onboarding Google Cloud Platform Projects",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521132844",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377162.4/warc/CC-MAIN-20260521130052-20260521160052-00946.warc.gz",
+  "warc_digest": "3KXWGZA34GA25O5P2CNSGN6PNDTQNWF6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fba70f410e6b34013971ed58990fd4d625218530f3f6aa55887e281e63d8ca2b",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-gcp-google-cloud-platform-htm.md",
+  "harvested": "2026-08-10"
+}

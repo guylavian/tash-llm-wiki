@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/configuring-general-asm-system-options.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Configuring General ASM System Options",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-16",
+  "captured_ts": "20210516071116",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H46FRSYXA7UEXXN4S6ZMIEXBX6CIX32X",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5c9a7c0a931bc9459940da6e0b987ca146a03051d9d63ba681a408e159788d87",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-configuring-general-asm-system-options-html.md",
+  "harvested": "2026-08-10"
+}

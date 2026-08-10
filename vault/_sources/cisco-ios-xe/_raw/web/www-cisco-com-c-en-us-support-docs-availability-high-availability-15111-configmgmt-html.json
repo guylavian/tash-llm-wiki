@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/15111-configmgmt.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/15111-configmgmt.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-08-21",
+  "captured_ts": "20250821195848",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G5SFER3LIC76UBNIHDUIWGAFOIEDOFUE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c0b509f60e3f2a6d42f614ce804770fe15824d1393ff50538bf28cc8809f855",
+  "body_file": "www-cisco-com-c-en-us-support-docs-availability-high-availability-15111-configmgmt-html.md",
+  "harvested": "2026-08-10"
+}

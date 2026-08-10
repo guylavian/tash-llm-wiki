@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/configure-global-settings?view=azps-15.3.0",
+  "domain": "powershell",
+  "title": "Configure Azure PowerShell global settings | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306002508",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277331.4/warc/CC-MAIN-20260305223500-20260306013500-00572.warc.gz",
+  "warc_digest": "WI4N2SQA3TUGZ6CRXDSGWJ2UVU73UTU5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "83bc619980a2f2c15a4c70168cf79089e0be51e12ddcf6e9585764a9d9486222",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-configure-global-settings-view-azps-15-3-0.md",
+  "harvested": "2026-08-10"
+}

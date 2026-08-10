@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/end-restore",
+  "domain": "windows-server",
+  "title": "end restore | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422070857",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209857.79/warc/CC-MAIN-20260422041508-20260422071508-00707.warc.gz",
+  "warc_digest": "6PM275RZEY3X7MBPB57NFEYNPDWRRDKU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d88b0026c5f4b4031893e66736c1b945b00002c0c14b9b44c2630dbe69bb1f29",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-end-restore.md",
+  "harvested": "2026-08-10"
+}

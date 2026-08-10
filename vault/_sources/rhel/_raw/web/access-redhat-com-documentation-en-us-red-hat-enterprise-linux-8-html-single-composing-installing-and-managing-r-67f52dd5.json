@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/composing_installing_and_managing_rhel_for_edge_images/index.xml",
+  "domain": "rhel",
+  "title": "Composing, installing, and managing RHEL for Edge images Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2022-01-20",
+  "captured_ts": "20220120014116",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RVKQMZCE7NMKIT26IVHW3W4BZGMQMA3Q",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2a660ef5c22a2bbc27be83a1d16c737d9d41674b5a6c9ccaccf2688752112753",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-composing-installing-and-managing-r-67f52dd5.md",
+  "harvested": "2026-08-10"
+}

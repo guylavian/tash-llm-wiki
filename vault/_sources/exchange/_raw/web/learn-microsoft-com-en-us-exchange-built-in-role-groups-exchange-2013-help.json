@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/built-in-role-groups-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Built-in role groups: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-07",
+  "captured_ts": "20260607095525",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572288.22/warc/CC-MAIN-20260607070942-20260607100942-00128.warc.gz",
+  "warc_digest": "3FTPT437IBI3TYNDBLOR2H4IF7KBCQEM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fe756ab0a67815871d3d02df3d0da67efafa77435af61a02591a6fbe131c59e1",
+  "body_file": "learn-microsoft-com-en-us-exchange-built-in-role-groups-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

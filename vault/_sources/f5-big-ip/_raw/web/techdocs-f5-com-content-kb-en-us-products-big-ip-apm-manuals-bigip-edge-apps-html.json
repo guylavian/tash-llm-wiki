@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_apm/manuals/bigip-edge-apps.html",
+  "domain": "f5-big-ip",
+  "title": "F5 Access and BIG-IP Edge Client",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216082719",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EC3BU3SYRSOYIJFQPH3MRNJEICACT6AK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "676c1677a54b74b8ca31970b6030da4f0d43e2286097e70ce2a83070b708c643",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-apm-manuals-bigip-edge-apps-html.md",
+  "harvested": "2026-08-10"
+}

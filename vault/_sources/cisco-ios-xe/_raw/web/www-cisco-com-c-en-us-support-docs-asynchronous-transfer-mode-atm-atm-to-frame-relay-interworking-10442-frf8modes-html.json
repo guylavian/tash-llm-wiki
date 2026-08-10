@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-to-frame-relay-interworking/10442-frf8modes.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding Transparent and Translation Modes With FRF.8 - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-09-23",
+  "captured_ts": "20230923000547",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SRUWXTQ6SRWESC3PX5JBAAJYC3AMDH5Y",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a69832f3f48d15c29693730c18cc4e621f6f85ad15310a174b5b74fbed9d6bfd",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-to-frame-relay-interworking-10442-frf8modes-html.md",
+  "harvested": "2026-08-10"
+}

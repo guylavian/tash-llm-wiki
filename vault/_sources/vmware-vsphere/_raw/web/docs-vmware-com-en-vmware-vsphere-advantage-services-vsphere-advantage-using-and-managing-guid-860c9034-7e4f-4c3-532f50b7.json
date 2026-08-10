@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-860C9034-7E4F-4C3E-8F20-9535F1CF8246.html",
+  "domain": "vmware-vsphere",
+  "title": "vCenter Cloud Gateway Updates",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-05-27",
+  "captured_ts": "20220527042804",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NFOHTXCGQFLN4XNGEC4RWHM6OUB3PJ55",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ccdee56491ecf6a4ed8e6148e29dea72fe3a0defb40e821381254c4f7b9a2f6d",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-860c9034-7e4f-4c3-532f50b7.md",
+  "harvested": "2026-08-10"
+}

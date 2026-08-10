@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/related/relnote-supplement-hotfix-bigip-11-6-0.html",
+  "domain": "f5-big-ip",
+  "title": "BIG-IP 11.6.0 Hotfixes :: Fixes and Known Issues",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2024-02-29",
+  "captured_ts": "20240229191352",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2GKQZWXXFPO4T3GJSSBIFA7EXTK75DDW",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ceb5521cb248ce766505ad214c87c2e2b8696c8b15d83b5cd88abbfa2c4436d4",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-related-relnote-supplement-hotfix-bigip-11-6-0-html.md",
+  "harvested": "2026-08-10"
+}

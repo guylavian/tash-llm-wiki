@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/lan-emulation-lane/10507-tblshlaneclient.html?referring_site=smartnavRD",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/lan-emulation-lane/10507-tblshlaneclient.html?referring_site=smartnavRD",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-01-18",
+  "captured_ts": "20250118193136",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DZQOY325ZTAKTJ5ITPF5FDEI4QXEP7I5",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ba592c2cc027c028db2c11d1faed76d4ba057d7beb7b00c3300ab49f38d0870d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-lan-emulation-lane-10507-tblshlaneclient-html-a6fa1a74.md",
+  "harvested": "2026-08-10"
+}

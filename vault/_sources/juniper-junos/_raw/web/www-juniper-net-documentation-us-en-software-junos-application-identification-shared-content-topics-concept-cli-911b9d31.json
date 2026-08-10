@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/shared-content/topics/concept/cli-reference-overview.html",
+  "domain": "juniper-junos",
+  "title": "Junos CLI Reference Overview | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520101250",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377043.87/warc/CC-MAIN-20260520092341-20260520122341-00199.warc.gz",
+  "warc_digest": "6EMQ7M5BCVRWQ7O5CUGPNCNGSO5BB7HS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7e57b6a36c8d2b015b99f2a1e6c04b97c69f1457dcb96d3e82e1282a19dc8e4a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-shared-content-topics-concept-cli-911b9d31.md",
+  "harvested": "2026-08-10"
+}

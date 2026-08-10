@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/composing_a_customized_rhel_system_image/index",
+  "domain": "rhel",
+  "title": "Composing a customized RHEL system image Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-06-14",
+  "captured_ts": "20240614015554",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "L56YTSDB5OHVQCNBJABV6NAZYAAOYX2D",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3b82513e073e85d95e615e01dc2e95d61ca9ac58f1e656fd4fe311b3f34618e2",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-composing-a-customized-rhel-system-79657e9a.md",
+  "harvested": "2026-08-10"
+}

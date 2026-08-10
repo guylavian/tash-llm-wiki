@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/introduction-to-active-directory-administrative-center-enhancements--level-100-",
+  "domain": "active-directory",
+  "title": "Introduction to Active Directory Administrative Center Enhancements (Level 100) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-12-05",
+  "captured_ts": "20221205145714",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "43UQUYAUEPUEVKSXH25LXTGJ4D2O3L27",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "616fbed06ef1d1e00adbab703d0342e72a2e232f0c0a0e72501ee0d6038711c6",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-adac-introduction-to-active-directory-admini-2b47c9a8.md",
+  "harvested": "2026-08-10"
+}

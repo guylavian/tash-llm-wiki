@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-configure-dhcp.html",
+  "domain": "juniper-junos",
+  "title": "Configure DHCP Support for AGF | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421085158",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806206404.90/warc/CC-MAIN-20260421062046-20260421092046-00124.warc.gz",
+  "warc_digest": "GKEMVLEDPPYDDW7WZ7F6VMBKN73JQLSY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ad44ec3fcfee6d9ccb82636b0a7b940c4847e62932c1eca9426f5b4990b64951",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-configure-dhcp-html.md",
+  "harvested": "2026-08-10"
+}

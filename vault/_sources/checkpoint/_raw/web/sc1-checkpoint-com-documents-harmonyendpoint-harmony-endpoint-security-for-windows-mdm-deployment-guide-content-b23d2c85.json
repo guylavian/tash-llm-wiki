@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/HarmonyEndpoint/Harmony_Endpoint_Security_for_Windows_MDM_Deployment_Guide/Content/Topics-EP_Security_for_Windows_MDM_DG/Manual_Deployment.htm?tocpath=Deploying%20Harmony%20Endpoint%20Security%20Client%20Using%20Microsoft%20Intune%7CManual%20Deployment%7C_____0",
+  "domain": "checkpoint",
+  "title": "Manual Deployment",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218175734",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00845.warc.gz",
+  "warc_digest": "WIHXNATOFO4QZCOU2UCPOXV3FK2B6OJ5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "78c84a508ef3ecd0dbdcf228a89359b465bf5e91b6935f99795afc8e52e02f06",
+  "body_file": "sc1-checkpoint-com-documents-harmonyendpoint-harmony-endpoint-security-for-windows-mdm-deployment-guide-content-b23d2c85.md",
+  "harvested": "2026-08-10"
+}

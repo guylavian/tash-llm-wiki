@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/cloud_service_providers.html",
+  "domain": "commvault",
+  "title": "Cloud Service Providers",
+  "label": "Commvault product documentation",
+  "captured": "2026-02-02",
+  "captured_ts": "20260202141555",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "64USNVCTR4NMXWRD5NXUHFTTK2CSZUYD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e1a57fd27f5beb7af2fafbeb6671e31ea56d5bd3b7789d789b201ffd4afeeb29",
+  "body_file": "documentation-commvault-com-11-40-software-cloud-service-providers-html.md",
+  "harvested": "2026-08-10"
+}

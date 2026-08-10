@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/tpm-key-attestation",
+  "domain": "active-directory",
+  "title": "TPM Key Attestation | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311113057",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278001.51/warc/CC-MAIN-20260311091257-20260311121257-00505.warc.gz",
+  "warc_digest": "B4O57GSACGGDRMRYGBXUV4EM2JKRLPRM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fc0088d4812d6e681494703707af94d6784db611d518555ecc247902812c6b5b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-component-updates-tpm-key-attestation.md",
+  "harvested": "2026-08-10"
+}

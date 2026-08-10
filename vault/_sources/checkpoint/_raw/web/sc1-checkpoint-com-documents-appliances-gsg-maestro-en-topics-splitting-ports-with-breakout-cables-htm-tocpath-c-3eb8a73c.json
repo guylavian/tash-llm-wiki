@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/Splitting-Ports-with-Breakout-Cables.htm?tocpath=Connecting%20Cables%20to%20Quantum%20Maestro%20Orchestrators%7CSplitting%20the%20Ports%20with%20Breakout%20Cables%7C_____0",
+  "domain": "checkpoint",
+  "title": "Splitting the Ports with Breakout Cables",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610122615",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00808.warc.gz",
+  "warc_digest": "GGD52EJ7EIK73MK2UU3ERZCTFIA6NCDR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3bc594d2f9780987a2f4fd9bb42195dc9d442c54aa6ceb8dfba1928ed9cc75d6",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-splitting-ports-with-breakout-cables-htm-tocpath-c-3eb8a73c.md",
+  "harvested": "2026-08-10"
+}

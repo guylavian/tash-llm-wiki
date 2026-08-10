@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/operation-administration-maintenance-oam/117457-technote-cfm-00.html",
+  "domain": "cisco-ios-xe",
+  "title": "Ethernet CFM, Y.1731 Basic Concepts, Configuration, and Implementation - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-04-17",
+  "captured_ts": "20230417153130",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QONKW7VSJMVP74ZAQQVQCUTD3G74N34U",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f6dd7b6dd1b3d750cf0f39b0f396cc19e1624d71d4f439a33160fddc78d9933d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-operation-administration-maintenance-oam-11745-9813d75e.md",
+  "harvested": "2026-08-10"
+}

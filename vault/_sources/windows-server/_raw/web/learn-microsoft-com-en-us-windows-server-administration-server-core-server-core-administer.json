@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-administer",
+  "domain": "windows-server",
+  "title": "Administer Server Core installation | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421151722",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806207228.54/warc/CC-MAIN-20260421123315-20260421153315-00470.warc.gz",
+  "warc_digest": "L6X7MVKJ5OAZHQAACLHSHAMUILGYERMQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4032b8eeb00411f24f98b890af2b1173fd5584366594cd6567b152deee6b61cf",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-core-server-core-administer.md",
+  "harvested": "2026-08-10"
+}

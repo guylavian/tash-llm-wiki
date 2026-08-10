@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/adprep/changes-made-by-adprep",
+  "domain": "active-directory",
+  "title": "Changes Made by Adprep.exe | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-01-25",
+  "captured_ts": "20260125083742",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4WG63DDJWNHTBF4QIQH4QMLPD6O45TBC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8f74dd7e45b3115c6159724b114b391b70ade335eb8fa5ae85fe7bd83fae0909",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-adprep-changes-made-by-adprep.md",
+  "harvested": "2026-08-10"
+}

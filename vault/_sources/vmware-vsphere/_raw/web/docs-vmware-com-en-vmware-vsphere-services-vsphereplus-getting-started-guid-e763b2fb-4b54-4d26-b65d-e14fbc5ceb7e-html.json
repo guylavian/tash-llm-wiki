@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-E763B2FB-4B54-4D26-B65D-E14FBC5CEB7E.html",
+  "domain": "vmware-vsphere",
+  "title": "Start vSphere+ Free Trial",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-08",
+  "captured_ts": "20241208154853",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EO342PTKKUCU2CCJWRCUXUWBQKE4ZOOL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6a79d45aa4ea78364b180db832349db5148d649e421bf855bc31fbca19887b1c",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-e763b2fb-4b54-4d26-b65d-e14fbc5ceb7e-html.md",
+  "harvested": "2026-08-10"
+}

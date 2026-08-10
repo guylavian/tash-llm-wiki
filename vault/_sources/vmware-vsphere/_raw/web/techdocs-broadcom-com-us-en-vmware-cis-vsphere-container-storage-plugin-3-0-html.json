@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/3-0.html",
+  "domain": "vmware-vsphere",
+  "title": "Getting Started with VMware vSphere Container Storage Plug-in",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-04-08",
+  "captured_ts": "20250408042256",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "L4V4GTEEEJIC26M5XKO66MVXVG3GYIXV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a9d60df42e99eb860859f5883eb58b19aa72b6d8cb50a9be65a62f455f37305b",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-3-0-html.md",
+  "harvested": "2026-08-10"
+}

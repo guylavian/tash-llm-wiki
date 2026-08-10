@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/best-practices-for-backup-and-restore?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Backup and restore best practices in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610091037",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572575.51/warc/CC-MAIN-20260610082535-20260610112535-00360.warc.gz",
+  "warc_digest": "VH2MJXPO6UC27VWNI4KDPZTSM7RM7REO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5b1ca7bf697f75f25e7d7ad288c1fab85e5923a4fc54b36a956f2ba93d4f786f",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-best-practices-for-backup-and-restore-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

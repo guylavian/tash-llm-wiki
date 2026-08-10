@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/subsystem/cache-memory-management/troubleshoot",
+  "domain": "windows-server",
+  "title": "Troubleshoot Cache and Memory Manager Performance Issues | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421141959",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806207228.54/warc/CC-MAIN-20260421123315-20260421153315-00380.warc.gz",
+  "warc_digest": "PZKSOC4TB2TJZSTOMIEINZAWOY3RSOLW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a8a5d3b5f36fa6a4cfd4ddd4fe5b612ca34533215bd221c85be2d4ed24cbab04",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-subsystem-cache-memory-management-tro-f0f342e1.md",
+  "harvested": "2026-08-10"
+}

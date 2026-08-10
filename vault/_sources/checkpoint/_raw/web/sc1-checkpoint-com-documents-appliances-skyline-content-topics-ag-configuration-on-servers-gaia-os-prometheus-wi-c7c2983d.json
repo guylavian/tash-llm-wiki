@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/Configuration-on-Servers-Gaia-OS-Prometheus-with-Grafana.htm",
+  "domain": "checkpoint",
+  "title": "Skyline Configuration on Check Point Servers that run Gaia OS - Prometheus with Grafana",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521144105",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377162.4/warc/CC-MAIN-20260521130052-20260521160052-00076.warc.gz",
+  "warc_digest": "7IR35JFSI32GYJBN2EGWGAVUZWREPEGK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2da10898c79ff4516cf46c5c4bb310f3f10a2dd574f3b1bb95971a8d81a70141",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-configuration-on-servers-gaia-os-prometheus-wi-c7c2983d.md",
+  "harvested": "2026-08-10"
+}

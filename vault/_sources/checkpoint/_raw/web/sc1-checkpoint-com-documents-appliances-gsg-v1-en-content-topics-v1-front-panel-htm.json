@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1/EN/Content/Topics-V1/Front-Panel.htm",
+  "domain": "checkpoint",
+  "title": "Front Panel",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309155756",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "45FJEV2IT2VB6XGKGV654UFPUJBIR5RZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ef6d21957eed0e445b5fb40e53edf4abae295db70e2da378b894c5656e91de8d",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v1-en-content-topics-v1-front-panel-htm.md",
+  "harvested": "2026-08-10"
+}

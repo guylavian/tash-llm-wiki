@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/create-a-bootable-usb-flash-drive",
+  "domain": "windows-server",
+  "title": "Create a bootable USB flash drive | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-01-14",
+  "captured_ts": "20250114160012",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KZ4NZFNPBS4ZSPZI6O3MKWJXDEBK5CE3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d44388f6e43b4c64120bdc5495e2e8fcc52114f06eca70cf3b5acf0f624d2572",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-create-a-bootable-usb-flash-drive.md",
+  "harvested": "2026-08-10"
+}

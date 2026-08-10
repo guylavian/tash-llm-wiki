@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-3F87CADA-3F4E-4C70-B908-0434555420CA.html",
+  "domain": "vmware-nsx",
+  "title": "Local User Accounts",
+  "label": "VMware NSX documentation",
+  "captured": "2022-08-14",
+  "captured_ts": "20220814012110",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "726XY372WYMY6WNMTCBHOXJGUJGIZAIG",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d682606d6675720bc616748b8434bd0e521680071cc438be846250241193828a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-3f87cada-3f4e-4c70-b908-04-af149949.md",
+  "harvested": "2026-08-10"
+}

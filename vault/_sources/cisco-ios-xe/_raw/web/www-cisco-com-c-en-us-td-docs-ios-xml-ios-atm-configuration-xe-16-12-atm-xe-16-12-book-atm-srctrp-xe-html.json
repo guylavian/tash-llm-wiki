@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-12/atm-xe-16-12-book/atm-srctrp-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Gibraltar 16.12.x - ATM PVC F5 OAM Recovery Traps [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606140610",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572198.16/warc/CC-MAIN-20260606125753-20260606155753-00077.warc.gz",
+  "warc_digest": "P5I74527QOKXUHLDHW6YT2F5G4EGMXGB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ed35e05bc0f74f5b7623949920c15b1c5f66774304ba4f00cd77cc478241c7c9",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-12-atm-xe-16-12-book-atm-srctrp-xe-html.md",
+  "harvested": "2026-08-10"
+}

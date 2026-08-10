@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/packages-and-programs",
+  "domain": "sccm",
+  "title": "Packages and programs - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-12-02",
+  "captured_ts": "20221202100154",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BZIK64KJ2QOKOPRPKCX3AJJMDUA66DIN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a1afb4f82dc7f978a358a8657aa95bf2d57d815581fb3afd25c20c667c29e555",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-packages-and-programs.md",
+  "harvested": "2026-08-10"
+}

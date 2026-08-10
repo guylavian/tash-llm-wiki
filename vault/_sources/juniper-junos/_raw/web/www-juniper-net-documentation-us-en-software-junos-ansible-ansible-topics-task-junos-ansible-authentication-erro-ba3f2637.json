@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/task/junos-ansible-authentication-errors-troubleshooting.html",
+  "domain": "juniper-junos",
+  "title": "Troubleshoot Ansible Authentication Errors When Managing Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-12",
+  "captured_ts": "20260312141151",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6XSRSB2ED5IQCRJ4O7TT2WIDTGPWJGI5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "64ce0b97216b5d17bb44ed954b1fc28c7a5fe5d4f5404f728035d77c85ad5731",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-task-junos-ansible-authentication-erro-ba3f2637.md",
+  "harvested": "2026-08-10"
+}

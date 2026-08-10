@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/exchange-admin-center?view=exchserver-2016",
+  "domain": "exchange",
+  "title": "Exchange admin center in Exchange Server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613062431",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572803.65/warc/CC-MAIN-20260613051426-20260613081426-00765.warc.gz",
+  "warc_digest": "6VYJORPFFRP6DMNZNNVZCHUDHJVHKV5O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2303e4eb70cca1b10a8712e3439d553046b85dba2cb459fb77b661fc2b8bf478",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-exchange-admin-center-view-exchserver-2016.md",
+  "harvested": "2026-08-10"
+}

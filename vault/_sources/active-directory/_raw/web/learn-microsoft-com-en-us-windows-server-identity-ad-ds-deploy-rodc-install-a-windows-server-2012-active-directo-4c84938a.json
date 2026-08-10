@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/rodc/install-a-windows-server-2012-active-directory-read-only-domain-controller--rodc---level-200-?WT.mc_id=5003815",
+  "domain": "active-directory",
+  "title": "Install a Windows Server 2012 Active Directory Read-Only Domain Controller (RODC) (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219091129",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866930.93/warc/CC-MAIN-20260219082733-20260219112733-00307.warc.gz",
+  "warc_digest": "FU2Q2C7UKZJQAL4KM2OPA6LNKQ5Z7UWY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2ce766f33b0ef4ce7c16219b87c5f146e303a759cb6f540699dafa4ca6a30784",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-rodc-install-a-windows-server-2012-active-directo-4c84938a.md",
+  "harvested": "2026-08-10"
+}

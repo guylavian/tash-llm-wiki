@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-5m-and-t/release/notes/15-5m-and-t-book/155-3MCAVS.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-5m-and-t/release/notes/15-5m-and-t-book/155-3MCAVS.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-02-25",
+  "captured_ts": "20230225110356",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LL2H5B27AC6M3K4LOFGRZHUWCMB4XSRL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b7ab548eebdd93b378ce4a71751f00c96ff269f0966792c9107df693f848da7c",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-5m-and-t-release-notes-15-5m-and-t-book-155-3mcavs-html.md",
+  "harvested": "2026-08-10"
+}

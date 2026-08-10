@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/configuring-http-headers.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Configuring HTTP Headers that Require Special Treatment",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507103548",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VSGSJT3ZEFQQNU57LVVTBBUGFLGIZ6FW",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6a6adbdaeaeaf9e80958721a82cc3af585bf47652e56a994438423cd237202f1",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-configuring-http-headers-html.md",
+  "harvested": "2026-08-10"
+}

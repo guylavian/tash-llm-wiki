@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/configure-sharepoint-hybrid-auditing-preview",
+  "domain": "sharepoint",
+  "title": "Configure SharePoint Hybrid Auditing in SharePoint 2016 (Preview) - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717123743",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951904.31/warc/CC-MAIN-20260717103357-20260717133357-00454.warc.gz",
+  "warc_digest": "5MAUZLUCWE7R6SLFE4IW4LTZ7MY2WJL2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "13a735c44b5b66ac658de080d738ea1a2cea15338882ece0ebf62640cfcea8f3",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-sharepoint-hybrid-auditing-preview.md",
+  "harvested": "2026-08-10"
+}

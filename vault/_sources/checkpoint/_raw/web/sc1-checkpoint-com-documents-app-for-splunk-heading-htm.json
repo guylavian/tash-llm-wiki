@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/App_for_Splunk/heading.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/App_for_Splunk/heading.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-12-31",
+  "captured_ts": "20231231052941",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VEB7OXV6FZFVUY25YRKEL2ST7CW4D5S5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "80c1fbdd92df17ab1041cee1d5d3ac8116d47ad2688969dcc576a2ff51e9fa97",
+  "body_file": "sc1-checkpoint-com-documents-app-for-splunk-heading-htm.md",
+  "harvested": "2026-08-10"
+}

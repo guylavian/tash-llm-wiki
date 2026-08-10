@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/break",
+  "domain": "windows-server",
+  "title": "break | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714113218",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951695.66/warc/CC-MAIN-20260714090957-20260714120957-00798.warc.gz",
+  "warc_digest": "RRRJRGYHFZCANSDCCLZKD3V7J35S3A3N",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ccbee74272aef2f716803a24867820ac6a77210646e3933e55e3ede74b576675",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-break.md",
+  "harvested": "2026-08-10"
+}

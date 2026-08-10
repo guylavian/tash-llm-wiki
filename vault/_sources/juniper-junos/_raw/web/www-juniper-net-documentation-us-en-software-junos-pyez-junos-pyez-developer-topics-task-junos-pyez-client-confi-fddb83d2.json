@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-client-configuring.html",
+  "domain": "juniper-junos",
+  "title": "Set Up Junos PyEZ Managed Nodes | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209204935",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3N6NNW23NELUYYLT2Z5PYBFV4K4QRZ3C",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a28fa0d30e3b0d29c4a1b2121ff9b86f4cd2d07b002d39107c6485ac1deb5b7d",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-client-confi-fddb83d2.md",
+  "harvested": "2026-08-10"
+}

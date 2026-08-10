@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/120380",
+  "domain": "checkpoint",
+  "title": "E86.20 Endpoint Security VPN Clients for macOS - Automatic Upgrade package (PKG)",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414122734",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908594.12/warc/CC-MAIN-20260414111600-20260414141600-00557.warc.gz",
+  "warc_digest": "5EF3ICARYSAOJGAXW4CRPWDWQO7DJOUM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5abe41298dea9d3c24b98bfd458b09a17420fed6bf35e28d689943382bc726d4",
+  "body_file": "support-checkpoint-com-results-download-120380.md",
+  "harvested": "2026-08-10"
+}

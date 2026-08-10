@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/subsystem/cache-memory-management/",
+  "domain": "windows-server",
+  "title": "Performance Tuning for Cache and Memory Manager Subsystems | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314024805",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00500.warc.gz",
+  "warc_digest": "35VUS7GUQB6MV7XDB6EM3VMQXKSIAQLH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "996e864016bd49da2a597aafcb96b7b20c066e2834e362fcc2c143a5235525d8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-subsystem-cache-memory-management.md",
+  "harvested": "2026-08-10"
+}

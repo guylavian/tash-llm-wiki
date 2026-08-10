@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ancp/configuration/xe-16-7/ancp-xe-16-7-book/ancp-msa-acc-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Access Node Control Protocol Configuration Guide, Cisco IOS XE Fuji 16.7.x - Multiservice Activation in Access-Accept Message [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617100704",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687862106.87/warc/CC-MAIN-20260617091630-20260617121630-00526.warc.gz",
+  "warc_digest": "D6XIMBKE4ZJUQ6IBNEM4DF4Q5BX5ITG7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5fef095c9d10862827abc5cbc7ed447fffbc7ab00ed2a1a17ae64cbda95defa2",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-ancp-configuration-xe-16-7-ancp-xe-16-7-book-ancp-msa-acc-xe-html.md",
+  "harvested": "2026-08-10"
+}

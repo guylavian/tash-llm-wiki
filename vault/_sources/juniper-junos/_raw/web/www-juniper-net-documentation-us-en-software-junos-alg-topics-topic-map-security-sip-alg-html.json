@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-sip-alg.html",
+  "domain": "juniper-junos",
+  "title": "SIP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-05",
+  "captured_ts": "20260605230205",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572080.85/warc/CC-MAIN-20260605214811-20260606004811-00770.warc.gz",
+  "warc_digest": "X4AWMIS2ALEJOLNPYLWADKILQS6TC5NP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d3c198061332ddc902d3a92309a5f1c657cb51de52267c5ef0b3c71ad64fd01f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-sip-alg-html.md",
+  "harvested": "2026-08-10"
+}

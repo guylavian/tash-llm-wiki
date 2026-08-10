@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-B6F800EE-FEB9-4772-9A26-204B38B9DBC1.html",
+  "domain": "vmware-vsphere",
+  "title": "Unable to Log In to the vSphere Client",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-07-06",
+  "captured_ts": "20220706190102",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FXXKV2YKAYR3ZEOMDNPD5OOJU46BX2WX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "24170670c6c22ae3a6ae53359c56559cb748e93ed006a1339f1c56a2ad8b85f7",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-b6f800ee-feb9-477-47e80714.md",
+  "harvested": "2026-08-10"
+}

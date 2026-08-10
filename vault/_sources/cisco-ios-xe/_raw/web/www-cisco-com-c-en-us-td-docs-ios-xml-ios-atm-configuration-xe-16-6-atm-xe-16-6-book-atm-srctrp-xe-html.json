@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-6/atm-xe-16-6-book/atm-srctrp-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Everest 16.6 - ATM PVC F5 OAM Recovery Traps [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-16",
+  "captured_ts": "20260416174020",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6MPK554YPDB2LPJQ36EDCBEYU7ODUU2B",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b0e17939ceb8bb2ed0edb5f66b303356ae2176eecc592b0152166a7d83c66216",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-6-atm-xe-16-6-book-atm-srctrp-xe-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1/Administration_Guide/GUID-0AF5018E-2726-44B2-8852-4F6886EFEC48.html",
+  "domain": "vmware-nsx",
+  "title": "Configure the Script",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218015241",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LF5CA37CUN2VRGWKYLY2E2I2FOR7WTJC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "adf9ddd1bcd75480cdd4a7890f6accfc10377dca0debfffa04f7363b81002be4",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-administration-guide-guid-0af5018e-2726-44b2-8852-4f68-69a3ff4d.md",
+  "harvested": "2026-08-10"
+}

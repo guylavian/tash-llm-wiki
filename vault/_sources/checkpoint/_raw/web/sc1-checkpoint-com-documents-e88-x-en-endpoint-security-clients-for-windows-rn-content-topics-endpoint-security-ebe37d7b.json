@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/E88.x/EN/Endpoint_Security_Clients_for_Windows_RN/Content/Topics-Endpoint_Security_Client_for_Windows_RN/Release-Map.htm?tocpath=_____5",
+  "domain": "checkpoint",
+  "title": "Release Map",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309152556",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00604.warc.gz",
+  "warc_digest": "KTAYCVPT6HUOJZGGZICSR3UBO3TOBKMW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "489dbf899fa3358a25adfdfceab2f296db5790e1db3d9e9a3cb40ccfce7312ba",
+  "body_file": "sc1-checkpoint-com-documents-e88-x-en-endpoint-security-clients-for-windows-rn-content-topics-endpoint-security-ebe37d7b.md",
+  "harvested": "2026-08-10"
+}

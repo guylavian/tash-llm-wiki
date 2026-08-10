@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Managing-Security-Events/SIEM.htm?TocPath=Managing%20Security%20Events%7CSIEM%20Integration%7C_____0",
+  "domain": "checkpoint",
+  "title": "SIEM / SOAR Integration",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417084019",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00909.warc.gz",
+  "warc_digest": "R6OPFWFB73LGNF5JWQCBGVNWGMXOLGEF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "59bcbdf32ddf6492ba70dc383cfe249cd7f64b55895d5e9f3cc7e58bb8c01225",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-mana-87ba248b.md",
+  "harvested": "2026-08-10"
+}

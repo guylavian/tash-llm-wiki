@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-applications",
+  "domain": "sccm",
+  "title": "Create applications - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-06",
+  "captured_ts": "20250306211517",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZUYXDHC4LTA54DVAFTQDZRM6DK5JRUWS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "550c23d694bf879210262b600973109edc662c1299039b88374f92fa7840b8c4",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-create-applications.md",
+  "harvested": "2026-08-10"
+}

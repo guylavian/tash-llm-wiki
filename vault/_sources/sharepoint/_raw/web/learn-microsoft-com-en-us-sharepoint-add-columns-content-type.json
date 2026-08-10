@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/add-columns-content-type",
+  "domain": "sharepoint",
+  "title": "Add columns to a content type - SharePoint in Microsoft 365 | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2023-12-02",
+  "captured_ts": "20231202221530",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GKLF6N64OGK5NWMJ543QOEEQURQGO5ZM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0de279cb9f20015cbd4c2e6fe4d464fe7c74bfcf788ac29b34ecf574fc4cdd7c",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-add-columns-content-type.md",
+  "harvested": "2026-08-10"
+}

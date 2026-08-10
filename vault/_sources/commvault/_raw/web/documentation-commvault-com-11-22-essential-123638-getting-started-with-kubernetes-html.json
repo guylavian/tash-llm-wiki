@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/123638_getting_started_with_kubernetes.html",
+  "domain": "commvault",
+  "title": "Getting Started with Kubernetes",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026221725",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZP5K76GB3O5UA3ZHVOVSBX6GWFDFCYRV",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9db99bab8e94f0db4f83934f22d31dd834f2f9d63c3fb59d7805b5a532298c55",
+  "body_file": "documentation-commvault-com-11-22-essential-123638-getting-started-with-kubernetes-html.md",
+  "harvested": "2026-08-10"
+}

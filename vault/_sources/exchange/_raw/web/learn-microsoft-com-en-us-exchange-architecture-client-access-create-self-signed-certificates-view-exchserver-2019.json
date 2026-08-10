@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/create-self-signed-certificates?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/create-self-signed-certificates?view=exchserver-2019",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2022-09-26",
+  "captured_ts": "20220926214551",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "A5R5AYKIGEBPLJYKUIKGQ7ZL5BSY6Q7U",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fb6d943dd6ae48a1fe9b0df80880f91d9e3e58921acfaf01240905152f21934b",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-create-self-signed-certificates-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

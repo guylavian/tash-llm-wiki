@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-configuration-loading-committing.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Configure Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-08",
+  "captured_ts": "20260608200535",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F43FXOYRV465HTAFCB2LOGQBRTO2WNPU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9f6b4775cfc72c9737e01305f83fc55638bdb32943bf2ab100e3a00cd412871a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-configuration-1a16d970.md",
+  "harvested": "2026-08-10"
+}

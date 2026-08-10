@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/example/junos-pyez-program-configuration-data-loading-from-file.html",
+  "domain": "juniper-junos",
+  "title": "Example: Use Junos PyEZ to Load Configuration Data from a File | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609233320",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QPTYEZGO6I7JWZ735FF76G6NNGKTQZH3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c8d4a277de5576eda25fd72e77da0c04ad853413bde95ee7cd0568292610fdcb",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-example-junos-pyez-program-c-e0c3a096.md",
+  "harvested": "2026-08-10"
+}

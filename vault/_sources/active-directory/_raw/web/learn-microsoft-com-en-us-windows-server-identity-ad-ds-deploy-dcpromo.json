@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/dcpromo",
+  "domain": "active-directory",
+  "title": "DCPROMO answer file syntax | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-08-04",
+  "captured_ts": "20250804110336",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SOXO4NDKM3SKL4ZEKWO52TTEL3FDHFCV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fd2662565f5c8f3f672a66f5d04858aef54a11a26931b0c619a1cf2b7ab4dc98",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-dcpromo.md",
+  "harvested": "2026-08-10"
+}

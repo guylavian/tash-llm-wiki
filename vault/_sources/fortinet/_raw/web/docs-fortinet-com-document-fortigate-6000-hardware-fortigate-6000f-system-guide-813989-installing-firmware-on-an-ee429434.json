@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/813989/installing-firmware-on-an-individual-fpc",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-01-23",
+  "captured_ts": "20210123043541",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7LRXIJAADHAMTXAYMSKFZJO2YYUMEFHR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e77b048987111c81b477c71b02648c916952e569807394a95cf5eef20b089c22",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-813989-installing-firmware-on-an-ee429434.md",
+  "harvested": "2026-08-10"
+}

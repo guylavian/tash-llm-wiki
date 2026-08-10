@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/essential/132799_microsoft_azure_stack_hci.html",
+  "domain": "commvault",
+  "title": "Microsoft Azure Stack HCI",
+  "label": "Commvault product documentation",
+  "captured": "2021-09-17",
+  "captured_ts": "20210917044745",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "R26NDSNQ4OUJZIY5QGNAN7VSBZNCVGPU",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "37fb9aa9ba3980800ae48ec729bcbaf4c83812a99590d0ba1a41d9c8a8938d54",
+  "body_file": "documentation-commvault-com-11-21-essential-132799-microsoft-azure-stack-hci-html.md",
+  "harvested": "2026-08-10"
+}

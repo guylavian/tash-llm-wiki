@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/traffic-mgmt-qfx/topics/topic-map/shared-buffer-pool.html",
+  "domain": "juniper-junos",
+  "title": "Increase Shared Buffer Pool by Reducing Dedicated Buffer | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-05",
+  "captured_ts": "20260305150902",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277207.7/warc/CC-MAIN-20260305132033-20260305162033-00988.warc.gz",
+  "warc_digest": "YOLQ6RZYUYZDYNTSRFI5CSYTI5OCL3YO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7c5be2a9269ba0e0eb8d6f6f5cb0f508931eaf8d8c71de333607ccb7306635b4",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-traffic-mgmt-qfx-topics-topic-map-shared-buffer-pool-html.md",
+  "harvested": "2026-08-10"
+}

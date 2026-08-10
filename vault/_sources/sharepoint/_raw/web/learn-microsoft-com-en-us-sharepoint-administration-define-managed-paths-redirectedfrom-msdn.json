@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/define-managed-paths?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Define managed paths in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219024244",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866131.86/warc/CC-MAIN-20260219022152-20260219052152-00591.warc.gz",
+  "warc_digest": "Y7WYAWECRF25HYRFY7IRFGMKY73ZDFXV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2b198a9ea0dd43dd776997ec882e12fb3e7aadc8d35f612eb5c37a7d1c811085",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-define-managed-paths-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

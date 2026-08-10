@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/autodiscover?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Autodiscover service in Exchange Server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610133743",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4LGIRJUDYYJSJSQH6VX22STBYBBH3IQU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b97b600b0a7e0f21ba15fe000834e14db77f8150606f52bbee0c9cb6e08316a7",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-autodiscover-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

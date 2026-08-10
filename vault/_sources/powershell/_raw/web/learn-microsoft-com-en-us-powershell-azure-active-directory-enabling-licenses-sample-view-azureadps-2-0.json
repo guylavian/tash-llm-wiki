@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/enabling-licenses-sample?view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Assigning licenses to a user | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-08-31",
+  "captured_ts": "20250831013704",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LKBAHCW5PVO6XGHDOLZZV3ENCV67X6V3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2d6761070be5e6fd45df6ede252fe19d8e30a199cef4e8331094dbdb7e30a2af",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-enabling-licenses-sample-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

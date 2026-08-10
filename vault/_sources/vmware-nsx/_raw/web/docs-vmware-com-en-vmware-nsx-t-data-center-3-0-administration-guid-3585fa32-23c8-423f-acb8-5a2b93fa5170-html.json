@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-3585FA32-23C8-423F-ACB8-5A2B93FA5170.html",
+  "domain": "vmware-nsx",
+  "title": "Attach a DHCP Server to a Logical Switch in Manager Mode",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218214003",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NUK3LLPXMABU65WPQWE2PXHLB3XQAD2K",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a1882393282f096871dd0022e07411bca3a08c8329b21852009b20963193cf5c",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-3585fa32-23c8-423f-acb8-5a2b93fa5170-html.md",
+  "harvested": "2026-08-10"
+}

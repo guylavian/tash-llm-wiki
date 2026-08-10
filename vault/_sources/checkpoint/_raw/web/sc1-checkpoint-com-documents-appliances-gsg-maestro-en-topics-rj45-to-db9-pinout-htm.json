@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/RJ45-to-DB9-Pinout.htm",
+  "domain": "checkpoint",
+  "title": "RJ45 to DB9 Harness Pinout",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-07-12",
+  "captured_ts": "20240712041507",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TR52KE5L7LBCCWONY54UXCTQOH67FWJR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ee06d26466ed93cb2e6cd25b7b79404c42934a190d6650548ab56e41fb0a4611",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-rj45-to-db9-pinout-htm.md",
+  "harvested": "2026-08-10"
+}

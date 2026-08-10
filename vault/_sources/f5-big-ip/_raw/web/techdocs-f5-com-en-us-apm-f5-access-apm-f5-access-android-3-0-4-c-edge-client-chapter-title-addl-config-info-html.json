@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-android-3-0-4/c_edge_client_chapter_title_addl_config_info.html",
+  "domain": "f5-big-ip",
+  "title": "Additional Access Policy Manager Configuration Information",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-10-06",
+  "captured_ts": "20251006181754",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C6MD2KONJN3B2XKDJOLLINWY2OW73O6H",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3d2f7fc8ffd9fbae6b18e297f8460dd4a9343d8262cfec74017957b68491390d",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-android-3-0-4-c-edge-client-chapter-title-addl-config-info-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/130233/fortigate-6000-v6-0-9-special-features-and-limitations",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-11-28",
+  "captured_ts": "20221128220739",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2P5PWTDS7SXRKN6GWIRWI7GTFGEYB762",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "97e26cae1d4aa4507dfe2f52bfc4c742a6b7392f5aab5abc9b7c9a2463fac6e4",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-130233-fortigate-6000-v6-0-9-special-fe-17e80016.md",
+  "harvested": "2026-08-10"
+}

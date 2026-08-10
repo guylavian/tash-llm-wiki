@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/direction-edit-services-application-identification.html",
+  "domain": "juniper-junos",
+  "title": "direction | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618141306",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866462.92/warc/CC-MAIN-20260618132354-20260618162354-00356.warc.gz",
+  "warc_digest": "YWERANSHYZUAP7USA6LAKYAPXXEICIC6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "901c461f1471f5984340b6e5d1befc3d6aec8782a6ed6741700c741815343bcd",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-direction-edit-service-37cb8d68.md",
+  "harvested": "2026-08-10"
+}

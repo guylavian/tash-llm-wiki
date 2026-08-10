@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/9.1_release_notes/index",
+  "domain": "rhel",
+  "title": "9.1 Release Notes Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-04-26",
+  "captured_ts": "20240426000117",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UEZ6R4JR73MH2JAELIOJU44AMST7A4PF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "df5f5973968e12616431293b67c6242fd7eb52f0bd188e9d09699c0275536d15",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-9-1-release-notes-index.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-16-7/ce-xe-16-7-book/ce-iccp-multichass-vlan-red.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Fuji 16.7.x - ICCP Multichassis VLAN Redundancy [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418172259",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909304.44/warc/CC-MAIN-20260418154413-20260418184413-00669.warc.gz",
+  "warc_digest": "UDTXEI6WXOOM63OC6AAN76C6NK36APOC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d4b56e6c77ce29ab2caa7da9fd7df97de7af6c278e8e6d123bc8b744cd425751",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-16-7-ce-xe-16-7-book-ce-iccp-multichass-vlan-red-html.md",
+  "harvested": "2026-08-10"
+}

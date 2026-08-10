@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Network-Security/FullProtectionMode.htm",
+  "domain": "checkpoint",
+  "title": "Full Protection Mode",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610125108",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00415.warc.gz",
+  "warc_digest": "HORATYXLF5HBOCQBHFL7HVYCYMXRANNZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a2c00bff3722b369d1558f234881e49b54390e76793a55c8ea40ea5f7d84d515",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-network-security-fullprotectionmode-htm.md",
+  "harvested": "2026-08-10"
+}

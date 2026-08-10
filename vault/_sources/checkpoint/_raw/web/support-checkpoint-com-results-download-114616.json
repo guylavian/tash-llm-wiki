@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114616",
+  "domain": "checkpoint",
+  "title": "CloudGuard Network Security Gateway Blueprint for Nutanix Calm",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419092304",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909379.39/warc/CC-MAIN-20260419072330-20260419102330-00872.warc.gz",
+  "warc_digest": "35R7WI4NUJ4EYI5UICJ36EPVPYS67ECL",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0425d1a0e740e7811327c6044f0f43e164fd1a27e5aa7743b841a68d2c99db14",
+  "body_file": "support-checkpoint-com-results-download-114616.md",
+  "harvested": "2026-08-10"
+}

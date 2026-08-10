@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/15-mt/atm-15-mt-book/atm-15-mt-book_chapter_010101.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS Release 15M&T - Configuring LAN Emulation [Cisco IOS 15.5M&T] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-08",
+  "captured_ts": "20260608061247",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572356.36/warc/CC-MAIN-20260608042447-20260608072447-00623.warc.gz",
+  "warc_digest": "3FIYO25Y6UW2QHXBFKTIQYEV4IIU5BKY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d9ee470e3369c4f8ad8c981082badd192d34f39c5703baed90ed9db53f1355c1",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-15-mt-atm-15-mt-book-atm-15-mt-book-chapter-010101-html.md",
+  "harvested": "2026-08-10"
+}

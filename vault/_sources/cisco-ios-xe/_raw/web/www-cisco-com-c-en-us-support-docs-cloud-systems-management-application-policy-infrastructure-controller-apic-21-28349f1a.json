@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/214520-guide-to-collect-tech-support-and-tac-re.html",
+  "domain": "cisco-ios-xe",
+  "title": "Guide to Collect ACI Tech Supports and TAC Requested Outputs - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-07-25",
+  "captured_ts": "20230725032517",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EPDYAGCJOI3DUVEQLHXOEGX7ICKGN6YN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "57d5276c28bb269ad7aa03d18b6e578cc288287816fdaebd3b6a6af85be9c35c",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-21-28349f1a.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/managing_systems_using_the_rhel_9_web_console/index",
+  "domain": "rhel",
+  "title": "Managing systems using the RHEL 9 web console Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-11-12",
+  "captured_ts": "20231112081157",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IH6CBKGONPRONDR5MSQFU2XXOIHXDJ5N",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fce07471de59d70a48c0b9642de8d7e101e11017ec0799680645bc2b818927d4",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-managing-systems-using-the-rhel-9-w-cc53c218.md",
+  "harvested": "2026-08-10"
+}

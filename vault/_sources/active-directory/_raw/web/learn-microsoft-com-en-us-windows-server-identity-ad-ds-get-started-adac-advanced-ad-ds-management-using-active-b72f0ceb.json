@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/Advanced-AD-DS-Management-Using-Active-Directory-Administrative-Center--Level-200-?WT.mc_id=5003815",
+  "domain": "active-directory",
+  "title": "Advanced AD DS Management Using Active Directory Administrative Center (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-07",
+  "captured_ts": "20260307224717",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277568.49/warc/CC-MAIN-20260307201953-20260307231953-00523.warc.gz",
+  "warc_digest": "SRKB7ZUN67YNOJFTYGBNGXO55MM4G4JY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d5f05530e031d51695b275c4cbf20f51ac5f848d1d24322c9918e418f99dd419",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-adac-advanced-ad-ds-management-using-active-b72f0ceb.md",
+  "harvested": "2026-08-10"
+}

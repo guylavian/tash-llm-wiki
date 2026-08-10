@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-CE230BC3-0612-473F-BCEF-D07E7D31E673.html",
+  "domain": "vmware-vsphere",
+  "title": "The Alert Column on the Inventory Page Shows a Warning",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-07-02",
+  "captured_ts": "20220702151121",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CIEOU2VYPA2GH3NS5FI2OFAAFRC535XN",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "115fced1a85b56eba562796653675588f5626ed60f41c5f3534bfa244435e4a5",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-ce230bc3-0612-473-8d4d6f1e.md",
+  "harvested": "2026-08-10"
+}

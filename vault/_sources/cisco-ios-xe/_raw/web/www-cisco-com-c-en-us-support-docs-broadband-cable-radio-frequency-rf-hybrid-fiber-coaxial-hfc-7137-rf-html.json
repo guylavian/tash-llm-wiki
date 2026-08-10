@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/broadband-cable/radio-frequency-rf-hybrid-fiber-coaxial-hfc/7137-rf.html",
+  "domain": "cisco-ios-xe",
+  "title": "Determining RF or Configuration Issues on the CMTS - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-07",
+  "captured_ts": "20260607181642",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CQ77CQZ64QAA5UUFTDKTDOW6TOEM3DTE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2ee9b71c965b666f6684b047888c485119f9b9ccaf73fd41086c6953279ea7f0",
+  "body_file": "www-cisco-com-c-en-us-support-docs-broadband-cable-radio-frequency-rf-hybrid-fiber-coaxial-hfc-7137-rf-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/pg-viprion-2200.html",
+  "domain": "f5-big-ip",
+  "title": "Platform Guide: VIPRION 2200",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2023-06-24",
+  "captured_ts": "20230624114646",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YLVPMSSDPNE3RGDOUHMBC4L2KLUWK6S7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1fb59a2ceea688b810021b83ec6e5c2249a75bd388eb50335ae6337ae0e6025f",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-manuals-product-pg-viprion-2200-html.md",
+  "harvested": "2026-08-10"
+}

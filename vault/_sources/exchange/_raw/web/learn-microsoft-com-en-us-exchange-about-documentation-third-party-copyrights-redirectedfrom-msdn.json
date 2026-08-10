@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/about-documentation/third-party-copyrights?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Exchange Server: Third-party copyright notices | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612203004",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572799.54/warc/CC-MAIN-20260612195118-20260612225118-00870.warc.gz",
+  "warc_digest": "5HMBRMPVN3CND6OH245BZXN7VXP24D75",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d8404e683a8fc00d232c74180b0e91d7fd775a68be1f7e0c2278fa6c928898aa",
+  "body_file": "learn-microsoft-com-en-us-exchange-about-documentation-third-party-copyrights-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

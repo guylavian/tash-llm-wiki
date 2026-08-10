@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/edge-transport-servers/configure-without-edgesync?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Configure internet mail flow through Edge Transport servers without using EdgeSync | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309205011",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277769.5/warc/CC-MAIN-20260309202252-20260309232252-00891.warc.gz",
+  "warc_digest": "7YPIFB6H4CUAHBNXXWONHTZYZU32PNAF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c756c5e82eb2844543bb783a16eaae4d097344c4420c9c28486898a32f5326a2",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-edge-transport-servers-configure-without-edgesync-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

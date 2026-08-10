@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1.1/Cloud_Service/GUID-A0A36E6B-37F2-460A-8AC4-9377DD559500.html",
+  "domain": "vmware-nsx",
+  "title": "About This Guide",
+  "label": "VMware NSX documentation",
+  "captured": "2023-02-05",
+  "captured_ts": "20230205073147",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3E23SE55GWOYXJATXBXUBWKWBN7LJH7M",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d3892c13bd380db1af6c8fb689e7439183d2e15ff5d880078742f1aa8ff7dff8",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-1-cloud-service-guid-a0a36e6b-37f2-460a-8ac4-9377dd559500-html.md",
+  "harvested": "2026-08-10"
+}

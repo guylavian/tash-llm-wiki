@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/ad-ds-getting-started",
+  "domain": "active-directory",
+  "title": "AD DS Getting Started | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-06-08",
+  "captured_ts": "20230608080420",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OPHYEFGUCULVGOEBEKXXO2Y4S4K6MTQ5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aeafc2234d93da6e7ce607f745180a2a31e48a8fe4865920559f1383aecccb1d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-ad-ds-getting-started.md",
+  "harvested": "2026-08-10"
+}

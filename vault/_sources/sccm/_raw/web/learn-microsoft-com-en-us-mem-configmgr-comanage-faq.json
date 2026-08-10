@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-01-21",
+  "captured_ts": "20250121094229",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VSI7R6Y7PIARWGHMZC5RHZ3Z6O7HXO56",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "02a360388ccd6e5cd28af8579d9a6663be891c65c955b23eda5fa42128dc4ad9",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-comanage-faq.md",
+  "harvested": "2026-08-10"
+}

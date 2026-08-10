@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-or-remove-a-service-application-connection-to-a-web-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Add or remove service application connections from a web application in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2025-11-10",
+  "captured_ts": "20251110045600",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3ICLWHYDSZJ2ZCBVQIBVEXA2VNIU4L3M",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f6b4a06c72603d711e3a78da88c281253da3adb94710ffc066de25d65bfa5cf4",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-or-remove-a-service-application-connection-to-a-web-appl-571412e6.md",
+  "harvested": "2026-08-10"
+}

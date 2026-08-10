@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cdp/configuration/xe-16-10/cdp-xe-16-10-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Discovery Protocol Configuration Guide, Cisco IOS XE Everest 16.10.x - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418170331",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909304.44/warc/CC-MAIN-20260418154413-20260418184413-00775.warc.gz",
+  "warc_digest": "H3DOOY7XDC5HEQRJWNRZB6QK6CAOJOQP",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d8ff9ad8d4bd10547df0611a42e8e510a23b84023f0546b3130ce59bebf42796",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cdp-configuration-xe-16-10-cdp-xe-16-10-book-html.md",
+  "harvested": "2026-08-10"
+}

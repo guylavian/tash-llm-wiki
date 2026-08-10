@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/capacity-management-and-sizing-for-sharepoint-server-2013?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Capacity management and sizing for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-16",
+  "captured_ts": "20260416182032",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909020.8/warc/CC-MAIN-20260416163105-20260416193105-00325.warc.gz",
+  "warc_digest": "TL6LIZDKBBLBTLYQN5H4YUMO5SCH3MNP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b6d29f6d74bf17d817426b2c7f58ec396079b65265a4a937f7f2d1487e8058f4",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-capacity-management-and-sizing-for-sharepoint-server-2013-re-b179b8e4.md",
+  "harvested": "2026-08-10"
+}

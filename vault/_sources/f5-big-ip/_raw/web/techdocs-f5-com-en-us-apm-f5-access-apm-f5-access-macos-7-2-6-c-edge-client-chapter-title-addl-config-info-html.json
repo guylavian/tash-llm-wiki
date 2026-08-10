@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-macos-7-2-6/c_edge_client_chapter_title_addl_config_info.html",
+  "domain": "f5-big-ip",
+  "title": "Additional Access Policy Manager Configuration Information",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-09",
+  "captured_ts": "20260509143304",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377174.53/warc/CC-MAIN-20260509125806-20260509155806-00812.warc.gz",
+  "warc_digest": "HSUQ4THWOZSOCT4HMPM7VTASRA2IZF26",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "627170e883eeae604af4fd75ff29bb94758b13592e4845c097c8e326ed041bff",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-macos-7-2-6-c-edge-client-chapter-title-addl-config-info-html.md",
+  "harvested": "2026-08-10"
+}

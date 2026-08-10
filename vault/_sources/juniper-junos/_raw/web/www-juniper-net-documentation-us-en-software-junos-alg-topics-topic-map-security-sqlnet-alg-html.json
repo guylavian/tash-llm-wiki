@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-sqlnet-alg.html",
+  "domain": "juniper-junos",
+  "title": "SQLNET ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521011600",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377112.37/warc/CC-MAIN-20260521004617-20260521034617-00217.warc.gz",
+  "warc_digest": "CNGQMWACUROMOKI3MSLNH2MK2MP6JHPP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3662d9e0b5faebe27fabe28abf0b69d38c062d715aff8b0ff91b04133cb2bd95",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-sqlnet-alg-html.md",
+  "harvested": "2026-08-10"
+}

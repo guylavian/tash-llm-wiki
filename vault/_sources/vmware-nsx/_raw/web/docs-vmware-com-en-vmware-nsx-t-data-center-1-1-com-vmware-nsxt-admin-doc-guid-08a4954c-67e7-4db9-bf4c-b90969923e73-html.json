@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-08A4954C-67E7-4DB9-BF4C-B90969923E73.html",
+  "domain": "vmware-nsx",
+  "title": "Management Plane",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-09",
+  "captured_ts": "20210509130659",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "A2OX6CPRR7GCPHPXSRVJWPKYWDXAJOAE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9ef5bff1762e2fab96fb5de11edb0153aa3ec233cf2e8044bacee8daad93da87",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-08a4954c-67e7-4db9-bf4c-b90969923e73-html.md",
+  "harvested": "2026-08-10"
+}

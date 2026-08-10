@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/commvault_for_managed_service_providers_msps.html",
+  "domain": "commvault",
+  "title": "Commvault for Managed Service Providers (MSPs)",
+  "label": "Commvault product documentation",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308115050",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZBBI3BKCRRFFGDXWBJCVEKZDTVQJKYYD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f8425ef6dd6ad7f8dbdde05f18a48d6c2725a1c2b6e14b2ef095bc50615f1a08",
+  "body_file": "documentation-commvault-com-11-40-software-commvault-for-managed-service-providers-msps-html.md",
+  "harvested": "2026-08-10"
+}

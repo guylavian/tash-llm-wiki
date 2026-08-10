@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/linux-virtual-machine-considerations",
+  "domain": "windows-server",
+  "title": "Linux Virtual Machine Considerations | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309130850",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277752.1/warc/CC-MAIN-20260309111132-20260309141132-00572.warc.gz",
+  "warc_digest": "TP7VMFFPNHO3ZVYZP5IOYD6T7XWZM6HZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "eec327b391b104d968d296f91880b5684ad93a715680fe26de19d5938dff6906",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-linux-virtual-mac-a77911e4.md",
+  "harvested": "2026-08-10"
+}

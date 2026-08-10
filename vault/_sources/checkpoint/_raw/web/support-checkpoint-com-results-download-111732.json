@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/111732",
+  "domain": "checkpoint",
+  "title": "https://support.checkpoint.com/results/download/111732",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2023-06-16",
+  "captured_ts": "20230616142706",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FTAFZEBVVNQ4AXLE5U3D2EKQNJ6FYBG3",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7159f9b50378af4cff96d802b10e91dc1b67634397681fa44d8d2c4da50ffafa",
+  "body_file": "support-checkpoint-com-results-download-111732.md",
+  "harvested": "2026-08-10"
+}

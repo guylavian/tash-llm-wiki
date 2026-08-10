@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/advanced-audit-policy-configuration?redirectedfrom=MSDN",
+  "domain": "active-directory",
+  "title": "Advanced Audit Policy Configuration settings | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-12",
+  "captured_ts": "20260712181254",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951611.53/warc/CC-MAIN-20260712172118-20260712202118-00066.warc.gz",
+  "warc_digest": "WPBKMVMCTMV4NLIFSPWOOX6S335TOHXH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5bf4404bb5ae2d17c89d55f0d21e809785eb0262d4c15f5f6691bb9ed56a83fd",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-advanced-audit-policy-confi-f8259581.md",
+  "harvested": "2026-08-10"
+}

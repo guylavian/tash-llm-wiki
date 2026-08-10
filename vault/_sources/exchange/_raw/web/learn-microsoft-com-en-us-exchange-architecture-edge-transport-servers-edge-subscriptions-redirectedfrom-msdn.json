@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/edge-transport-servers/edge-subscriptions?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Edge Subscriptions | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519011331",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681280.84/warc/CC-MAIN-20260518234655-20260519024655-00213.warc.gz",
+  "warc_digest": "SKPJQTCJ7X6KANYHV5VGTZUXC5XSIYQI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "90dde50b6d9b9fd395eb5ef64e71edfed3294d2d4e907a42c4017ef738876bc1",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-edge-transport-servers-edge-subscriptions-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

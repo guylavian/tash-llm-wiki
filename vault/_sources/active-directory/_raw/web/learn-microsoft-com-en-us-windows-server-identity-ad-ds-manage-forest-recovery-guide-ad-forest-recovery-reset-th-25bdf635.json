@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-reset-the-krbtgt-password",
+  "domain": "active-directory",
+  "title": "AD Forest Recovery - Reset the krbtgt password | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313043819",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278388.25/warc/CC-MAIN-20260313040106-20260313070106-00521.warc.gz",
+  "warc_digest": "BQDBGAJI2CGXGIGKHMFQBOKICEG5DU3E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "159029a2c5b8c230d06889b03ea04b270275cda9005457bea2f670c5fc22b2b6",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-forest-recovery-guide-ad-forest-recovery-reset-th-25bdf635.md",
+  "harvested": "2026-08-10"
+}

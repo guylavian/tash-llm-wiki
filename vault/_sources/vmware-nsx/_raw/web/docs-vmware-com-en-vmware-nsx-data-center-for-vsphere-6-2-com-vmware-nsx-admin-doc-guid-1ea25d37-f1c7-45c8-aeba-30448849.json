@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-1EA25D37-F1C7-45C8-AEBA-A555ACC972BC.html",
+  "domain": "vmware-nsx",
+  "title": "Add an Edge Services Gateway",
+  "label": "VMware NSX documentation",
+  "captured": "2021-09-16",
+  "captured_ts": "20210916181216",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OHCJDIFDAP643H7XCMV5LXBRSSERVXMD",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ebef10e783d008e3265bd3d89158386e59030a81216a4bed4c8cad2d7597180c",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-1ea25d37-f1c7-45c8-aeba-30448849.md",
+  "harvested": "2026-08-10"
+}

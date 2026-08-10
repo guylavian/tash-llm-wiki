@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/App_for_Splunk/html_frameset.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/App_for_Splunk/html_frameset.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-08-26",
+  "captured_ts": "20240826110348",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HNM4PIMFONFOS7PL3JFFAUURKJFHBGLP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "85c6edf136e44c3c450ba30f9548452611fadf218092c18b5df0c1894707c655",
+  "body_file": "sc1-checkpoint-com-documents-app-for-splunk-html-frameset-htm.md",
+  "harvested": "2026-08-10"
+}

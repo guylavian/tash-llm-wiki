@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-traffic-management/10105-priorityqueuedrops.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshooting Output Drops with Priority Queueing - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518194438",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213680315.97/warc/CC-MAIN-20260518174101-20260518204101-00002.warc.gz",
+  "warc_digest": "H33ZIBJYPPVKAVHHXHO53GQPHQFT4H7B",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dc903956c187f77ff7d666bba403d5c5fe8f20a43a2d0b9aa9c650aacd78a7b4",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-traffic-management-10105-priorityqueuedrops-html.md",
+  "harvested": "2026-08-10"
+}

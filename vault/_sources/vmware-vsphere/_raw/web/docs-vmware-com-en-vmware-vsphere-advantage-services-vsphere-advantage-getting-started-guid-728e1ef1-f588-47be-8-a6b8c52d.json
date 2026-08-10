@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-getting-started/GUID-728E1EF1-F588-47BE-852B-5601D1C9BA55.html",
+  "domain": "vmware-vsphere",
+  "title": "Enable Updates for Your vCenter Server",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-06-25",
+  "captured_ts": "20220625203423",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M32PTYHIL65DN2EITCFKJQNOQBTXYMMT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "68d42869331732bc47bdb07be58422f7c9bf6e49ec5caa47ff42d96c84375aa3",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-getting-started-guid-728e1ef1-f588-47be-8-a6b8c52d.md",
+  "harvested": "2026-08-10"
+}

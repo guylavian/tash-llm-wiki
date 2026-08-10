@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CDT/v1.7.1/Content/Topics/Introduction-to-CDT.htm",
+  "domain": "checkpoint",
+  "title": "Central Deployment Tool (CDT) v1.7.1 Administration Guide",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-10-20",
+  "captured_ts": "20211020142408",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NBESNXLH54WSBVBG2XI7LZIKZ65TL52T",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d24500c54a92784de38f461cf6b3e9fea52160a5fefa120aac9010b4e3ae5861",
+  "body_file": "sc1-checkpoint-com-documents-cdt-v1-7-1-content-topics-introduction-to-cdt-htm.md",
+  "harvested": "2026-08-10"
+}

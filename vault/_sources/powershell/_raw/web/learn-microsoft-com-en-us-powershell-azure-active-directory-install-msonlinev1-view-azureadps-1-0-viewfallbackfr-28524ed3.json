@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/install-msonlinev1?view=azureadps-1.0&viewFallbackFrom=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Install MSOnline | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2024-10-11",
+  "captured_ts": "20241011053500",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M5ALYC2YHWIZE2ILUZJCVW3HYJR4QIRY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "240cd7aed539ffa10b3e0582c61a7c8a89539a73abbd32ea86dbecdb131e6bea",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-install-msonlinev1-view-azureadps-1-0-viewfallbackfr-28524ed3.md",
+  "harvested": "2026-08-10"
+}

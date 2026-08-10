@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-express/200575-WAAS-Express-APPNAV-XE-using-AAA-Command.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS Express/APPNAV XE using AAA Command Authorization - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-04-01",
+  "captured_ts": "20230401174222",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XQ3DM4NX43DTDFRNCJVA7ITZPCPGTSIW",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "848637995a5d67a332fc34acb19e9502e4581dc05eb0cded38d349d57a90f65e",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-express-2-4af029e6.md",
+  "harvested": "2026-08-10"
+}

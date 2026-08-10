@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/access_commvault_storage_using_nfs_protocol_01.html",
+  "domain": "commvault",
+  "title": "Access Commvault Storage Using NFS Protocol",
+  "label": "Commvault product documentation",
+  "captured": "2025-07-20",
+  "captured_ts": "20250720064647",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BFEP7DOF5N76RMWQFZOGCPQ7ETAGRDBW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a4d8eef63195cce557efd7526293d2942e8e849765ea58946dc4085812608e97",
+  "body_file": "documentation-commvault-com-11-20-access-commvault-storage-using-nfs-protocol-01-html.md",
+  "harvested": "2026-08-10"
+}

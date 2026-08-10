@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1.1/Cloud_Service_Release_Notes/GUID-0FF26973-94A2-43AA-BE7C-E943B3F5B086.html",
+  "domain": "vmware-nsx",
+  "title": "Release Notes",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-17",
+  "captured_ts": "20241217185821",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LGFLMKV3WP4SV55UG7Z4DNXQZN2S7JZX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "49563a73ad2bc00ad7bbf8e39842bad22c67b71dfa1804d93f769017f0bb4ab1",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-1-cloud-service-release-notes-guid-0ff26973-94a2-43aa-546b68c6.md",
+  "harvested": "2026-08-10"
+}

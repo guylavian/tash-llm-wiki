@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/edge-transport-servers/edge-subscriptions?view=exchserver-2016",
+  "domain": "exchange",
+  "title": "Edge Subscriptions | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414035613",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908784.42/warc/CC-MAIN-20260414015447-20260414045447-00776.warc.gz",
+  "warc_digest": "CZJ2TLHAXAUZKHPIOKVDGOZNQ7NTCFRN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4b4ed43a7b8494db3d409128b2371c1795b4f1b78bb1ef3f0d630281b5a8a9ba",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-edge-transport-servers-edge-subscriptions-view-exchserver-2016.md",
+  "harvested": "2026-08-10"
+}

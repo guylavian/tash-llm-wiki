@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-55BAFCCC-6DE9-4650-A17F-5494A4BE9ABE.html",
+  "domain": "vmware-nsx",
+  "title": "License Expiry Alerts",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-27",
+  "captured_ts": "20220527124355",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HPHY27JP3RQ7F322NNHXZZQ57FRDKYXI",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c278a5184d1d74b2bb4849b335a98f9a21f54b6aa4c1f5f2468ed49cf827deac",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-55bafccc-6de9-4650-a17f-54-f9c9e220.md",
+  "harvested": "2026-08-10"
+}

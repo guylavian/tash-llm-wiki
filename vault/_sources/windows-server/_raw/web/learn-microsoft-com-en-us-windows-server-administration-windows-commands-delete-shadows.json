@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/delete-shadows",
+  "domain": "windows-server",
+  "title": "delete shadows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616010151",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573581.17/warc/CC-MAIN-20260615225029-20260616015029-00690.warc.gz",
+  "warc_digest": "3FGBWEXOT4UAZRPZM7CTAH3JDQGJF7XK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d0bf70b00dfb2524ebbaa160974a9fa5401994896a053f88204bf804889b2d10",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-delete-shadows.md",
+  "harvested": "2026-08-10"
+}

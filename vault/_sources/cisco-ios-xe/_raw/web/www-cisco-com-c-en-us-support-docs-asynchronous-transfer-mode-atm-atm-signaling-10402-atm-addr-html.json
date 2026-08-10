@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/10402-atm-addr.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/10402-atm-addr.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-05-23",
+  "captured_ts": "20230523055318",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OONGGKY664JRNHKTUE4IOIZJNE4A2VUY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "dcb472267989e715d79e4cee180d30265e013a04ca0be8173b9e4afcc3828065",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-10402-atm-addr-html.md",
+  "harvested": "2026-08-10"
+}

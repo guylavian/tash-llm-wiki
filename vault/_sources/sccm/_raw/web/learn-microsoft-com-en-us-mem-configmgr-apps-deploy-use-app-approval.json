@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/app-approval",
+  "domain": "sccm",
+  "title": "Approve applications - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-04-16",
+  "captured_ts": "20240416142126",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "V3DCYME6IXPQVVSACUEFBVOPS5A4Z2TI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1a0c589f7ed016746c7d623d85d64057ced2d040f96e9da40ae073c0d650d0cd",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-app-approval.md",
+  "harvested": "2026-08-10"
+}

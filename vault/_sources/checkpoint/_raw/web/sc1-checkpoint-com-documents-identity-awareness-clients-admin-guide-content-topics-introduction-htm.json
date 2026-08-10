@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Identity_Awareness_Clients_Admin_Guide/Content/Topics/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "Introduction to Identity Awareness",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-06-13",
+  "captured_ts": "20240613161016",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "R7IT73ACMFXNCA24F2O27NKU7V4OE2B3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "656cf170351da0ac397066622ca9cb46480c291c94d55c455ba2ab23e7cea1e9",
+  "body_file": "sc1-checkpoint-com-documents-identity-awareness-clients-admin-guide-content-topics-introduction-htm.md",
+  "harvested": "2026-08-10"
+}

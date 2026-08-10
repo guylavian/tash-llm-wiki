@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/administration",
+  "domain": "sharepoint",
+  "title": "Administration of SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2025-11-18",
+  "captured_ts": "20251118181516",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B2WQ22XK5MUUIYW2TSLWKYOISW57YSJH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0893ab117a9d94e3e7a1643cbbfa8ff004f09f9a6f269aef686bb472b07c3761",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-administration.md",
+  "harvested": "2026-08-10"
+}

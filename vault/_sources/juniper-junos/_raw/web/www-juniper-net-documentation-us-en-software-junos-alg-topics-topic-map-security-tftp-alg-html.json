@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-tftp-alg.html",
+  "domain": "juniper-junos",
+  "title": "TFTP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415132344",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908893.6/warc/CC-MAIN-20260415120952-20260415150952-00258.warc.gz",
+  "warc_digest": "UIWA5LBRUCZHULLGIC2CB4DWBEJYW2M5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "83c14c9917a37371563f11153345655f86eb14f16aef802d81adacc9317f76b2",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-tftp-alg-html.md",
+  "harvested": "2026-08-10"
+}

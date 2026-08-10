@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-1388AFFA-381C-4597-9614-C9586644EE3B.html",
+  "domain": "vmware-vsphere",
+  "title": "Collecting Logs",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-06-27",
+  "captured_ts": "20220627201123",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PX7TJXKNRAY2MSINHOSHT46M62RMFOD3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "22b442f15c57766c8c4c2f4c034e76d56d3912fe7b306bcee305e08ef19e84b0",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-1388affa-381c-459-47f60842.md",
+  "harvested": "2026-08-10"
+}

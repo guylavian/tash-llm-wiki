@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Workload-Protection/Workload-Protection-Serverless-Functions.htm",
+  "domain": "checkpoint",
+  "title": "Workload Protection",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309144600",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00770.warc.gz",
+  "warc_digest": "JDAG2CVO56ZCY45RHLNYREGNGLH4N56Q",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a5e59755d8e0f04f00cb7ae23c534ce52834f3655c2d08b3f4565a379c14c0fb",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-workload-protection-workload-protection-serverless-f-639cbe43.md",
+  "harvested": "2026-08-10"
+}

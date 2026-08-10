@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-B7063BA0-9644-4AE6-888C-804A92124E33.html",
+  "domain": "vmware-nsx",
+  "title": "Mapping LDAP or TACACS+ Users to Roles",
+  "label": "VMware NSX documentation",
+  "captured": "2022-08-14",
+  "captured_ts": "20220814010323",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YIMCVPTE6FTCS3K7KXOKFI24AJZVJUOU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "73fddb03aa428f1b2f3434ff891208cfdaeeb97c319d7269fa29108ca92ca59f",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-b7063ba0-9644-4ae6-888c-80-50fef4b8.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/ltm-implementations-11-6-0/25.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Configuring the BIG-IP System as a Reverse Proxy Server",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2022-07-06",
+  "captured_ts": "20220706131129",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7XO5BBH3PH6NIYHRHKZGMPDYCGCJH2X6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "418dd3a58d02840556c05c3000802d1cbf94607e41c1aad21053b1bec733d85c",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-manuals-product-ltm-implementations-11-6-0-25-html.md",
+  "harvested": "2026-08-10"
+}

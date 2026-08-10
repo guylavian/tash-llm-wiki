@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/299450/fortigate-6000f-back-panel",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-01-23",
+  "captured_ts": "20210123045457",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YL3AV5VC6NNXWFBOEHYDMEXIFTOIAJIL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b3b660a8a9edae9edc07fce09f6ef11a9fc6601c783c6a1ae58bc10c18847310",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-299450-fortigate-6000f-back-panel.md",
+  "harvested": "2026-08-10"
+}

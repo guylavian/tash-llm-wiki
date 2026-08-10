@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/how-to-enable",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/how-to-enable",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-13",
+  "captured_ts": "20250313195235",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NQRBCWUJPVILEX7QYZPOV2QFRVMNVK6U",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "948047ff914a132eeb041d6b8373f5183b279b4470f121a04c55837d677b15b7",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-comanage-how-to-enable.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/index-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "index (Applications) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-17",
+  "captured_ts": "20260317131931",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687559862.94/warc/CC-MAIN-20260317112635-20260317142635-00075.warc.gz",
+  "warc_digest": "27UZTJM2XKYJHAUEABIWDNEU3W5PHWLZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d0b8c4d6899c7e15f6209b7ac9a24cc4cc623b36da8b0c80c307a36957a83f53",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-index-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

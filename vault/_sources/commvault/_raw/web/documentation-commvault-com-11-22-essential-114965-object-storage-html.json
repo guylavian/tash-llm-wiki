@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/114965_object_storage.html",
+  "domain": "commvault",
+  "title": "Object Storage",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026211953",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "S2W4PBDPSGF2QENGQG2Z24TU2YTGZ3WI",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2846524aceb9c6b2ef08d29484a4dbe3af11baf0e5d9f2fc51f6177918dea541",
+  "body_file": "documentation-commvault-com-11-22-essential-114965-object-storage-html.md",
+  "harvested": "2026-08-10"
+}

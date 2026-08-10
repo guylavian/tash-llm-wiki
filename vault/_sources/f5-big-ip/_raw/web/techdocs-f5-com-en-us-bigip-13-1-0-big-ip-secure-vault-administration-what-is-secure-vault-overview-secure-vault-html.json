@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-secure-vault-administration/what-is-secure-vault/overview-secure-vault.html",
+  "domain": "f5-big-ip",
+  "title": "Overview: Secure Vault administration",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513094951",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377589.60/warc/CC-MAIN-20260513090400-20260513120400-00092.warc.gz",
+  "warc_digest": "B44ZKV2J4OUNVCREWUS4O3F4ANB76ZSP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "446594fc79a350988885f16f087e45cf36d2649acd9bb89974d1772070c00769",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-secure-vault-administration-what-is-secure-vault-overview-secure-vault-html.md",
+  "harvested": "2026-08-10"
+}

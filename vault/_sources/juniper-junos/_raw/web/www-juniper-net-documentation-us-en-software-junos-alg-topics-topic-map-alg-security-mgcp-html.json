@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/alg-security-mgcp.html",
+  "domain": "juniper-junos",
+  "title": "MGCP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415210043",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908913.4/warc/CC-MAIN-20260415182819-20260415212819-00569.warc.gz",
+  "warc_digest": "LJ4S2VH5VLAIMDCUI5GJ6I24QLR5MV35",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2e71d4075c9a6c1993faa5babd4d8a4ee13e08ee621fa99b9bc46f8f9df04f5b",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-alg-security-mgcp-html.md",
+  "harvested": "2026-08-10"
+}

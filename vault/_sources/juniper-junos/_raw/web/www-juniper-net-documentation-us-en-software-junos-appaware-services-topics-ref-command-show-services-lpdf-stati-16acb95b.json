@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/show-services-lpdf-statistics.html",
+  "domain": "juniper-junos",
+  "title": "show services local-policy-decision-function statistics | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417033015",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909086.24/warc/CC-MAIN-20260417015642-20260417045642-00434.warc.gz",
+  "warc_digest": "VPT3EXYBQ7RUSJGY6DCNSEOIBZKFIPY5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "44b65a54d83f4e46a31b4bf94b730b3ec63b1f4eada0095932c720266ca96d8c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-show-services-lpdf-stati-16acb95b.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-6/atm-xe-16-6-book/atm-vp-avg-tfc-rate-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Everest 16.6 - ATM VP Average Traffic Rate [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517220628",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZEN2Y6QOBY2LR47EPQJKUXNXNVOSDVGI",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2d60f865c557bcf9bc54b6cf10465a73f88c6c3267c77b0f20a73d7552789bd7",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-6-atm-xe-16-6-book-atm-vp-avg-tfc-rate-xe-html.md",
+  "harvested": "2026-08-10"
+}

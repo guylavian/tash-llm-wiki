@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/address-books/address-lists/use-recipient-filters-to-create-an-address-list",
+  "domain": "exchange",
+  "title": "Recipient filters for address lists in Exchange Online PowerShell in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-08-24",
+  "captured_ts": "20250824213604",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2REJWO4T3XPNA5KXDDEZGLNQ3QAXXVWG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1f47c8108799ba6009b0ecb2baf7b83aa5f3f1b456e1473726d56eece4d65fa1",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-lists-use-recipient-filters-to-create-an-address-list.md",
+  "harvested": "2026-08-10"
+}

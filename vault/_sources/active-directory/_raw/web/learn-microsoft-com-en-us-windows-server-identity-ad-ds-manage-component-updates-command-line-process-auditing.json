@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing",
+  "domain": "active-directory",
+  "title": "Command line process auditing | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-02-03",
+  "captured_ts": "20230203182612",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UZTP5CWIRO5KLWDJYIPD5FJEPWJJWSHN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "265d896265fc9e65cc79832bcc649fed97e5474444fb7cab031e54a18ea5fb9e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-component-updates-command-line-process-auditing.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/business-connectivity-services-overview?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Overview of Business Connectivity Services in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609030750",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "N5DMRAI6H6FU5EBUWLCFNYILPJ5HRFBP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4fab084be883f7a0ffb51d478b6b1b2d13acb8a7f1c596bf69b14ac037820ba3",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-business-connectivity-services-overview-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-sharepoint-server-2013-in-a-three-tier-farm",
+  "domain": "sharepoint",
+  "title": "Test Lab Guide Configure SharePoint Server 2013 in a three-tier farm - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306153526",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277429.10/warc/CC-MAIN-20260306134848-20260306164848-00054.warc.gz",
+  "warc_digest": "GQIGESOI5W5UWKIVBPQSKXM2SP64VCJQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fcb3dba1ebabbf1eb323d03141c501a7f9b6cbe27a692908ae6508a282be115f",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-sharepoint-server-2013-in-a-three-tier-farm.md",
+  "harvested": "2026-08-10"
+}

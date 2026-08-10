@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/manage_users.html",
+  "domain": "openshift",
+  "title": "Managing Users | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-03-03",
+  "captured_ts": "20210303122948",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZGTO4E7MUTKJVGXWP2KMFEIHSQQGV6K7",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "955b225bd568a64b759db976ed3b697203e12e743026b2179086996160dfd242",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-manage-users-html.md",
+  "harvested": "2026-08-10"
+}

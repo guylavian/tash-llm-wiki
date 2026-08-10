@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/connect-to-a-service-application-on-a-remote-farm",
+  "domain": "sharepoint",
+  "title": "Connect to service applications on remote farms in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606153625",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572198.16/warc/CC-MAIN-20260606125753-20260606155753-00259.warc.gz",
+  "warc_digest": "V2C4EXHO7LK6DGZANOCMRJIYUZVU64GL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b63404a97d54aebbd9edfd5201466e3a28efa44afe4b11b28c942b260fb984f5",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-connect-to-a-service-application-on-a-remote-farm.md",
+  "harvested": "2026-08-10"
+}

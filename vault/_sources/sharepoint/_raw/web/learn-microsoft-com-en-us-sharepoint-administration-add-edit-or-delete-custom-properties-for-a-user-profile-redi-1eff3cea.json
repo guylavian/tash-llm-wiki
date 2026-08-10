@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-edit-or-delete-custom-properties-for-a-user-profile?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Add, edit, or delete custom properties in SharePoint Server user profiles - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521141742",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VWRPAIMWFBZCHCOYZPX7UOO25S2APSX4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9e7caa59dc9bee2c0785d18f51ce416600b795c1848597700bba7d52a59a102a",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-edit-or-delete-custom-properties-for-a-user-profile-redi-1eff3cea.md",
+  "harvested": "2026-08-10"
+}

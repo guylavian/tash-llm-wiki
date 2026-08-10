@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_AntiBotAntiVirus_AdminGuide/index.html",
+  "domain": "checkpoint",
+  "title": "Introduction to Anti-Bot and Anti-Virus",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-10-31",
+  "captured_ts": "20231031181754",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EZK6J2JFOREIBOQHO6SCVCTHNPZZ46Z5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1cc039485f68126bb7536170251d1ff1c2946729407edf31ba31fd157c69422d",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-antibotantivirus-adminguide-index-html.md",
+  "harvested": "2026-08-10"
+}

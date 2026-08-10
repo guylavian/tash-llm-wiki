@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/active-manager-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Active Manager: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417165947",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909149.82/warc/CC-MAIN-20260417143000-20260417173000-00908.warc.gz",
+  "warc_digest": "7GCEFYVAOD5VIUSKQY6ERCSMBSQCJ37L",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f3e6ba4da19c1d4a082fd19718281592df05cf9ae6197bfd1243d2e651193876",
+  "body_file": "learn-microsoft-com-en-us-exchange-active-manager-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

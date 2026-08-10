@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-tables-and-views-overview.html",
+  "domain": "juniper-junos",
+  "title": "Understanding Junos PyEZ Tables and Views | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-01-24",
+  "captured_ts": "20260124122058",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EZY2NBNDSCLUTHUYUY6LOZ5DG6W5V4PF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "18b1a5079b11f2e854911aed845df58f3ac78fc38bc95a59a75c88430cce70ef",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-tables-an-96e0e40a.md",
+  "harvested": "2026-08-10"
+}

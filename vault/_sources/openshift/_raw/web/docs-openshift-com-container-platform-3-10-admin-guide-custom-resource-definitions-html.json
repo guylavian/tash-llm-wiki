@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/custom_resource_definitions.html",
+  "domain": "openshift",
+  "title": "Extending the Kubernetes API with Custom Resources | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-03-05",
+  "captured_ts": "20210305102034",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PQLZ4SZJCL43V3MVK7WV43SEY36ASWMB",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b0a41c8a0a74d4e520267300b808a44fc2a267d428de726be3b39f6cebaa72d7",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-custom-resource-definitions-html.md",
+  "harvested": "2026-08-10"
+}

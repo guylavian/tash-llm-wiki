@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/creating-login-pages-for-secure-application-access.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Creating Login Pages for Secure Application Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-10",
+  "captured_ts": "20210510225200",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OKWRGLTLZEIOCRYDV7LU3NATTL73VT3S",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1f29b98399cdaaf77b0f95d8d4040f135bac587e6f5673cbd1e9ecfb3c3ff151",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-creating-login-pages-for-secure-application-cb059f8d.md",
+  "harvested": "2026-08-10"
+}

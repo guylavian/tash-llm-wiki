@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/autoreseed-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "AutoReseed: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211123606",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506154.34/warc/CC-MAIN-20260211112802-20260211142802-00720.warc.gz",
+  "warc_digest": "PMWE7ZDCHHRCDWBMPL2UKAMTUJ4NTLK7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "29d8a4781ad7f3c351e085291abba1560abce049e2b5320259109c86aa8b10d9",
+  "body_file": "learn-microsoft-com-en-us-exchange-autoreseed-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1_WiFi6/EN/Content/Topics-V1-WiFi6/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1_WiFi6/EN/Content/Topics-V1-WiFi6/Introduction.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609212409",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ULOP6HTVH2DILLR5DFRWFMI6ADFT37RK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "53e9bef95b14a5443c33485c48bddd1280143d2a7b9f3b0914b0ddd5581d68c8",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v1-wifi6-en-content-topics-v1-wifi6-introduction-htm.md",
+  "harvested": "2026-08-10"
+}

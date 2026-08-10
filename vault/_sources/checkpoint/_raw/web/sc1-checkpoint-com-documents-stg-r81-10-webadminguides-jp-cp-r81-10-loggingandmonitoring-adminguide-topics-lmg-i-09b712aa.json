@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents-stg/R81.10/WebAdminGuides/JP/CP_R81.10_LoggingAndMonitoring_AdminGuide/Topics-LMG/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "はじめに",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2025-05-02",
+  "captured_ts": "20250502215829",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4CTBGQWJ76TMUGY6LB5ZB6DUT4R6S6UC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f1b25e074802048ea2fece9dec33723834efe2f1bd478ee7aa25e8a0f525d65f",
+  "body_file": "sc1-checkpoint-com-documents-stg-r81-10-webadminguides-jp-cp-r81-10-loggingandmonitoring-adminguide-topics-lmg-i-09b712aa.md",
+  "harvested": "2026-08-10"
+}

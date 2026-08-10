@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/alg-abstract.html",
+  "domain": "juniper-junos",
+  "title": "About This Guide | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721101135",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664244020.68/warc/CC-MAIN-20260721093648-20260721123648-00837.warc.gz",
+  "warc_digest": "LENRCGULSR5O5LVE4YOXIQDMUZO2RXR2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0ba74376d4fc6aa3effdcf7a8a62e34f1a9c99da4295320a69742af108787bf9",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-alg-abstract-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/clean",
+  "domain": "windows-server",
+  "title": "clean | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611182017",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572654.3/warc/CC-MAIN-20260611153841-20260611183841-00576.warc.gz",
+  "warc_digest": "3MIMRZF5WVYV5KDLQEXC5EBHRQXMSKO6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "159c534ed8ad01dda2fd1f8e727ae8b418ce226f1ffd95bf431c2dd875bb640e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-clean.md",
+  "harvested": "2026-08-10"
+}

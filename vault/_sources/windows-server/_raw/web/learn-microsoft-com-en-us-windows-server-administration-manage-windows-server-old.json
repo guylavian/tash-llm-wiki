@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/manage-windows-server-old",
+  "domain": "windows-server",
+  "title": "Manage Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-04-21",
+  "captured_ts": "20250421105424",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4P2EAGCVHOLVQHCJOPY576JOOM3QFLOZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fadde12c9335a6ee07db2464b37de90c65e01f2f10303b4a8deb1716f7f294f8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-manage-windows-server-old.md",
+  "harvested": "2026-08-10"
+}

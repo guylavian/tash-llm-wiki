@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.42/software/what_s_new.html",
+  "domain": "commvault",
+  "title": "What's New",
+  "label": "Commvault product documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209232331",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506035.28/warc/CC-MAIN-20260209224349-20260210014349-00621.warc.gz",
+  "warc_digest": "KMO7HK3UP53IWBRCVXQOB4JPINVDQNZQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0409ff5db53a8c12d3570b3905b4698feb236e2ed586a81526ded93a8e7f8c5d",
+  "body_file": "documentation-commvault-com-11-42-software-what-s-new-html.md",
+  "harvested": "2026-08-10"
+}

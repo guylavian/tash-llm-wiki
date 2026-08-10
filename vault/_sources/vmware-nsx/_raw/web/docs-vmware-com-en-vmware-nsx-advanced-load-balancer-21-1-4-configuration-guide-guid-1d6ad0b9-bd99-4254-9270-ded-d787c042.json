@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-1D6AD0B9-BD99-4254-9270-DEDB1A791979.html",
+  "domain": "vmware-nsx",
+  "title": "BGP Support in NSX Advanced Load Balancer for OpenShift and Kubernetes",
+  "label": "VMware NSX documentation",
+  "captured": "2023-01-28",
+  "captured_ts": "20230128071110",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IHDPE4FXTT2IOJW7JHVYUCA4JXYZGISE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1c3b2c16fa8f44cf7848bbb9d8e9a61938c24119ebc13decd499099d3c6c049a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-1d6ad0b9-bd99-4254-9270-ded-d787c042.md",
+  "harvested": "2026-08-10"
+}

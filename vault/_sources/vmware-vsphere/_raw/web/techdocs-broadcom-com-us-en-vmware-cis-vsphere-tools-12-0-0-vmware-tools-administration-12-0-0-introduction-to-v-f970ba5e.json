@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/12-0-0/vmware-tools-administration-12-0-0/introduction-to-vmware-tools/open-vm-tools.html",
+  "domain": "vmware-vsphere",
+  "title": "Open VM Tools",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611121252",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7DRLNSYLO7ZHPBGPABHTFHGLQLKNYSAN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1614078d3823b7d5ee545a1d7890f10957c2bb49437cf36dc8301acdd62bcc16",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-tools-12-0-0-vmware-tools-administration-12-0-0-introduction-to-v-f970ba5e.md",
+  "harvested": "2026-08-10"
+}

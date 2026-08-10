@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103047",
+  "domain": "checkpoint",
+  "title": "SmartConsole for Endpoint Security Server R80.10 / E82.40 and higher",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617095732",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687862106.87/warc/CC-MAIN-20260617091630-20260617121630-00888.warc.gz",
+  "warc_digest": "CGO6AMPSAQY32YV2KSMXEUPRZA4V2UDK",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e5355a57a17a7d043e75c0312c099412ec0bccefccb3dc392831447de9b782c4",
+  "body_file": "support-checkpoint-com-results-download-103047.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide",
+  "domain": "active-directory",
+  "title": "Active Directory Forest Recovery Guide | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306063939",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277388.54/warc/CC-MAIN-20260306044008-20260306074008-00061.warc.gz",
+  "warc_digest": "W3CCUW2JRFQY5EPFNZSAKXHPA6VNNA3X",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e3167184ec3908077de4c23ecb66ea2db91948407109fa9e3017da87c5e1c2a1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-forest-recovery-guide-ad-forest-recovery-guide.md",
+  "harvested": "2026-08-10"
+}

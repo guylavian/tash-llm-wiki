@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/end-backup",
+  "domain": "windows-server",
+  "title": "end backup | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422064340",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209857.79/warc/CC-MAIN-20260422041508-20260422071508-00549.warc.gz",
+  "warc_digest": "U2QO7AAGYR63D6OOGMJBHWVMO4LBRLOF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "31a0592eaf7512f7956781e413aa53d0a6c5b47d3e0211cbaac3c3b8aa23cadf",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-end-backup.md",
+  "harvested": "2026-08-10"
+}

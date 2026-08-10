@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/managing_projects.html",
+  "domain": "openshift",
+  "title": "Managing Projects | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-02-25",
+  "captured_ts": "20210225230859",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BUKINE74DMWPBJS4UYVC2BL3CG6NYUMH",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "be131ce5d1702caa30ecfd8b5b4ff3b0be8aa5bbca3c57df53c05de5ba0aacb6",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-managing-projects-html.md",
+  "harvested": "2026-08-10"
+}

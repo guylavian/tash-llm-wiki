@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-20E8C9BD-9767-4F2F-ABF8-F73016D3BEB9.html",
+  "domain": "vmware-nsx",
+  "title": "Add a Service Profile",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011216",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JYYFGMTQEHTIBETHSYK64GCQLVVYL6NX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a06ebe0d7be03824bb8c6d2ad7414edee008488db9aeae86fe92ef2a9fa43856",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-20e8c9bd-9767-4f2f-abf8-f73016d3beb9-html.md",
+  "harvested": "2026-08-10"
+}

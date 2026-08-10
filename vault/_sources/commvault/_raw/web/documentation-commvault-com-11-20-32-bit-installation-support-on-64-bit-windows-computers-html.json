@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/32_bit_installation_support_on_64_bit_windows_computers.html",
+  "domain": "commvault",
+  "title": "32-Bit Installation Support on 64-bit Windows Computers",
+  "label": "Commvault product documentation",
+  "captured": "2025-04-19",
+  "captured_ts": "20250419211130",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WL43FF7LLW3X2LBBHEUYFGSAXYQOMPNL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "72eedad1d3134d8ce28fb46eb79d3c27ce3ade2317bd38cff909cfc9d49750a7",
+  "body_file": "documentation-commvault-com-11-20-32-bit-installation-support-on-64-bit-windows-computers-html.md",
+  "harvested": "2026-08-10"
+}

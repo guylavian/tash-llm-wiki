@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-052E090E-D2A7-482D-A4BB-A3C65BAA1EC3.html",
+  "domain": "vmware-vsphere",
+  "title": "Troubleshooting",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218021009",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VA44NKGOVIMBK2RVHDOGJL5AMN7I5BA4",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b8e52b4f25d34811aba97e71c125b94530b26776f913274c4e77a059561d7f37",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-052e090e-d2a7-482d-a4bb-a3c65baa1ec3-html.md",
+  "harvested": "2026-08-10"
+}

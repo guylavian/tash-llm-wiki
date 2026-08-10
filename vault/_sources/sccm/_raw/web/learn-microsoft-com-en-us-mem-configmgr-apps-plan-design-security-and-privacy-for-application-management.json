@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/plan-design/security-and-privacy-for-application-management",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/plan-design/security-and-privacy-for-application-management",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-10-14",
+  "captured_ts": "20221014002805",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MYKENDE5Y3LGZAIGS44WQ3GCPU36I6K4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "96e00c58e8b17ba1a9f7a7df5c665b40e6d95854f67231a472b4aad0c910c152",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-plan-design-security-and-privacy-for-application-management.md",
+  "harvested": "2026-08-10"
+}

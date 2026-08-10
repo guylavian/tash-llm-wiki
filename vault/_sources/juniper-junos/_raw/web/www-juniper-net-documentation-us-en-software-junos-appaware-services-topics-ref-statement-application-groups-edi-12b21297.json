@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/application-groups-edit-services-application-identification.html",
+  "domain": "juniper-junos",
+  "title": "application-groups (Services Application Identification) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311104741",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278001.51/warc/CC-MAIN-20260311091257-20260311121257-00646.warc.gz",
+  "warc_digest": "FMH6636EJIQODF5RP6JXBALL3E45ZBXT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f89569f7a10739ea5e34c9fca196900dbf84ef68e9beb895ceba383274010db4",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-application-groups-edi-12b21297.md",
+  "harvested": "2026-08-10"
+}

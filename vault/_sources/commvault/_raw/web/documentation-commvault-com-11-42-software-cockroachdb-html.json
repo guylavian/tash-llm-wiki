@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.42/software/cockroachdb.html",
+  "domain": "commvault",
+  "title": "CockroachDB",
+  "label": "Commvault product documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614223907",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573258.12/warc/CC-MAIN-20260614215252-20260615005252-00897.warc.gz",
+  "warc_digest": "23KDHOTJRT3EZSAXXS23FIGWF5CHMFOH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c62f08ef1070632af01ce59617f37c71982fa5fb60f404f74d4387b4410a99e5",
+  "body_file": "documentation-commvault-com-11-42-software-cockroachdb-html.md",
+  "harvested": "2026-08-10"
+}

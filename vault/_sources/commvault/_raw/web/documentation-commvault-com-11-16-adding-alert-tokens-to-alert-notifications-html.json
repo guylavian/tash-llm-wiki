@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_alert_tokens_to_alert_notifications.html",
+  "domain": "commvault",
+  "title": "Adding Alert Tokens to Alert Notifications",
+  "label": "Commvault product documentation",
+  "captured": "2024-06-13",
+  "captured_ts": "20240613063058",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3USYHUBX6SVQLL2AMGEBYMLMI6WMW4EP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a286c711a8511f1552d744e958598d934b4e030aecdca9cc85c8f7c784689466",
+  "body_file": "documentation-commvault-com-11-16-adding-alert-tokens-to-alert-notifications-html.md",
+  "harvested": "2026-08-10"
+}

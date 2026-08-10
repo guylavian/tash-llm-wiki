@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Network-Security/AzureNSG.html",
+  "domain": "checkpoint",
+  "title": "Azure Network Security Groups",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-02-28",
+  "captured_ts": "20210228224307",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WIJD2L4G3YYKF2X3RAEYU2B5SIZ25NPT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "422970479bcb5e2260d9548c6136370f8075c738f38c4b74865ebb13b93b0b96",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-network-security-azurensg-html.md",
+  "harvested": "2026-08-10"
+}

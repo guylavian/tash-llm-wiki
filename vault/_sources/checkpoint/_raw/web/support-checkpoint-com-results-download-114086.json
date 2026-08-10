@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114086",
+  "domain": "checkpoint",
+  "title": "Script to Allow Remote Access VPN for Security Gateways R80.40 and higher (sk172909)",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2023-12-13",
+  "captured_ts": "20231213142406",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "73AVB2MN3UWE22QKDR543TFKTLNFDUR3",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b15cdae9fc3528f68b55fa071f41a7996dca06b0c0417f068ac90ddecdae6f78",
+  "body_file": "support-checkpoint-com-results-download-114086.md",
+  "harvested": "2026-08-10"
+}

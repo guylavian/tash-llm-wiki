@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/autopilot-enrollment",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/autopilot-enrollment",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-13",
+  "captured_ts": "20250313195232",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QLRJY4J5XLDHL47HOZOCXIG2KVYXDV5J",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e3856e4d70b0fc735b861c41172f42edac75d2d8da2a8f7ee49e839d355ea15f",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-comanage-autopilot-enrollment.md",
+  "harvested": "2026-08-10"
+}

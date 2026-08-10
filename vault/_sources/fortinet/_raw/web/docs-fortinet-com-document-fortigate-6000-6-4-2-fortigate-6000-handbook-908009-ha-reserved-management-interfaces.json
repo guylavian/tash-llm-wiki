@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.4.2/fortigate-6000-handbook/908009/ha-reserved-management-interfaces",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.4.2 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-11-05",
+  "captured_ts": "20211105145452",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "44H7U2AVYHYSOOFPKRROMJJCRDNBD3VM",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5a50022c8ef604448ee31c4257cbdbe244a513eb25f27a04c7045b30fd00f230",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-4-2-fortigate-6000-handbook-908009-ha-reserved-management-interfaces.md",
+  "harvested": "2026-08-10"
+}

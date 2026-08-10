@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-34D9E64D-7367-445E-B059-684A72E6253B.html",
+  "domain": "vmware-nsx",
+  "title": "User Authentication and Authorization",
+  "label": "VMware NSX documentation",
+  "captured": "2022-07-03",
+  "captured_ts": "20220703175919",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VTVMXBFM6RWMS5R7BZGV7NDPMTTGIWY5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d3d33910838b9bf3c5bcc9b33c1cdac3eb64add1aeb8ba5c0b9a808caf99181c",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-34d9e64d-7367-445e-b059-68-eeaa8246.md",
+  "harvested": "2026-08-10"
+}

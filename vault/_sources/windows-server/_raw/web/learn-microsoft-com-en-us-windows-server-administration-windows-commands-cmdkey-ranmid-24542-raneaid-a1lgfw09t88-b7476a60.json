@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmdkey?ranMID=24542&ranEAID=a1LgFw09t88&ranSiteID=a1LgFw09t88-hS..n7f9iCyFX3375i.O6g&tduid=(6c2627392451c87e9807364a42e6ef12)(256380)(2459594)(a1LgFw09t88-hS..n7f9iCyFX3375i.O6g)()",
+  "domain": "windows-server",
+  "title": "cmdkey | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414212126",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908812.57/warc/CC-MAIN-20260414203710-20260414233710-00714.warc.gz",
+  "warc_digest": "VUD27WGOFB2TIPZBVE4AIBPPL7O6FP2Q",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "02beccf552a00b96484534e4c4ffe267b984734f50669c6ff7bb30e06969258c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-cmdkey-ranmid-24542-raneaid-a1lgfw09t88-b7476a60.md",
+  "harvested": "2026-08-10"
+}

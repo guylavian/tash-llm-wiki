@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/113166",
+  "domain": "checkpoint",
+  "title": "Check Point Security Gateway Blink Image (Gaia Fast Deployment) for R80.40 (Take 294) for Quantum 3800, 6400, 6700, 7000, 16200, 16600HS, 28000, 28600HS appliances T309",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617224259",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687864556.88/warc/CC-MAIN-20260617214645-20260618004645-00431.warc.gz",
+  "warc_digest": "YUOFXGWBJSH5YQ32CCZGHCJFFXEAO3WU",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d2cc169394c6d3171eb8b429a57071a3fc2e2e68c82b836e25089e6e4000cf1a",
+  "body_file": "support-checkpoint-com-results-download-113166.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-app-groups",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-app-groups",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-11-27",
+  "captured_ts": "20241127013958",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MVCPUWQO55VR5V4A7VH2SDCAU7IXJVER",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8014d47ec95b48216e91ad9c45bb2e09c0005ba98e0049977c48afbe064c79f4",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-create-app-groups.md",
+  "harvested": "2026-08-10"
+}

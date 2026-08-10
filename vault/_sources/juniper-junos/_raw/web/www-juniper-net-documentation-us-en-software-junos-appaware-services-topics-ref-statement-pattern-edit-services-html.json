@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/pattern-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "pattern | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617135936",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687863316.94/warc/CC-MAIN-20260617122441-20260617152441-00805.warc.gz",
+  "warc_digest": "BWDBPEYXLBM5OE3LXTZP33ZCGNAN7PKI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a14f692988bba2b1fec4901de651fc0301925af70632f566012a06bb3b43ba16",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-pattern-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

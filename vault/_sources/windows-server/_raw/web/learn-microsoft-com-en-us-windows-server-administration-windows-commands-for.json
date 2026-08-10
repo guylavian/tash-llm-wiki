@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/for",
+  "domain": "windows-server",
+  "title": "for | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520215925",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377106.75/warc/CC-MAIN-20260520213931-20260521003931-00352.warc.gz",
+  "warc_digest": "ITV5HVNHK752DMDZCMGRGM6CFCJXUUXL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "78dd84c46087f8d5a4737d21b2c58ebfff6e892136e3b478849ef1b22afd5a80",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-for.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-32B9FB01-6376-40C0-B631-1F20B8FF7452.html",
+  "domain": "vmware-nsx",
+  "title": "Compliance Status Report Codes",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-25",
+  "captured_ts": "20220125161904",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RMZKP7AV3HII6PFBGUPPMAT4PLRFGBLK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "45ada910014e7ff412be21effb25823dd9760d3eee16afb769b075619281d5db",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-32b9fb01-6376-40c0-b631-1f20b8ff7452-html.md",
+  "harvested": "2026-08-10"
+}

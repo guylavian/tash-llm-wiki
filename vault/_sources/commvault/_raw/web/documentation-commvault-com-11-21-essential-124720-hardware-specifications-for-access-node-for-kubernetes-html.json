@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/essential/124720_hardware_specifications_for_access_node_for_kubernetes.html",
+  "domain": "commvault",
+  "title": "Hardware Specifications for the Access Node for Kubernetes",
+  "label": "Commvault product documentation",
+  "captured": "2021-01-26",
+  "captured_ts": "20210126104625",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7DK5HBTOUKXURGT4Z45QMIUVILS64WGZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c0592ac864bbb1ee14808f6d1a9e151487a62d8a5a24b101a27a7a09a5e1765",
+  "body_file": "documentation-commvault-com-11-21-essential-124720-hardware-specifications-for-access-node-for-kubernetes-html.md",
+  "harvested": "2026-08-10"
+}

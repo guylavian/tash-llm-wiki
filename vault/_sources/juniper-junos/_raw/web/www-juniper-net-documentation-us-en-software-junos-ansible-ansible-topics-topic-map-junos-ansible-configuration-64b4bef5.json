@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-configuration-retrieving.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Retrieve or Compare Junos OS Configurations | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308103914",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "D3S6HM5BRAMUAXOAONJNEP53AWJN4B2G",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bb649e03804c0095e4e45364851dad2a4d48b86d3ab67ed1928eb4d95b755935",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-configuration-64b4bef5.md",
+  "harvested": "2026-08-10"
+}

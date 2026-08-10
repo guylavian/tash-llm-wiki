@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/122510_using_labels_to_automatically_discover_applications_or_other_objects_for_kubernetes.html",
+  "domain": "commvault",
+  "title": "Using Labels to Automatically Discover Applications or Other Objects for Kubernetes",
+  "label": "Commvault product documentation",
+  "captured": "2021-08-05",
+  "captured_ts": "20210805165005",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XJFKRWLV5FC7WCPMQIPIOPNVU2YZ6AQU",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "64e3d4e5035374a1bd0000bedd9190035d49d75db1893b269a985bb8c7abf911",
+  "body_file": "documentation-commvault-com-11-22-essential-122510-using-labels-to-automatically-discover-applications-or-other-0ae31f83.md",
+  "harvested": "2026-08-10"
+}

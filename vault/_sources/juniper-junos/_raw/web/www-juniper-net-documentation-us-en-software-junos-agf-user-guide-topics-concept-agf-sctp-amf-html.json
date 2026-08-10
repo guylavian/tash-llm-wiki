@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-sctp-amf.html",
+  "domain": "juniper-junos",
+  "title": "SCTP on the AGF | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611192018",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572662.81/warc/CC-MAIN-20260611184605-20260611214605-00699.warc.gz",
+  "warc_digest": "IGA7MW2EPAET255OVOVNMC76KY64PLEQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f2561c782538c669776d611290f83721c224502bc2b85d4c8ec2fcf889467728",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-sctp-amf-html.md",
+  "harvested": "2026-08-10"
+}

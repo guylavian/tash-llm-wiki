@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/add-windows-server-essentials-as-a-member-server",
+  "domain": "windows-server",
+  "title": "Add Windows Server Essentials as a Member Server | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-12-02",
+  "captured_ts": "20241202111629",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "67WIY3VIH4UK54NNWRHLTU3WNRFWCNC3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fed5be742735d46c755f485f398ecb7d1aa5ce051c6b9fc068460161f8930888",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-add-windows-server-essentials-as-a-member-server.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Best_Practices/Cluster_Connectivity_Upgrade/toc.htm",
+  "domain": "checkpoint",
+  "title": "Contents",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2022-11-18",
+  "captured_ts": "20221118180321",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VRMJ36V6WSXMH7Q74DAFW7BL3HMJRNAR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7493dfd4f0384c0d828133d79b683be106e83a4c0b20278522fa15f6b6e7143c",
+  "body_file": "sc1-checkpoint-com-documents-best-practices-cluster-connectivity-upgrade-toc-htm.md",
+  "harvested": "2026-08-10"
+}

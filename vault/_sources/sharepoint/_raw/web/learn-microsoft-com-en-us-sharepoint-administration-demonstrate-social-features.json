@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/demonstrate-social-features",
+  "domain": "sharepoint",
+  "title": "Test Lab Guide Demonstrate Social Features for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311051344",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277939.69/warc/CC-MAIN-20260311031009-20260311061009-00900.warc.gz",
+  "warc_digest": "3FV3R2GJORT3J4TTVFOQ37YMFTUBGNVP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e5d692d2643e7f0c1df068552c53f0c1c52a0860c16d0d844ad16097e36f86a5",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-demonstrate-social-features.md",
+  "harvested": "2026-08-10"
+}

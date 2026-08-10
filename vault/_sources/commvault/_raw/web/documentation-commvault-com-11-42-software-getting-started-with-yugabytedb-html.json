@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.42/software/getting_started_with_yugabytedb.html",
+  "domain": "commvault",
+  "title": "Getting Started with YugabyteDB",
+  "label": "Commvault product documentation",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518034004",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213679103.88/warc/CC-MAIN-20260518022707-20260518052707-00496.warc.gz",
+  "warc_digest": "RNKYMIMVJMFTAK252PWCHRIATGPNS6PP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3e37f1d9ece1a2ae81fb7c43a03c10468c2f0a4f6e188e5d139bbeecbc7adcf5",
+  "body_file": "documentation-commvault-com-11-42-software-getting-started-with-yugabytedb-html.md",
+  "harvested": "2026-08-10"
+}

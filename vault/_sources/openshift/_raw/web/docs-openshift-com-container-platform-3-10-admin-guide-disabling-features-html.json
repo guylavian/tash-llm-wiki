@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/disabling_features.html",
+  "domain": "openshift",
+  "title": "Disabling Features using Feature Gates | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-25",
+  "captured_ts": "20211025143240",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "N2G6OTMNK4SBDOII4FQSFJBQL6COKHI5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "999f67a2c4189dbe9dd3d22034dd52a26509616c8d220029cdeff8af08ded4fc",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-disabling-features-html.md",
+  "harvested": "2026-08-10"
+}

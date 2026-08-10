@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/application-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "application (Defining) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719060027",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952069.24/warc/CC-MAIN-20260719053429-20260719083429-00885.warc.gz",
+  "warc_digest": "5RHAPKNVY5BQ65OBG7CVI4V5ZROL6P6O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "320db1bcf9d337bd940d08dc299760daa20670805182c1484cc87979195bccfa",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-application-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

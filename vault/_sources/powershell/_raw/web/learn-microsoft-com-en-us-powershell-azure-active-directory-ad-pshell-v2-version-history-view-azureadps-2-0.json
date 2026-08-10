@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/ad-pshell-v2-version-history?view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Azure Active Directory PowerShell for Graph: Version release history | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-12-05",
+  "captured_ts": "20251205115918",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XXVXGJ2YHAFUHPA43RFGK4OMTM7WM4MT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "74701a4d5ed52f22fd4fbfb12505e2450590064d3a8e5a833cb9e2a271e82c50",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-ad-pshell-v2-version-history-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

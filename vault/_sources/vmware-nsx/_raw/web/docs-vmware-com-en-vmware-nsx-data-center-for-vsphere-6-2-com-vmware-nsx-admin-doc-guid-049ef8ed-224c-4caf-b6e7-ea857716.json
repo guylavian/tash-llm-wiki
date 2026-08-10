@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-049EF8ED-224C-4CAF-B6E7-1CD063CCD462.html",
+  "domain": "vmware-nsx",
+  "title": "Guest Introspection",
+  "label": "VMware NSX documentation",
+  "captured": "2021-10-19",
+  "captured_ts": "20211019064148",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CLCRSC6YIGOA4JM22NZOHP47EPWIUOAZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fa90e9ee7e2cca2edbaa8c5defa53e574a26d8761cf8b73cafbf21e11ba7a5cb",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-049ef8ed-224c-4caf-b6e7-ea857716.md",
+  "harvested": "2026-08-10"
+}

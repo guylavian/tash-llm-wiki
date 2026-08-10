@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-secure-vault-administration/f5mku_utility_reference.html",
+  "domain": "f5-big-ip",
+  "title": "The f5mku utility: Reference",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508120428",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376806.31/warc/CC-MAIN-20260508104411-20260508134411-00694.warc.gz",
+  "warc_digest": "PBOE6ZA2NG3WSVZ2PZU7SS2AN5C5VV7B",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2bc75d8a80b8a1d79482b9a8c33cede240a7a3c8dfd08c0c755fc120319af33b",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-secure-vault-administration-f5mku-utility-reference-html.md",
+  "harvested": "2026-08-10"
+}

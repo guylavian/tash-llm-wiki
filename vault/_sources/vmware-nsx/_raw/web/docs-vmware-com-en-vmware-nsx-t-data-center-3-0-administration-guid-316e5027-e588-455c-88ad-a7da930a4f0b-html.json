@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-316E5027-E588-455C-88AD-A7DA930A4F0B.html",
+  "domain": "vmware-nsx",
+  "title": "Segments",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218173457",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H3INOC7NEHHGUADEIRUPBSIPYUZQXWGX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a9b807df249b776378cb91042d8a1cc73ee28d7a1ed2aff5f953316ab083fa37",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-316e5027-e588-455c-88ad-a7da930a4f0b-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-E58BB9FB-3BF5-4657-9F61-BD14E3189D3A.html",
+  "domain": "vmware-vsphere",
+  "title": "Use the Contextual Help",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218101346",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LQA6YBPW2L6FEFAERHBWNIYHPS53JG7W",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f7f80755d88e9f584580860aba7fa5e89479cbe8ec650b9e4850fbc68b69975c",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-e58bb9fb-3bf5-4657-9f61-bd14e3189d3a-html.md",
+  "harvested": "2026-08-10"
+}

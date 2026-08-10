@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/404.html",
+  "domain": "f5-big-ip",
+  "title": "https://techdocs.f5.com/404.html",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-22",
+  "captured_ts": "20260622135916",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SIYJKZOHNW4GDLEJFMJ4UGWURBQKMAKN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "94e8c22de9d95defadce2bb2dac37bdde6b6aab2099b47a6b502fac86bc26be8",
+  "body_file": "techdocs-f5-com-404-html.md",
+  "harvested": "2026-08-10"
+}

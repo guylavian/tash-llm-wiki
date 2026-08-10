@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-3DF37105-9653-4027-AB0F-D37BA8EF634C.html",
+  "domain": "vmware-nsx",
+  "title": "Monitor Traffic Redirection",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-06-26",
+  "captured_ts": "20220626092245",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IKYKH3J3DVKTI4KSWEX4755TK5TA2HJM",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "68a82eca24787d349a52654266e4281bc9996729fa5becb0fa22c7fc6ba79a1d",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-3df37105-9653-4027-ab0f-d37ba8ef634c-html.md",
+  "harvested": "2026-08-10"
+}

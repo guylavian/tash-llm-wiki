@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1.2/rn/VMware-NSX-T-212-Release-Notes.html",
+  "domain": "vmware-nsx",
+  "title": "VMware NSX-T 2.1.2 Release Notes",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-15",
+  "captured_ts": "20210615043429",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4BXDUP4P2GEOEKIPJ5K2ICYPOLYP6BKW",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "da760766ebfa44b0db2d134225a1a276555e2af57ab79b43cb08d3d43dc8f311",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-2-rn-vmware-nsx-t-212-release-notes-html.md",
+  "harvested": "2026-08-10"
+}

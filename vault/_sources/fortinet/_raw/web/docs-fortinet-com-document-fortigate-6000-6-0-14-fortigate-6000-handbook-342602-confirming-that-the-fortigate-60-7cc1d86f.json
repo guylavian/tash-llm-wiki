@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/342602/confirming-that-the-fortigate-6000-ha-cluster-is-synchronized",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-11-28",
+  "captured_ts": "20221128080211",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KP5XDE7H5GDATOISFMZ5NWAQ4K52AVLX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7e56ea9bbe7e76e9321c1a065d92570da2a5decf1b9587942ecc557ba2bd00c1",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-342602-confirming-that-the-fortigate-60-7cc1d86f.md",
+  "harvested": "2026-08-10"
+}

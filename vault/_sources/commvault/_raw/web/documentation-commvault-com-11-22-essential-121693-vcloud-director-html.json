@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/121693_vcloud_director.html",
+  "domain": "commvault",
+  "title": "vCloud Director",
+  "label": "Commvault product documentation",
+  "captured": "2023-11-26",
+  "captured_ts": "20231126145407",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ICI3PIMWH5OLZH4ODPWFSN63SBZIGSLO",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7c6e0d6463670310f619207ddb76507d4544c1c6c50a66a86ac1d0844927a1cf",
+  "body_file": "documentation-commvault-com-11-22-essential-121693-vcloud-director-html.md",
+  "harvested": "2026-08-10"
+}

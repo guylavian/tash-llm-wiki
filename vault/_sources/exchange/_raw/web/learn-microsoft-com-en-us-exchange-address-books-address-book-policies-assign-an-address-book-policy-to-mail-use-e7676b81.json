@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-book-policies/assign-an-address-book-policy-to-mail-users?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Assign an address book policy to users in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720013212",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952230.43/warc/CC-MAIN-20260719235946-20260720025946-00066.warc.gz",
+  "warc_digest": "FFLE64CMKOVIOZVTSQ4OXWGVVZ7USSMB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e6ab59023dc7f8797986552487156ac652f9ca450146cc930e14ecd2005ee7d0",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-book-policies-assign-an-address-book-policy-to-mail-use-e7676b81.md",
+  "harvested": "2026-08-10"
+}

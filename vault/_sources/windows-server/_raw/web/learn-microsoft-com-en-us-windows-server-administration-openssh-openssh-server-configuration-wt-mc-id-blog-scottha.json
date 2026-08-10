@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/OpenSSH/openssh-server-configuration?WT.mc_id=-blog-scottha",
+  "domain": "windows-server",
+  "title": "OpenSSH Server Configuration for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-01-01",
+  "captured_ts": "20260101081644",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "P7KRC32TX2X4GLQQVYZLJIFRGIJWCUT4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f2cc6b82084d73adcd3104d37b46b81adf3b5954be271398810750d149ef2abe",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-server-configuration-wt-mc-id-blog-scottha.md",
+  "harvested": "2026-08-10"
+}

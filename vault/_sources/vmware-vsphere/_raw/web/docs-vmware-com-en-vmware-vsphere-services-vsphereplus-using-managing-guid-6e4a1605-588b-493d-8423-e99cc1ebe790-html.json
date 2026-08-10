@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-6E4A1605-588B-493D-8423-E99CC1EBE790.html",
+  "domain": "vmware-vsphere",
+  "title": "Unable to View Data from a vCenter Server",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-08-08",
+  "captured_ts": "20220808165902",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3R73LG6CY2N7K2S3NCCUC7ULEWSNQI3E",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5f32d329b94633b510b6f6c226e9f3ce271f143f5b2e1aaaf3fb7d7dfcbf131c",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-6e4a1605-588b-493d-8423-e99cc1ebe790-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/MHO-140-Front-Panel.htm",
+  "domain": "checkpoint",
+  "title": "MHO-140 Front Panel",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521141525",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BQFWAGAMBDH26IZM6TY5BBMMLRLATZJ2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "348410495cd6447745c2c17d6624f0423869f8a7dd05ea2218d49e8fa32efb2d",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-mho-140-front-panel-htm.md",
+  "harvested": "2026-08-10"
+}

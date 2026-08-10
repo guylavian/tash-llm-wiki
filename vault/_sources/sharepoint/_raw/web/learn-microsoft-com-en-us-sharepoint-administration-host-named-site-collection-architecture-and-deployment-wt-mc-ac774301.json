@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/host-named-site-collection-architecture-and-deployment?WT.mc_id=M365-MVP-5002973",
+  "domain": "sharepoint",
+  "title": "Host-named site collection architecture and deployment in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413045935",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908721.20/warc/CC-MAIN-20260413040425-20260413070425-00272.warc.gz",
+  "warc_digest": "NEH5BYT2FGOBBAZ6HSHIECFER25GQEGP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "53f134890fc94f0f989c8f55311cb75e4ab320d5b8ef8b66525c0f23e9f86224",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-host-named-site-collection-architecture-and-deployment-wt-mc-ac774301.md",
+  "harvested": "2026-08-10"
+}

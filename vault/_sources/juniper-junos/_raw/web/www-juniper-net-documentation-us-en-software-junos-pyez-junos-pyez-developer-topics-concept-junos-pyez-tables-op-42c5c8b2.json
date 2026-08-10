@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-tables-op-predefined.html?ref=packetswitch.co.uk",
+  "domain": "juniper-junos",
+  "title": "Predefined Junos PyEZ Operational Tables (Structured Output) | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-07",
+  "captured_ts": "20260307145909",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YL7GGWZWPUUW4AEEIVQ3KK3GCRLC264Y",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "198c1b75940311a945b3c9a1452329a711c695d4058a522cc7a93f6d8296998b",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-tables-op-42c5c8b2.md",
+  "harvested": "2026-08-10"
+}

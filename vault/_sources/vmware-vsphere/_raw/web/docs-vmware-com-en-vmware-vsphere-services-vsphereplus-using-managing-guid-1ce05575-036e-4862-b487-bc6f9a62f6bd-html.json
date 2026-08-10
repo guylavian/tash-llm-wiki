@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-1CE05575-036E-4862-B487-BC6F9A62F6BD.html",
+  "domain": "vmware-vsphere",
+  "title": "View Configuration Drifts",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218072146",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LF6DAAYD364MASKILWZHV5II4RE5UP2M",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "40b02c99ff3681ca7970810efb03b4b83966df2c40971d55670d144a8902ad7a",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-1ce05575-036e-4862-b487-bc6f9a62f6bd-html.md",
+  "harvested": "2026-08-10"
+}

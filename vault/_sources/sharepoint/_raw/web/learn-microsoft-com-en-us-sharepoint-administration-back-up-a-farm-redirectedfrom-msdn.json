@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-farm?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Back up farms in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515013318",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LBAB23OAYZPX2ULZRKBHSBS6PFLYYOAQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "264b6c3db35de8dc59137f10d88c1a37c72ce49164e190cac914319d3c388bc8",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-a-farm-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

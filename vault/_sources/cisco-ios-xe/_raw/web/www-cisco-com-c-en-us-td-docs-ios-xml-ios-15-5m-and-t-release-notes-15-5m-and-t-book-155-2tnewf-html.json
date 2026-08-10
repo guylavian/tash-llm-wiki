@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-5m-and-t/release/notes/15-5m-and-t-book/155-2TNEWF.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cross Platform Release Notes for Cisco IOS Release 15.5M&T - Features and Important Notes for Cisco IOS Release 15.5(2)T [Cisco IOS 15.5M&T] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-04-04",
+  "captured_ts": "20250404112743",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G5TQESLGXQO7F2LRVKIF6Q3OMNIVMXRT",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "444b0ce7947e2588561822c1fe1c660fa8b09b50101899f478b7c3ab03c91749",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-5m-and-t-release-notes-15-5m-and-t-book-155-2tnewf-html.md",
+  "harvested": "2026-08-10"
+}

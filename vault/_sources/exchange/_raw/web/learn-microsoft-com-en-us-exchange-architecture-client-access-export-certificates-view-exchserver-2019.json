@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/export-certificates?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Export a certificate from an Exchange server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711115742",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951474.79/warc/CC-MAIN-20260711104018-20260711134018-00360.warc.gz",
+  "warc_digest": "5SFMCTGXAPJJ33DS5ET24QEKCQP26VHY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ff6f0d6ca790aa9cc286928354c812c610ea9626d1892411e7238cac4e5d94c6",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-export-certificates-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

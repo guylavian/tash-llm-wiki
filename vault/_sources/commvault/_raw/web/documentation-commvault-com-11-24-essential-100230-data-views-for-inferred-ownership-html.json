@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100230_data_views_for_inferred_ownership.html",
+  "domain": "commvault",
+  "title": "Data Views for the Inferred Ownership",
+  "label": "Commvault product documentation",
+  "captured": "2023-06-07",
+  "captured_ts": "20230607064504",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BWPRXXCDFCKPWH2FNWOPF7AFDVKQV7ZO",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a2ee26981e6dc5ca6ebae1ec4d29cef3c09b996245baf79f4099bf01034bc65d",
+  "body_file": "documentation-commvault-com-11-24-essential-100230-data-views-for-inferred-ownership-html.md",
+  "harvested": "2026-08-10"
+}

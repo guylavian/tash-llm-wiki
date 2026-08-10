@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/reviewing-the-domain-models",
+  "domain": "active-directory",
+  "title": "Reviewing the Domain Models | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-08",
+  "captured_ts": "20260208205404",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505906.10/warc/CC-MAIN-20260208190305-20260208220305-00688.warc.gz",
+  "warc_digest": "HJSEP45LQA6ZECXU6WLBLSS3JRZGNO6M",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ef250f90f90b0755a1338a460c2303d06a123115d66ac182081a03672dc7e92c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-reviewing-the-domain-models.md",
+  "harvested": "2026-08-10"
+}

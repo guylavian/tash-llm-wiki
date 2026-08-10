@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?tabs=powershell&pivots=windows-server-2025",
+  "domain": "windows-server",
+  "title": "Get started with OpenSSH Server for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313063402",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278388.25/warc/CC-MAIN-20260313040106-20260313070106-00959.warc.gz",
+  "warc_digest": "WNF4TAOS3ERBSSMZYU4RDQUZWWH3SVG7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "109c33bccf465a91e8c21700d8a775a705f320a7204f350990767bd6caa3464c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-install-firstuse-tabs-powershell-pivots-5654457b.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_apm/releasenotes/related/relnote-helper-apps-13-0-0.html",
+  "domain": "f5-big-ip",
+  "title": "F5 Helper Applications for Chrome, Firefox, and Edge Browsers for BIG-IP 13.0",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-03-17",
+  "captured_ts": "20250317054422",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "E5RK5BBC55VO4PN4HBMCED3ZZAGUOWIV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1f2c97a330fee6f11c5c1cfed83940995461f5e84f8ba20bb8cf0990e2b0e67d",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-apm-releasenotes-related-relnote-helper-apps-13-0-0-html.md",
+  "harvested": "2026-08-10"
+}

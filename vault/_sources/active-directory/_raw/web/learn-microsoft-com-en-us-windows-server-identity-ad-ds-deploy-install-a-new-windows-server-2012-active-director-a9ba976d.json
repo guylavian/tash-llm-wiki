@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-new-windows-server-2012-active-directory-child-or-tree-domain--level-200-?f=255&MSPPError=-2147217396",
+  "domain": "active-directory",
+  "title": "Install a New Windows Server 2012 Active Directory Child or Tree Domain (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-08-17",
+  "captured_ts": "20250817061718",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OVVK5I6ATGG2SVBHOU6D5FPOTIDM2GZL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "dd8f8a044930c888b0bfb689dd39c3c7ca38bdd329b831950d2be33bc641f475",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-a-new-windows-server-2012-active-director-a9ba976d.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-viva-engage-to-the-navigation-bar-for-sharepoint-server",
+  "domain": "sharepoint",
+  "title": "Add Viva Engage to the SharePoint Server navigation - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719082345",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952069.24/warc/CC-MAIN-20260719053429-20260719083429-00597.warc.gz",
+  "warc_digest": "7ZCGEQHY2IJBBZYKPN74ZDZRJUOR2C6E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f69c230261b8ed166b699c5ed90372904c452b3781152a89ea204d3017c17a89",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-viva-engage-to-the-navigation-bar-for-sharepoint-server.md",
+  "harvested": "2026-08-10"
+}

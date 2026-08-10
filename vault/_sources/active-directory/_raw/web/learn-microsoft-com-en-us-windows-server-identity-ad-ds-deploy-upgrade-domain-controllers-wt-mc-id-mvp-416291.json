@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers?WT.mc_id=MVP_416291",
+  "domain": "active-directory",
+  "title": "Upgrade domain controllers to a newer version of Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614101501",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573097.66/warc/CC-MAIN-20260614092242-20260614122242-00185.warc.gz",
+  "warc_digest": "J44SWDUS7T46RSLVMWU4YIWQ6X7AWYRN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ca4d15029b996e59e00c2b2bc047d07cd8e47f6de7e379e04751d1576dd09383",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-upgrade-domain-controllers-wt-mc-id-mvp-416291.md",
+  "harvested": "2026-08-10"
+}

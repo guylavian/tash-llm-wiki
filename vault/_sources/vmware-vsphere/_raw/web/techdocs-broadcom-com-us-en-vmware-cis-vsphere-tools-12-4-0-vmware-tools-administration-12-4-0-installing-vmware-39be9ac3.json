@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/12-4-0/vmware-tools-administration-12-4-0/installing-vmware-tools/manually-install-vmware-tools-on-windows-arm.html",
+  "domain": "vmware-vsphere",
+  "title": "Manually Install VMware Tools on Windows Arm",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611235756",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IJ33QOUOLNG2W5Q55OBBSYERG77CZYG3",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3a527d0676882ca4e4b78e40f6cdb5c60a9915cf7ee380711b9287cb03cbb0f3",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-tools-12-4-0-vmware-tools-administration-12-4-0-installing-vmware-39be9ac3.md",
+  "harvested": "2026-08-10"
+}

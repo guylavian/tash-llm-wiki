@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/122180",
+  "domain": "checkpoint",
+  "title": "Check Point HF For 1500 appliance series - Upgrade OpenSSL to fix CVE-2022-0778. Refer to sk178411",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313015139",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278362.35/warc/CC-MAIN-20260313005934-20260313035934-00217.warc.gz",
+  "warc_digest": "4FOFUFXK7LFVO4EFGNHKINJU2YI3CA3I",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8b2032e4efd52b56d3a8c06a751649fdbcb3620ec1b6b562f402f19c65734b03",
+  "body_file": "support-checkpoint-com-results-download-122180.md",
+  "harvested": "2026-08-10"
+}

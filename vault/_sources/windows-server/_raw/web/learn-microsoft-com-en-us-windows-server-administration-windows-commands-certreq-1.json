@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certreq_1",
+  "domain": "windows-server",
+  "title": "certreq | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719061016",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952069.24/warc/CC-MAIN-20260719053429-20260719083429-00043.warc.gz",
+  "warc_digest": "7BT5MUAR2WHEFHDJBKOXM4OFKJRLUCFC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5deea473c10ec9ff71ac2d2855dff389e52879cbc8b41d889bd23e502ad2c375",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-certreq-1.md",
+  "harvested": "2026-08-10"
+}

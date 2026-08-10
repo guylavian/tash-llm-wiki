@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx-cross-vcenter-install.doc/GUID-CFB0DC96-C329-490E-B2A9-D92C5704E853.html",
+  "domain": "vmware-nsx",
+  "title": "Install the NSX Manager Virtual Appliance",
+  "label": "VMware NSX documentation",
+  "captured": "2021-11-28",
+  "captured_ts": "20211128131232",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YUPZGOOONL64IMIU7XBHYMQP6ULU7R7I",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "027a55735c4a128cc323fd5096a7cb02bde21f6b64a6b16f5c3d923dd5f70729",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-cross-vcenter-install-doc-guid-cfb0dc96-844fb5b4.md",
+  "harvested": "2026-08-10"
+}

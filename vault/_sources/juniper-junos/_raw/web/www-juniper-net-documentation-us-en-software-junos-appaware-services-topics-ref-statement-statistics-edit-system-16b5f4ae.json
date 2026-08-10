@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/statistics-edit-system-services-lpdf.html",
+  "domain": "juniper-junos",
+  "title": "statistics (L-PDF) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219010210",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866101.97/warc/CC-MAIN-20260218231914-20260219021914-00641.warc.gz",
+  "warc_digest": "QRFXVY5XKKHQAVBFIXBTUNEYG7OUQQKK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0b6af58b216c2e523fd09a01f2b1c5ca15d38635ee9a676bf23ff16b7b1d02d1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-statistics-edit-system-16b5f4ae.md",
+  "harvested": "2026-08-10"
+}

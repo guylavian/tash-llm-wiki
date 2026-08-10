@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/128551",
+  "domain": "checkpoint",
+  "title": "CloudGuard WAF Gateway v1.8 for VMware vSphere",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210060340",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506064.11/warc/CC-MAIN-20260210045101-20260210075101-00715.warc.gz",
+  "warc_digest": "EH46SN6OX3KKOBBVZXIFNMT5BJGG2NC4",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e82efc75cb33760ff1f1370a45abf91621f09269b3be111f51a5952296c34518",
+  "body_file": "support-checkpoint-com-results-download-128551.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-2A75A102-518D-4D6C-B23D-877C421B1536.html?src=vmw_so_vex_dfrit_205",
+  "domain": "vmware-nsx",
+  "title": "Back Up NSX Manager Data",
+  "label": "VMware NSX documentation",
+  "captured": "2021-10-28",
+  "captured_ts": "20211028014917",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KREMLHVWMZEITJJ3KNROYAOLQ67S42DO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8788c254e8c35c2d1913e9d732cca328748f21743316a0f6b7975098c33e7cf8",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-2a75a102-518d-4d6c-b23d-0550bb99.md",
+  "harvested": "2026-08-10"
+}

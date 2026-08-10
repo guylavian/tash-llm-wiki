@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/show-application-identification-application-system-cache.html",
+  "domain": "juniper-junos",
+  "title": "show services application-identification application-system-cache | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415041949",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908881.15/warc/CC-MAIN-20260415025300-20260415055300-00770.warc.gz",
+  "warc_digest": "H5IW3DMWG6HN5S6UAGCAYHHFMWTSPAU5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "489455dffd837a8027041d7cdd08caba871989c4815d5cd7edea49fd01fa1825",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-show-application-identif-ce8023bd.md",
+  "harvested": "2026-08-10"
+}

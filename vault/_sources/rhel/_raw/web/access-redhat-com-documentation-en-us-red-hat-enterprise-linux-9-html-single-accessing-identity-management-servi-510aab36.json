@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/accessing_identity_management_services/index",
+  "domain": "rhel",
+  "title": "Accessing Identity Management services Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425225532",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "P7U7KCCOKPQB6KPWZGINICZRIBIUSKX7",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "24931bb998d6acd516ef7e1d8089f43c532ff34659794560eeb27217f1e2ca57",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-accessing-identity-management-servi-510aab36.md",
+  "harvested": "2026-08-10"
+}

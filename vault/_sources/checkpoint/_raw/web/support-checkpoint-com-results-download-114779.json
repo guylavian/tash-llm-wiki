@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114779",
+  "domain": "checkpoint",
+  "title": "Check Point Security Management Blink Image (Gaia Fast Deployment) for R80.40 for Smart-1 600-S/600-M/6000-L/6000-XL Appliances - Take 401",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618021301",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687865088.86/warc/CC-MAIN-20260618005342-20260618035342-00022.warc.gz",
+  "warc_digest": "CSBJUCBAMFD5PVRCRRYNLINGMLM4EHS4",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cdb21f9686f7e7774d66930e7b94f3818f83662ef5b063641565e80d833f352a",
+  "body_file": "support-checkpoint-com-results-download-114779.md",
+  "harvested": "2026-08-10"
+}

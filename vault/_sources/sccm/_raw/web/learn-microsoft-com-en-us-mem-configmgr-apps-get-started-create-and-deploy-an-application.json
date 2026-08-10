@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/get-started/create-and-deploy-an-application",
+  "domain": "sccm",
+  "title": "Create and deploy an application - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-23",
+  "captured_ts": "20250323133013",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JZBINI4LLHWV7NAY4QX5B4MOAAZIFBBZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1d871e4781d94a505906fd3faa68687218ce3d6e8edc1489195cdb1ec8889cf2",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-get-started-create-and-deploy-an-application.md",
+  "harvested": "2026-08-10"
+}

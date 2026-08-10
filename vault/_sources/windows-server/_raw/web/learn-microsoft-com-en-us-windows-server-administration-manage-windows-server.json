@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/manage-windows-server",
+  "domain": "windows-server",
+  "title": "Windows Server Management documentation | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-04",
+  "captured_ts": "20260704065432",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YY4T7F7UY52P2KCDBH3BXGGI55EGBVFW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "59f80050e0aa0d95c50c91117a3b70f0779c613f15f5361dc8da4375e6788186",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-manage-windows-server.md",
+  "harvested": "2026-08-10"
+}

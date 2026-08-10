@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Settings/Users-Roles.htm?tocpath=Settings%20%7C_____4",
+  "domain": "checkpoint",
+  "title": "Users & Roles",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218174736",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00975.warc.gz",
+  "warc_digest": "HLNIOG5AMC65FGAHJJ6IQXBZNHTDODRX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1d527dc877539b22d48b869fa88a491303d57e32535f325c635a64ddb0a3643c",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-settings-users-roles-htm-tocpath-settings-20-7c-4.md",
+  "harvested": "2026-08-10"
+}

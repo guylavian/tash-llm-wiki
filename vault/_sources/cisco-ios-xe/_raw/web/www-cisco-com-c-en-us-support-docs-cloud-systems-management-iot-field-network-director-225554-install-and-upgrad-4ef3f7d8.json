@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/iot-field-network-director/225554-install-and-upgrade-cisco-iot-field.html",
+  "domain": "cisco-ios-xe",
+  "title": "Install and Upgrade Cisco IoT Field Network Director with PostgreSQL - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415011728",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908819.34/warc/CC-MAIN-20260414234659-20260415024659-00023.warc.gz",
+  "warc_digest": "5MLRMSGI3CRWJE6WIR4XDIEY5KYCRU2I",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7fab4a9be1b4db3217fddca5d1e5fc2ee8b17ce5f85c13b7c57356bc9e5f6b68",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-iot-field-network-director-225554-install-and-upgrad-4ef3f7d8.md",
+  "harvested": "2026-08-10"
+}

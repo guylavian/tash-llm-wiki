@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/130912",
+  "domain": "checkpoint",
+  "title": "E88.10 Check Point Remote Access VPN Clients for ATM",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-06",
+  "captured_ts": "20260206233524",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505610.3/warc/CC-MAIN-20260206211956-20260207001956-00629.warc.gz",
+  "warc_digest": "ILPPDMM6XVL6HRASL64STTO4JV3UREN2",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b9e987f8875e5ce0f4ce6e899420df38e3278e83844b1624ff6dac485f91bc70",
+  "body_file": "support-checkpoint-com-results-download-130912.md",
+  "harvested": "2026-08-10"
+}

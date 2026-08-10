@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/demoting-domain-controllers-and-domains--level-200-?WT.mc_id=5003815",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/demoting-domain-controllers-and-domains--level-200-?WT.mc_id=5003815",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-10-10",
+  "captured_ts": "20231010011718",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GLDXNKOJATHBC4OKYD44R42F3XA6PTW4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5ee66df7fd14b33f37f8840948c712d90dbce3be0d2c43b484f50a49984d0829",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-demoting-domain-controllers-and-domains-level-200-4ebc3100.md",
+  "harvested": "2026-08-10"
+}

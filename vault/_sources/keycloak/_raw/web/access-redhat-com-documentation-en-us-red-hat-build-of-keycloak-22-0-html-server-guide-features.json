@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_guide/features-",
+  "domain": "keycloak",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_guide/features-",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-05-06",
+  "captured_ts": "20240506032346",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UDW7OD5IZJ6LJHLOK4RNN2PVEIHNHOGZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a143b1a7f83123155404d3e3156c9c01d64176527a873cbddde58b1254d4ea1a",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0-html-server-guide-features.md",
+  "harvested": "2026-08-10"
+}

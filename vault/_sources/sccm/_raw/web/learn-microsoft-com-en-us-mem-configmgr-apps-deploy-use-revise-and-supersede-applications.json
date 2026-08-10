@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/revise-and-supersede-applications",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/revise-and-supersede-applications",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-11-15",
+  "captured_ts": "20221115100451",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OG3QAB46444D6RS4QEURX7N4547HCDQF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "21b6cac19ba065023c623c9a181ef9c08ef5e48d9261cd0a378d94e5e08ce811",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-revise-and-supersede-applications.md",
+  "harvested": "2026-08-10"
+}

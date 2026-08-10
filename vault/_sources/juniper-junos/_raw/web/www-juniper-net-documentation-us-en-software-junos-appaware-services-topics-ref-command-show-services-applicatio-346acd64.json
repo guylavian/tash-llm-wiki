@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/show-services-application-identification-counter.html",
+  "domain": "juniper-junos",
+  "title": "show services application-identification counter | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613112846",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572877.37/warc/CC-MAIN-20260613112816-20260613142816-00260.warc.gz",
+  "warc_digest": "VJB3EZYIWUFHNSLHSB3CVKQ2D6AEQQZH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bc329a61169b2467f565c56839999ab815183aa15fe1b3155260a2efe95bb30e",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-show-services-applicatio-346acd64.md",
+  "harvested": "2026-08-10"
+}

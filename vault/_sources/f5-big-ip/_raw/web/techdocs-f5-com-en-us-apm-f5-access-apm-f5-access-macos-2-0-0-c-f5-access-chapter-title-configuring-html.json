@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-macos-2-0-0/c_f5_access_chapter_title_configuring.html",
+  "domain": "f5-big-ip",
+  "title": "Configuring Access Policy Manager for F5 Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513165902",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377607.45/warc/CC-MAIN-20260513151005-20260513181005-00186.warc.gz",
+  "warc_digest": "NVEJT3FFPUGB6XXETNMRSDNUUOGFBKDV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3ea072696e738497535e9a73f3c77cec9d8caef653b789465eef6bd7f4185fab",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-macos-2-0-0-c-f5-access-chapter-title-configuring-html.md",
+  "harvested": "2026-08-10"
+}

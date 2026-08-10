@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/security-application-identification-predefined-signatures.html",
+  "domain": "juniper-junos",
+  "title": "Install Application Signatures Package | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722171938",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664247357.85/warc/CC-MAIN-20260722160734-20260722190734-00530.warc.gz",
+  "warc_digest": "MGI4FNJMMLOKO2PFCSHDHMS6NRRZQTZR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d182d14df78887ba6220d5473bf3bed5cd1ce36d4d6b92a60fe1dc77df31b7dd",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-security-applicat-f20d3c15.md",
+  "harvested": "2026-08-10"
+}

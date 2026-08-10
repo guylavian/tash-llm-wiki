@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/command/bba-cr-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/command/bba-cr-book.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-01-30",
+  "captured_ts": "20260130095232",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MCGMYM2R36Q7ASL5GW6RJK6EA4GV7PQM",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "057dcac1a9acd640f0f906b7c25e8cfce28047e2b347159b976f0ea0e4a28b38",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bbdsl-command-bba-cr-book-html.md",
+  "harvested": "2026-08-10"
+}

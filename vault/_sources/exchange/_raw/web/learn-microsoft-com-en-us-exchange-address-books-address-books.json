@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-books",
+  "domain": "exchange",
+  "title": "Address books in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314233633",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687279054.57/warc/CC-MAIN-20260314220637-20260315010637-00100.warc.gz",
+  "warc_digest": "3ZKLEEBYVZBLGUFULDPAYYQ7ONEKVMTO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ec1ee4c3645aa7e3c886d5c65d250de6fcd4a82062e74d0dfd5ae87ad0ec3bc7",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-books.md",
+  "harvested": "2026-08-10"
+}

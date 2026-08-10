@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/kuryr.html",
+  "domain": "openshift",
+  "title": "Kuryr SDN Administration | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-17",
+  "captured_ts": "20211017182558",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F6X5YQNXUYYQXEPCQ44EHOTEDPQYEMDX",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2e1abda2d8b99b3a974059ea09498859789224b7440f3883da73aa7ec976c60a",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-kuryr-html.md",
+  "harvested": "2026-08-10"
+}

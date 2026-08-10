@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/related/eud-sf.html",
+  "domain": "f5-big-ip",
+  "title": "Field Testing F5 Hardware: F5 BIG-IP iSeries Platforms",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-07-12",
+  "captured_ts": "20260712090246",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951589.47/warc/CC-MAIN-20260712080722-20260712110722-00869.warc.gz",
+  "warc_digest": "NGYYMWNLWUJM4GUEF3RDSXENAK32F64R",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "982746d74a9638c40ee3c4e3cd64b9263b522e7594d0bf2650c0139e3e443279",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-related-eud-sf-html.md",
+  "harvested": "2026-08-10"
+}

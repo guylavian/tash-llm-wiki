@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cmd?ref=blog.gerardroche.com",
+  "domain": "windows-server",
+  "title": "cmd | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420101830",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909777.74/warc/CC-MAIN-20260420083801-20260420113801-00611.warc.gz",
+  "warc_digest": "TMMSEE6NM7O7LYZXA2RHVYXUIY5Z2U27",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "12ab2dac59b6807d28cf16ce41f5392ca14814ca439bc8a38ba35b853f326e83",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-cmd-ref-blog-gerardroche-com.md",
+  "harvested": "2026-08-10"
+}

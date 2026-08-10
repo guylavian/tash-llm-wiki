@@ -25,7 +25,7 @@ variable "name" {
 variable "vpc_mode" {
   description = "create = build a VPC; existing = attach to one the org already runs."
   type        = string
-  default     = "create"
+  default     = "existing"
 
   validation {
     condition     = contains(["create", "existing"], var.vpc_mode)
@@ -70,6 +70,17 @@ variable "egress_allowed_hosts" {
   ]
 }
 
+variable "manage_vpc_endpoints" {
+  description = <<-EOT
+    Whether this stack creates the D-15 ECR API/Docker and S3 endpoints. Keep true unless an
+    organization SCP reserves ec2:CreateVpcEndpoint for the central platform team. Setting
+    false does not satisfy D-15: Terraform retains the endpoint security group as a handoff
+    asset and reports null endpoint IDs until the platform team provisions them.
+  EOT
+  type        = bool
+  default     = true
+}
+
 # --- ingress (D-17) ---------------------------------------------------------------------------
 
 variable "corp_cidrs" {
@@ -84,7 +95,7 @@ variable "corp_cidrs" {
 
 variable "kubernetes_version" {
   type    = string
-  default = "1.31"
+  default = "1.36"
 }
 
 variable "node_instance_type" {
@@ -96,6 +107,34 @@ variable "node_count" {
   description = "Nodes in the single node group. This is NOT the replica count — see D-4."
   type        = number
   default     = 2
+}
+
+variable "node_min_size" {
+  description = "Minimum managed-node-group size. Zero permits the account's nightly after-hours shutdown automation."
+  type        = number
+  default     = 0
+}
+
+variable "node_max_size" {
+  description = "Maximum managed-node-group size; this is operational headroom, not application replica count."
+  type        = number
+  default     = 3
+}
+
+variable "cluster_endpoint_public_access" {
+  description = "Expose the AWS-managed EKS API endpoint so the operator can run kubectl; workload ingress remains internal."
+  type        = bool
+  default     = true
+}
+
+variable "cluster_endpoint_public_access_cidrs" {
+  description = "Operator CIDRs allowed to reach the public EKS API endpoint. Required and non-empty when public access is enabled."
+  type        = list(string)
+
+  validation {
+    condition     = length(var.cluster_endpoint_public_access_cidrs) > 0 && !contains(var.cluster_endpoint_public_access_cidrs, "0.0.0.0/0")
+    error_message = "cluster_endpoint_public_access_cidrs must be non-empty and must not expose the EKS API to 0.0.0.0/0."
+  }
 }
 
 variable "namespace" {

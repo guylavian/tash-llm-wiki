@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/ip-over-atm/10405-atm-bridging-faq.html",
+  "domain": "cisco-ios-xe",
+  "title": "Frequently Asked Questions About Bridging on ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-07-20",
+  "captured_ts": "20240720230659",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NUYK3NCKHX6KGT3CU766AYYEQ4YV2MG5",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "91f8a43be925fd4899bd24ce3d91979e1fd7e2157298618e0c7d229919961b5f",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-ip-over-atm-10405-atm-bridging-faq-html.md",
+  "harvested": "2026-08-10"
+}

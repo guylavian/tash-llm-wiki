@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/example/evpn-vxlan-ai-ml-dc.html",
+  "domain": "juniper-junos",
+  "title": "EVPN-VXLAN for AI-ML Data Centers | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314091953",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278899.75/warc/CC-MAIN-20260314084913-20260314114913-00805.warc.gz",
+  "warc_digest": "ISDB7A7Q2FXSPNMG24U4NCXYTKHBQSB6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b87c0fe4e35251fea63e2ee66b4b35cc27616b2c251af32c27417ba19bd47f82",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-example-evpn-vxlan-ai-ml-dc-html.md",
+  "harvested": "2026-08-10"
+}

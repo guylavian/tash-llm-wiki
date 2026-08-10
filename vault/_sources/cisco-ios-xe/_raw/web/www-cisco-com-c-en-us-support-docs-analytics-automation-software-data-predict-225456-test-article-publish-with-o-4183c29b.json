@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/analytics-automation-software/data-predict/225456-test-article-publish-with-other-type.html",
+  "domain": "cisco-ios-xe",
+  "title": "Test article publish with other type - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511094059",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ECOS2BD74JWFW5XKMRZGVRJRPGL3DFVD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "473f1e124856a5fd9c1783d30ee6a999422f9177cc41f37dd76361f9e4e1a3d5",
+  "body_file": "www-cisco-com-c-en-us-support-docs-analytics-automation-software-data-predict-225456-test-article-publish-with-o-4183c29b.md",
+  "harvested": "2026-08-10"
+}

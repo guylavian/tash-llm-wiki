@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-1C2212CC-CD18-452C-882E-2D47A364EDFA.html",
+  "domain": "vmware-vsphere",
+  "title": "Renew Subscriptions",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218075121",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OIVUPVCPD46BSCIVMDZO53GLJEOE7ISQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e62e5ea45b94c32dc91ca7cd0d7e3fa53c9e40b96acc04b72a5b0442a7ff202f",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-1c2212cc-cd18-452c-882e-2d47a364edfa-html.md",
+  "harvested": "2026-08-10"
+}

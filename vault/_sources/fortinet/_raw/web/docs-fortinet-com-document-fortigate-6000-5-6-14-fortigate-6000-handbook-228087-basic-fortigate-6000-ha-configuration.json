@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.14/fortigate-6000-handbook/228087/basic-fortigate-6000-ha-configuration",
+  "domain": "fortinet",
+  "title": "Basic FortiGate-6000 HA configuration | FortiGate-6000 5.6.14 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2024-05-22",
+  "captured_ts": "20240522174921",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FU224LGST3QDZ6KY24AEWNGIUHHCFTSI",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ccf4efd9722d17f0291e20acc7b83be4fa54eb19dc24b1305d2d171963fcf616",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-14-fortigate-6000-handbook-228087-basic-fortigate-6000-ha-configuration.md",
+  "harvested": "2026-08-10"
+}

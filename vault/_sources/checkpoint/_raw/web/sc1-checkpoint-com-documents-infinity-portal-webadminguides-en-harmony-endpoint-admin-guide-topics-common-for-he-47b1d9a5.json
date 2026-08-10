@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Harmony-Endpoint-Admin-Guide/Topics-Common-for-HEP-HB/Client_User_Interface_Settings.htm",
+  "domain": "checkpoint",
+  "title": "User Interface",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-06-30",
+  "captured_ts": "20240630150130",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6NOQTMDERI5R7UEPJG46EXVE7XD6JNE5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "43441331390f9a7083c1d1cbac5e74433106999d48ddc25865d7cbf98d3a23ee",
+  "body_file": "sc1-checkpoint-com-documents-infinity-portal-webadminguides-en-harmony-endpoint-admin-guide-topics-common-for-he-47b1d9a5.md",
+  "harvested": "2026-08-10"
+}

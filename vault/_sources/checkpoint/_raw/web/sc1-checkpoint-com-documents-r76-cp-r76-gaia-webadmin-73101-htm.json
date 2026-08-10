@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_Gaia_WebAdmin/73101.htm",
+  "domain": "checkpoint",
+  "title": "User Management",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-10-31",
+  "captured_ts": "20231031181631",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4GVELTLMH6DUHUZ467MUL3FFTODJWHMN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e7f4380fd7410589a186e4ed15259164de13b1655561725acafb1059e0eb1c20",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-gaia-webadmin-73101-htm.md",
+  "harvested": "2026-08-10"
+}

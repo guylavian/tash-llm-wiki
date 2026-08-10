@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1_WiFi6/EN/Content/Topics-V1-WiFi6/DSL-SFP.htm?TocPath=_____8",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1_WiFi6/EN/Content/Topics-V1-WiFi6/DSL-SFP.htm?TocPath=_____8",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609212418",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CEK3BZ4E5BJGLULCZJ4X37DGPHUI572K",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4921884328cd4c81b0e20a62de7e4551ff16fbe8178be740b24ea021beaae632",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v1-wifi6-en-content-topics-v1-wifi6-dsl-sfp-htm-tocpath-8.md",
+  "harvested": "2026-08-10"
+}

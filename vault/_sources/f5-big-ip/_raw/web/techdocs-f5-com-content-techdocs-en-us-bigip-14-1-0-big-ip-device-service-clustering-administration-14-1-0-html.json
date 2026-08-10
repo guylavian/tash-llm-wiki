@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/techdocs/en-us/bigip-14-1-0/big-ip-device-service-clustering-administration-14-1-0.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual: BIG-IP Device Service Clustering: Administration",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026204209",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CZQEYNXNJP7VJWKD5PJKS2ZT3MTFGHRF",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "17f7c5341b41f1e2b0caa796c3496a8afabb2746762adc50a9f675eebfaefad7",
+  "body_file": "techdocs-f5-com-content-techdocs-en-us-bigip-14-1-0-big-ip-device-service-clustering-administration-14-1-0-html.md",
+  "harvested": "2026-08-10"
+}

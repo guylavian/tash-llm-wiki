@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/E89.x/EN/Remote_Access_VPN_Clients_for_Windows_RN/Content/Topics-Remote_Access_VPN_Clients_for_Windows_RN/Release-Map.htm?tocpath=_____5",
+  "domain": "checkpoint",
+  "title": "Release Map",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417093759",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00242.warc.gz",
+  "warc_digest": "HFKDJHKJTKRLO2MFLEOJHLI7PFQZAPYD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6207dae9c336394821b836d288e761f0880d88ae2be5355af99ba19e1b8b810d",
+  "body_file": "sc1-checkpoint-com-documents-e89-x-en-remote-access-vpn-clients-for-windows-rn-content-topics-remote-access-vpn-622a7702.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/css-11000-series-content-services-switches/21303-css-dot1q.html",
+  "domain": "cisco-ios-xe",
+  "title": "802.1q Trunking on the CSS 11x00 Configuration Example - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-10-12",
+  "captured_ts": "20241012044106",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "N23TWTIRGYOWHMY3FIVBO2OPGRLEWOHT",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4e4072995317f12d009d40f778a5f970112b808de906b8619483d0217dd4de41",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-css-11000-series-content-services-switches-21-4d319710.md",
+  "harvested": "2026-08-10"
+}

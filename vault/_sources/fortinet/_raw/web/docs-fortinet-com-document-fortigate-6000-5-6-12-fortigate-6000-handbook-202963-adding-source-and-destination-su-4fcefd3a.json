@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.12/fortigate-6000-handbook/202963/adding-source-and-destination-subnets-to-ipsec-vpn-phase-2-configurations",
+  "domain": "fortinet",
+  "title": "Adding source and destination subnets to IPsec VPN phase 2 configurations | FortiGate-6000 5.6.12 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-05-14",
+  "captured_ts": "20250514052839",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CFWP4NOJYWPJKYYT7CJPSRMUCP75GNK2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b354531218633a065abde1ecda518e0b8ac54d7e9a703895969168c535220715",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-12-fortigate-6000-handbook-202963-adding-source-and-destination-su-4fcefd3a.md",
+  "harvested": "2026-08-10"
+}

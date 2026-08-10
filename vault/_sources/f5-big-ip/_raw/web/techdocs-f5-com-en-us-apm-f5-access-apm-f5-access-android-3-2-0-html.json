@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-android-3-2-0.html",
+  "domain": "f5-big-ip",
+  "title": "BIG-IP Access Policy Manager and F5 Access for Android 3.2.0",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314090543",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Q3XAPBYU5S635W5I4FVDO35H2WYZ3VG3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e519ce26562e3853ab3c0e9883bb211fd3b85909c2b0a6ce2695d3a42181b2ee",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-android-3-2-0-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-manager/add-servers-to-server-manager",
+  "domain": "windows-server",
+  "title": "Add Servers to Server Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615180655",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573381.9/warc/CC-MAIN-20260615163408-20260615193408-00372.warc.gz",
+  "warc_digest": "VOH7XHENAXDPQBRAPUX5NL4U7JJX7MQF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "63afce755e63322331c683055dc49490ee3c614c3afc9e5a7d5d78c8fdb32d85",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-manager-add-servers-to-server-manager.md",
+  "harvested": "2026-08-10"
+}

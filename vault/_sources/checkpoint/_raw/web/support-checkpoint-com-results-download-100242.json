@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/100242",
+  "domain": "checkpoint",
+  "title": "SmartConsole for Endpoint Security Server R80.30 for BitLocker / E82.00",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718145808",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952020.55/warc/CC-MAIN-20260718141315-20260718171315-00432.warc.gz",
+  "warc_digest": "DCROFSGE7C7FSTBIJWYPTGG5WW75NO4S",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c46eb8766801edc92c6e1033b4b871a49012ed2cb122736a0c2abdf8d802a19f",
+  "body_file": "support-checkpoint-com-results-download-100242.md",
+  "harvested": "2026-08-10"
+}

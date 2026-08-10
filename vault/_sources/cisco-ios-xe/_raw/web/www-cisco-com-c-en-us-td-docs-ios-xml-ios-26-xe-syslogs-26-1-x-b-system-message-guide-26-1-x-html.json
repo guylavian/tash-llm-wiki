@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/26_xe/syslogs/26-1-x/b-system-message-guide-26-1-x.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Message Guide for Cisco IOS XE 26.1.x - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513050419",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377561.52/warc/CC-MAIN-20260513025801-20260513055801-00566.warc.gz",
+  "warc_digest": "HKVMUR34RQXMNJW5TFTPTHHWRWQD6A2P",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1cfa783aaa2a4e517f918080c3befe20a0b44c0e384762472866ca966fc7f7d0",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-26-xe-syslogs-26-1-x-b-system-message-guide-26-1-x-html.md",
+  "harvested": "2026-08-10"
+}

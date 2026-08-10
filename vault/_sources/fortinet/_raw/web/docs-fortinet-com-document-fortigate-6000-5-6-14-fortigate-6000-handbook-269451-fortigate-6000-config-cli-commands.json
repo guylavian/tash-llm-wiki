@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.14/fortigate-6000-handbook/269451/fortigate-6000-config-cli-commands",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 config CLI commands | FortiGate-6000 5.6.14 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2024-02-21",
+  "captured_ts": "20240221175519",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6FE2CGSVFP6AXDENMU7WF6KTT2PSZMZE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c2116cb81c1f9e72afd9e762c03e12ca506e96232b1729287b21c2b7d1ef0510",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-14-fortigate-6000-handbook-269451-fortigate-6000-config-cli-commands.md",
+  "harvested": "2026-08-10"
+}

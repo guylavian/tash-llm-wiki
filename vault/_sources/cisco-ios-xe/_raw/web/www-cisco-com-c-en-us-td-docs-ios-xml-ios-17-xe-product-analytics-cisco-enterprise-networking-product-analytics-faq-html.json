@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/product_analytics/cisco_enterprise_networking_product_analytics_faq.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/product_analytics/cisco_enterprise_networking_product_analytics_faq.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-01-03",
+  "captured_ts": "20260103225754",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "P5BCRVZGHTDUZABQ3OPMNEMTZOUS54NJ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a346f43281ac721b02aa53b9f73b9122af4c89a49d04b50db2863e79fa1d4a4c",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-17-xe-product-analytics-cisco-enterprise-networking-product-analytics-faq-html.md",
+  "harvested": "2026-08-10"
+}

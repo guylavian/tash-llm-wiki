@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114389",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 for Quantum Smart-1 600-S/600-M/6000-L/6000-XL Management Appliances",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413235231",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YBMMEKXB7FZS4BUWHZ3CZ65VI75IIPDP",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aa0f59ab3cb0c72eb2b8324e3ac92776acbcc868538e8eb1b515a8315ba64a98",
+  "body_file": "support-checkpoint-com-results-download-114389.md",
+  "harvested": "2026-08-10"
+}

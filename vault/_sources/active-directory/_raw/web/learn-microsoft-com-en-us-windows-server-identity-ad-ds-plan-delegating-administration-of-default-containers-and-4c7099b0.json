@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/delegating-administration-of-default-containers-and-ous?WT.mc_id=MVP_416291",
+  "domain": "active-directory",
+  "title": "Delegating Administration of Default Containers and OUs | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-13",
+  "captured_ts": "20260213085353",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506292.4/warc/CC-MAIN-20260213061129-20260213091129-00370.warc.gz",
+  "warc_digest": "R3MOGV6FNEGBL4W7V77ZGFIMTJZLBH4W",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c67781eb2a267e84ce4c2adf168a2b0b89277d7cba275445a5bb0baca33393c5",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-delegating-administration-of-default-containers-and-4c7099b0.md",
+  "harvested": "2026-08-10"
+}

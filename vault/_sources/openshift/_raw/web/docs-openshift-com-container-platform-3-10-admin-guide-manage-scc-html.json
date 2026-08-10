@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/manage_scc.html",
+  "domain": "openshift",
+  "title": "Managing Security Context Constraints | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-23",
+  "captured_ts": "20211023175008",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CMZUC7GH6V3RZDGAHQEY2I2HZHATLIYN",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f69576784554f49805e99edb949461ed41f2d5283b2270338d614ca6baeb0096",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-manage-scc-html.md",
+  "harvested": "2026-08-10"
+}

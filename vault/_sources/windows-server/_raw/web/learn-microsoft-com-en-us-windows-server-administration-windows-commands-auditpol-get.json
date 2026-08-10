@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/auditpol-get",
+  "domain": "windows-server",
+  "title": "auditpol get | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719225519",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952202.8/warc/CC-MAIN-20260719205533-20260719235533-00748.warc.gz",
+  "warc_digest": "VJZIZADNZBPUCTPCOL7XRWWW5KFB6VD2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dd07973c90276fcb706be09b788bf44a8724a21313f34b7496694d9ded036406",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-auditpol-get.md",
+  "harvested": "2026-08-10"
+}

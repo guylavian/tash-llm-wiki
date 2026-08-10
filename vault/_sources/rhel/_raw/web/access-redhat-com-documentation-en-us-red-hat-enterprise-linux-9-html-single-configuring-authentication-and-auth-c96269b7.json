@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_authentication_and_authorization_in_rhel/index",
+  "domain": "rhel",
+  "title": "Configuring authentication and authorization in RHEL Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-04-22",
+  "captured_ts": "20240422172628",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZSMBMMFDNN3ZQXI4PLF4N3MO2UZBBC57",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7813564df2cc2573b7c3d6b5801fd300198d60b69d5a8f7e0194b25aa28fff47",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-authentication-and-auth-c96269b7.md",
+  "harvested": "2026-08-10"
+}

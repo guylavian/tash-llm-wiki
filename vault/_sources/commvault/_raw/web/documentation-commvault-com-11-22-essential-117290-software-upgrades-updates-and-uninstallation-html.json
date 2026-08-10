@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/117290_software_upgrades_updates_and_uninstallation.html",
+  "domain": "commvault",
+  "title": "Software Upgrades, Updates, and Uninstallation",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026213614",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4F3UZLZNHRYHYTLO2U2UZ2D2SVEKHAZL",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c82375acf92fe605ca270b4d413f79f80105a975badd20a2fbf03360b8f06862",
+  "body_file": "documentation-commvault-com-11-22-essential-117290-software-upgrades-updates-and-uninstallation-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/xe-16-11/bsm-xe-16-11-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Basic System Management Configuration Guide, Cisco IOS XE Gibraltar 16.11.x - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413090601",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908756.16/warc/CC-MAIN-20260413071237-20260413101237-00767.warc.gz",
+  "warc_digest": "SCPJZUCV4GGVFBECN7Y3ZLMSQO7Q5FEZ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b29b3567bd0b8a58cc1d8e48e2cbd86229eaa3d2404d5b7ff8fb276905a8d68f",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bsm-configuration-xe-16-11-bsm-xe-16-11-book-html.md",
+  "harvested": "2026-08-10"
+}

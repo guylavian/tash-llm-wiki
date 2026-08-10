@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/deploy-applications",
+  "domain": "sccm",
+  "title": "Deploy applications - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-18",
+  "captured_ts": "20250318062420",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5B3327EKT3CPHKYJ7A4UOORZVULZIRBB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4689ff78509f375a10964efad1fcadd1dbba5bcd9980e3c7b29261a182f05a47",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-deploy-applications.md",
+  "harvested": "2026-08-10"
+}

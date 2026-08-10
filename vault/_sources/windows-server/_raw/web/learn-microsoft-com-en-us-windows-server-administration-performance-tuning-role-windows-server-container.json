@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/windows-server-container/",
+  "domain": "windows-server",
+  "title": "Performance Tuning Windows Server Containers | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314020411",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00870.warc.gz",
+  "warc_digest": "BQP6B4G7A3GSBK4BEXNAFBJE6GEITO24",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1627ef69de576d3fc987861811707bece1526a6d3958fab6d014f34cd0b82efd",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-windows-server-container.md",
+  "harvested": "2026-08-10"
+}

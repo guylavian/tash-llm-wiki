@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/spn-and-upn-uniqueness",
+  "domain": "active-directory",
+  "title": "SPN and UPN uniqueness | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-12",
+  "captured_ts": "20260512030410",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377432.7/warc/CC-MAIN-20260512023001-20260512053001-00105.warc.gz",
+  "warc_digest": "YEVWGGPY4YG74JEUXPXK7Z26HK36KWZK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bac7583aa8b2e662efe28be6a9e00ed1c935816238e9f6faf1dced8257767783",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-component-updates-spn-and-upn-uniqueness.md",
+  "harvested": "2026-08-10"
+}

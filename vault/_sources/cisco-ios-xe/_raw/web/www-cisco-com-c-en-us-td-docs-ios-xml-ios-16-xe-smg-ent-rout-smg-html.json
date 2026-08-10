@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/smg/ent-rout-smg.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Error Messages Guide For Access and Edge Routers - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-03-07",
+  "captured_ts": "20250307142129",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ETT5E2GQN7NM5B6ROJUKXV6UVTQM36JZ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5098ee54c129d6dca8366826fd1cea2316834ac5e9605123190ef1f39298f461",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-smg-ent-rout-smg-html.md",
+  "harvested": "2026-08-10"
+}

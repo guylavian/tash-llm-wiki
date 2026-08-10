@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103389",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 Cloudguard Security Gateway for Virtual Edition",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617223201",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687864556.88/warc/CC-MAIN-20260617214645-20260618004645-00897.warc.gz",
+  "warc_digest": "O4XQX46FB2SABJQDTV52ZTP4RSK65NDT",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b40b6afb0f2b0810b1416b2b4f627621b73f1038382fb80095856c74434b3ce6",
+  "body_file": "support-checkpoint-com-results-download-103389.md",
+  "harvested": "2026-08-10"
+}

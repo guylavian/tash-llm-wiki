@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Installation_Guide/GUID-9F0C423C-C64E-4E63-A8F3-CE57B1F844FC.html",
+  "domain": "vmware-nsx",
+  "title": "NSX Advanced Load Balancer IPAM and DNS",
+  "label": "VMware NSX documentation",
+  "captured": "2023-06-04",
+  "captured_ts": "20230604005709",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IG2UU7IOI2QUOUWLXDIHLQAGNZLQ2TIS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d6d051bb017d3710631b0f894aa5804187241ca1d5e7813e3f5a369708810d23",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-installation-guide-guid-9f0c423c-c64e-4e63-a8f3-ce57-6f642946.md",
+  "harvested": "2026-08-10"
+}

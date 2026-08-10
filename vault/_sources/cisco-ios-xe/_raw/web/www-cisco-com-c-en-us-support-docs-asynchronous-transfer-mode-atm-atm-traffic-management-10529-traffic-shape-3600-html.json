@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-traffic-management/10529-traffic-shape-3600.html",
+  "domain": "cisco-ios-xe",
+  "title": "Traffic Shaping with the Cisco 2600 and 3600 Router Series E3/T3/OC3 ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-12-09",
+  "captured_ts": "20241209064312",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TUM3QYEQWP3QSMMZLWR6LORUDRSHOJH5",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "02c20a86ba2e8140ecbd34564ebae3de630b9ff63c1d3cf030e658a363c4a018",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-traffic-management-10529-traffic-shape-3600-html.md",
+  "harvested": "2026-08-10"
+}

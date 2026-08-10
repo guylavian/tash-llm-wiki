@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/join-computer-to-domain?WT.mc_id=rramoscabral.com",
+  "domain": "active-directory",
+  "title": "Join a computer to a domain | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412155544",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908696.60/warc/CC-MAIN-20260412153740-20260412183740-00702.warc.gz",
+  "warc_digest": "7B2KYIRBXYSF3RWVX34CKO5PF6AUGQR4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "66cbef2a6c79996019a05b2825319d2d945664e7bfc60080ff5eb2950d136816",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-join-computer-to-domain-wt-mc-id-rramoscabral-com.md",
+  "harvested": "2026-08-10"
+}

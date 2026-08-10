@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-16-8/ce-xe-16-8-book/ce-elmi-pe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Fuji 16.8.x - Configuring Ethernet Local Management Interface at a Provider Edge [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422025246",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209748.93/warc/CC-MAIN-20260422010744-20260422040744-00907.warc.gz",
+  "warc_digest": "OL4JROIWX6B4WJYSDH5W5XYOYVCC37TH",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2435df48d5e4fa6822dd9271c7725221afe7dd45dcd09bd253ccdcc6273d6ac2",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-16-8-ce-xe-16-8-book-ce-elmi-pe-html.md",
+  "harvested": "2026-08-10"
+}

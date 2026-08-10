@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/nested-application-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "nested-application | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214022113",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506382.7/warc/CC-MAIN-20260214002731-20260214032731-00683.warc.gz",
+  "warc_digest": "GBZIJZ53JCIAPFZOEBXRDK5Z5PIDOCFF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a034aaee5f3781938bf418a07d6eca5c22af75279bc2850ddc3471e5c054d351",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-nested-application-edi-3cdd87ab.md",
+  "harvested": "2026-08-10"
+}

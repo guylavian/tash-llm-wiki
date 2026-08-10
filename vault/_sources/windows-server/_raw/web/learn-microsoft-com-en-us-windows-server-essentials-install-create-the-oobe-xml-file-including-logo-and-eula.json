@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/create-the-oobe.xml-file-including-logo-and-eula",
+  "domain": "windows-server",
+  "title": "Create the Oobe.xml File Including Logo and EULA | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-03-24",
+  "captured_ts": "20240324142601",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JPTO5YP4BMFTHT5SRCACXHSH77H4C374",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bc64500af39d52c0bda29e68107a414d559ade322d0fbc692c130e1a1bb68a21",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-create-the-oobe-xml-file-including-logo-and-eula.md",
+  "harvested": "2026-08-10"
+}

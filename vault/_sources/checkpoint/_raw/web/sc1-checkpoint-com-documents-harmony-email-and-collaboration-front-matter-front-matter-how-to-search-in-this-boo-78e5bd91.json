@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Front-Matter/Front-Matter-How-to-Search-in-this-Book.htm?tocpath=_____1",
+  "domain": "checkpoint",
+  "title": "How to Search in this Book",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419052634",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00852.warc.gz",
+  "warc_digest": "YDM4RIY7HQXJVSWZQ6BNLJRPE32LSSYM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d68e5143e8bf2a29b14ea934922f24b2b600eca35ac2068fb78c568f4fecd7b4",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-front-matter-front-matter-how-to-search-in-this-boo-78e5bd91.md",
+  "harvested": "2026-08-10"
+}

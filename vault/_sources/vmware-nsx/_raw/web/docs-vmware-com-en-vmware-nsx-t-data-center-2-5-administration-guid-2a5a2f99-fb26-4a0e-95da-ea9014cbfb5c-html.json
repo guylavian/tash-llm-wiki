@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-2A5A2F99-FB26-4A0E-95DA-EA9014CBFB5C.html",
+  "domain": "vmware-nsx",
+  "title": "Select a Default Connectivity Strategy",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-06-26",
+  "captured_ts": "20220626194015",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CXN4KITXFGVG5PDOTF2IUNJG6KUIY4IB",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7acdd0cea78c66db90dad4507d6ceb0d2e4c0f2809a05136d51befef29ec7a5a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-2a5a2f99-fb26-4a0e-95da-ea9014cbfb5c-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/working-with-administrative-units?view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Working with administrative units | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308031806",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277590.81/warc/CC-MAIN-20260308022436-20260308052436-00522.warc.gz",
+  "warc_digest": "DXFZRQRSL67QBS3FPWAYILIOXPDTUBNT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f7adce375fe440ab0ace9555613136c760a95a4d80835da9df31770f82df6a37",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-working-with-administrative-units-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

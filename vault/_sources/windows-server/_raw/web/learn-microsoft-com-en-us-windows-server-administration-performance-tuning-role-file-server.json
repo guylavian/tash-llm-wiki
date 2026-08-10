@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/file-server/",
+  "domain": "windows-server",
+  "title": "Performance tuning for file servers | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314020129",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00347.warc.gz",
+  "warc_digest": "FKS2ISJLSI6Q4S65H4D42Z2N546GCHT4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f74ba772fa1f951b3d048831b595929895b1694caeee1c5913a6d65efc22492c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-file-server.md",
+  "harvested": "2026-08-10"
+}

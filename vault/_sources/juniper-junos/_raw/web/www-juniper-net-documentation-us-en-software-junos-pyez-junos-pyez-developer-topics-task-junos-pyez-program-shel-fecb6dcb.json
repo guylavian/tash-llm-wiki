@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-program-shell-accessing.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ to Access the Shell on Junos Devices | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2023-03-27",
+  "captured_ts": "20230327204949",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4Z2O2DXFFNZTRBRCU2V5S6ZLRBTKKSBK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7072df1d8cc44c369da5ccdec62e59043ba9b95c970666a531188456c1f25c6a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-program-shel-fecb6dcb.md",
+  "harvested": "2026-08-10"
+}

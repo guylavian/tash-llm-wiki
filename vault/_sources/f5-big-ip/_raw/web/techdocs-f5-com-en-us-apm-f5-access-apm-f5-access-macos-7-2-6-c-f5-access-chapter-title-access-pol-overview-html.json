@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-macos-7-2-6/c_f5_access_chapter_title_access_pol_overview.html",
+  "domain": "f5-big-ip",
+  "title": "Overview: Access Policies for F5 Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520132524",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377075.59/warc/CC-MAIN-20260520122757-20260520152757-00058.warc.gz",
+  "warc_digest": "5SSRVQH26HRRCI6FPWFGWAIZSSIC2ASO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ef2437fa482e583d2d423e9f812cad1fca3a73053290d68c8ef7d34f6ffdd3c8",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-macos-7-2-6-c-f5-access-chapter-title-access-pol-overview-html.md",
+  "harvested": "2026-08-10"
+}

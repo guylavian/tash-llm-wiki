@@ -1,0 +1,75 @@
+Read in English
+
+---
+
+#### Share via
+
+---
+
+---
+
+Note
+
+Access to this page requires authorization. You can try signing in or changing directories.
+
+Access to this page requires authorization. You can try changing directories.
+
+# Capacity management and sizing for SharePoint Server 2013
+
+**APPLIES TO:** 2013 2016 2019 Subscription Edition SharePoint in Microsoft 365
+
+The articles in this section help you to make the following decisions regarding the appropriate capacity for your SharePoint Server 2013 environment:
+
+-
+
+Understand the concepts behind effective capacity management.
+
+-
+
+Define performance and capacity targets for your environment.
+
+-
+
+Select the appropriate data architecture.
+
+-
+
+Choose hardware to support the number of users and the features you intend to deploy.
+
+-
+
+Test, validate, and adjust your environment to achieve your performance and capacity targets.
+
+-
+
+Monitor and adjust your environment to match demand.
+
+In this section:
+
+-
+
+Capacity management and sizing overview for SharePoint Server 2013
+
+-
+
+Capacity planning for SharePoint Server 2013
+
+-
+
+Performance testing for SharePoint Server 2013
+
+-
+
+Monitoring and maintaining SharePoint Server 2013
+
+-
+
+Optimize performance for SharePoint Server 2013
+
+---
+
+## Additional resources
+
+---
+
+- Last updated on 2023-01-20

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-0E28AC86-9A87-47D4-BE25-5E425DAF7585.html",
+  "domain": "vmware-nsx",
+  "title": "Configure Edge-Based Bridging",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011218",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UYZS4KEIYO5FND7CU66ZW7XSET77IWXU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e78be8c8f2b839f0ea8c8e70bd3b55b52e80282a09633cb82279fe9488485c40",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-0e28ac86-9a87-47d4-be25-5e425daf7585-html.md",
+  "harvested": "2026-08-10"
+}

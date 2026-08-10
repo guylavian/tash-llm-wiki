@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/116649",
+  "domain": "checkpoint",
+  "title": "Check Point R81.10 Cloudguard for Openstack Security Management Unsecured",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518220640",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681280.82/warc/CC-MAIN-20260518204357-20260518234357-00550.warc.gz",
+  "warc_digest": "F75CRNXC5JUXBLJPVVGSYQWQMMMM3SN6",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e8e9e971efa63272052914ab0cac609b6df8ec7aaa55b3e96c114236868f83f9",
+  "body_file": "support-checkpoint-com-results-download-116649.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/concept/bgp-overview.html",
+  "domain": "juniper-junos",
+  "title": "BGP Overview for AI-ML Data Centers | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511005248",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377321.70/warc/CC-MAIN-20260510224620-20260511014620-00924.warc.gz",
+  "warc_digest": "LPMH7HIYIKGZ3URVEWE34Q26MT2QPBRH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "56a701d55b6e9dd6b4669cdc616fcc6263485f908d8b9da7bc1ae05deb227d5a",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-concept-bgp-overview-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/task/junos-ansible-server-installing.html",
+  "domain": "juniper-junos",
+  "title": "Ansible for Junos OS Server Requirements | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508111917",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZHTCIT32IZBAMBTB5EZ274SQ2HBTTLN7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7548d39637d21bed84462e1b2317fb19f107a421ad8482396ed96d0294cfc35d",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-task-junos-ansible-server-installing-html.md",
+  "harvested": "2026-08-10"
+}

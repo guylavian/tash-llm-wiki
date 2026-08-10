@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_ClusterXL_AdminGuide/7292.htm",
+  "domain": "checkpoint",
+  "title": "High Availability and Load Sharing in ClusterXL",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-07-16",
+  "captured_ts": "20230716093033",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4ITLAL5APRMBSV7E4ZIR6XS22HBCB2TF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "76d545b1bb80e67ee61d884c9f4a299fad7ff8e08efff82150f53883958545da",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-clusterxl-adminguide-7292-htm.md",
+  "harvested": "2026-08-10"
+}

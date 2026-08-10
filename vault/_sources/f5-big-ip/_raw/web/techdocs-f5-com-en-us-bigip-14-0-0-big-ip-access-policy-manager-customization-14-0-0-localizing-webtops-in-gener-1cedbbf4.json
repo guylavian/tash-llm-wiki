@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-customization-14-0-0/localizing-webtops-in-general-view.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Localizing Webtops in General View",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507110754",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TNSDRQ376F4HYO5L5XPL5LSU6I66FBR6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d4012a389ed7e12011f627d482a224e84cc2bebca5b5d802d0384a25770b3310",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-customization-14-0-0-localizing-webtops-in-gener-1cedbbf4.md",
+  "harvested": "2026-08-10"
+}

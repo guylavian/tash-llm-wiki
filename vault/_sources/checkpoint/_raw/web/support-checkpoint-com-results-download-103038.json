@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103038",
+  "domain": "checkpoint",
+  "title": "E82.40 Check Point Remote Access VPN Clients for Windows",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719024158",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952046.58/warc/CC-MAIN-20260719023011-20260719053011-00858.warc.gz",
+  "warc_digest": "FWNNE5DUOSKKFSZDTYDK443D57TZV7NW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d765a243d287d15203aec1e09a2265b88b66a24511786feca9896c08c7f53b8b",
+  "body_file": "support-checkpoint-com-results-download-103038.md",
+  "harvested": "2026-08-10"
+}

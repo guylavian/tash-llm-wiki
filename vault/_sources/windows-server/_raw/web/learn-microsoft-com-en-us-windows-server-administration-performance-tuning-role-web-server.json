@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/web-server/",
+  "domain": "windows-server",
+  "title": "Performance Tuning Web Servers | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314013740",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00811.warc.gz",
+  "warc_digest": "LTJLLACD2KQP34BH7G3JEPSYYQKWWKN7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "043c0dc905f65a7c02643c95cf1e7ea75cac5465572e64ad6fa27dabc04847ca",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-web-server.md",
+  "harvested": "2026-08-10"
+}

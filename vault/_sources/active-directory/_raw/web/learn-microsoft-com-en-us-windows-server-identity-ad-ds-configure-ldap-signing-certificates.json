@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/configure-ldap-signing-certificates",
+  "domain": "active-directory",
+  "title": "Configure certificates for LDAP over SSL in Active Directory Domain Services | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-25",
+  "captured_ts": "20260225150847",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RQYED6NB3I5UEI2UAY44VXATRXSHMTWE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "215f6956c19bd052422b03e7444da102d90f8ba23f7617b79517de0a3169cb4b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-configure-ldap-signing-certificates.md",
+  "harvested": "2026-08-10"
+}

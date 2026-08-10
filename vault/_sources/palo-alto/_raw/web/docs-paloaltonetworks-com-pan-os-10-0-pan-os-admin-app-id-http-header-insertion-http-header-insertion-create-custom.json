@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/http-header-insertion/http-header-insertion-create-custom",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/http-header-insertion/http-header-insertion-create-custom",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-08-18",
+  "captured_ts": "20250818194854",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QHTO2G35P4VXLHLF7YWLFYECPFPNSY5I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "03c51fb0e261fee1d424912acee1c3e617473f805faac24490df1e7281c87662",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-http-header-insertion-http-header-insertion-create-custom.md",
+  "harvested": "2026-08-10"
+}

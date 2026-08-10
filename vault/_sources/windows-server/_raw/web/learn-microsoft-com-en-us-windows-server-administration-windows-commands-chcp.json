@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chcp",
+  "domain": "windows-server",
+  "title": "chcp | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714231028",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951725.21/warc/CC-MAIN-20260714212152-20260715002152-00219.warc.gz",
+  "warc_digest": "XG2KVHCP7BSHGRTDLC7IQ7GVX3BWLOYJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "11255c30c5bca49c84115d5ee898aeb2137eb62370b7f08f60f5d8cfeb44d948",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-chcp.md",
+  "harvested": "2026-08-10"
+}

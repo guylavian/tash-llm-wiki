@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-search-service-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Back up Search service applications in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2024-06-17",
+  "captured_ts": "20240617081937",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4YSTBGBCQK3IK5A4G2UEND63ADUYZSXA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "936dbb73be6d6f206287cd57a14f62c1054c315782ee7b6c0556e22dd8722ecd",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-a-search-service-application-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

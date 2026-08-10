@@ -29,6 +29,9 @@ spec:
         ingress:
           corpCidrs:
             - REPLACE-corp-cidr                    # D-17
+          subnetIds:
+            - REPLACE-private-subnet-a              # existing central subnets: no tag discovery
+            - REPLACE-private-subnet-b
 
   destination:
     server: https://kubernetes.default.svc

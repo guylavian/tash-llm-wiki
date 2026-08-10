@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/xe-16-7/bsm-xe-16-7-book/read-me-first.html",
+  "domain": "cisco-ios-xe",
+  "title": "Basic System Management Configuration Guide, Cisco IOS XE Fuji 16.7.x - Read Me First [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412035659",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908656.9/warc/CC-MAIN-20260412015729-20260412045729-00362.warc.gz",
+  "warc_digest": "BILFPPR563KV4BFQ3NI2FXQF32OTZSQL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1958163f8eef51fb04f07d6ccb46654d4444ce96a123cef52ace0b878f00fcce",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bsm-configuration-xe-16-7-bsm-xe-16-7-book-read-me-first-html.md",
+  "harvested": "2026-08-10"
+}

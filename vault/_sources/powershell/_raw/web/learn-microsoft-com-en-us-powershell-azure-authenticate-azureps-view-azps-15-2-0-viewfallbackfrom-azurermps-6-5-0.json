@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-azureps?view=azps-15.2.0&viewFallbackFrom=azurermps-6.5.0",
+  "domain": "powershell",
+  "title": "Sign into Azure from Azure PowerShell | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210164348",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506102.2/warc/CC-MAIN-20260210135955-20260210165955-00096.warc.gz",
+  "warc_digest": "7JHFOVTLKW4WODNKKC5IQ5GUIZ3SP7ST",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "45b6943323fd88e056b3dbc0ac0874a23e8c89ccc585bcdbf7959b291bcf4ac8",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-authenticate-azureps-view-azps-15-2-0-viewfallbackfrom-azurermps-6-5-0.md",
+  "harvested": "2026-08-10"
+}

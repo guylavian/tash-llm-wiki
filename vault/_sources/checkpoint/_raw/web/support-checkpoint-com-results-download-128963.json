@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/128963",
+  "domain": "checkpoint",
+  "title": "E87.40 Check Point Remote Access VPN Clients for Windows Automatic Upgrade file",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-07",
+  "captured_ts": "20260207000026",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505610.3/warc/CC-MAIN-20260206211956-20260207001956-00592.warc.gz",
+  "warc_digest": "PFHTXHGY7VTKC4RLOE56AST4D23RYNMT",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "86c994e2db01b1987a7f7b98128effa7aa6d4b2a87d91430ed8fecf5815f1676",
+  "body_file": "support-checkpoint-com-results-download-128963.md",
+  "harvested": "2026-08-10"
+}

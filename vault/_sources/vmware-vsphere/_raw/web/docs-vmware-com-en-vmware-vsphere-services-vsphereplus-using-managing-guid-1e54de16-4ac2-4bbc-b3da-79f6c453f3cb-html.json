@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-1E54DE16-4AC2-4BBC-B3DA-79F6C453F3CB.html",
+  "domain": "vmware-vsphere",
+  "title": "Manage VMware Cloud Gateway",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218073922",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TEFJVXOZYHDDZV66NF4W5UUNI2NJCFYR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4cbbdd5080e931191d8f34ec8eca8c329d9185cf87a039c7abceb4339971206a",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-1e54de16-4ac2-4bbc-b3da-79f6c453f3cb-html.md",
+  "harvested": "2026-08-10"
+}

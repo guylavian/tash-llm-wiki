@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/Get-started-with-Setup-and-Boot-Event-Collection",
+  "domain": "windows-server",
+  "title": "Get started with Setup and Boot Event Collection | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-16",
+  "captured_ts": "20260516211613",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HGJPCYC6UAMUOMDW7D7BN4EZB7DVBCUU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c6654ae084f1a1f94b40596f72dd0d55fed21c76dbe30cf1b2ed205d8d139381",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-get-started-with-setup-and-boot-event-collection.md",
+  "harvested": "2026-08-10"
+}

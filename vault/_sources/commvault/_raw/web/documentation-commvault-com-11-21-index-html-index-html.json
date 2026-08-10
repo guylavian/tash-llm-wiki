@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/index.html/index.html",
+  "domain": "commvault",
+  "title": "Essential View",
+  "label": "Commvault product documentation",
+  "captured": "2022-06-24",
+  "captured_ts": "20220624120735",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G5GS5JNLHJNWOPXE7HYIWFWS3JFEURDW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d5e2d573f5536fceb0abc417205523413a9d58591a7b10e730b9236fe0056fda",
+  "body_file": "documentation-commvault-com-11-21-index-html-index-html.md",
+  "harvested": "2026-08-10"
+}

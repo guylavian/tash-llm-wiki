@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ancp/command/ancp-cr-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco IOS Access Node Control Protocol Command Reference - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609115134",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YANOLHVFGJ2TVGIACTCLQK2CCIGIMA7R",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "60a5ab9e61cfd801115e967fe7623c5fc2acb86045b0bac5c3e7559c93de26ca",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-ancp-command-ancp-cr-book-html.md",
+  "harvested": "2026-08-10"
+}

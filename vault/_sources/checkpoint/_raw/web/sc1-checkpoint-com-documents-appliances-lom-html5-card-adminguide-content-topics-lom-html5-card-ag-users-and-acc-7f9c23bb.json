@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/LOM_HTML5_Card_AdminGuide/Content/Topics-LOM-HTML5-Card-AG/Users-and-Access.htm?tocpath=Users%20and%20Access%7C_____0",
+  "domain": "checkpoint",
+  "title": "Users and Access",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309155126",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KY453AZBEBZ576EHJYYMH4IFZONDO7RF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2fab7165236e0193044d690d81133bc9b784257f5347b396df08698a55fcef8f",
+  "body_file": "sc1-checkpoint-com-documents-appliances-lom-html5-card-adminguide-content-topics-lom-html5-card-ag-users-and-acc-7f9c23bb.md",
+  "harvested": "2026-08-10"
+}

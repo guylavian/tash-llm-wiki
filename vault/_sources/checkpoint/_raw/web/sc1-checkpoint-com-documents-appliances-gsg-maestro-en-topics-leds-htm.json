@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/LEDs.htm",
+  "domain": "checkpoint",
+  "title": "LEDs",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417085143",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RBQKPQLSA7SV7LBHZ3TJKH3ADEIC2JYZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4e8eccec3e66ab4929d65a49b14316adeae67eb03c5d2d26f82ba46d61cf0803",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-leds-htm.md",
+  "harvested": "2026-08-10"
+}

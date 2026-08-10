@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers?wt.mc_id=AZ-MVP-5003805",
+  "domain": "active-directory",
+  "title": "Security Identifiers | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422162430",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806210787.97/warc/CC-MAIN-20260422133449-20260422163449-00172.warc.gz",
+  "warc_digest": "E7DLEIHDLULSCFBQODENXPUQLDLCVEGL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "515337f25bfe0e47ca35bf00ef42bca3ef50cdd9dc7ce62a9e141929841d51c4",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-understand-security-identifiers-wt-mc-id-az-mvp-5003805.md",
+  "harvested": "2026-08-10"
+}

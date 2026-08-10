@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Avanan_Admin_Guide/Topics-Harmony-Email-Collaboration-Admin-Guide/Email-Protection/Configure-Email-Policy/threat-detection-policy-for-internal-emails.htm?TocPath=Email%20Protection%7CConfiguring%20Email%20Policy%7CThreat%20Detection%20Policy%7CThreat%20Detection%20Policy%20for%20Internal%20Emails%7C_____0",
+  "domain": "checkpoint",
+  "title": "Threat Detection Policy for Internal Emails",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515023025",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377776.6/warc/CC-MAIN-20260515004730-20260515034730-00566.warc.gz",
+  "warc_digest": "YSEYZZZCYENME4BXU4MD5W6SCYV7YBIK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5398c50ce5c0a370f0dad8c430756b42c2316a38b8d2f70f9a1e901f7b37ad34",
+  "body_file": "sc1-checkpoint-com-documents-avanan-admin-guide-topics-harmony-email-collaboration-admin-guide-email-protection-35cd6e33.md",
+  "harvested": "2026-08-10"
+}

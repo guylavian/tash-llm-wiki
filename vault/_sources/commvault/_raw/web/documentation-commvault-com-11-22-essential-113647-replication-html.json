@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/113647_replication.html",
+  "domain": "commvault",
+  "title": "Replication",
+  "label": "Commvault product documentation",
+  "captured": "2021-03-03",
+  "captured_ts": "20210303185530",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6Q3NMA7DO6MG3OX36OJUPML53TFE7SO5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "40dda4d7564993a60b79b5c08a5862fa67a7aa0b47324587ead33b1ec30c4610",
+  "body_file": "documentation-commvault-com-11-22-essential-113647-replication-html.md",
+  "harvested": "2026-08-10"
+}

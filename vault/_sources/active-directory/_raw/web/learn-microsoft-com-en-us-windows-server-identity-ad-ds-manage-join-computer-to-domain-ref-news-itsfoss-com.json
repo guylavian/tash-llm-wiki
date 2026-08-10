@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/join-computer-to-domain?ref=news.itsfoss.com",
+  "domain": "active-directory",
+  "title": "Join a computer to a domain | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721082528",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664243000.95/warc/CC-MAIN-20260721063229-20260721093229-00883.warc.gz",
+  "warc_digest": "6FAZKOLWN22FYEEELZ6RURUPZRV3PTBS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "56b00fe294c104ae77eb0914e3dbd796feb7d78550e500f475adfef514e9201f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-join-computer-to-domain-ref-news-itsfoss-com.md",
+  "harvested": "2026-08-10"
+}

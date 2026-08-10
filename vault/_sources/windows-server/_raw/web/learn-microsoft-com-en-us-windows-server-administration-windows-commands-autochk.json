@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/autochk",
+  "domain": "windows-server",
+  "title": "autochk | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218072554",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395864658.85/warc/CC-MAIN-20260218050034-20260218080034-00806.warc.gz",
+  "warc_digest": "OMXA5SNGB5CPR3ZPPFND3OQDBSAUNDCY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e4e035eda7a844ea90f0e6622762d5b702aa27c7827893645dc34c2802ce1aea",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-autochk.md",
+  "harvested": "2026-08-10"
+}

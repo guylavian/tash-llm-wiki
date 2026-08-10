@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/10505-sscop-messages.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding SSCOP Messages on Router ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-05-04",
+  "captured_ts": "20240504104056",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HPDT5DS3Z6EA2FVQQPENAJJ4ZKCWD4ZT",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8c6a999d5da25a14be0895c168989a10e7f10f2a98f179d3b344af2e7b089685",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-10505-sscop-messages-html.md",
+  "harvested": "2026-08-10"
+}

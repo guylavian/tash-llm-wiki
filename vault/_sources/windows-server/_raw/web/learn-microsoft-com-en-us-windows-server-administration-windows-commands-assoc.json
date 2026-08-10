@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/assoc",
+  "domain": "windows-server",
+  "title": "assoc | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606045229",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572085.8/warc/CC-MAIN-20260606035205-20260606065205-00948.warc.gz",
+  "warc_digest": "WUTBHGJKOFEUMPRECEKXSLRIBYNL4PYQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0c8c57d87da92986af04fc992cf4c313b6a8162667f593f9053f44edc952e5f1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-assoc.md",
+  "harvested": "2026-08-10"
+}

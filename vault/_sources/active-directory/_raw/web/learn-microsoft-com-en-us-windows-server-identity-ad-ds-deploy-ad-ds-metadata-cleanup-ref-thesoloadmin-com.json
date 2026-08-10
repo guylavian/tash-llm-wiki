@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/ad-ds-metadata-cleanup?ref=thesoloadmin.com",
+  "domain": "active-directory",
+  "title": "Clean up AD DS server metadata | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718054131",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951968.49/warc/CC-MAIN-20260718050035-20260718080035-00955.warc.gz",
+  "warc_digest": "KMOGMF6D3V6OVMXT7IUMBNXSDK4CN6DN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "042f2316d5e32186224be262a3b75c21863ea77634fc40ac5fdca887010cc977",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-ad-ds-metadata-cleanup-ref-thesoloadmin-com.md",
+  "harvested": "2026-08-10"
+}

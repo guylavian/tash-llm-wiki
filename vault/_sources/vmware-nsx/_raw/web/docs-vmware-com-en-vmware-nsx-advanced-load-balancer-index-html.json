@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/index.html",
+  "domain": "vmware-nsx",
+  "title": "VMware NSX Advanced Load Balancer Documentation",
+  "label": "VMware NSX documentation",
+  "captured": "2021-10-19",
+  "captured_ts": "20211019130803",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZXIHV6OFQAS7HBSYA5OVFRKOVW534XZC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aaa7d1e6dd1a5c7867e47c8a9eb5ef39df524896970fd1924250cef7cdc7b6e7",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-index-html.md",
+  "harvested": "2026-08-10"
+}

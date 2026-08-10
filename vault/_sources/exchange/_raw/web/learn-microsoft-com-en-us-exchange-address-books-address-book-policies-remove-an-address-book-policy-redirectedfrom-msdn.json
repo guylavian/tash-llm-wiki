@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-book-policies/remove-an-address-book-policy?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Remove an address book policy in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211192402",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506172.6/warc/CC-MAIN-20260211173508-20260211203508-00630.warc.gz",
+  "warc_digest": "PK6TQGEUP27XJR2CKG7LSZHDTFPJ72KS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b4568a75550dad07075a305dca96e12c7f3be750d7d5ee326ad556699474b5d3",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-book-policies-remove-an-address-book-policy-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

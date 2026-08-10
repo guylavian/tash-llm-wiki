@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/client-access?view=exchserver-2016",
+  "domain": "exchange",
+  "title": "Client Access services | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2024-04-18",
+  "captured_ts": "20240418041833",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QJUUQAT4GA3FR3GPUHLKA57UIUWA6HW6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9621dbdddd50d9e48a38d223ca225005bd4fe035f2ad0c7b42595f5862a1090a",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-client-access-view-exchserver-2016.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-traffic-management/10422-cbr.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding the CBR Service Category for ATM VCs - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-04-11",
+  "captured_ts": "20250411000008",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3EPEULZDYIUUHZC7MKXF2YIPQH66NYJH",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a33473e71b768f2275414f6d83675e7acc289598cea840452fce2ba540b790e6",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-traffic-management-10422-cbr-html.md",
+  "harvested": "2026-08-10"
+}
