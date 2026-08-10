@@ -23,6 +23,7 @@ PY = sys.executable
 sys.path.insert(0, META)
 
 from wikikb import ci                                      # noqa: E402
+from wikikb.ci import __main__ as ci_main                  # noqa: E402
 
 checks = []
 seen_clauses = set()
@@ -146,6 +147,21 @@ check("CI-16", "a different MCP failure (auth assertion false) is NOT quarantina
       not ci.quarantinable(_OTHER))
 check("CI-16", "a fully green run is not 'quarantinable' (nothing to excuse)",
       not ci.quarantinable("  PASS  all good\n85/85 checks passed\n"))
+
+# --- CI-17: range selection is event-aware -----------------------------------------------------
+check("CI-17", "auto range on pull_request uses origin/<base>..HEAD",
+      ci_main.resolve_range("auto", {"GITHUB_EVENT_NAME": "pull_request", "GITHUB_BASE_REF": "Gorlik"})
+      == "origin/Gorlik..HEAD")
+check("CI-17", "auto range on push uses before..sha",
+      ci_main.resolve_range("auto", {"GITHUB_EVENT_NAME": "push", "GITHUB_EVENT_BEFORE": "a" * 40,
+                                     "GITHUB_SHA": "b" * 40})
+      == ("%s..%s" % ("a" * 40, "b" * 40)))
+check("CI-17", "auto range on first push falls back to head~1..head",
+      ci_main.resolve_range("auto", {"GITHUB_EVENT_NAME": "push", "GITHUB_EVENT_BEFORE": "0" * 40,
+                                     "GITHUB_SHA": "b" * 40})
+      == ("%s~1..%s" % ("b" * 40, "b" * 40)))
+check("CI-17", "explicit ranges pass through unchanged",
+      ci_main.resolve_range("origin/main..HEAD", {"GITHUB_EVENT_NAME": "push"}) == "origin/main..HEAD")
 
 # --- CI-4: exit-code contract, over the real CLI ----------------------------------------------
 def cli(*args, **kw):

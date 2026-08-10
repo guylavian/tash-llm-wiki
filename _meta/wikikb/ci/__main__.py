@@ -58,6 +58,33 @@ def changed_paths(rng):
     return [f for f in _git("diff", "--name-only", rng).splitlines() if f]
 
 
+def resolve_range(raw, env=None):
+    """Resolve --range.
+
+    `auto` maps to the event-aware range:
+      - pull_request: origin/<base_ref>..HEAD
+      - push: <before_sha>..<head_sha> (or <head_sha>~1..<head_sha> on first push)
+    """
+    if raw != "auto":
+        return raw
+    e = dict(os.environ if env is None else env)
+    event = e.get("GITHUB_EVENT_NAME", "")
+    if event == "pull_request":
+        base = e.get("GITHUB_BASE_REF", "").strip()
+        if not base:
+            raise RuntimeError("auto range needs GITHUB_BASE_REF for pull_request events")
+        return "origin/%s..HEAD" % base
+    if event == "push":
+        before = e.get("GITHUB_EVENT_BEFORE", "").strip()
+        head = e.get("GITHUB_SHA", "").strip()
+        if not head:
+            raise RuntimeError("auto range needs GITHUB_SHA for push events")
+        if before and set(before) != {"0"}:
+            return "%s..%s" % (before, head)
+        return "%s~1..%s" % (head, head)
+    return "origin/main..HEAD"
+
+
 def report(verdict, label):
     print(("PASS  " if verdict.ok else "FAIL  ") + label
           + (("\n" + verdict.message) if verdict.message else ""))
@@ -216,7 +243,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="python3 -m wikikb.ci", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("check", nargs="?", help="one of: " + ", ".join(sorted(COMMANDS)))
-    ap.add_argument("--range", default="origin/main..HEAD", help="git range (default origin/main..HEAD)")
+    ap.add_argument("--range", default="auto", help="git range, or `auto` (default) for event-aware")
     ap.add_argument("--paths", nargs="*", default=None, help="explicit path list (skips git)")
     ap.add_argument("--subject", default=None, help="explicit commit subject (skips git)")
     ap.add_argument("--body", default=None)
@@ -236,6 +263,7 @@ def main(argv=None):
         print("ratchet needs --report <file>", file=sys.stderr)
         return CANNOT_RUN
     try:
+        a.range = resolve_range(a.range)
         return fn(a)
     except RuntimeError as e:                     # git unavailable / bad range — cannot check
         print("CANNOT RUN  %s: %s" % (a.check, e), file=sys.stderr)

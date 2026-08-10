@@ -29,7 +29,11 @@ jobs:
       - name: L0
         env:
           PYTHONPATH: _meta
-        run: python3 -m wikikb.ci l0 --range "origin/${{ github.event.pull_request.base.ref || 'main' }}..HEAD"
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_BASE_REF: ${{ github.base_ref }}
+          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+          GITHUB_SHA: ${{ github.sha }}
+        run: python3 -m wikikb.ci l0 --range auto
 
   l1:
     name: L1 — model eval + baseline ratchet
