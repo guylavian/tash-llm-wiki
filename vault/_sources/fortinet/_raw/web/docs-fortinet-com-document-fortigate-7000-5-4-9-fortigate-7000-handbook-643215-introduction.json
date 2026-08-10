@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-7000/5.4.9/fortigate-7000-handbook/643215/introduction",
+  "domain": "fortinet",
+  "title": "FortiGate-7000 Handbook | FortiGate-7000 5.4.9 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-04-17",
+  "captured_ts": "20210417090907",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QGXTSVEPUPSKW6HV7KPZU3KAM3GKDRWK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "93d030661f1d8777964c889c5c9bc75c2090e9613f286b1e78e76cbcd5199e18",
+  "body_file": "docs-fortinet-com-document-fortigate-7000-5-4-9-fortigate-7000-handbook-643215-introduction.md",
+  "harvested": "2026-08-10"
+}

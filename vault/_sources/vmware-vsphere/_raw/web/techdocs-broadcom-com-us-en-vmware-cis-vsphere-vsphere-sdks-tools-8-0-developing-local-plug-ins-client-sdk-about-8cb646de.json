@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/8-0/developing-local-plug-ins-client-sdk/about-this-book-local/deprecation-of-local-plug-in-architecture.html",
+  "domain": "vmware-vsphere",
+  "title": "Deprecation of Local Plug-in Architecture",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611102807",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SLGZAZPLMLJOELTCYC27VRQHZT4YJT5N",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "be1700ed0bf3a9d169348399ad75f215c5082bff2c079145bf35c0960ab07603",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-8-0-developing-local-plug-ins-client-sdk-about-8cb646de.md",
+  "harvested": "2026-08-10"
+}

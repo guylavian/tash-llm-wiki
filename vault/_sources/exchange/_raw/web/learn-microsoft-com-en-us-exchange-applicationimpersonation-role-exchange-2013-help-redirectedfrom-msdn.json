@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/applicationimpersonation-role-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "ApplicationImpersonation role: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714065452",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951692.32/warc/CC-MAIN-20260714060659-20260714090659-00722.warc.gz",
+  "warc_digest": "4RIFTCZL4YHBOSJ53HGFWLBLDMIYKB37",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "317209589b0fd3675a02109b29b55c1d061e45edd5f65d8f88b69910f664a3ee",
+  "body_file": "learn-microsoft-com-en-us-exchange-applicationimpersonation-role-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

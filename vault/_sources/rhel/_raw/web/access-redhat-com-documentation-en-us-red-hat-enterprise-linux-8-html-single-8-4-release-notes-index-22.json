@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.4_release_notes/index%22",
+  "domain": "rhel",
+  "title": "8.4 Release Notes Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2023-01-27",
+  "captured_ts": "20230127180223",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VAVEISNHA54YIC2GND5IZ4EGX3RZG5S5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3234792ae1d84b17007db6dde29bf4dc17198bf1e40726eb7cae4e673beb5d80",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-8-4-release-notes-index-22.md",
+  "harvested": "2026-08-10"
+}

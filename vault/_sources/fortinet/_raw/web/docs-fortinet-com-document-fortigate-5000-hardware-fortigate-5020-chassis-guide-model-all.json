@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-5000/hardware/fortigate-5020-chassis-guide?model=all",
+  "domain": "fortinet",
+  "title": "FortiGate-5020 Chassis Guide|FortiGate-5000",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2024-09-14",
+  "captured_ts": "20240914152346",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4CHDGG57E6UTUS5FBKC54CXAHNCV3S4E",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3844203fbba2a526a5e729bf123f8dedcfff44f952771f9cf1ad5a3e72fb146f",
+  "body_file": "docs-fortinet-com-document-fortigate-5000-hardware-fortigate-5020-chassis-guide-model-all.md",
+  "harvested": "2026-08-10"
+}

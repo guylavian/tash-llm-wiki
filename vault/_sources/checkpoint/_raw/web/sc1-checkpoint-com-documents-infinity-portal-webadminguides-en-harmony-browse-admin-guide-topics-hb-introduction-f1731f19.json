@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Harmony-Browse-Admin-Guide/Topics-HB/Introduction.htm?tocpath=_____3",
+  "domain": "checkpoint",
+  "title": "Introduction to Harmony Browse",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-01-12",
+  "captured_ts": "20260112054749",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WFALZOGV3CVHDSHANDQMNCI3RIGXVUYI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4bec7eb2217820e98bed69f7008d34630a96c2335e403903b364439bff0cf9f2",
+  "body_file": "sc1-checkpoint-com-documents-infinity-portal-webadminguides-en-harmony-browse-admin-guide-topics-hb-introduction-f1731f19.md",
+  "harvested": "2026-08-10"
+}

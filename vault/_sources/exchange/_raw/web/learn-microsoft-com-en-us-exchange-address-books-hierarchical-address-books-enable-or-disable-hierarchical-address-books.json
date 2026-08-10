@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/address-books/hierarchical-address-books/enable-or-disable-hierarchical-address-books",
+  "domain": "exchange",
+  "title": "Enable or disable hierarchical address books in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-08-24",
+  "captured_ts": "20250824233910",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2UR3LHGA7IGVE23GIFDPJA4T6DTV3J53",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "04a6bfa112fe9e4ec544f07bcf96428dda6adfdb8d495ec7d626614fa91322d3",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-hierarchical-address-books-enable-or-disable-hierarchical-address-books.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-program-configuration-committing.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ to Commit the Configuration | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2023-05-28",
+  "captured_ts": "20230528052346",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DFY5YAPIE54MOAZ6RWMHILFUH6UPYSN5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7da11d213109a226d4796fd948cf3efc7efe1c2f67b154c431a8eca06ce4858c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-program-conf-c101f151.md",
+  "harvested": "2026-08-10"
+}

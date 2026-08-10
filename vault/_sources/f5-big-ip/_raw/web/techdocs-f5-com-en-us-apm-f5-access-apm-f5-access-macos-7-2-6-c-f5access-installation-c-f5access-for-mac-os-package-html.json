@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-macos-7-2-6/c_f5access_installation/c_f5access_for_mac_os_package.html",
+  "domain": "f5-big-ip",
+  "title": "Obtain F5 Access for macOS Package",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615145700",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573334.26/warc/CC-MAIN-20260615132716-20260615162716-00196.warc.gz",
+  "warc_digest": "BZJ2YHHMYYZD2WPGG3VDL5ASWZXZCFGA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ad66f99f5a333d0976eddc09484432b2470f6c2befcfbfc9b7aee333c877b532",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-macos-7-2-6-c-f5access-installation-c-f5access-for-mac-os-package-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-file-operations.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Transfer Files to or from Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2025-07-11",
+  "captured_ts": "20250711190452",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MIXFK5BABORKFP3QS32JW2BGSMRMF7PN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2646c2a516edb19145ce00bbdd322e2867999706bd392eb576bbb0061a638023",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-file-operations-html.md",
+  "harvested": "2026-08-10"
+}

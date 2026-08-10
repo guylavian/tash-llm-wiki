@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/command/atm-cr-book/atm-a2.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/command/atm-cr-book/atm-a2.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-02-04",
+  "captured_ts": "20260204195542",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FT6PACZ5Y2AYCSSVFMHPKFUP6GPEULWQ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8668aeacae698ac21dd9f6ce331c7f7600216ba293dd7e73d5846195f9d9ea4c",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-command-atm-cr-book-atm-a2-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/create-ca-certificate-requests",
+  "domain": "exchange",
+  "title": "Create an Exchange Server certificate request for a certification authority | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411002347",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908512.45/warc/CC-MAIN-20260410215827-20260411005827-00030.warc.gz",
+  "warc_digest": "IROQYJI3YTSXXF3LJQ7CCOJT7NZBVF5I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e9a23c709c56ab3e238d6655cab7d66b08f29079259981df5514bade5de5d208",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-create-ca-certificate-requests.md",
+  "harvested": "2026-08-10"
+}

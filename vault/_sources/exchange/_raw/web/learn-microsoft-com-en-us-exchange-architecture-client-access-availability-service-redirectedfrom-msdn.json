@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/availability-service?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Availability service in Exchange Server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218054906",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G6JAK226DR562Q5YNRC2V3XNUUZP3LS3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c414aa5b53363d9cd0d0f2cdea7dd0da89dc78566a9b6d824bf6055bea821d3",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-availability-service-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

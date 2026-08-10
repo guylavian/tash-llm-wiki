@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/xe-2/bsm-xe-2-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Basic System Management Configuration Guide, Cisco IOS XE Release 2 - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413000100",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908715.64/warc/CC-MAIN-20260412215615-20260413005615-00631.warc.gz",
+  "warc_digest": "CZVW62CGAQQAGEQVNOLLOSQNNNBSZ3W4",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "194bc108f6d42cb57076f899eb382ca6ba55405ed6ffd0042601c8baf0f4a9d1",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bsm-configuration-xe-2-bsm-xe-2-book-html.md",
+  "harvested": "2026-08-10"
+}

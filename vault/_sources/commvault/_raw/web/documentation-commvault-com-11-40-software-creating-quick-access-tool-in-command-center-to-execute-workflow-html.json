@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/creating_quick_access_tool_in_command_center_to_execute_workflow.html",
+  "domain": "commvault",
+  "title": "Creating Quick Access Tool in Command Center to Execute Workflow",
+  "label": "Commvault product documentation",
+  "captured": "2026-02-01",
+  "captured_ts": "20260201100109",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NI5WU2CDGWYVJ2G7OQ4MLFARWHYK5XUF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "80b97f740373dddd88e8639a615bd56e02621c883da27b623c0a8cb762520670",
+  "body_file": "documentation-commvault-com-11-40-software-creating-quick-access-tool-in-command-center-to-execute-workflow-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/command/atm-cr-book/atm-d1.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/command/atm-cr-book/atm-d1.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-01-15",
+  "captured_ts": "20260115115518",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LGMLKZE7T6YPB6SOBRIQU6FLZ5TF5ZMC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "039b51368263474eab08c6ee03232d4c2ee30d0998f1ab444d6164856723eace",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-command-atm-cr-book-atm-d1-html.md",
+  "harvested": "2026-08-10"
+}

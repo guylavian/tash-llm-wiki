@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/migration-faq?view=azureadps-2.0&viewFallbackFrom=azureadps-1.0",
+  "domain": "powershell",
+  "title": "Azure AD PowerShell to Microsoft Graph PowerShell migration FAQ | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2023-12-06",
+  "captured_ts": "20231206052242",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RHNDGG3I4Q3DMGDWNMTZUY4FFT4HPWSP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c495596083e2e8d89fdaed7b105df6dd01e27292424065278cf0cc96a8f17c31",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-migration-faq-view-azureadps-2-0-viewfallbackfrom-az-a719c19a.md",
+  "harvested": "2026-08-10"
+}

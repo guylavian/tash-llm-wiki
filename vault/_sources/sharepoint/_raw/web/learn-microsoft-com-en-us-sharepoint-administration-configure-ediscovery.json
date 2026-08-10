@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-ediscovery",
+  "domain": "sharepoint",
+  "title": "Configure eDiscovery - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308181853",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277643.47/warc/CC-MAIN-20260308154818-20260308184818-00082.warc.gz",
+  "warc_digest": "JAFY54UCUMRNKNBDY7L2GXDR6BZOZGHN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e8349a0dedef848dceb3e09035aaccae82dedc9ee963c8c035f594b80eb7b791",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-ediscovery.md",
+  "harvested": "2026-08-10"
+}

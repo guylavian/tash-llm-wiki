@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/24121-saa.html",
+  "domain": "cisco-ios-xe",
+  "title": "Measuring Delay, Jitter, and Packet Loss with Cisco IOS SAA and RTTMON - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611125953",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JPDJVV2L4NNF5HAFN45ICDUUZROS3HZ7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddb1a9437510778e92f0078bbf3cc6777d433aa15c622bf252d5e362f4dbd5c3",
+  "body_file": "www-cisco-com-c-en-us-support-docs-availability-high-availability-24121-saa-html.md",
+  "harvested": "2026-08-10"
+}

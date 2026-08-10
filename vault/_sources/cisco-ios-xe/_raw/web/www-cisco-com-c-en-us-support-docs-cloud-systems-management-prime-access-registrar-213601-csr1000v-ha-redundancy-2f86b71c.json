@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/cloud-systems-management/prime-access-registrar/213601-csr1000v-ha-redundancy-deployment-guide.html",
+  "domain": "cisco-ios-xe",
+  "title": "CSR1000v HA Redundancy Deployment Guide on Amazon AWS - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-03-26",
+  "captured_ts": "20230326151814",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QIGOKLLOTZGZRGJZSTO4JYTLVVEY3I2O",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "15726cc3a12e74635628897c1b501ebb206527bf6270f73d2b64dc6ba7110f1c",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-prime-access-registrar-213601-csr1000v-ha-redundancy-2f86b71c.md",
+  "harvested": "2026-08-10"
+}

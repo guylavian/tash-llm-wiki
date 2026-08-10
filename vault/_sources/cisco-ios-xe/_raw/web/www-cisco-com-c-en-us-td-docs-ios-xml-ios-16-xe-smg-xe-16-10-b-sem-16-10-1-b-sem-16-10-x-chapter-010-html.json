@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/smg/xe-16-10/b-sem-16-10-1/b-sem-16-10-x_chapter_010.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Error Messages Guide For Access and Edge Routers, Cisco IOS XE Gibraltar 16.10.1 - ESS_IPSUB through HL_MGR [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-03-12",
+  "captured_ts": "20250312195654",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YG4P3Y5FJP6TU342J3G7463VDRJX25EP",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "658c214beaea3d7369a8c66edc7830ef92b1419b13486f09a19d2ba41624ec4f",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-smg-xe-16-10-b-sem-16-10-1-b-sem-16-10-x-chapter-010-html.md",
+  "harvested": "2026-08-10"
+}

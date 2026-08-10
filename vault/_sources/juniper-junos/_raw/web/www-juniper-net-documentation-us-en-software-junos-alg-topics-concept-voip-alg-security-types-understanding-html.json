@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/VoIP-alg-security-types-understanding.html",
+  "domain": "juniper-junos",
+  "title": "Understanding VoIP ALG Types | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219100316",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866930.93/warc/CC-MAIN-20260219082733-20260219112733-00593.warc.gz",
+  "warc_digest": "BPBK7QI652HAZBFSIWZD7H6XCFYMF4OD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "64386c46e458c2331f67f867b04fe6b97ded50c7923c3c29fe1014c7ed87b6e3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-voip-alg-security-types-understanding-html.md",
+  "harvested": "2026-08-10"
+}

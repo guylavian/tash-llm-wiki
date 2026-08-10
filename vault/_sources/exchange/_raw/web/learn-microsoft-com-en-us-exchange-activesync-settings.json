@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/activesync-settings",
+  "domain": "exchange",
+  "title": "Exchange ActiveSync device settings with Exchange hybrid deployments | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214175055",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CC2Y5NTNV6T6O4LOHQNXIVH2C6NDLNYH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "965a782badf4c96d988f3ba6e0fc9d91984c30460985243df8d7a8cd38010b30",
+  "body_file": "learn-microsoft-com-en-us-exchange-activesync-settings.md",
+  "harvested": "2026-08-10"
+}

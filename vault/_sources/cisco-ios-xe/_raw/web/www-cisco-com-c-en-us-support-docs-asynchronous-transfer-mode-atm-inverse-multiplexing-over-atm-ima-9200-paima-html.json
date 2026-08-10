@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/inverse-multiplexing-over-atm-ima/9200-paima.html",
+  "domain": "cisco-ios-xe",
+  "title": "Inverse Multiplexing over ATM on Cisco 7X00 Routers and ATM Switches - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-06-27",
+  "captured_ts": "20240627050435",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UCJIO3BGSXIDSRO3BGSUCBR7B2PS7LWC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9d3546475decd0185cfedb3dba39311dee9f326dc71fddf6d36a7c81e1389d7e",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-inverse-multiplexing-over-atm-ima-9200-paima-html.md",
+  "harvested": "2026-08-10"
+}

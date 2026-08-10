@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-connecting-computers-to-the-server-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Troubleshoot connecting computers to the server in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-08-13",
+  "captured_ts": "20240813072219",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4MGFRCV4VXQCM2JN2KLPIQYXUGQRWTKB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d3a4ed3e1bb54954e66dfeda6fbe7cc89d48027ac9e343a28ebfb720ed6619e8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-connecting-computers-to-the-server-in-w-f703d085.md",
+  "harvested": "2026-08-10"
+}

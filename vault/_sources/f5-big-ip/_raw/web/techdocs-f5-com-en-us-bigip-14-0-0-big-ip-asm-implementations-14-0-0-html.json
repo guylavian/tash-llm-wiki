@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual: BIG-IP Application Security Manager: Implementations",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-09",
+  "captured_ts": "20210509014658",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7637GNEE76SQ7PNTDNEVEKE5DBPTL6LE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a0064bbf76a6a9e9b5dfbad5e738f6981628b0b018c76e5611fa91207e4be4a2",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-html.md",
+  "harvested": "2026-08-10"
+}

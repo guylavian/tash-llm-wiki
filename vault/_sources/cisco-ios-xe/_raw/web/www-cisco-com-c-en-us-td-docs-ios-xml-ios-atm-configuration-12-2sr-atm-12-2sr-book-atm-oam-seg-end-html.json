@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/12-2sr/atm-12-2sr-book/atm-oam-seg-end.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS Release 12.2SR - OAM Segment Endpoint [Cisco IOS Software Releases 12.2 SR] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615081907",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573310.71/warc/CC-MAIN-20260615071330-20260615101330-00312.warc.gz",
+  "warc_digest": "34WOUYSZLGTQ7TFGT6VOO2HSIKUDQRZF",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "962fb6b80ce792097df3f1f620db6d1a53bda1a70e7d2ac4cda9bc7836867d4f",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-12-2sr-atm-12-2sr-book-atm-oam-seg-end-html.md",
+  "harvested": "2026-08-10"
+}

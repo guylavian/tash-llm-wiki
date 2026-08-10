@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/disable-edit-services-application-group.html",
+  "domain": "juniper-junos",
+  "title": "disable (APPID Application Group) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209145427",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505991.16/warc/CC-MAIN-20260209133059-20260209163059-00336.warc.gz",
+  "warc_digest": "CPQVNKKJHYRXRQHXAXPRXCYWENORQAXU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "73a1342623ddc9cba8fb628a73f73b3a22b8a726c9d17870ab8bd60a150c6a83",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-disable-edit-services-6b4e6cd6.md",
+  "harvested": "2026-08-10"
+}

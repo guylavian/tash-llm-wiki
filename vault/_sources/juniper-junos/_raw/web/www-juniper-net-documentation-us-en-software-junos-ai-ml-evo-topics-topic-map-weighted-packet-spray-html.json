@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/weighted-packet-spray.html",
+  "domain": "juniper-junos",
+  "title": "Weighted Packet Spray | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-13",
+  "captured_ts": "20260213142631",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506306.42/warc/CC-MAIN-20260213121809-20260213151809-00503.warc.gz",
+  "warc_digest": "2UFUMXHWSM2FI47PEHVMGMDZ6KOUJOX5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9b615b6f5166d72ec55d4498ff8c197416d5a11af42a834d4d20d97edb31d06f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-weighted-packet-spray-html.md",
+  "harvested": "2026-08-10"
+}

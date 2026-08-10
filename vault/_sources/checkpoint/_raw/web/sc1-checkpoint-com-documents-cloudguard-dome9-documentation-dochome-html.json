@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/DocHome.html",
+  "domain": "checkpoint",
+  "title": "CloudGuard Online Help",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-09-18",
+  "captured_ts": "20210918102847",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HSIUXNB2V5NEIRZI5OCTHGMGLUDNFTTS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d0da77e923e75e329553f2089dcff7310526b93f3705884f19a2e743815787b5",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-dochome-html.md",
+  "harvested": "2026-08-10"
+}

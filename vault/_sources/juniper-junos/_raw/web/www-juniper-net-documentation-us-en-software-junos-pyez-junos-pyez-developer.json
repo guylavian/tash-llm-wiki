@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/",
+  "domain": "juniper-junos",
+  "title": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2024-02-13",
+  "captured_ts": "20240213200139",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NMIC7TTZWO24UQV5UYNKJSKNTEGIE23M",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c9eeb0c5283795c3b0876880f7594192c14cb2df63466d8574f790f06e78a3aa",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer.md",
+  "harvested": "2026-08-10"
+}

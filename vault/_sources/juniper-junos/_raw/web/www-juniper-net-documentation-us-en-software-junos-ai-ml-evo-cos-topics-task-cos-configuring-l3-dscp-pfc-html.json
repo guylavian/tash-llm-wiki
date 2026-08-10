@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/cos/topics/task/cos-configuring-l3-dscp-pfc.html",
+  "domain": "juniper-junos",
+  "title": "DSCP-based PFC for Layer 3 Untagged Traffic | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306032120",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277377.21/warc/CC-MAIN-20260306013701-20260306043701-00318.warc.gz",
+  "warc_digest": "LKIIZ7AL72HLFT5RDPNGY7FRFSOBYQEY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "58a82ae81756950c3259430499de1cb10161f0ae1cf2103451a5200705a46e7e",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-cos-topics-task-cos-configuring-l3-dscp-pfc-html.md",
+  "harvested": "2026-08-10"
+}

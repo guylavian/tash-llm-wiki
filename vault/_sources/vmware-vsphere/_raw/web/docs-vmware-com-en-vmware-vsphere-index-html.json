@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/index.html",
+  "domain": "vmware-vsphere",
+  "title": "https://docs.vmware.com/en/VMware-vSphere+/index.html",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2025-01-26",
+  "captured_ts": "20250126125145",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FKBS6ZPIAQE5J4PJGX6QF6BXZ3IALAJQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3e70bb024dab622ef1c0bb057fa4438d2089e2362807ba3d2192a0c22fc6c5e7",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-index-html.md",
+  "harvested": "2026-08-10"
+}

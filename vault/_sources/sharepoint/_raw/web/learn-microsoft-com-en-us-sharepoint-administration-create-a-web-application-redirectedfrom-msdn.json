@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/create-a-web-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Create a web application in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-10",
+  "captured_ts": "20260310191903",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277888.98/warc/CC-MAIN-20260310180006-20260310210006-00627.warc.gz",
+  "warc_digest": "NVXGRJGOCNCZI2RRIXSZINNLJARPX3I7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "75c9c8368136a59a7b71b73b9e6dbf9dde1c8536e4cfbe597d19685629c7894f",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-create-a-web-application-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

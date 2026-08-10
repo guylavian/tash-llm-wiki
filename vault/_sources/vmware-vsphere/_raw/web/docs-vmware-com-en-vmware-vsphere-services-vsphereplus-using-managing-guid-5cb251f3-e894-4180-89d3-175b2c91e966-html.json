@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-5CB251F3-E894-4180-89D3-175B2C91E966.html",
+  "domain": "vmware-vsphere",
+  "title": "Monitor Supervisors",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218015048",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MWAATIPOEC62HULFUOW6TUNUCOVXK6ZO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "74a3817a851fc7fc6d5c493c499b6021fd82d1e4b90af90b0f00f6b9770e2dfb",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-5cb251f3-e894-4180-89d3-175b2c91e966-html.md",
+  "harvested": "2026-08-10"
+}

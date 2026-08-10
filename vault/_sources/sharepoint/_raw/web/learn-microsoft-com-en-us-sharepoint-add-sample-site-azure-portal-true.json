@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/add-sample-site?azure-portal=true",
+  "domain": "sharepoint",
+  "title": "Add a sample site to your organization - SharePoint in Microsoft 365 | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517131434",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678424.99/warc/CC-MAIN-20260517110548-20260517140548-00999.warc.gz",
+  "warc_digest": "LO2MTFHXAYYH3VGEVC5WIZO7WREUSQ4H",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2315fc5b77af5afee452e01a83b27a16d0a6ce1f5a107a8dcc322a82b670f0c0",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-add-sample-site-azure-portal-true.md",
+  "harvested": "2026-08-10"
+}

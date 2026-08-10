@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/OpenSSH/openssh-overview?WT.mc_id=M365-MVP-6771",
+  "domain": "windows-server",
+  "title": "OpenSSH for Windows overview | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309102946",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6A3G65SEXHQU6J44L3DCH4GK73RDUK37",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "65a0b66407bf4a9895f9ab4c1040299b0c6ac6157a0f9f2bcbd19ef01b887e9f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-overview-wt-mc-id-m365-mvp-6771.md",
+  "harvested": "2026-08-10"
+}

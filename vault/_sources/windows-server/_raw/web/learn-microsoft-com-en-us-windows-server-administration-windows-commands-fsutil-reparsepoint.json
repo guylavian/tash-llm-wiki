@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-reparsepoint",
+  "domain": "windows-server",
+  "title": "fsutil reparsepoint | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413124620",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908765.65/warc/CC-MAIN-20260413101656-20260413131656-00549.warc.gz",
+  "warc_digest": "QKZVAVUMNE6UKNBJFKOFDHYCQMIDRYD7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "64eb44bc67f10e960500db5776459de5976ff7f8e18acb1eb5126a95adda64ea",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-fsutil-reparsepoint.md",
+  "harvested": "2026-08-10"
+}

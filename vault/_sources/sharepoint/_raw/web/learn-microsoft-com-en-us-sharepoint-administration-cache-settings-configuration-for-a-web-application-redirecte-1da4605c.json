@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/cache-settings-configuration-for-a-web-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure cache settings for a web application in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-01-16",
+  "captured_ts": "20260116193925",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GMZDGBAZ6A4TPQ37RI5N3UWFYZRZQT5E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2793795a8defd2ce374ab365381682e0b3b684debe182d2312d338c8a029c371",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-cache-settings-configuration-for-a-web-application-redirecte-1da4605c.md",
+  "harvested": "2026-08-10"
+}

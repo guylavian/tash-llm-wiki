@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/incoming-email-configuration?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure incoming email for a SharePoint Server farm - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720161809",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664238402.89/warc/CC-MAIN-20260720151718-20260720181718-00607.warc.gz",
+  "warc_digest": "ED6YXF6OMJJXU224EK4I3N5LH4MWSRQ4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "db98044e8492cc2c86d5949421bf4648f3784a4710a7faa7f9cc58fcfdc2ee90",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-incoming-email-configuration-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

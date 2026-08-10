@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/memory-performance",
+  "domain": "windows-server",
+  "title": "Hyper-V Memory Performance | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210164133",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506102.2/warc/CC-MAIN-20260210135955-20260210165955-00456.warc.gz",
+  "warc_digest": "2H5E7PZPLTICDF2RUGYZVEPJNUEIT77J",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8c77a3fbe33938f8a7b67c628777050d9fdc84c0165abea0d0f565c2a4646761",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-memory-performance.md",
+  "harvested": "2026-08-10"
+}

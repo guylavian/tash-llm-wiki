@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-64CA176C-294A-48E1-AE81-5D6198102D2C.html",
+  "domain": "vmware-nsx",
+  "title": "Creating a Role",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-19",
+  "captured_ts": "20220519194026",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6TWD24L5HIU7HBFVU73IEWUHY4M3GUNQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c8021f50b568612ddfe5caabb4bbcaa708b1c621029ff76d3bbbca04ab8c7d15",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-64ca176c-294a-48e1-ae81-5d-4e50acd4.md",
+  "harvested": "2026-08-10"
+}

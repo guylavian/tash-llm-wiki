@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/signing-in-service-principal?view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Using a service principal | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219103611",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866930.93/warc/CC-MAIN-20260219082733-20260219112733-00387.warc.gz",
+  "warc_digest": "IZPUFDZM2GFNFHGEOUWSOGNBR2AJOCDM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6a951ee2f853e233eab712dc30cea0b1e51ca4b088518507d7274911ad47de35",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-signing-in-service-principal-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

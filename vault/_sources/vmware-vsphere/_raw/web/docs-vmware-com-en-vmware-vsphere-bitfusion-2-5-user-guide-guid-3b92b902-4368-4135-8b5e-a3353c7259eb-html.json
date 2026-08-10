@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-3B92B902-4368-4135-8B5E-A3353C7259EB.html",
+  "domain": "vmware-vsphere",
+  "title": "Managing vSphere Bitfusion with the vSphere Bitfusion Plug-In",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-12-07",
+  "captured_ts": "20211207133014",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZFJEH4MVAM6AHUZIUKZ7HQ5DTFSJA55H",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1559a44b2bf73e6bc3bc9ba95ce170b2384f888475e22b83891f7a9fb8dca8e9",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-3b92b902-4368-4135-8b5e-a3353c7259eb-html.md",
+  "harvested": "2026-08-10"
+}

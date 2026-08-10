@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2026-07-02",
+  "captured_ts": "20260702114905",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BWLCCOCFINSYAUCH64JVOOVZRFMVYKOQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d86b0ff8fe4d23f28e935c625b0d0f85d379e87e0d25179af066792cebb054da",
+  "body_file": "docs-paloaltonetworks-com-pan-os.md",
+  "harvested": "2026-08-10"
+}

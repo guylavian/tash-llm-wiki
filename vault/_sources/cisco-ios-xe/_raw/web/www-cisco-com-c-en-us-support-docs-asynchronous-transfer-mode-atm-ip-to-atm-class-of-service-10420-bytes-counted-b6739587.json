@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/ip-to-atm-class-of-service/10420-bytes-counted.html?referring_site=bodynav",
+  "domain": "cisco-ios-xe",
+  "title": "What Bytes Are Counted by IP to ATM CoS Queueing? - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-02-14",
+  "captured_ts": "20250214084617",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TCKKARP3AI77AXXK5H4EHFFAK7KG2N34",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "72f8ddc45108b4c8c856db0272876f5f16968463bbc5053f7cc3652e011f391c",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-ip-to-atm-class-of-service-10420-bytes-counted-b6739587.md",
+  "harvested": "2026-08-10"
+}

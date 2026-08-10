@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-twamp-alg.html",
+  "domain": "juniper-junos",
+  "title": "TWAMP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422024749",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209748.93/warc/CC-MAIN-20260422010744-20260422040744-00379.warc.gz",
+  "warc_digest": "M3RIWYLPRIFHTYECLBHDIIB3X7R6F5GS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1ffef685a97e1c7b570858999dc19793f0e32064ec7b989d58706c342d8cb2a1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-twamp-alg-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-DD2E4AC1-BF02-4B08-8B3F-37ACCE3C60D9.html",
+  "domain": "vmware-vsphere",
+  "title": "Create vSphere Bitfusion Server Logs",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-02-24",
+  "captured_ts": "20210224210029",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PRHR6B37PXTFVQWKVCYACMV25SYQJ7ON",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3334390d9ebdaab01bfcaa4ea96c159a5b6b0bd6edae2b4f01c1ab0cf51d4640",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-dd2e4ac1-bf02-4b08-8b3f-37acce3c60d9-html.md",
+  "harvested": "2026-08-10"
+}

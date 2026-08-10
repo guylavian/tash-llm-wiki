@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_install_firstuse?ref=myopenshiftblog.com",
+  "domain": "windows-server",
+  "title": "Get started with OpenSSH Server for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606192821",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572221.39/warc/CC-MAIN-20260606190247-20260606220247-00665.warc.gz",
+  "warc_digest": "7YZEYDVUW3RHV43UUECFQ22G6KXHXTLA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "51de5b457bb34174448d75b13fb2692e799c5573dbb85de1d3f3dc9869bf8090",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-install-firstuse-ref-myopenshiftblog-com.md",
+  "harvested": "2026-08-10"
+}

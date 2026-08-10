@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-0B674709-D0F2-4D96-8A85-FCFDA7CED515.html",
+  "domain": "vmware-nsx",
+  "title": "Expand a Transport Zone",
+  "label": "VMware NSX documentation",
+  "captured": "2021-12-07",
+  "captured_ts": "20211207085944",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5VUXX2Z3L5TM7ME3UFGMBVOTWHFG445P",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "be83f764e2234d72abcfe74a2fedd04a036be712fe43dae55dca9f7148d365ad",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-0b674709-d0f2-4d96-8a85-f49bea6c.md",
+  "harvested": "2026-08-10"
+}

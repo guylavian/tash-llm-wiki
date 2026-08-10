@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/expert/30784_virtualization.html",
+  "domain": "commvault",
+  "title": "Expert View",
+  "label": "Commvault product documentation",
+  "captured": "2021-01-25",
+  "captured_ts": "20210125181107",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UUO6PNRVNK6H3A6YFB4GSKNJOX2WMQIM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "24b620b4baa20a59cee35d83f1c757daebb819301a6024f0e1de2073540fb6c2",
+  "body_file": "documentation-commvault-com-11-21-expert-30784-virtualization-html.md",
+  "harvested": "2026-08-10"
+}

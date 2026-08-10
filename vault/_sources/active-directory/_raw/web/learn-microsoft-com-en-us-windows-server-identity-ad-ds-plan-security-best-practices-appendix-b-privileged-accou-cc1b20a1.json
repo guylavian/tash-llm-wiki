@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Windows-server/identity/ad-ds/plan/security-best-practices/appendix-b--privileged-accounts-and-groups-in-active-directory",
+  "domain": "active-directory",
+  "title": "Appendix B - Privileged Accounts and Groups in Active Directory | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-12-07",
+  "captured_ts": "20221207151338",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KYZTHJT2XNE4AETOC7IRZIOCZM3CAHDM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "41a08573060eb647326513de6be8375e9de090d09fc2704c401fb988e070e2d3",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-appendix-b-privileged-accou-cc1b20a1.md",
+  "harvested": "2026-08-10"
+}

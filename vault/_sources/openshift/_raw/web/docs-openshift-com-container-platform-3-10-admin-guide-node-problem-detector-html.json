@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/node_problem_detector.html",
+  "domain": "openshift",
+  "title": "Node Problem Detector | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-03-05",
+  "captured_ts": "20210305095153",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NBYOMYHQE7Y6PLZFN73W6452KYMB2KNK",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddf7d2cf250b63bf02d17b5405c5d5b3417b109cad8b50a6e3a873d7ee3cb44d",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-node-problem-detector-html.md",
+  "harvested": "2026-08-10"
+}

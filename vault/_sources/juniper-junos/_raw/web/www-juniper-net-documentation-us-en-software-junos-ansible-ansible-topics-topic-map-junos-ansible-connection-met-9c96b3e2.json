@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-connection-methods.html",
+  "domain": "juniper-junos",
+  "title": "Connect to Junos Devices Using Ansible | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2025-08-25",
+  "captured_ts": "20250825061519",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7GZMABNN7ZMVON6XZVB4IE4DXW36ITV4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "055223222ffdfcdf36d5ca64907f20000f59e1ce826ea2cf4d7d316d521b8df1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-connection-met-9c96b3e2.md",
+  "harvested": "2026-08-10"
+}

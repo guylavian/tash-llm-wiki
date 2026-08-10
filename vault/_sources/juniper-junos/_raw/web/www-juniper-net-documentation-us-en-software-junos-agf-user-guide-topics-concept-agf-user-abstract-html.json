@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-user-abstract.html",
+  "domain": "juniper-junos",
+  "title": "About This Guide | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-08",
+  "captured_ts": "20260208211510",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505906.10/warc/CC-MAIN-20260208190305-20260208220305-00274.warc.gz",
+  "warc_digest": "6BTNKC5XGOWU4ZRKEMFB3WBBLGUD27SJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0f2db6de0381c660de541315b96b3ce0da8a9cedaa9cd75b83d0b04fea9ffd38",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-user-abstract-html.md",
+  "harvested": "2026-08-10"
+}

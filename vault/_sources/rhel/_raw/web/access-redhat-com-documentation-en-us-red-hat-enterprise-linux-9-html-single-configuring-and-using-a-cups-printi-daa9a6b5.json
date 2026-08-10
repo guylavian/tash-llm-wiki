@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_and_using_a_cups_printing_server/index",
+  "domain": "rhel",
+  "title": "Configuring and using a CUPS printing server Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-06-13",
+  "captured_ts": "20240613103606",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EP5BOSIR6IBPCPHZPFVGDOCZCQPIXEBN",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c075672c623b0425f8605630f93b3131122b634a6f8c0ca0892b88abf4424a8",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-and-using-a-cups-printi-daa9a6b5.md",
+  "harvested": "2026-08-10"
+}

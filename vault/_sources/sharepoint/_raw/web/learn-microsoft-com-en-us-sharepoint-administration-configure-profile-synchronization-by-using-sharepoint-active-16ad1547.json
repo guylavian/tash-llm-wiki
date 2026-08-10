@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/sharepoint/administration/configure-profile-synchronization-by-using-sharepoint-active-directory-import",
+  "domain": "sharepoint",
+  "title": "Configure profile synchronization by using SharePoint Active Directory Import in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2023-05-29",
+  "captured_ts": "20230529042347",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SJLJEQXUAI7FR6DLUPPKOHIQ3GZU5LPB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "48ce6fec3d5adc002fe286ba938fa7727d365a9d521c2c36837c874ebfb6d06e",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-profile-synchronization-by-using-sharepoint-active-16ad1547.md",
+  "harvested": "2026-08-10"
+}

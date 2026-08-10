@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-ds-troubleshooting?ref=ctrlaltnod.com",
+  "domain": "active-directory",
+  "title": "AD DS Troubleshooting | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521162540",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377163.77/warc/CC-MAIN-20260521160357-20260521190357-00331.warc.gz",
+  "warc_digest": "RMASZEYVO6XNYAXB24DSZPRCC2W7SOUC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f7aa91d7e0e8dcc174d55efb899b9f88fc30fde727ea9c8e17033b5cb6e93305",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-ad-ds-troubleshooting-ref-ctrlaltnod-com.md",
+  "harvested": "2026-08-10"
+}

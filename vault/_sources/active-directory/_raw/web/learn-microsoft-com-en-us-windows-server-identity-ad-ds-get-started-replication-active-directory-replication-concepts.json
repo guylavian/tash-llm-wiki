@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/replication/active-directory-replication-concepts",
+  "domain": "active-directory",
+  "title": "Active Directory Replication Concepts | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422162702",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806210787.97/warc/CC-MAIN-20260422133449-20260422163449-00617.warc.gz",
+  "warc_digest": "5J5D7SPVWPSH5EEYYIV2T4DYT2P4YWIT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7f938faad0d71efaa0adfd975f04f7028417bc223c17239fef1705432da2ae1c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-replication-active-directory-replication-concepts.md",
+  "harvested": "2026-08-10"
+}

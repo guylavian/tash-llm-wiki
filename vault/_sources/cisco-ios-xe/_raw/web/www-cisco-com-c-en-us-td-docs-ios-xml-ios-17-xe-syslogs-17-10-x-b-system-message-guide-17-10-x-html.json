@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/syslogs/17-10-x/b-system-message-guide-17-10-x.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/syslogs/17-10-x/b-system-message-guide-17-10-x.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-10-28",
+  "captured_ts": "20251028042211",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7RT3CR6ERD7PZ4XC4XAQRJLLEWCVCAYY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bf459436c43d246414465102b7eea0da51b008ad0a980fec21c3e423ac10ee25",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-17-xe-syslogs-17-10-x-b-system-message-guide-17-10-x-html.md",
+  "harvested": "2026-08-10"
+}

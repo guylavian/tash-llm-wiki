@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-custom-or-unknown-applications",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-custom-or-unknown-applications",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-10-24",
+  "captured_ts": "20251024230237",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XSE26Q4GF5AUUL6R43CCPND4AD6SBH5Z",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3b31181c54954130557c25cab26e0327e47e39b247b5cc009fa5a7dcb318eb33",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-manage-custom-or-unknown-applications.md",
+  "harvested": "2026-08-10"
+}

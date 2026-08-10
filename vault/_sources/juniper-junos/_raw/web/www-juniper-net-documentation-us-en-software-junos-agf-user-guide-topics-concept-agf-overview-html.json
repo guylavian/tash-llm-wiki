@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-overview.html",
+  "domain": "juniper-junos",
+  "title": "Access Gateway Function | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513061808",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377585.61/warc/CC-MAIN-20260513060103-20260513090103-00275.warc.gz",
+  "warc_digest": "KCSMPL7WRYDH3RBI6CDIRNMKCWYYCUE6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0229bb18a49b112466ecc3bc7ee925d3538f24a83b9eabb875b47f52c5325ec5",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-overview-html.md",
+  "harvested": "2026-08-10"
+}

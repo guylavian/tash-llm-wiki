@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/115148",
+  "domain": "checkpoint",
+  "title": "Check Point R81.10 Gaia Fresh Install",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518151134",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213680237.91/warc/CC-MAIN-20260518143801-20260518173801-00953.warc.gz",
+  "warc_digest": "RUYSBJNL44GIZOGO4U6AC5AEIPLIN3ZW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5043242222f8b8c372b4a54f3c226bbe01603028209300aeb5cf6cf5c87ab2a4",
+  "body_file": "support-checkpoint-com-results-download-115148.md",
+  "harvested": "2026-08-10"
+}

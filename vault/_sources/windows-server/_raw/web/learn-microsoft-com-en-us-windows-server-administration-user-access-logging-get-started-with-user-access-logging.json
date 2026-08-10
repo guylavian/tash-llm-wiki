@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/user-access-logging/get-started-with-user-access-logging",
+  "domain": "windows-server",
+  "title": "Get Started with User Access Logging | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716183959",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951829.94/warc/CC-MAIN-20260716160835-20260716190835-00711.warc.gz",
+  "warc_digest": "2JKFJJ22RRWCYO25TMM6QEZL4I3UXDSC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b5c1fe1f58fc4320ccb617c289617c4c72335ef8689ad929eb8a6a33341e4168",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-user-access-logging-get-started-with-user-access-logging.md",
+  "harvested": "2026-08-10"
+}

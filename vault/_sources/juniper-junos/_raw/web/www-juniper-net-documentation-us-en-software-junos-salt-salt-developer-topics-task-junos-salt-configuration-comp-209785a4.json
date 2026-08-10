@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-salt/salt-developer/topics/task/junos-salt-configuration-comparing.html",
+  "domain": "juniper-junos",
+  "title": "Using Salt to Compare the Junos OS Candidate Configuration with a Previously Committed Configuration | Salt for Junos OS Developer Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-12-04",
+  "captured_ts": "20211204165707",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Y27EUXYCTWB7NLGOMMCB6TBYLQ5SY2NL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ffc78206d5cf999d699fc2e7ded71d98f0d68e6cc0696292c9b448ae315bc207",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-salt-salt-developer-topics-task-junos-salt-configuration-comp-209785a4.md",
+  "harvested": "2026-08-10"
+}

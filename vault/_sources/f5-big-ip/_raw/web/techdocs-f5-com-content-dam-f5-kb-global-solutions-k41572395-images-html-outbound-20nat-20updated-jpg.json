@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/dam/f5/kb/global/solutions/K41572395_images.html/Outbound%20NAT%20Updated.jpg",
+  "domain": "f5-big-ip",
+  "title": "https://techdocs.f5.com/content/dam/f5/kb/global/solutions/K41572395_images.html/Outbound%20NAT%20Updated.jpg",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-03-07",
+  "captured_ts": "20260307023924",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XOCNJYIGU4WEW2LYKDF4CEBQNSJWNU43",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "48d134e0b1cd66be684febd7f4a206282d6c240b9b7eb3ecb37f35ea5f5266c8",
+  "body_file": "techdocs-f5-com-content-dam-f5-kb-global-solutions-k41572395-images-html-outbound-20nat-20updated-jpg.md",
+  "harvested": "2026-08-10"
+}

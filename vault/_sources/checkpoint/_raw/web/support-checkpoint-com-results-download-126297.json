@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/126297",
+  "domain": "checkpoint",
+  "title": "Harmony Endpoint Remediation Manager for Administrators",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517111840",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678424.99/warc/CC-MAIN-20260517110548-20260517140548-00380.warc.gz",
+  "warc_digest": "K4URNKBICOKLCU3BBE4IEOMXE6TC37EF",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6d31c1ca7c290a5487aa0284b4c313ffec9494431a8dbbc2a5a24f86a79404cd",
+  "body_file": "support-checkpoint-com-results-download-126297.md",
+  "harvested": "2026-08-10"
+}

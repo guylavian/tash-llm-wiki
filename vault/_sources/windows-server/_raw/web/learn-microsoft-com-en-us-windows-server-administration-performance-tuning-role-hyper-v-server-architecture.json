@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/architecture",
+  "domain": "windows-server",
+  "title": "Hyper-V architecture | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-10",
+  "captured_ts": "20260410161319",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908452.27/warc/CC-MAIN-20260410142617-20260410172617-00751.warc.gz",
+  "warc_digest": "RDIQ4TZSZ4H2BJ7YI5UVFBQP2CXIB2QD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0ec3edaa6c257d7db64fbc0ea1bf7620c74cc38a1845af00c339fa1a5d2b204c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-architecture.md",
+  "harvested": "2026-08-10"
+}

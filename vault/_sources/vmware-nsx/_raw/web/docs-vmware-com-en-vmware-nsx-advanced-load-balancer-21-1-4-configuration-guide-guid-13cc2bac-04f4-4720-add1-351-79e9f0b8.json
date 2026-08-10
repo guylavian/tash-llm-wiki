@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-13CC2BAC-04F4-4720-ADD1-3513678EDCD9.html",
+  "domain": "vmware-nsx",
+  "title": "BGP Support for Scaling Virtual Services",
+  "label": "VMware NSX documentation",
+  "captured": "2023-02-01",
+  "captured_ts": "20230201125115",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QM55YKN7HJCTE7YGOIOPVH3S2M46BWRQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c2059ec0297d3de437303992232392fffd92225075eb00bf16fc9aee25b4d70",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-13cc2bac-04f4-4720-add1-351-79e9f0b8.md",
+  "harvested": "2026-08-10"
+}

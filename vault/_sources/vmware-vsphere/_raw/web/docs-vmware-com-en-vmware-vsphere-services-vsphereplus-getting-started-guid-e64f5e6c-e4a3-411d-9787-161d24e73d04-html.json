@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-E64F5E6C-E4A3-411D-9787-161D24E73D04.html",
+  "domain": "vmware-vsphere",
+  "title": "vSphere+ Requirements",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218052305",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UEBMMGXL6K3OI7NK5BZ2WJLQSAKBB2OS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "75d2a125b8dad40297e36f43dd3ca87582b5a0f3d1d463733f721927a5a6ffc5",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-e64f5e6c-e4a3-411d-9787-161d24e73d04-html.md",
+  "harvested": "2026-08-10"
+}

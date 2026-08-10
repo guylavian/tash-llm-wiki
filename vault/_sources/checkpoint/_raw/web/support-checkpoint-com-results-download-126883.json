@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/126883",
+  "domain": "checkpoint",
+  "title": "Media Encryption Offline Access Tool (Mac)",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518210540",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681280.82/warc/CC-MAIN-20260518204357-20260518234357-00111.warc.gz",
+  "warc_digest": "PXTBDC3UGXGT3BM42WZQR5D4JFKKITYE",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "58b1e19aecdbff04bc32e5c7331e395d22f789c0240aac87f866372c8a28b42b",
+  "body_file": "support-checkpoint-com-results-download-126883.md",
+  "harvested": "2026-08-10"
+}

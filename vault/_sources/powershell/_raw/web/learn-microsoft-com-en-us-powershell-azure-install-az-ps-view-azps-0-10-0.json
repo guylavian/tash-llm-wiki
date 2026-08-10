@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-0.10.0",
+  "domain": "powershell",
+  "title": "Install Azure PowerShell with PowerShellGet | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517092739",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678100.81/warc/CC-MAIN-20260517080126-20260517110126-00129.warc.gz",
+  "warc_digest": "PGWDCPU5LPJC7NF477RMSGDLE7N3O6D5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0ba55b5fce3d86d7784782b6d12f2dce01c001874250d1a95050f40aca296543",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-install-az-ps-view-azps-0-10-0.md",
+  "harvested": "2026-08-10"
+}

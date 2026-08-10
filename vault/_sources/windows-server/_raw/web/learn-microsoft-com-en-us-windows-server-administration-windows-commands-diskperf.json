@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskperf",
+  "domain": "windows-server",
+  "title": "diskperf | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420025311",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909571.51/warc/CC-MAIN-20260420022045-20260420052045-00047.warc.gz",
+  "warc_digest": "HEUD4ZTSOEIUFIAPAWKLP6Z3ZJ4NGET4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "10e0df8089a64a7d2ea3da65073f1b38a6bb78a484a46848dfd24180f55fdfb9",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-diskperf.md",
+  "harvested": "2026-08-10"
+}

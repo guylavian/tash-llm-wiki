@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/install-azps-linux?view=azps-16.1.0&viewFallbackFrom=azps-16.0.0",
+  "domain": "powershell",
+  "title": "Install Azure PowerShell on Linux | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716185029",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951829.94/warc/CC-MAIN-20260716160835-20260716190835-00590.warc.gz",
+  "warc_digest": "WNYIE2UWZRZFXBX7CVNBDETV42CXM477",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9ab8624f0ea286791973850039f9f751ccf5f5fa0c3ddb87bbfdebb1f4620b63",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-install-azps-linux-view-azps-16-1-0-viewfallbackfrom-azps-16-0-0.md",
+  "harvested": "2026-08-10"
+}

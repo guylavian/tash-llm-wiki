@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/101313_cloud_mediaagent_power_management.html",
+  "domain": "commvault",
+  "title": "Cloud MediaAgent Power Management",
+  "label": "Commvault product documentation",
+  "captured": "2022-05-20",
+  "captured_ts": "20220520173241",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3XI4VLBT53NIGSZJPCJRT4ZHFOFCXAT2",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "25bb06b194c96efa8d6cd347fb35f211620460d2499aa6109b1d00925b9a9e39",
+  "body_file": "documentation-commvault-com-11-24-essential-101313-cloud-mediaagent-power-management-html.md",
+  "harvested": "2026-08-10"
+}

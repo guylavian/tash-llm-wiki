@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/related/relnote-aom-i-series.html",
+  "domain": "f5-big-ip",
+  "title": "Always-On Management (AOM) for iSeries platforms",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308131615",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FIDLD66FB6MTYBLVL256UMFDNLBWM44D",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "59f1bdd07228593931a7d582434805e8e5793d344480da4aa1973af5be233862",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-related-relnote-aom-i-series-html.md",
+  "harvested": "2026-08-10"
+}

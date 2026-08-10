@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-android-3-0-9/c_f5_access_chapter_title_per_app_vpn.html",
+  "domain": "f5-big-ip",
+  "title": "Configuring Per-App VPN with APM and F5 Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-05-12",
+  "captured_ts": "20250512022254",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F6KXRRYNVJ3PFNCJWMP422PXPP2WC2HZ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "adbff2befb5951b63064e0f6d3e7451fa4eefb55c8b4cc4a23ba0e0adb155801",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-android-3-0-9-c-f5-access-chapter-title-per-app-vpn-html.md",
+  "harvested": "2026-08-10"
+}

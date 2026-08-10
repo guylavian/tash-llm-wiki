@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_19000_29000/EN/Content/Topics-GSG-19000-29000/Appliances-Hardware.htm?tocpath=19000%20%252F%2029000%20Appliances%20Hardware%7C_____1",
+  "domain": "checkpoint",
+  "title": "19000 / 29000 Appliances Hardware",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610120237",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00509.warc.gz",
+  "warc_digest": "ENAKCE6YAY62CBQWXZUKCOKQCUUKAUBB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "100f67e437c2698a062146b74076e8eaa8ba5861c911a1fea31912627e8e0c4a",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-19000-29000-en-content-topics-gsg-19000-29000-appliances-hardware-ht-8fad3a16.md",
+  "harvested": "2026-08-10"
+}

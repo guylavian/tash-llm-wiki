@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103391",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 Cloudguard Security Management for Virtual Edition",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717152639",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951910.51/warc/CC-MAIN-20260717133809-20260717163809-00920.warc.gz",
+  "warc_digest": "GIMP7S2QBDONMUV5TNQMK6HKGHYNJI4V",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "10d72c90bfbdb8cfb7f7130bd5792592fdc01d0d4398764cb6cec47f0c4a24de",
+  "body_file": "support-checkpoint-com-results-download-103391.md",
+  "harvested": "2026-08-10"
+}

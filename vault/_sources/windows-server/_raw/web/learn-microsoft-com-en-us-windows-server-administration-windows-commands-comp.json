@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/comp",
+  "domain": "windows-server",
+  "title": "comp | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615075840",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573310.71/warc/CC-MAIN-20260615071330-20260615101330-00256.warc.gz",
+  "warc_digest": "HG3P6NZSDPUTGUP22QS7QOO7E7355W2V",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3ce885737d27d131b70b8ffe31aa43da5583f242e5c0bf2aa5d83af45a631a0d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-comp.md",
+  "harvested": "2026-08-10"
+}

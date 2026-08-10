@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cdp/configuration/xe-3s/cdp-xe-3s-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Discovery Protocol Configuration Guide, Cisco IOS XE Release 3S - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-10",
+  "captured_ts": "20260410123738",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908371.10/warc/CC-MAIN-20260410112043-20260410142043-00413.warc.gz",
+  "warc_digest": "YJ7AK7OYNFQ3OAHOVCMNEWVG2XXKKN6Z",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "61e9be6f47279bb5fdac8a48f5ebe258ec4f329d5ff89b48543f0398fbff00de",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cdp-configuration-xe-3s-cdp-xe-3s-book-html.md",
+  "harvested": "2026-08-10"
+}

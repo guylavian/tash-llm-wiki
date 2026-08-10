@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-A74D4F11-18D3-495F-9198-9509888734AA.html",
+  "domain": "vmware-nsx",
+  "title": "Debugging BGP-based Service Engine Configurations",
+  "label": "VMware NSX documentation",
+  "captured": "2023-02-01",
+  "captured_ts": "20230201134103",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Q4OUU2RGNO4Y7BPWONF7DCSJ6YCH3UI2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c1239e3d6e3b5ce789fe04ff2c33dc6341a307b2b466573e14cf77822b661c53",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-a74d4f11-18d3-495f-9198-950-918d0151.md",
+  "harvested": "2026-08-10"
+}

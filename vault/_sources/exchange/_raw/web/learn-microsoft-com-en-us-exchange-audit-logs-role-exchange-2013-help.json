@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/audit-logs-role-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Audit Logs role: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614042358",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572979.7/warc/CC-MAIN-20260614030624-20260614060624-00694.warc.gz",
+  "warc_digest": "HB4ZGISHEUH3UZRU4F4LUBBQMNO357XT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1840d8b9240387871b8e8f828470d3b1540aba97667f28e16883b3cfa912cd84",
+  "body_file": "learn-microsoft-com-en-us-exchange-audit-logs-role-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

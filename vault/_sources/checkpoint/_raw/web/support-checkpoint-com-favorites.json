@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/favorites",
+  "domain": "checkpoint",
+  "title": "https://support.checkpoint.com/favorites",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2023-09-18",
+  "captured_ts": "20230918120405",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MKWWEIAMEUI7JC6ASS65CPPRAI3GCZGA",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "279f213251addf44ebd9da09a4ffdb179e40398a3f498cde728e89f7cf4e6dd6",
+  "body_file": "support-checkpoint-com-favorites.md",
+  "harvested": "2026-08-10"
+}

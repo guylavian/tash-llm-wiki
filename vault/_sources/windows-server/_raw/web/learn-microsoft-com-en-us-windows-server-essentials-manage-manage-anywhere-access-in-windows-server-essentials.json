@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/manage/manage-anywhere-access-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Manage Anywhere Access in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-09-22",
+  "captured_ts": "20230922145041",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TZZNPR5IQT6T2UG5TYVOTY4K5QRJBJHK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4e84fdbcf6cb230137f9fa8dd81654796fa3f970b41f5522e18f86cac3897cee",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-manage-anywhere-access-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

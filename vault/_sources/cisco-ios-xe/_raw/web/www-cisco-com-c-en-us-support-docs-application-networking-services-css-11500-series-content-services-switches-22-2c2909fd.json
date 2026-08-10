@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/css-11500-series-content-services-switches/22005-css-cat6k-ge.html",
+  "domain": "cisco-ios-xe",
+  "title": "Connect the CSS 11000 to a Catalyst 6000 with the Gigabit Ethernet Interface - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-09-27",
+  "captured_ts": "20230927081647",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YS5UXFVNX7FVXS4BEQMLCLTYLO52SZR6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e4fd8bde655a52479c8d064e036d15a2661cf06e3163a0f958bff3b5bee1b33a",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-css-11500-series-content-services-switches-22-2c2909fd.md",
+  "harvested": "2026-08-10"
+}

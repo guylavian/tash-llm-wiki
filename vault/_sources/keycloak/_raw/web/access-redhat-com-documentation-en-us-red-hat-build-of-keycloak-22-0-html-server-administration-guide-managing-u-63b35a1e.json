@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_administration_guide/managing_user_sessions",
+  "domain": "keycloak",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_administration_guide/managing_user_sessions",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-03-22",
+  "captured_ts": "20240322125151",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7IG56DT3PEYFGGTPVMP5I6APKM6GBML6",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e19f29e37cc031cc30f8f8f8cc9ab47cbcd790de024b9111750f89325e87a9a3",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0-html-server-administration-guide-managing-u-63b35a1e.md",
+  "harvested": "2026-08-10"
+}

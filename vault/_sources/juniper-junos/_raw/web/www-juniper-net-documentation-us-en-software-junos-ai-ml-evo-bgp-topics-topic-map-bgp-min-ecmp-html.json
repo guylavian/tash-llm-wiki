@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/bgp/topics/topic-map/bgp-min-ecmp.html",
+  "domain": "juniper-junos",
+  "title": "Improve Network Resiliency Using Multiple ECMP BGP Peers | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420093830",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909777.74/warc/CC-MAIN-20260420083801-20260420113801-00067.warc.gz",
+  "warc_digest": "7QDVUL2O2WLDMPI7BLEDPIXWT5W4OWSW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9502ca80a7ce0a2da0d576a884672ab69c2f2e4d4557ca29c269af112d4d9484",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-bgp-topics-topic-map-bgp-min-ecmp-html.md",
+  "harvested": "2026-08-10"
+}

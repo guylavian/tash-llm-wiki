@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/100G_Ports_AdminGuide/Content/Topics-100G-Card-AG/Known-Limitations.htm",
+  "domain": "checkpoint",
+  "title": "Known Limitations",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515013012",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "V4Y4R66LLXOMUFM7YRR2TVI7P4Y35X34",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3271176dc3ba023aa73ba9c91adb3fd9c96f76dca7d0570c3edbf10e29bf45a6",
+  "body_file": "sc1-checkpoint-com-documents-appliances-100g-ports-adminguide-content-topics-100g-card-ag-known-limitations-htm.md",
+  "harvested": "2026-08-10"
+}

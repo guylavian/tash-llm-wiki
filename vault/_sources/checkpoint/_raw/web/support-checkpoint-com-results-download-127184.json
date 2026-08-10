@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/127184",
+  "domain": "checkpoint",
+  "title": "Offline updater tool for AM E2 - for sk180690",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209112131",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505971.8/warc/CC-MAIN-20260209102646-20260209132646-00176.warc.gz",
+  "warc_digest": "SWSYHCUD22N7KBXFEBNC6J2CLVJGELYW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c368bd66128ceb44595dd4a81fbaa4d52c128dd64cc18694eed322719aebe889",
+  "body_file": "support-checkpoint-com-results-download-127184.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/security-policy-rule-optimization/policy-optimizer-concepts",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/security-policy-rule-optimization/policy-optimizer-concepts",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-08-25",
+  "captured_ts": "20250825022541",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HCMVTH4MIDNOABMIIVCC7KD6GV4ASXSS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "58d8d910ab20a62346b041383630278775f6537e0dd4731b2ee4684f21c2e8d9",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-security-policy-rule-optimization-policy-optimizer-concepts.md",
+  "harvested": "2026-08-10"
+}

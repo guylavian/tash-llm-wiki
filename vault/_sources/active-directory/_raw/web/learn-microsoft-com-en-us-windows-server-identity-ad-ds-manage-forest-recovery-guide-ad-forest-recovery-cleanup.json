@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-cleanup",
+  "domain": "active-directory",
+  "title": "AD Forest Recovery - Cleanup | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211163411",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506157.26/warc/CC-MAIN-20260211143200-20260211173200-00701.warc.gz",
+  "warc_digest": "QHQJID2GU2SBZVLG3FBLJ3E3GCGCY37C",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "261510e013a75175b1c80570c730d865588ee9b6c2c015ede4f8ab0bc74ae8b1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-forest-recovery-guide-ad-forest-recovery-cleanup.md",
+  "harvested": "2026-08-10"
+}

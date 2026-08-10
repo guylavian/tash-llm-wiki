@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/deploy-azure-sql-managed-instance-with-sharepoint-servers",
+  "domain": "sharepoint",
+  "title": "Deploy SharePoint Server with Azure SQL Managed Instance - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-12",
+  "captured_ts": "20260512183006",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377526.23/warc/CC-MAIN-20260512174739-20260512204739-00596.warc.gz",
+  "warc_digest": "Z4QQQUUO4D6KIDN2UPGRRWZNM5VFNPE7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bb442c06a4df0dacfb6563a83f1884caed13684f5a61272a6d6715a9378dd51e",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-deploy-azure-sql-managed-instance-with-sharepoint-servers.md",
+  "harvested": "2026-08-10"
+}

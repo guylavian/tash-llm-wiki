@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/bigip-ssl-administration-11-5-0/13.html",
+  "domain": "f5-big-ip",
+  "title": "Implementing Proxy SSL on a Single BIG-IP System",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418203833",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Z5Y6HGIFORRSTVDOGDR6UKHEIEOJ2UUY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "84bf011f1d70eca12daefd9d12d183a160c39d3ed579db82486940358c751633",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-manuals-product-bigip-ssl-administration-11-5-0-13-html.md",
+  "harvested": "2026-08-10"
+}

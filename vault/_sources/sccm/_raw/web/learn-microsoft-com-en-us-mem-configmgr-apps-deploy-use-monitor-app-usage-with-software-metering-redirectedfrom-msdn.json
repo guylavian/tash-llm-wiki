@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/monitor-app-usage-with-software-metering?redirectedfrom=MSDN",
+  "domain": "sccm",
+  "title": "Monitor app usage with software metering - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-04-16",
+  "captured_ts": "20240416140755",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WHPSLIEUTZWK6GB5GZH5JEWVLTSVQBIS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d479af9aeef51dfdc31f0aa9b103d1a80c7d3fa53e8555b8fe48e3e536aa61db",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-monitor-app-usage-with-software-metering-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

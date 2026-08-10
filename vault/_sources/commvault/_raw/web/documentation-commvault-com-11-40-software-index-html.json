@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/index.html",
+  "domain": "commvault",
+  "title": "Commvault Software Documentation",
+  "label": "Commvault product documentation",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216202600",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395507998.82/warc/CC-MAIN-20260216192700-20260216222700-00160.warc.gz",
+  "warc_digest": "7SJQXKS7Y63LFSTJFJZS2U2AYNCL6YRJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "13dda858f3b3bfabf9e30baa8751655947ad411adfa998f1c08ed3e160f4cf0b",
+  "body_file": "documentation-commvault-com-11-40-software-index-html.md",
+  "harvested": "2026-08-10"
+}

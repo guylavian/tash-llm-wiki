@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/catalyst-center/222657-cisco-support-assistant-extension-for-th.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understand Support Assistant Extension for Catalyst Center - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414220718",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908812.57/warc/CC-MAIN-20260414203710-20260414233710-00777.warc.gz",
+  "warc_digest": "ZHUP7RLHWQ4QG4VDQOUAB3XZ4VZUFDBN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c1ba31b4d659194cfd72f95af87fc3da8987e9d36d17b2c9870db40d0e9f3579",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-catalyst-center-222657-cisco-support-assistant-exten-b29488d6.md",
+  "harvested": "2026-08-10"
+}

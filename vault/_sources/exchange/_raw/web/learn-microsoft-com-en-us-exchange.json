@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/exchange/",
+  "domain": "exchange",
+  "title": "Exchange documentation | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2023-08-02",
+  "captured_ts": "20230802220742",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YABWVP6UJ4JHCY5LH4LEML65OZKKSVNE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3f843edf341120267551fc2fd60c9f1fcac76f578779e272cadc93589c8720a1",
+  "body_file": "learn-microsoft-com-en-us-exchange.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/install-adv2?view=azureadps-2.0-preview&preserve-view=true",
+  "domain": "powershell",
+  "title": "Install AzureAD Preview | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2023-04-02",
+  "captured_ts": "20230402133442",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WVGDRZXRSN5WE4EKVBZOZ5F53UWUIKBR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d46139a53d5a2775a911b5e1d7ba0cfac963550bce510496a25b18e040059952",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-install-adv2-view-azureadps-2-0-preview-preserve-view-true.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools?tabs=server-manager%2Cdesktop-experience&pivots=windows-server-2016",
+  "domain": "windows-server",
+  "title": "Install and Manage Remote Server Administration Tools in Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616152324",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MGQWSBQUICMZHK4B723NHKWEGGVRVMXN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "152fce1142f54e51076ff1da8e8145091462b9dd5757fa56bb46e920a9fde192",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-install-remote-server-administration-tools-tabs-server-m-d9b54111.md",
+  "harvested": "2026-08-10"
+}

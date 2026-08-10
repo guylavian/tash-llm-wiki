@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/commcell-console/ransomware_protection_01.html",
+  "domain": "commvault",
+  "title": "Ransomware Protection",
+  "label": "Commvault product documentation",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515001019",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PEFX5UFIQZ57S4XVCBO4DR42ZDHKYRGF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0dc36d7f4a4a2f542f8b341d4b739ecb834d03170df791a9c993e200b0b8e48f",
+  "body_file": "documentation-commvault-com-11-40-commcell-console-ransomware-protection-01-html.md",
+  "harvested": "2026-08-10"
+}

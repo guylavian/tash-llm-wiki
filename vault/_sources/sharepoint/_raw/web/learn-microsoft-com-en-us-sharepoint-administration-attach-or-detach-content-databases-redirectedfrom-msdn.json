@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/attach-or-detach-content-databases?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Attach or detach content databases in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2025-02-11",
+  "captured_ts": "20250211045050",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PGRFWDHOYRWIR3RXVTY2DHJG36NDM4OB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "35fa8d31ded1426cba522a6f6a55b5784c048af4418914cb82f2efc49018e286",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-attach-or-detach-content-databases-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

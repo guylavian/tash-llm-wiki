@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/azureps-in-docker?view=azps-15.5.0",
+  "domain": "powershell",
+  "title": "Run Azure PowerShell in a Docker container | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-05-12",
+  "captured_ts": "20260512170451",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377469.30/warc/CC-MAIN-20260512144435-20260512174435-00255.warc.gz",
+  "warc_digest": "VWQG6O5OQPA7MCRKHTNC5YQYV4RSIBKD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bee86434813fb41ecdcea65396616ba05fb83c11a0c613f8798b068c30f5d7b8",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-azureps-in-docker-view-azps-15-5-0.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-ABC6AB75-59F3-4ED4-ADC8-1D1B464F16A3.html",
+  "domain": "vmware-nsx",
+  "title": "Manage DNE Settings",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-14",
+  "captured_ts": "20210514232446",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "J236FVGC6EJATRDXWIGXBD72WAPWQ5HW",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1e4ce3942ec0e32e2a4db6d244f895dfc44e7f499584216f8a73768d3d84b24a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-abc6ab75-59f3-4ed4-adc8-1d1b464f16a3-html.md",
+  "harvested": "2026-08-10"
+}

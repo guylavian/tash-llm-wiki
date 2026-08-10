@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/106167",
+  "domain": "checkpoint",
+  "title": "Blink Image for R80.20 GA Take 117 Security Gateway including R80.20 Jumbo Hotfix Accumulator Take 156",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2024-07-01",
+  "captured_ts": "20240701180516",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X3XYHPFEWH4YHB4FRVG5ZVPAADTPABWM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9fe9910d13e1116588b37f9ded9ae93fc7b8de3e71bfb70c49b50ab865d7a6dd",
+  "body_file": "support-checkpoint-com-results-download-106167.md",
+  "harvested": "2026-08-10"
+}

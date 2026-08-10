@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk?WT.mc_id=WDIT-MVP-5000497",
+  "domain": "windows-server",
+  "title": "chkdsk | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418214131",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909319.77/warc/CC-MAIN-20260418185138-20260418215138-00566.warc.gz",
+  "warc_digest": "7EUXR6I52GY7QEB6SWJ5A4GCQD6NOBD3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "424fc05dcfd66ed86bc93042177fef371a50fea366df7f509133f741641b7958",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-chkdsk-wt-mc-id-wdit-mvp-5000497.md",
+  "harvested": "2026-08-10"
+}

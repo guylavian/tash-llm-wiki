@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/administration_and_configuration_tasks_using_system_roles_in_rhel/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Administration and configuration tasks using System Roles in RHEL Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-09-28",
+  "captured_ts": "20230928234722",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "REEJIQ75TPFID2JQA5UB6GK7VT4QE4CA",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "98f92ffccd33b1e10bbe16aa8ae3b1a468dff0c82e3b5ba528c98a454cb69348",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-administration-and-configuration-ta-08e3a4ad.md",
+  "harvested": "2026-08-10"
+}

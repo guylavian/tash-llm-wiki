@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Intelligence/Intelligence-Policy.htm",
+  "domain": "checkpoint",
+  "title": "Getting Started with Intelligence Policy",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515014308",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377776.6/warc/CC-MAIN-20260515004730-20260515034730-00618.warc.gz",
+  "warc_digest": "MVZPDKIP4EWWTBBAREGMEMNHNSTXJFHG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a796934ceabfea868f08fcfb35659348b89175a5b6760279334570a04ab1f88b",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-intelligence-intelligence-policy-htm.md",
+  "harvested": "2026-08-10"
+}

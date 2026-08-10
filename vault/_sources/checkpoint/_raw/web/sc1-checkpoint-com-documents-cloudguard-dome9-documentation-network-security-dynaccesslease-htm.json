@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Network-Security/DynAccessLease.htm",
+  "domain": "checkpoint",
+  "title": "Dynamic Access Leasing",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417094752",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00881.warc.gz",
+  "warc_digest": "PUS6VUQ6K5J2ILYU7WZVKGRUZ5EGWDTL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1672159b0fc6108371e23a1df0ea477e706bc8a4d70558ac6da7ea12aced71cd",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-network-security-dynaccesslease-htm.md",
+  "harvested": "2026-08-10"
+}

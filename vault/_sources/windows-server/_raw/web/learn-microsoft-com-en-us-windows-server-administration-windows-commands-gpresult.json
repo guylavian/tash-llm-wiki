@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpresult",
+  "domain": "windows-server",
+  "title": "gpresult | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-23",
+  "captured_ts": "20260423012450",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806214018.91/warc/CC-MAIN-20260422225539-20260423015539-00879.warc.gz",
+  "warc_digest": "OY5U7DKN2YJV2CBLTGTXJ22ZRDRTEWZB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bae167eecb09de7abecb5740c1064d9c172d64071bfdee659f1a8d6d3c9ee2d8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-gpresult.md",
+  "harvested": "2026-08-10"
+}

@@ -29,16 +29,17 @@ import os
 import re
 import sys
 
+from wikikb import origins as originsmod
 from wikikb import paths
 ROOT = str(paths.ROOT)
-CORPORA = os.path.join(ROOT, "corpora")
+CORPORA = str(paths.CORPORA)
 WIKI = str(paths.WIKI)
 REF = str(paths.REFERENCE)
 # The lock hashes reference/<domain>/ — it is VAULT DATA, so it must follow WIKI (which
 # WIKIKB_VAULT_ROOT redirects), NOT META (which it does not). Pointing it at META made a
 # sandboxed run write its lock into the LIVE repo while its notes went to the sandbox.
 # The original crash under the override was a missing parent dir, not the wrong root.
-LOCK = os.path.join(WIKI, "_meta", "reference.lock.json")
+LOCK = str(paths.REFERENCE_LOCK)
 
 
 def corpus_records(domain):
@@ -74,14 +75,47 @@ def url_tail(url):
     return tail or "doc"
 
 
+# This slug becomes a FILENAME under `vault/reference/<domain>/`, so it is bounded by the
+# filesystem, not by taste. A scraped URL's tail routinely carries a URL-encoded query string —
+# `…Splitting-Ports-with-Breakout-Cables.htm?tocpath=Connecting%20Cables%20to%20Quantum%20Maestro…`
+# slugifies to ~200 characters — and `<vault>\reference\<domain>\<200 chars>.md` blows past Windows'
+# 260-char MAX_PATH. Observed 2026-08-08: a checkpoint scrape harvested 156 new documents and
+# converted all 370 records, then `corpus_to_vault` died on the first over-long name with a bare
+# FileNotFoundError, so an 18-minute harvest folded in NOTHING. `scrape/sources.py:slug_for` already
+# solved this for the raw tier; the cap was simply missing on the path that names the note.
+#
+# The cap is applied ONLY when it is exceeded, which is the load-bearing detail: every slug already
+# on disk is under it and must keep its exact name. These stems ARE the `kb:` tokens wiki pages cite
+# and `crosslink.py` resolves, so silently renaming short slugs would orphan every existing citation
+# — and the rename would land in `reference/`, the tier CLAUDE.md declares IMMUTABLE.
+#
+# 140, not the 120 `sources.slug_for` uses, for exactly that reason: the longest note already in the
+# tier is 130 chars (`sharepoint/security-for-sharepoint-server-migration-of-windows-claims-…`), so
+# 120 would have renamed a file that is not ours to rename. 140 + len(".md") still leaves ~117 chars
+# of MAX_PATH for the vault prefix, which is the headroom this cap exists to guarantee.
+SLUG_MAX = 140
+_SLUG_HASH_KEEP = SLUG_MAX - 9              # room for "-" + 8 hex
+
+
 def base_slug(r):
-    """Human-ish, stable slug from family-version-urltail (unique-ish; deduped below)."""
+    """Human-ish, stable slug from family-version-urltail (unique-ish; deduped below).
+
+    Capped at SLUG_MAX with an 8-hex tail of the full pre-truncation stem: two deep query-string
+    URLs sharing a prefix would otherwise truncate to the SAME name and silently overwrite each
+    other's ground truth — the dedup below only renames exact collisions it can see in one run.
+    """
     fam = (r.get("family") or "doc")
     ver = (r.get("version") or "").replace(".", "-")
     tail = url_tail(r.get("url"))
     raw = "-".join(p for p in (fam, ver, tail) if p)
     s = _slug_bad.sub("-", raw.lower()).strip("-")
-    return s or "doc"
+    if not s:
+        return "doc"
+    if len(s) > SLUG_MAX:
+        import hashlib                       # noqa: PLC0415 — only needed on the rare long path
+        s = s[:_SLUG_HASH_KEEP].rstrip("-") + "-" + hashlib.sha256(
+            s.encode("utf-8")).hexdigest()[:8]
+    return s
 
 
 def yaml_q(s):
@@ -127,6 +161,46 @@ def render_gated_index(domain, gated):
             lines.append(f"- {re.sub(chr(92)+'s+', ' ', ab)}")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
+
+
+def origin_map(domain, planned):
+    """{(origin_kind, origin_ref): {"notes","corpus_urls","raw_stems"}} for one fold-in.
+
+    THIS is where the trace is written, and it has to be here: `pdf_to_corpus` / `web_to_corpus` know
+    which file or URL a record came from, this tool knows what the note is CALLED, and nothing else
+    ever sees both. Recording it downstream would mean re-deriving a note's origin from its slug —
+    a heuristic — and `origins.purge()` deletes on the strength of this mapping.
+
+    Records with no `origin_kind` (everything harvested before the stamp existed, e.g. the 800
+    Keycloak notes) contribute NOTHING. They are untraceable, which is the truth about them; they
+    are not attributed to a guessed origin and so can never be swept up by someone else's deletion.
+
+    Gated records carry no note of their own (they are pointer rows in `_gated-kb-index.md`) but
+    they ARE corpus records, so their urls are tracked: purging the origin has to take them out of
+    `index.jsonl` too, or the next fold-in would resurrect them into the pointer index.
+    """
+    out = {}
+
+    def bucket(rec):
+        kind, ref = rec.get("origin_kind"), rec.get("origin_ref")
+        if not kind or not ref:
+            return None
+        return out.setdefault((kind, ref), {"notes": [], "corpus_urls": [], "raw_stems": []})
+
+    for slug, r in planned["fetched"]:
+        b = bucket(r)
+        if b is None:
+            continue
+        b["notes"].append("reference/%s/%s.md" % (domain, slug))
+        if r.get("url"):
+            b["corpus_urls"].append(r["url"])
+        if r.get("origin_raw"):
+            b["raw_stems"].append(r["origin_raw"])
+    for r in planned["gated"]:
+        b = bucket(r)
+        if b is not None and r.get("url"):
+            b["corpus_urls"].append(r["url"])
+    return out
 
 
 def plan(domain):
@@ -235,7 +309,7 @@ def main():
     ap.add_argument("--domain", default="keycloak")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--lock", action="store_true",
-                    help="(re)baseline _meta/reference.lock.json from the current reference notes")
+                    help="(re)baseline vault/_meta/reference.lock.json from the current reference notes")
     ap.add_argument("--verify", action="store_true",
                     help="read-only: report reference-tier drift (added/removed/modified); exit 1 on drift")
     args = ap.parse_args()
@@ -274,9 +348,18 @@ def main():
         with open(os.path.join(outdir, "_gated-kb-index.md"), "w", encoding="utf-8") as fh:
             fh.write(render_gated_index(args.domain, p["gated"]))
     n = write_lock(args.domain)
+    # Record what produced what, in the same breath as writing the notes. `sync_domain` is
+    # authoritative for this domain — an origin whose records have vanished from the corpus has its
+    # note list emptied rather than left pointing at files this run just stopped writing.
+    mapping = origin_map(args.domain, p)
+    traced = originsmod.sync_domain(args.domain, mapping)
+    untraced = len(p["fetched"]) - sum(len(v["notes"]) for v in mapping.values())
     print(f"\nWROTE {len(p['fetched'])} reference notes + "
           f"{'1 gated index' if p['gated'] else 'no gated index'} to {rel}/ "
           f"(integrity lock refreshed: {n} notes)")
+    print(f"traced {len(mapping)} origin(s), {traced} ledger row(s) updated -> "
+          f"{os.path.relpath(str(paths.ORIGINS), ROOT)}"
+          + (f"  [{untraced} note(s) carry no origin stamp — pre-trace harvest]" if untraced > 0 else ""))
 
 
 if __name__ == "__main__":

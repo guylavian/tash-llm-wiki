@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/concept/junos-puppet-disclaimer.html",
+  "domain": "juniper-junos",
+  "title": "Puppet for Junos OS Disclaimer | Puppet for Junos OS current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2022-09-24",
+  "captured_ts": "20220924162841",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7LMHHEJFK45ETUF7IVDZ3MLSPS23IC6O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "05c54e0f3503e4f637c8bca85a6d1e415428fa54a184baa7aab2628ac24332f1",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-concept-junos-puppet-disclaimer-html.md",
+  "harvested": "2026-08-10"
+}

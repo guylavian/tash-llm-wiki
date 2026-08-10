@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement?source=recommendations",
+  "domain": "windows-server",
+  "title": "Key-Based Authentication in OpenSSH for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510025800",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377248.11/warc/CC-MAIN-20260510011416-20260510041416-00539.warc.gz",
+  "warc_digest": "6SYK3FOTLZXNJIRALVLS5CZQ6BQWJEVC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b3aff7d9a5fec9df8c3bbaf6c5588b0f4542d90554a5b3ceaa2cace34eecc538",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-keymanagement-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

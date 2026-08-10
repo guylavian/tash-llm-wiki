@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/3.0/Example-Guide/GUID-2B258C7B-9542-4FC3-83F2-DF3F92CCCC7F.html",
+  "domain": "vmware-vsphere",
+  "title": "Install NVIDIA CUDA on CentOS or Red Hat Linux",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-11-27",
+  "captured_ts": "20211127125155",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NFQI2X2IC5IXOF3CNB6LC32VJXO3D6V6",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1293e8531aabeadafee3dae036d99bd7750c1ed6b52ad18f05c4af7fd94f0929",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-3-0-example-guide-guid-2b258c7b-9542-4fc3-83f2-df3f92cccc7f-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-device-rebooting.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ to Halt, Reboot, or Shut Down Junos Devices | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-01-24",
+  "captured_ts": "20260124081440",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SVXMPYDXHITIORE4UZIHBRB4ZWMZOZR6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5010cb5b03d43523146c2e2045bb5c06796c0f70c23fb06b79c96349266d26c3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-device-reboo-3c2365eb.md",
+  "harvested": "2026-08-10"
+}

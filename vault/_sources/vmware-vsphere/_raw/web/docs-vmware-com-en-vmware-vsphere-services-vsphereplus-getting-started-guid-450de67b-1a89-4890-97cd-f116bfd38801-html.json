@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-450DE67B-1A89-4890-97CD-F116BFD38801.html",
+  "domain": "vmware-vsphere",
+  "title": "Subscribe Your vCenter to vSphere+",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218080912",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WJ2TFLQ2ETGKMGHKIBOIBLFGOHQAZGQE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "824f383744b6bdd72b6652bf34062f58a572ac1e58bb9e68dd7ba378bdb63ae9",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-450de67b-1a89-4890-97cd-f116bfd38801-html.md",
+  "harvested": "2026-08-10"
+}

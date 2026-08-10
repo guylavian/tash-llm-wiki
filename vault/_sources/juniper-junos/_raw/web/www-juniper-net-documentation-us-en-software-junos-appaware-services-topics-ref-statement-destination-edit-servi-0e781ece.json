@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/destination-edit-services-application-identification.html",
+  "domain": "juniper-junos",
+  "title": "destination (Services) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308012009",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277584.23/warc/CC-MAIN-20260307232126-20260308022126-00379.warc.gz",
+  "warc_digest": "OMLH7IGBFDR6CXTN37BRLW724PL3TPTZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0b7a6e2564866f9c0ac564acc5610cf4e167b69e3b564ca58231f6c090924766",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-destination-edit-servi-0e781ece.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-247C0FC8-5E02-4804-8235-4D1FEF482B6B.html",
+  "domain": "vmware-nsx",
+  "title": "Associate a Custom Profile with a Logical Port",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-24",
+  "captured_ts": "20210624164327",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Q6VQSZ3ZE46O3YQ2UJZMW3DXGRMRF7L5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6bc905e1a131949d85e972bf94f88d50e6cebf42620c976da1a6fb5953d891e6",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-247c0fc8-5e02-4804-8235-4d1fef482b6b-html.md",
+  "harvested": "2026-08-10"
+}

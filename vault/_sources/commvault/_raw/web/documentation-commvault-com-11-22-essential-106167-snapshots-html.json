@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/106167_snapshots.html",
+  "domain": "commvault",
+  "title": "Snapshots",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026205307",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KIWOI66IRMMMBHSC3MTYARPOMMJA6GR7",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8b649f000bbf3bd71d2df0f5fe9fd840e674c4302fce909c158f5437cd8d4be6",
+  "body_file": "documentation-commvault-com-11-22-essential-106167-snapshots-html.md",
+  "harvested": "2026-08-10"
+}

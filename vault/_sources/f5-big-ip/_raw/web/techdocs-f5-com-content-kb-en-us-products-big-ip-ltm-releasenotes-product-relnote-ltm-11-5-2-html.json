@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/releasenotes/product/relnote-ltm-11-5-2.html",
+  "domain": "f5-big-ip",
+  "title": "BIG-IP 11.5.2 LTM and TMOS Release Notes",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-10-11",
+  "captured_ts": "20251011160842",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TMHRC3FFXUZPOJ6VIU6E7ALDMXKKBNM2",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "32fb0d1b1cbd78f7cdcdf7f28e564359e4b0a32e95a812193c19ae0692c95c51",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-releasenotes-product-relnote-ltm-11-5-2-html.md",
+  "harvested": "2026-08-10"
+}

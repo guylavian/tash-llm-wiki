@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/7-0/esxcli-concepts-and-examples-7-0/managing-vsphere-networking/introduction-to-vsphere-networking.html",
+  "domain": "vmware-vsphere",
+  "title": "Introduction to vSphere Networking",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613013053",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5JH37BN6S2Z3TMB7IX4GOCBAI2GL6467",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ed6419952fe0f5e41930c7de51f570a2d35efbce6c1f754fed69e991a8bcda73",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-7-0-esxcli-concepts-and-examples-7-0-managing-cbc25d61.md",
+  "harvested": "2026-08-10"
+}

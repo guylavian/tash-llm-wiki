@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/address-books/offline-address-books/provision-recipients",
+  "domain": "exchange",
+  "title": "Provision recipients for offline address book downloads in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-08-26",
+  "captured_ts": "20250826053726",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IF3IL252IHFVZRQD5SKQGVDRTB7PJ73S",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "95714923b437537c74b913098466688200a56ad54c8201904e04b00505aed0f1",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-offline-address-books-provision-recipients.md",
+  "harvested": "2026-08-10"
+}

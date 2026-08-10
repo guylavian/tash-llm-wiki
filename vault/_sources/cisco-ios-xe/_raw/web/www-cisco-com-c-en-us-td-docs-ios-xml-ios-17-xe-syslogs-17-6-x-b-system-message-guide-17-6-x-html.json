@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/syslogs/17-6-x/b-system-message-guide-17-6-x.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Message Guide for Cisco IOS XE Bengaluru 17.6.x - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521084759",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377132.38/warc/CC-MAIN-20260521065334-20260521095334-00694.warc.gz",
+  "warc_digest": "DXU4BJVPMJJNB3UBQ4NBR66FGUPCXZZ5",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3d2317abda85157a38184ef7edf68aca71b790d3da6c48bb32b387eb748cd282",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-17-xe-syslogs-17-6-x-b-system-message-guide-17-6-x-html.md",
+  "harvested": "2026-08-10"
+}

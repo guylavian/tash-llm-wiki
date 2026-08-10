@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/migrate/migrate-server-data-to-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Migrate Server Data to Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-01-23",
+  "captured_ts": "20250123144402",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OUO6LCLEPAEU2RV4OGDQNLSKRGHMYE22",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aa28f3d85d453a952fc63e667318ccab5bf47b98e7c975d04f2e36673d32573b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-migrate-migrate-server-data-to-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

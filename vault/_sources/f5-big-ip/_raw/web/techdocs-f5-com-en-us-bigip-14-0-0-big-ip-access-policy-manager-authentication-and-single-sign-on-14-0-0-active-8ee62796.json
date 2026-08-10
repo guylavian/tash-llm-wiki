@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0/active-directory-query.html",
+  "domain": "f5-big-ip",
+  "title": "Active Directory Query",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513101224",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377589.60/warc/CC-MAIN-20260513090400-20260513120400-00090.warc.gz",
+  "warc_digest": "GONLSRGR4H24KSWMGMRZOI6KYMXBIRT2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "061ce3eae23b6292ffae1145c7cc0ed6843a1bf7e397a99fa41084c7a86890cb",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0-active-8ee62796.md",
+  "harvested": "2026-08-10"
+}

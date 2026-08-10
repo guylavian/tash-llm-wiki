@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin",
+  "domain": "windows-server",
+  "title": "bitsadmin | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-10",
+  "captured_ts": "20260710174830",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951385.13/warc/CC-MAIN-20260710161448-20260710191448-00696.warc.gz",
+  "warc_digest": "LVBM2BQK2R4UCEGW2RFTQVRGSBRTEGZ6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "88f5208ee8bc27546a88db60b3b7301b8380c95f99d2ddc0250fb4cf616b3041",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-bitsadmin.md",
+  "harvested": "2026-08-10"
+}

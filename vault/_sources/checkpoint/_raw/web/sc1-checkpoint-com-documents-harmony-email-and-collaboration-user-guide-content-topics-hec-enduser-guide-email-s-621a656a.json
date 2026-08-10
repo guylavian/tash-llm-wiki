@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration_User_Guide/Content/Topics-HEC-EndUser-Guide/Email_Security_Portal.htm",
+  "domain": "checkpoint",
+  "title": "Email Security Portal",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309150458",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00178.warc.gz",
+  "warc_digest": "57KS5UBWM2B3V5QV4APJDPUFXMIZJARK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6efa9be643415d0cbf6e17dd52b01761cd21d85ab13fc9278fc971d2cd2ed877",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-user-guide-content-topics-hec-enduser-guide-email-s-621a656a.md",
+  "harvested": "2026-08-10"
+}

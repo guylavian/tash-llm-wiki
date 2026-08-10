@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/317609/packet-sniffing-for-fpc-and-management-board-packets",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-11-30",
+  "captured_ts": "20221130134222",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3AWFGSTY2J4C6MZCHFYO7PYVHKEDFUUK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "27f5ca09614322258991b4092a61dbeb1859df82bf43b5541a6a464c693b0289",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-317609-packet-sniffing-for-fpc-and-mana-d3033da7.md",
+  "harvested": "2026-08-10"
+}

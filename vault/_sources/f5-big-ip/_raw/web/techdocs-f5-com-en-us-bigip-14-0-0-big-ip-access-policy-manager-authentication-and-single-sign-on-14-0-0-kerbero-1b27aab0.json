@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0/kerberos-authentication-with-end-user-logons.html",
+  "domain": "f5-big-ip",
+  "title": "Kerberos Authentication with End-User Logons",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521075850",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377132.38/warc/CC-MAIN-20260521065334-20260521095334-00367.warc.gz",
+  "warc_digest": "55VMCGJF3Q6ZKOS6TTP34H32PE3HGUQ3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6c14cdac712c3f8be35eac01f613972de9763e4ad51b32a5202fbff052aa7a51",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0-kerbero-1b27aab0.md",
+  "harvested": "2026-08-10"
+}

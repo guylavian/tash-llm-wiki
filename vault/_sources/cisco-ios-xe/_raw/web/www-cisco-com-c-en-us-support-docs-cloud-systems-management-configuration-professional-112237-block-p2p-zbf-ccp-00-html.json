@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/cloud-systems-management/configuration-professional/112237-block-p2p-zbf-ccp-00.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco CP - Configure ZFW to Block Peer to Peer Traffic - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2022-12-05",
+  "captured_ts": "20221205181912",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3HV3MOWEXZOYKKFWPXOAKBWBMYG3HB76",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c9fd18f9dba3da0f17e3ebbceeffb5ed7548dbf86fc382bcc812c48354556651",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-configuration-professional-112237-block-p2p-zbf-ccp-00-html.md",
+  "harvested": "2026-08-10"
+}

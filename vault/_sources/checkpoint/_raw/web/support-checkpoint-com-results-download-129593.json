@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/129593",
+  "domain": "checkpoint",
+  "title": "E87.51 E2 - Initial client",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-12",
+  "captured_ts": "20260212025341",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506195.45/warc/CC-MAIN-20260212024315-20260212054315-00632.warc.gz",
+  "warc_digest": "74ZKFFFBQI2URE75YXAG4PC6CRCNK3DO",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "755e0a4669314643f68cf59d875b4aef8b52cdf309bf4abd75a332c8277ea77d",
+  "body_file": "support-checkpoint-com-results-download-129593.md",
+  "harvested": "2026-08-10"
+}

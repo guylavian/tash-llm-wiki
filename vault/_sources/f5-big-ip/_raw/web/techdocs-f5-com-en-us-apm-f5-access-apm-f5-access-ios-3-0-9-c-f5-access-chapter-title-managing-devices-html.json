@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-ios-3-0-9/c_f5_access_chapter_title_managing_devices.html",
+  "domain": "f5-big-ip",
+  "title": "Managing Devices for F5 Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-04-10",
+  "captured_ts": "20260410082643",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908305.14/warc/CC-MAIN-20260410081153-20260410111153-00073.warc.gz",
+  "warc_digest": "DMVKDMINH6CDVORQ37S5AANOCXNJVNHM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2f1229dff7631e2c50c457ec42b8d9cb5e82be09d7ebcc27209a0b861d738763",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-ios-3-0-9-c-f5-access-chapter-title-managing-devices-html.md",
+  "harvested": "2026-08-10"
+}

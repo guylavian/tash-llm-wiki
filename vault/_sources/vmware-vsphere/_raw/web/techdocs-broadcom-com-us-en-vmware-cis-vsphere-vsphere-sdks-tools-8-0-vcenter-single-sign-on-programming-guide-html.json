@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/8-0/vcenter-single-sign-on-programming-guide.html",
+  "domain": "vmware-vsphere",
+  "title": "vCenter Single Sign-On Programming Guide",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610070735",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CAB2HADFUR4JFGIINVDJHJCZRU76PLSQ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3c81b16dc57ff1b99807a16ffabfa06abec4b40051677ac81ce025c4375d5fa5",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-8-0-vcenter-single-sign-on-programming-guide-html.md",
+  "harvested": "2026-08-10"
+}

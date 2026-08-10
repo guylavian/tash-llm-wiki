@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-CDA57DD5-C008-4E92-BE40-7D2A75F834E9.html",
+  "domain": "vmware-nsx",
+  "title": "BGP Learning and Advertisement Support",
+  "label": "VMware NSX documentation",
+  "captured": "2023-01-28",
+  "captured_ts": "20230128080858",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OZ4V5MGAXG3YQOOTC63OFKOKFO5YH3IT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddcfd64ff0ac43596e1b3bef408f6d33b5ad01bb4dcc39a07b484c85be780a1f",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-cda57dd5-c008-4e92-be40-7d2-ba977c28.md",
+  "harvested": "2026-08-10"
+}

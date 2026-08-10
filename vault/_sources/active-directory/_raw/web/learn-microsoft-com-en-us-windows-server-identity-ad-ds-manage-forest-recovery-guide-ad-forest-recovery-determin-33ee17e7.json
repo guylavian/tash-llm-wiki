@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-determine-how-to-recover",
+  "domain": "active-directory",
+  "title": "Active Directory Forest Recovery - Determine how to recover the forest | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711064633",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951473.63/warc/CC-MAIN-20260711043148-20260711073148-00736.warc.gz",
+  "warc_digest": "Y22WCI6JFYDUMDQRXK2VBUP65LFLISZT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2205dc5be23828f2af4061a64cda823f8daa8af20d2969d2b34a5216c5dfd182",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-forest-recovery-guide-ad-forest-recovery-determin-33ee17e7.md",
+  "harvested": "2026-08-10"
+}

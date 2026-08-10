@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.4.10/fortigate-6000-handbook/2561",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook|FortiGate-6000 5.4.10",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2023-12-03",
+  "captured_ts": "20231203215606",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XK2G6QJEXX26NDNPSON5VUFDEMORJ33R",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "53370e3810213914cb58eb092c327f23271fc8e6a01e43c620337332e3c259ad",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-4-10-fortigate-6000-handbook-2561.md",
+  "harvested": "2026-08-10"
+}

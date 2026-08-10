@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/hide-via-headers.html",
+  "domain": "juniper-junos",
+  "title": "hide-via-headers | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-07",
+  "captured_ts": "20260307130400",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277535.71/warc/CC-MAIN-20260307110751-20260307140751-00844.warc.gz",
+  "warc_digest": "7J5P44ZTCO6SXDQFQNXWUJZIEJNG2IGX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2e253b6d577c8486f977e715396613ef40c7e1a32db98d3d111dea8b6092b3ba",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-hide-via-headers-html.md",
+  "harvested": "2026-08-10"
+}

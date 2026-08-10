@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-customizations",
+  "domain": "sharepoint",
+  "title": "Back up customizations in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-01-18",
+  "captured_ts": "20260118060443",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FNRQVW54UA3AWEBWIHYRHGIDV4YZWCFZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "810e5a8ecd74cc95881c3fd5b45c02b60cc07183d9899fca555010f6bdef9c5a",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-customizations.md",
+  "harvested": "2026-08-10"
+}

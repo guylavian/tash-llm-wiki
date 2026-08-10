@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/config-mgmt/configuration/xe-16-9/config-mgmt-xe-16-9-book/cm-config-rollback.html",
+  "domain": "cisco-ios-xe",
+  "title": "Managing Configuration Files Configuration Guide, Cisco IOS XE Fuji 16.9.x - Configuration Replace and Configuration Rollback [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421043623",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806206369.75/warc/CC-MAIN-20260421031443-20260421061443-00486.warc.gz",
+  "warc_digest": "47GIKT5GYUMB4C2EDD7NOSD43VK2HFS7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0abeb3f1b087d720535bd219897c3bccdfb80abf1fb30c20190b9e0d12585500",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-config-mgmt-configuration-xe-16-9-config-mgmt-xe-16-9-book-cm-config-r-b6c1f8c8.md",
+  "harvested": "2026-08-10"
+}

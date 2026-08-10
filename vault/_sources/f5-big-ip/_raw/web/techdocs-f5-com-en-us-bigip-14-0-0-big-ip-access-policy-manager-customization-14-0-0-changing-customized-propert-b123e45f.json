@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-customization-14-0-0/changing-customized-properties-in-advanced-view.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Changing Customized Properties in Advanced View",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507105025",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QWE3TYWMYS7POD6APAJGEMFR5IHEAN2G",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "055a4ad9b0c686694c563f4fcdaf693f5159160f3fb1d27e1bb6b0880078fb09",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-customization-14-0-0-changing-customized-propert-b123e45f.md",
+  "harvested": "2026-08-10"
+}

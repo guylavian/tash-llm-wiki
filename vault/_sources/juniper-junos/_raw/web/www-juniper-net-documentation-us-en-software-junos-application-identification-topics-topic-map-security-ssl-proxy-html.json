@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/security-ssl-proxy.html",
+  "domain": "juniper-junos",
+  "title": "SSL Proxy | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-09",
+  "captured_ts": "20260509222113",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377201.76/warc/CC-MAIN-20260509221000-20260510011000-00771.warc.gz",
+  "warc_digest": "DKGUALX7LJN42HAP2FEUF3TACWSKTEUP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e86f2e91d8ce2b42195b5c9d8e2dbc6b3e4328b124732e551463d3d8eb052869",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-security-ssl-proxy-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/change-user-throttling-settings-for-specific-users-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Change user throttling settings for specific users: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609084712",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572462.21/warc/CC-MAIN-20260609075603-20260609105603-00488.warc.gz",
+  "warc_digest": "MRW3GK3IM6KO4NCMZBF7UI7SFZVEUUW2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "45654fd58782c006ae6a830775823e72dfa9d3408bbe18892916773b71762a69",
+  "body_file": "learn-microsoft-com-en-us-exchange-change-user-throttling-settings-for-specific-users-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

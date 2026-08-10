@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/remote-desktop/session-hosts",
+  "domain": "windows-server",
+  "title": "Performance Tuning Remote Desktop Session Hosts | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314022037",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00426.warc.gz",
+  "warc_digest": "RJUXVXW7TDWMKWW54JHREKNAIEDX6RY5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e03c60797561965e7001227f6f6885c48673bf9a4bd98ee6617cf62143b7af47",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-remote-desktop-session-hosts.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chdir",
+  "domain": "windows-server",
+  "title": "chdir | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714174739",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951715.36/warc/CC-MAIN-20260714151556-20260714181556-00703.warc.gz",
+  "warc_digest": "OOEZTCL2CS3YMZOKATEIG5W7MXHKTAWS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ca2be6371a937f79fc1a998955a2329cf509637e2de67f869ee8524a900e06f9",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-chdir.md",
+  "harvested": "2026-08-10"
+}

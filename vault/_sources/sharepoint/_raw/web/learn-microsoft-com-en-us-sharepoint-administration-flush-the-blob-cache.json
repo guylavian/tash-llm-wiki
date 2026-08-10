@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/flush-the-blob-cache",
+  "domain": "sharepoint",
+  "title": "Flush the BLOB cache in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422085307",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806210626.96/warc/CC-MAIN-20260422072350-20260422102350-00519.warc.gz",
+  "warc_digest": "PEQDFIEAD6LR6TBAYMNT6B4OP2C4Y4XQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5318922a64b7ad4d61ab76e6f160279ad2204e0527f66f07a836e5602a3056da",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-flush-the-blob-cache.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/import-certificates?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Import or install a certificate on an Exchange server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711131321",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951474.79/warc/CC-MAIN-20260711104018-20260711134018-00233.warc.gz",
+  "warc_digest": "C4DQK4UOW7F44M5GPCI3G7GYFMEO4TDX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1a2d54f7f85f1d4090df83ce8e3b693f584dac2e4da90101b2cc1ef360634ace",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-import-certificates-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,34 @@
+# CODEOWNERS — SPEC-ci CI-17.
+#
+# Two tiers with genuinely different review questions. Code review asks "is this correct?";
+# content review asks "is this true, and is it cited?". Routing them to the same reviewer by
+# default is how a content edit gets read as a diff instead of as a claim.
+#
+# Last match wins in this file, so the specific stanzas sit below the general ones.
+
+# --- code ---------------------------------------------------------------------------------
+_meta/                          @guylavian @gorlik
+
+# --- the two files that decide what everything else means ---------------------------------
+# taxonomy.md is validated against by every page's `domain:`; a careless edit to it was this
+# phase's first blocker (nine content-less domains silently changed the router's accounting).
+# _meta/specs/ is where the contracts live, including this file's own rule.
+vault/taxonomy.md               @guylavian
+_meta/specs/                    @guylavian
+
+# --- content ------------------------------------------------------------------------------
+vault/                          @guylavian
+
+# --- per-domain ownership, at team onboarding ---------------------------------------------
+# Uncomment and fill as domain owners are assigned. The immutable reference tier is the one
+# place where "who vouches for this being ground truth" has a real answer, and it is worth a
+# name rather than a default.
+# vault/reference/keycloak/         @guylavian
+# vault/reference/openshift/
+# vault/reference/active-directory/
+# vault/reference/windows-server/
+# vault/reference/sccm/
+# vault/reference/powershell/
+# vault/reference/sharepoint/
+# vault/reference/exchange/
+# vault/reference/cisco-ios-xe/

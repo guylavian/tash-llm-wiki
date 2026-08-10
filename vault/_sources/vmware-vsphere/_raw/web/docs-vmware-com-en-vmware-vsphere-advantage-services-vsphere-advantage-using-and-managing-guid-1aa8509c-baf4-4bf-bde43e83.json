@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-1AA8509C-BAF4-4BF0-869D-F3FD5BA9EAC3.html",
+  "domain": "vmware-vsphere",
+  "title": "View and Subscribe to the Service Status Page",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-05-16",
+  "captured_ts": "20220516115401",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DWAK4T4S6AK7DEMG43ND5CLKQ4DT7IK6",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3af6aba7b105e31d5bdbcd873707f2259a674a8d75a39b1a93c78949e921236f",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-1aa8509c-baf4-4bf-bde43e83.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/concept/ansible-abstract.html",
+  "domain": "juniper-junos",
+  "title": "About This Guide | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-01-20",
+  "captured_ts": "20260120220518",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PFYMTM3ZLI4BUA2MFVO3GZMH2XO7H6LL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "18405743d6995909a6de935b9dfb0b3d7053d1d9ddca4fd40f29680d62c9aaca",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-concept-ansible-abstract-html.md",
+  "harvested": "2026-08-10"
+}

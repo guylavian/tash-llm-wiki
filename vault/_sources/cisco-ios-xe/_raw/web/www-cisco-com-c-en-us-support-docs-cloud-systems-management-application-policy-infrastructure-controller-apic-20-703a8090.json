@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/200428-ASAv-in-GoTo-L3-Mode-with-the-Use-of-A.html",
+  "domain": "cisco-ios-xe",
+  "title": "ASAv in GoTo (L3) Mode with the Use of AVS- ACI 1.2(x) Release - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606225234",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "A6P7NO2ZVV67S5UPLMHMRNZ6SVVFSXXC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "63d8b093c9c9328f679a9b804e60583ff4496ce1d1a282688f5fe63bd40cdb40",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-20-703a8090.md",
+  "harvested": "2026-08-10"
+}

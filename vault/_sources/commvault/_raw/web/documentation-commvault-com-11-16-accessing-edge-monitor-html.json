@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/accessing_edge_monitor.html",
+  "domain": "commvault",
+  "title": "Accessing Edge Monitor",
+  "label": "Commvault product documentation",
+  "captured": "2024-05-18",
+  "captured_ts": "20240518013509",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7E3IXJJ4DYCIU2HJA6VT52VQYO47NADW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "43a19141b8b0850ba02ce7c72add1dc570995502aa56a16edf1041e4553ba3e2",
+  "body_file": "documentation-commvault-com-11-16-accessing-edge-monitor-html.md",
+  "harvested": "2026-08-10"
+}

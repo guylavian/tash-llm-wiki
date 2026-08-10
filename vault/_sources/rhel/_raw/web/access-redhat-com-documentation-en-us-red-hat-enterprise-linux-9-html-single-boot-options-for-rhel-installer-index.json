@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/boot_options_for_rhel_installer/index",
+  "domain": "rhel",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/boot_options_for_rhel_installer/index",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-05-06",
+  "captured_ts": "20240506032338",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SPYZASRIF4DPZUFLO3J7Y4U7RIWGAIUC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "398cef6d3e4f5ed01ee079fa53f8494000f547696528a8934d32893aafb709d6",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-boot-options-for-rhel-installer-index.md",
+  "harvested": "2026-08-10"
+}

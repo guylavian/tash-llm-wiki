@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/100257",
+  "domain": "checkpoint",
+  "title": "Endpoint Security Server R80.30 Hot Fix for BitLocker / E82.00",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414121435",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5JWOX4QVYKLZUZBBVKYUZ6ASIUYPDJGE",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "88434c4c0a95d9739c7d4da23c6f48a9ccf841db4cec881ec0bafb4d272e852f",
+  "body_file": "support-checkpoint-com-results-download-100257.md",
+  "harvested": "2026-08-10"
+}

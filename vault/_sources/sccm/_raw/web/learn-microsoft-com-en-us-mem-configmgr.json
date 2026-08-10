@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/",
+  "domain": "sccm",
+  "title": "Microsoft Configuration Manager documentation | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-03",
+  "captured_ts": "20250303040908",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7YDF5MQC6J2EPEY4ZL2JJMJCCSICSNWJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3ab7df8da5b703bdd33ba7d15a1ee426ece3dab34ebafeb401f77f1181e2f22f",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr.md",
+  "harvested": "2026-08-10"
+}

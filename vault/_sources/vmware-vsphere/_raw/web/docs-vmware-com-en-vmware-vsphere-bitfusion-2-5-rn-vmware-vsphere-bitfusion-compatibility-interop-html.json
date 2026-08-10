@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/rn/vmware-vsphere-bitfusion-compatibility-interop.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware vSphere Bitfusion Compatibility and Interoperability",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-09-21",
+  "captured_ts": "20210921090619",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VZSZMTPBXWTTTOYAAZLGU2Z6MPIBQFXE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "664e8d82e03300e38830466ac31fccc1121609ac5f0858c5e5c67f0bf230af5a",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-rn-vmware-vsphere-bitfusion-compatibility-interop-html.md",
+  "harvested": "2026-08-10"
+}

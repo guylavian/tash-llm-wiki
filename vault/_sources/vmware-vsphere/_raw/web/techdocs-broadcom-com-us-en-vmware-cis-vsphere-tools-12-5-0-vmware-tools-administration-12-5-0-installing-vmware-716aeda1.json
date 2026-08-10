@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/12-5-0/vmware-tools-administration-12-5-0/installing-vmware-tools/automatically-install-vmware-tools-on-multiple-windows-virtual-machines/specify-vmware-tools-components-for-silent-installations.html",
+  "domain": "vmware-vsphere",
+  "title": "Specify VMware Tools Components in Silent Installation",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613012616",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OEXNMUSDWQE7G2GQVP4HYXNNKAFWTDAC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8df5e1082863eff966ce45bbfb2c60f0b2f6b708ae4e1a80db7b34112640d3b2",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-tools-12-5-0-vmware-tools-administration-12-5-0-installing-vmware-716aeda1.md",
+  "harvested": "2026-08-10"
+}

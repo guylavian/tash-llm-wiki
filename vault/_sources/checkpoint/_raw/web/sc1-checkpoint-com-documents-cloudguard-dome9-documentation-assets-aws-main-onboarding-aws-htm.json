@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/AWS/Main-Onboarding-AWS.htm",
+  "domain": "checkpoint",
+  "title": "Onboarding AWS Environments",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218183528",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00059.warc.gz",
+  "warc_digest": "YKSG7ARYJSY57FSKT2V4QI4MBAOWHRVF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bc8c6dd5c05d92997e8c30bac4005a41a30ddf6da1767a4d12edb76d6d391ecc",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-aws-main-onboarding-aws-htm.md",
+  "harvested": "2026-08-10"
+}

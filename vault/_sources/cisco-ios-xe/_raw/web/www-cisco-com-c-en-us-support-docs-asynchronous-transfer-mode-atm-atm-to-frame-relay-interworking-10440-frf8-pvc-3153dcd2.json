@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-to-frame-relay-interworking/10440-frf8-pvc-manage.html",
+  "domain": "cisco-ios-xe",
+  "title": "End-to-end PVC Management With Frame Relay to ATM Service Interworking (FRF.8) - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-11-07",
+  "captured_ts": "20241107081217",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "756PJAA25LQYX7OKZSFAZLQU2RUAEUTL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f0c7bc2bcd50bfb7a48133021d55c4e1615814f1f502952bd3ce3e819fe320ca",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-to-frame-relay-interworking-10440-frf8-pvc-3153dcd2.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/about-documentation/privacy-statement?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Exchange Server Privacy Statement | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-12-06",
+  "captured_ts": "20251206085222",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2I7AGUZEWW7BTNEYDGOGOHNPYCIWWLNW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "49012aaa39fa2ea0e82c34f80042530c6f542a611a245d2eeee0bd1eab1287c2",
+  "body_file": "learn-microsoft-com-en-us-exchange-about-documentation-privacy-statement-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

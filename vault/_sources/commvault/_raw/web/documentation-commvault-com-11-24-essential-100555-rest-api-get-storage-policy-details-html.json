@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100555_rest_api_get_storage_policy_details.html",
+  "domain": "commvault",
+  "title": "REST API - GET Storage Policy Details",
+  "label": "Commvault product documentation",
+  "captured": "2023-10-01",
+  "captured_ts": "20231001112246",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YPYSP75EZV64NIQKDGNKFRD54SQ25ZFO",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "82d0e2b9d5844beeb1a50ee536a36c314b3ecb113eeeedaef4aeb220360ea8d7",
+  "body_file": "documentation-commvault-com-11-24-essential-100555-rest-api-get-storage-policy-details-html.md",
+  "harvested": "2026-08-10"
+}

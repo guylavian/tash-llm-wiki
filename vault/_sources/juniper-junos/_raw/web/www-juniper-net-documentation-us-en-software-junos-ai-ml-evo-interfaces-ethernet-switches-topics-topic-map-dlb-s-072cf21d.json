@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/interfaces-ethernet-switches/topics/topic-map/dlb-selective.html",
+  "domain": "juniper-junos",
+  "title": "Selective Dynamic Load Balancing (DLB) | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611064528",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572623.34/warc/CC-MAIN-20260611061320-20260611091320-00954.warc.gz",
+  "warc_digest": "SVKZOM3PGMS3HTXR6OXGHHF5ALFTSAPL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5b5b2b61af9ba8939e1b795bcd13df0e84bb713db4e999cf0463564df163263f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-interfaces-ethernet-switches-topics-topic-map-dlb-s-072cf21d.md",
+  "harvested": "2026-08-10"
+}

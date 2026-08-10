@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/19594-clp-bit2.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/19594-clp-bit2.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-10-07",
+  "captured_ts": "20231007114633",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G7T2CT22XS72PW22KBGO465M4JNHC5VB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3de88dfaeb42a2f336a8db15e57d893dc393e07f52693b4c12bdf15b05cef3ab",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-19594-clp-bit2-html.md",
+  "harvested": "2026-08-10"
+}

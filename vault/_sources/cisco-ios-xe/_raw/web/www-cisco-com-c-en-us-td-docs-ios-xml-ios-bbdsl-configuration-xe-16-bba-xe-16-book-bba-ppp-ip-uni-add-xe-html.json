@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/configuration/xe-16/bba-xe-16-book/bba-ppp-ip-uni-add-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Broadband Access Aggregation and DSL Configuration Guide - PPP IP Unique Address and Prefix Detection [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421033415",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806206369.75/warc/CC-MAIN-20260421031443-20260421061443-00123.warc.gz",
+  "warc_digest": "FCWK5N5OIT3EVGJRCMAHWAGUUXVDD3IH",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c61380ec951087d09e73d9cb547fea46cb434162082155787372e9b1f0eb2b64",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bbdsl-configuration-xe-16-bba-xe-16-book-bba-ppp-ip-uni-add-xe-html.md",
+  "harvested": "2026-08-10"
+}

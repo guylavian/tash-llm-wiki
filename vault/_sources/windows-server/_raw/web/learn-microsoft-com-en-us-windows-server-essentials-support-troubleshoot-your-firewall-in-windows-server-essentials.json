@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-your-firewall-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Troubleshoot your firewall in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2022-09-25",
+  "captured_ts": "20220925191359",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XIQHF6MY6RENYSG2FBKKQCXIHPMBKRCU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "673e2aedde848176710420021661aaa3cdee2e90549dc7d9690ab24266b9860f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-your-firewall-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

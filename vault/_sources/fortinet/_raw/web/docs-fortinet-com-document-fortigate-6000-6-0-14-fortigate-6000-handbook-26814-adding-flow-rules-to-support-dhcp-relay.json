@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/26814/adding-flow-rules-to-support-dhcp-relay",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-12-04",
+  "captured_ts": "20221204100115",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JOX5JUX4774ZZQ4BQIZTCHTJVANZCIJV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b99da697d5d3057ccdaed6933f0d2da9891530a80d92c4c9dd79580a0524fe5c",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-26814-adding-flow-rules-to-support-dhcp-relay.md",
+  "harvested": "2026-08-10"
+}

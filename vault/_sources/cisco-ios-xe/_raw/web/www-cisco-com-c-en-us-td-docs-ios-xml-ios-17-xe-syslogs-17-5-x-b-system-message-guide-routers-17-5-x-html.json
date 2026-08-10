@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/17_xe/syslogs/17-5-x/b-system-message-guide-routers-17-5-x.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Message Guide for Access and Edge Routers, Cisco IOS XE Bengaluru 17.5.x - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517220846",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678843.89/warc/CC-MAIN-20260517202058-20260517232058-00965.warc.gz",
+  "warc_digest": "S3UMVD4V7PQ3BAAWIWRLYTD2MYWSXWTV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f7c4de6e4369a63792f19a8f213ee5cf23c04ec51580205e896955a2633415f0",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-17-xe-syslogs-17-5-x-b-system-message-guide-routers-17-5-x-html.md",
+  "harvested": "2026-08-10"
+}

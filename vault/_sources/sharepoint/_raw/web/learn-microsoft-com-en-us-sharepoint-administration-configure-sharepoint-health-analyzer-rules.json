@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/configure-sharepoint-health-analyzer-rules",
+  "domain": "sharepoint",
+  "title": "Configure SharePoint Health Analyzer rules in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418082137",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909226.11/warc/CC-MAIN-20260418061813-20260418091813-00164.warc.gz",
+  "warc_digest": "UFUP75OYWL55ALNOKM5X2F24Q3VWDKSS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "03ff57a7896d5cd73d881d6328b1aaac4b036b382885dc609db13b3fc520f9a3",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-sharepoint-health-analyzer-rules.md",
+  "harvested": "2026-08-10"
+}

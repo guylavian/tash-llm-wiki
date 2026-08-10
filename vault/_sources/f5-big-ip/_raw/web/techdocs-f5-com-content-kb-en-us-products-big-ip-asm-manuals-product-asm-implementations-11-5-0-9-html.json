@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_asm/manuals/product/asm-implementations-11-5-0/9.html",
+  "domain": "f5-big-ip",
+  "title": "Protecting Sensitive Data with Data Guard",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-07-12",
+  "captured_ts": "20260712093153",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951589.47/warc/CC-MAIN-20260712080722-20260712110722-00545.warc.gz",
+  "warc_digest": "RSCV7NAJDYBQLOQY67UE3VPSCKEUOWS6",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "468e362991a86b61c29c508f210f2b3fe1a129513975c1c8ac9f54cf7b34e85f",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-asm-manuals-product-asm-implementations-11-5-0-9-html.md",
+  "harvested": "2026-08-10"
+}

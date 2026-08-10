@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/200305-Configure-Fast-LACP-Timer-in-ACI.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/200305-Configure-Fast-LACP-Timer-in-ACI.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-01-30",
+  "captured_ts": "20260130231909",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WO77HDAQXPSXVPONENV654CZV6DVSTDM",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c601403ac82c78852691744ca548b3f0d6bbd4f6f90dced5436d4d5f3e9fa9f1",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-20-c2894572.md",
+  "harvested": "2026-08-10"
+}

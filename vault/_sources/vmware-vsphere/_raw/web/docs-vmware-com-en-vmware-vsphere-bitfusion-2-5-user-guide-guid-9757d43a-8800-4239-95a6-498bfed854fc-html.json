@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-9757D43A-8800-4239-95A6-498BFED854FC.html",
+  "domain": "vmware-vsphere",
+  "title": "Updated Information",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-10-23",
+  "captured_ts": "20211023184319",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QPU5OQLPWJT6HPYOZERNI3BNGP7BWQXT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9f9f0c3da5488f6d015e64a45f71b85b20c72b2bca9e58f1bfabcd1bd8239e70",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-9757d43a-8800-4239-95a6-498bfed854fc-html.md",
+  "harvested": "2026-08-10"
+}

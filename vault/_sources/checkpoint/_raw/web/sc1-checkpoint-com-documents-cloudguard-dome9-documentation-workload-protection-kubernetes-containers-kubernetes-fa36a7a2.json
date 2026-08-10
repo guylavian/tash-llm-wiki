@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Workload-Protection/Kubernetes-Containers/Kubernetes-Runtime-Protection-main.htm?tocpath=Workload%20Protection%20%7CRuntime%20Protection%20%7CKubernetes%20Runtime%20Protection%7C_____0",
+  "domain": "checkpoint",
+  "title": "Kubernetes Runtime Protection",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313204106",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278790.46/warc/CC-MAIN-20260313192625-20260313222625-00576.warc.gz",
+  "warc_digest": "ZT3AED46NXUCCI7DTSTZY6YWVUJYKO2X",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4e6baa2ec09a9bed007813007376cbe226032efd0d6c10bc99772c61f076b03c",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-workload-protection-kubernetes-containers-kubernetes-fa36a7a2.md",
+  "harvested": "2026-08-10"
+}

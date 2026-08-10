@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Harmony-Endpoint-Admin-Guide/Topics-HEP/Active-Directory-Authentication.htm",
+  "domain": "checkpoint",
+  "title": "Active Directory Authentication",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-05-28",
+  "captured_ts": "20240528112202",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "J3KVP4X2NCVRBMYUR3S3PC27ZNB2EMSU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b63ec3642696fb0e79014be2f25c1a2f444821b89c1a70b6887dac7f70f1e6ff",
+  "body_file": "sc1-checkpoint-com-documents-infinity-portal-webadminguides-en-harmony-endpoint-admin-guide-topics-hep-active-di-14be0227.md",
+  "harvested": "2026-08-10"
+}

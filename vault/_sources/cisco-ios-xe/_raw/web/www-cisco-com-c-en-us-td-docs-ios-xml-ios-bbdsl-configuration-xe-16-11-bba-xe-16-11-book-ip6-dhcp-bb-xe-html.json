@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/configuration/xe-16-11/bba-xe-16-11-book/ip6-dhcp-bb-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Broadband Access Aggregation and DSL Configuration Guide, Cisco IOS XE Gibraltar 16.11.x - DHCP for IPv6 Broadband [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413001751",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908715.64/warc/CC-MAIN-20260412215615-20260413005615-00524.warc.gz",
+  "warc_digest": "4V6HJ7HYJHDZIYONTDE7U5LGJPHEE3VD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cc845083a9e1c5bade7acb335a74a88dac82b62af17416fa549e92f7d4c4ac6e",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bbdsl-configuration-xe-16-11-bba-xe-16-11-book-ip6-dhcp-bb-xe-html.md",
+  "harvested": "2026-08-10"
+}

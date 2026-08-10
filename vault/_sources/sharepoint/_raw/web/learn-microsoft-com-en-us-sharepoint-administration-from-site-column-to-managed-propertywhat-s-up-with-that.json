@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/from-site-column-to-managed-propertywhat-s-up-with-that",
+  "domain": "sharepoint",
+  "title": "From site column to managed property - What's up with that? - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722103102",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664246121.97/warc/CC-MAIN-20260722100027-20260722130027-00638.warc.gz",
+  "warc_digest": "CMUIX2ZM2ISMBK5VBJ4A72A65K3CDALB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fdb1538625a3dc87f899d34bf61e14d9652f04054f9321dcfb423f71ef315ca5",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-from-site-column-to-managed-propertywhat-s-up-with-that.md",
+  "harvested": "2026-08-10"
+}

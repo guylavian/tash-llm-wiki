@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/index.html",
+  "domain": "openshift",
+  "title": "Overview | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-03-03",
+  "captured_ts": "20210303125551",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WCOHNZJOOL2XW33JFGJYBZPPFQ747IU5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4f88afd0c08d042572fa6756fef7bc7ebed06b4a4d717375bf38ec1490f6c9fb",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-index-html.md",
+  "harvested": "2026-08-10"
+}

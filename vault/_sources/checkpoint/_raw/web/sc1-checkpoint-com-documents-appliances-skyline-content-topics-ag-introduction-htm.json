@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218185518",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "L7Y45IGYUI26KOF5TXRQY2BJEF7GB5RA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f92d2e0ff9abd32f1ebc35b989f6de8665593350b1a47172135ca9ff38af0005",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-introduction-htm.md",
+  "harvested": "2026-08-10"
+}

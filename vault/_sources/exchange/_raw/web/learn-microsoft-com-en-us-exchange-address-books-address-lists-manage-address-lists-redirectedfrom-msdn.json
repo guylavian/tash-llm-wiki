@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-lists/manage-address-lists?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Manage address lists in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420204633",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806204943.78/warc/CC-MAIN-20260420175623-20260420205623-00613.warc.gz",
+  "warc_digest": "OWFPASFZX7IGYQZGGV7SDPP2HZMCK5EJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dc3dc3ecfdec2caab9fcbe709feb8c129d40399d051bb557b9d941c833e7539d",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-lists-manage-address-lists-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/high-availability-and-disaster-recovery-concepts?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "High availability and disaster recovery concepts in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717052754",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951878.72/warc/CC-MAIN-20260717042527-20260717072527-00773.warc.gz",
+  "warc_digest": "6CPYX7FHJGLY3LWUP44WMPBFVM7XKETG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "af41e41a41afda0262c6bcdd78bf726e147f05626572061a15eb43f105e118d2",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-high-availability-and-disaster-recovery-concepts-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/load-balancing-queue-pair-hash.html",
+  "domain": "juniper-junos",
+  "title": "Queue-Pair Hashing for RDMA Flows | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515085240",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377820.54/warc/CC-MAIN-20260515065348-20260515095348-00051.warc.gz",
+  "warc_digest": "MIYBU35Y22W5A2LVQWDB4ZQ45RU5WL4C",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0fe8c01fae3c109dcb990a694b8313281102173a296be27d34ae704c18ed6f03",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-load-balancing-queue-pair-hash-html.md",
+  "harvested": "2026-08-10"
+}

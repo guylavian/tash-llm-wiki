@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-75652354-8298-4F9B-BD0C-73269AA293B8.html",
+  "domain": "vmware-vsphere",
+  "title": "Install the vSphere Bitfusion Client on CentOS and Red Hat",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-04-18",
+  "captured_ts": "20210418035209",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FITCLU2WTSB5QLC44GOQUMICUPUNOJH6",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "138a87d1cf847eb9846d02f6941a4a300efc772088a4dc5ec1b128721b8f48a6",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-install-guide-guid-75652354-8298-4f9b-bd0c-73269aa293b8-html.md",
+  "harvested": "2026-08-10"
+}

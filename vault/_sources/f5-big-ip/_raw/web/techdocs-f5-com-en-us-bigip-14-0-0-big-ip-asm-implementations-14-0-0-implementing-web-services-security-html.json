@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/implementing-web-services-security.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Implementing Web Services Security",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-12",
+  "captured_ts": "20210512164810",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JCE5ESJYWFYOPSW5UWAWBUR36JQUMC2P",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5c09c13c3a6b835fef610ccebdfbcf6721da842ba2d355c0b4f19c2e03dfa2fa",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-implementing-web-services-security-html.md",
+  "harvested": "2026-08-10"
+}

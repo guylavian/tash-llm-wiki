@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-the-yammer-embed-widget-to-a-sharepoint-page",
+  "domain": "sharepoint",
+  "title": "Add the Yammer Embed widget to a SharePoint page - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2023-02-06",
+  "captured_ts": "20230206042441",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "52LJ6OBHIKZBUCOWMULEO7UVMYHHTZHQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4beba71f886ececb0e2f87acb32ea2a141c207f2a55fff20d1d7b71293389053",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-the-yammer-embed-widget-to-a-sharepoint-page.md",
+  "harvested": "2026-08-10"
+}

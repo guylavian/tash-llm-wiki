@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cacls",
+  "domain": "windows-server",
+  "title": "cacls | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613121344",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572877.37/warc/CC-MAIN-20260613112816-20260613142816-00299.warc.gz",
+  "warc_digest": "YRA6O3QJTGREUNVY7MDS7ZGGBEWQMO7I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9798525ef2a63a12a0d75b47f8e0c6ae6249c979bf90c8014769cc2eb271ae2a",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-cacls.md",
+  "harvested": "2026-08-10"
+}

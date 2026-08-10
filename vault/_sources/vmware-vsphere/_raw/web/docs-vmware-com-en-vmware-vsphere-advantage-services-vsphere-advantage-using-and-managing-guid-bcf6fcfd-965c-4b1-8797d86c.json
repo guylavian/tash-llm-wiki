@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-BCF6FCFD-965C-4B18-B8B3-F5AB2F687D3A.html",
+  "domain": "vmware-vsphere",
+  "title": "Replace the Certificate for vCenter Cloud Gateway",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-01-27",
+  "captured_ts": "20220127154548",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TKZMGIWAW2DQRLZMRXRJCIBJHS5REHCR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "97f6be2e1aecd142dc2ebb1e024537509c148f346d32c0475f25691825e7e541",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-bcf6fcfd-965c-4b1-8797d86c.md",
+  "harvested": "2026-08-10"
+}

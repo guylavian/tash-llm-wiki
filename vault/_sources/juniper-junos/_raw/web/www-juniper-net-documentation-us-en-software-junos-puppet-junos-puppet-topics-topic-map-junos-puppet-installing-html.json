@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/topic-map/junos-puppet-installing.html",
+  "domain": "juniper-junos",
+  "title": "Install Puppet for Junos OS | Puppet for Junos OS current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2023-03-27",
+  "captured_ts": "20230327235416",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DDRKV3ZLN75RIUTXPH7JM4ESMKWFTRE3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b7b1dceedd6024989858bd2c066ecadb6e3c1594dfafd15628035f00ac00b029",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-topic-map-junos-puppet-installing-html.md",
+  "harvested": "2026-08-10"
+}

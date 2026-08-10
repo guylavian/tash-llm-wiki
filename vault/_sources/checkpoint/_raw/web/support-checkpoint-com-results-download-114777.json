@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114777",
+  "domain": "checkpoint",
+  "title": "Check Point Security Management Blink Image (Gaia Fast Deployment) for R81 for Quantum Smart-1 600 appliances - Take 470",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311130924",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278033.56/warc/CC-MAIN-20260311121858-20260311151858-00020.warc.gz",
+  "warc_digest": "E2KIZAMAJ3UIQGOPLX7HHJB446OXZGYH",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "18e5b473a272de991f428ef291b512fb4af09988b7332f2dae8de302d61aa9d6",
+  "body_file": "support-checkpoint-com-results-download-114777.md",
+  "harvested": "2026-08-10"
+}

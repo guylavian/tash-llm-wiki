@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-yammer-to-the-navigation-bar-for-sharepoint-server",
+  "domain": "sharepoint",
+  "title": "Add Yammer to the SharePoint Server navigation - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2023-05-28",
+  "captured_ts": "20230528001334",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JNRUHPZNZGXJI3ZLMO3B3DR3INZLLM4R",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "56e3f5ed37e188f152fe23526fd5eaab0dc6003b8452a18d24899d3e78516843",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-yammer-to-the-navigation-bar-for-sharepoint-server.md",
+  "harvested": "2026-08-10"
+}

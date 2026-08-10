@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib",
+  "domain": "windows-server",
+  "title": "attrib | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-12",
+  "captured_ts": "20260712200054",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951611.53/warc/CC-MAIN-20260712172118-20260712202118-00611.warc.gz",
+  "warc_digest": "WBTV34LVJBTIFWPIS4VUBEEAROEASQ37",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "60df502c6892ce0a8dbaaf7312af76259eb82b27a97fdb226371dd25c6c2fb77",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-attrib.md",
+  "harvested": "2026-08-10"
+}

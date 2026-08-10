@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/del",
+  "domain": "windows-server",
+  "title": "del | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606230855",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572237.40/warc/CC-MAIN-20260606220434-20260607010434-00114.warc.gz",
+  "warc_digest": "7IY5FUJOABFXYXK6GB62ZAHQGSLRUNF6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1a1a54b0d5be0b8f9913d7c0bad200c8709413e549fee12905a2c7a919a61c66",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-del.md",
+  "harvested": "2026-08-10"
+}

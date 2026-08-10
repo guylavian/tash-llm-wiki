@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing",
+  "domain": "active-directory",
+  "title": "Group Policy processing for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-08",
+  "captured_ts": "20260308020139",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277584.23/warc/CC-MAIN-20260307232126-20260308022126-00041.warc.gz",
+  "warc_digest": "4ACA3K3S67Z4XPAUFZGBPPKGXYGOBZSF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2d4e607ebc6346685abc351efd698697fbf4edfc40542da5193766214808e3a7",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-group-policy-group-policy-processing.md",
+  "harvested": "2026-08-10"
+}

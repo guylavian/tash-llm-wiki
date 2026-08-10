@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-55971D2A-C9AD-495A-BC10-4435AB852E41.html",
+  "domain": "vmware-vsphere",
+  "title": "View Subscription Usage and Billing",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218101116",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RRK22LCRDIBB5GXDR5XWHW5F77UKG7HY",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "eb942ebb3a74772d17a3f7ad2846c17ce2a0825b8e754188fecfd9df8970d30a",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-55971d2a-c9ad-495a-bc10-4435ab852e41-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/understand/app-deployment-technical-reference",
+  "domain": "sccm",
+  "title": "Troubleshooting application deployment technical reference - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-14",
+  "captured_ts": "20250314085824",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2DZ3ZARIVSVALWXO6CSYGVWNS3N7DFOC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "51c6e68d73d97a1f9663f0ea0ebe6432e7e08f5232e71c9725df6298def891a5",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-understand-app-deployment-technical-reference.md",
+  "harvested": "2026-08-10"
+}

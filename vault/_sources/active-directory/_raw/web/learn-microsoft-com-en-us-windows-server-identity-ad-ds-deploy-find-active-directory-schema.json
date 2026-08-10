@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/find-active-directory-schema",
+  "domain": "active-directory",
+  "title": "Find the Current Active Directory Schema Version | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-09-07",
+  "captured_ts": "20250907185827",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZWJEMQJNXRKG4HKY5D4UZJAUT44JOKEP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "78bf7b339e3403fc572e2e9c1ca2130e2e39410dc55866bf06cc19bc96a4e625",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-find-active-directory-schema.md",
+  "harvested": "2026-08-10"
+}

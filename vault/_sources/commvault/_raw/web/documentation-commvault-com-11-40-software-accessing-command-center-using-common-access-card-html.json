@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/accessing_command_center_using_common_access_card.html",
+  "domain": "commvault",
+  "title": "Accessing the Command Center Using a Common Access Card",
+  "label": "Commvault product documentation",
+  "captured": "2026-03-02",
+  "captured_ts": "20260302010909",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DCTYZQYOGKFX54OYHKVZVNQLT6RTLIWM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e19d5b115d9dcfe95e3647c1fe55abcf126200e60a039484a34361417c87355e",
+  "body_file": "documentation-commvault-com-11-40-software-accessing-command-center-using-common-access-card-html.md",
+  "harvested": "2026-08-10"
+}

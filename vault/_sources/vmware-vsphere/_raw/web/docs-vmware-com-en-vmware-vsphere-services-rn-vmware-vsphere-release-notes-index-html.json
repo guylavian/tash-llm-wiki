@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/rn/vmware-vsphere-release-notes/index.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware vSphere+ Release Notes",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218105137",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XCSZVXR7JWHMWDRZRUZ62EGM6DQ44AVR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6881471a7a60031240e74c30143436430881ea71dcda0ca5341ffbff4e632921",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-rn-vmware-vsphere-release-notes-index-html.md",
+  "harvested": "2026-08-10"
+}

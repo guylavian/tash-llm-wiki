@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/offline-address-books/configure-distribution-properties?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Configure offline address book distribution properties in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711051316",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951473.63/warc/CC-MAIN-20260711043148-20260711073148-00529.warc.gz",
+  "warc_digest": "XD7R6LWPMDE5A4Y3GXGLFS4PYFJMV6ZW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dda487f83c4802338bd7ffb3e8e4de0c3b74ec2044de68da3e935e9ca9ac1059",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-offline-address-books-configure-distribution-properties-redirec-a1c7313f.md",
+  "harvested": "2026-08-10"
+}

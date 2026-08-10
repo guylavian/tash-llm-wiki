@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/1_touch_for_linux_system_requirements_01.html",
+  "domain": "commvault",
+  "title": "1-Touch for Linux: System Requirements",
+  "label": "Commvault product documentation",
+  "captured": "2025-01-19",
+  "captured_ts": "20250119000855",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YQ45UKFQVDSNZTSXGEC3L2FBJMD6YZU7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cc6a349a9310d5318b2de12b596685eeb2f8384678c976e6b8e378093a9417ff",
+  "body_file": "documentation-commvault-com-11-20-1-touch-for-linux-system-requirements-01-html.md",
+  "harvested": "2026-08-10"
+}

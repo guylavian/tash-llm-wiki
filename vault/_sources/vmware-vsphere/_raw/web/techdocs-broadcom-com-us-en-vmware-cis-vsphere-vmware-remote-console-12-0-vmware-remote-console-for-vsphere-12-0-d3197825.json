@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vmware-remote-console/12-0/vmware-remote-console-for-vsphere-12-0/configuring-and-managing-vmware-remote-console/configure-proxy-settings.html",
+  "domain": "vmware-vsphere",
+  "title": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vmware-remote-console/12-0/vmware-remote-console-for-vsphere-12-0/configuring-and-managing-vmware-remote-console/configure-proxy-settings.html",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-01-31",
+  "captured_ts": "20260131234820",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6TAHHWX6CHYCOHDPOUJBOD4DGXC6QLXD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8df0d37966a9fcc618738fff9dcc35eb43c868c4512e5390ee091fdad0e15b7d",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vmware-remote-console-12-0-vmware-remote-console-for-vsphere-12-0-d3197825.md",
+  "harvested": "2026-08-10"
+}

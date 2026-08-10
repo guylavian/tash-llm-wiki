@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/azureps-support-lifecycle?view=azps-15.3.0",
+  "domain": "powershell",
+  "title": "Azure PowerShell support lifecycle | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-12",
+  "captured_ts": "20260312213358",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278326.97/warc/CC-MAIN-20260312185052-20260312215052-00065.warc.gz",
+  "warc_digest": "NGE6J2SWZW6ZL2D7I4HZUBOBYHOQO6GQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d0a319f98b275b3d09986141016147de4329aa52288e648b8212b19fcc790ec0",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-azureps-support-lifecycle-view-azps-15-3-0.md",
+  "harvested": "2026-08-10"
+}

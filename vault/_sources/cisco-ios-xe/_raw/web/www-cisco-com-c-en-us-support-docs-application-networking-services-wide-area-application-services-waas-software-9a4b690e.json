@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_serial_inline_clusters.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting Serial Inline Clusters - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518132533",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213680199.98/warc/CC-MAIN-20260518113500-20260518143500-00508.warc.gz",
+  "warc_digest": "OXW44U5ATR7TUV2XBPZSKPGTSGX6U4JA",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9c6c735d147843bc1030b257d0999c9826207fda613b8c44bce6cddafdad0b9d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-9a4b690e.md",
+  "harvested": "2026-08-10"
+}

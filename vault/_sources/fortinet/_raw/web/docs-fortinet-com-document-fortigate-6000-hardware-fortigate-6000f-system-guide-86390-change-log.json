@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/86390/change-log",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-07-28",
+  "captured_ts": "20210728234450",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TZVXHEQ6HYJE26YTGJRRQ2W2BQZ6UFBZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "07e5855e0bdaf3a5c9d4b733ea2c05bbcb60a9c800acc58dc2c43f872ccdf3fd",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-86390-change-log.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/",
+  "domain": "windows-server",
+  "title": "Windows Server documentation | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-03",
+  "captured_ts": "20260703153507",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AXSAHNGHLFPTS2D7MZDUGAKPXRXEQVL6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4e3f23a815470e78640c98959211a3ceba8246ed0fc689a83d9c8d2b6433ca43",
+  "body_file": "learn-microsoft-com-en-us-windows-server.md",
+  "harvested": "2026-08-10"
+}

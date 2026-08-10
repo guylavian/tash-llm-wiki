@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/automating_system_administration_by_using_rhel_system_roles/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Automating system administration by using RHEL System Roles Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-08-18",
+  "captured_ts": "20230818163502",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "33JGS7UKVN7EE63ECQHV32IHDHFE2UNF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "559df81b9eda07b3fbf6c2acad426b038a1210418e30a43c0b7b411b2b5ce575",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-automating-system-administration-by-f6b32826.md",
+  "harvested": "2026-08-10"
+}

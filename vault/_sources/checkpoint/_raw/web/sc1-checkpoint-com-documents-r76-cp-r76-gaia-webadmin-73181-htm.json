@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_Gaia_WebAdmin/73181.htm",
+  "domain": "checkpoint",
+  "title": "Network Management",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-07-16",
+  "captured_ts": "20230716064706",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XVKJ5V4GZJS5SFEVVCHBRF6YLACRRLM2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6e461f674acdd46273f62bcd7f6e9190ca75b61663c2f6f8852a488acb6f1912",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-gaia-webadmin-73181-htm.md",
+  "harvested": "2026-08-10"
+}

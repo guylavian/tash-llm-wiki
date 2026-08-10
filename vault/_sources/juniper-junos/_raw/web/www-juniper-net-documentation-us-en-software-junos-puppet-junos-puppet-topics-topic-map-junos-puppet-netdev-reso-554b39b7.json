@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/topic-map/junos-puppet-netdev-resources.html",
+  "domain": "juniper-junos",
+  "title": "Puppet netdev Resources | Puppet for Junos OS current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2022-08-20",
+  "captured_ts": "20220820012523",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FI3M5GMAOLP4HXACQX2AGBGVMD7HOAWB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddcc36213d74c36519a13cffa1db3bfe6d279812477550107ac2ddb3c7dd2a73",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-topic-map-junos-puppet-netdev-reso-554b39b7.md",
+  "harvested": "2026-08-10"
+}

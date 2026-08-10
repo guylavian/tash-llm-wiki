@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/500-series-cache-engines/9251-tshoot-wccp-9251.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshooting Reverse Transparent Caching for WCCP - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-12-10",
+  "captured_ts": "20241210140103",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UBW7464SJ3DJ3FTF6C6K6AE375NLMRN5",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "093a7ff12532029fac6b73820fd1795b68f6b0260ea71f0beb701f6010b839cb",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-500-series-cache-engines-9251-tshoot-wccp-9251-html.md",
+  "harvested": "2026-08-10"
+}

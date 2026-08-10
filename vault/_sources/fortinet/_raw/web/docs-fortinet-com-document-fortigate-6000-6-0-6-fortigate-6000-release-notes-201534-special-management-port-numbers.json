@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.6/fortigate-6000-release-notes/201534/special-management-port-numbers",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Release Notes | FortiGate-6000 6.0.6 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-08-04",
+  "captured_ts": "20210804125649",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KFSVZHWG27SSAZNS2O3IG3YEIYXWRT2F",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0e72ac1be125c62090c117b2e8f60c844e7c6a6db16458bb891b5a801ec78a72",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-6-fortigate-6000-release-notes-201534-special-management-port-numbers.md",
+  "harvested": "2026-08-10"
+}

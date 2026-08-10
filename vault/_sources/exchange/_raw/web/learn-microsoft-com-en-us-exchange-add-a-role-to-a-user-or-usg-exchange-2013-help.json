@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/add-a-role-to-a-user-or-usg-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Add a role to a user or USG: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411155508",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908634.36/warc/CC-MAIN-20260411133751-20260411163751-00862.warc.gz",
+  "warc_digest": "HMJF6FJEHSYGEIQLQXSGTBIVQOLFWCXW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dcc7df8bcae841043460aae640347ac340a6b35e512d68714a635c45b1e59a66",
+  "body_file": "learn-microsoft-com-en-us-exchange-add-a-role-to-a-user-or-usg-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

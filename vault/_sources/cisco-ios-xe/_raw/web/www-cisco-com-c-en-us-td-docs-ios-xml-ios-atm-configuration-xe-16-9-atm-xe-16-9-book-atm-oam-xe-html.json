@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-9/atm-xe-16-9-book/atm-oam-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.9.x - ATM OAM Traffic Reduction [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614233852",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573258.12/warc/CC-MAIN-20260614215252-20260615005252-00436.warc.gz",
+  "warc_digest": "HBWFPYAVVEMOFIU3TVWAEISFSM5B5XVK",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "03e8b8650ae47e54a2613e29fc51c12c7b709d1b2f5522286c98c2a719abb990",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-9-atm-xe-16-9-book-atm-oam-xe-html.md",
+  "harvested": "2026-08-10"
+}

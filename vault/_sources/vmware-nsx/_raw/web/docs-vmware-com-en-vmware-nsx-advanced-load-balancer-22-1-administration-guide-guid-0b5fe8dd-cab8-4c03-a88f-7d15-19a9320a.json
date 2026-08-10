@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1/Administration_Guide/GUID-0B5FE8DD-CAB8-4C03-A88F-7D153560674C.html",
+  "domain": "vmware-nsx",
+  "title": "Adding Required HMAC to the Allowed HMACs Lists using NSX Advanced Load Balancer UI",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218013312",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZD2JVQJJ6NBHRDCZGU4N2EWSIOUHP3A7",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bfb54ee09dc20a493d415e99030b84adcd022e601ef9436d6ed708281daf5403",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-administration-guide-guid-0b5fe8dd-cab8-4c03-a88f-7d15-19a9320a.md",
+  "harvested": "2026-08-10"
+}

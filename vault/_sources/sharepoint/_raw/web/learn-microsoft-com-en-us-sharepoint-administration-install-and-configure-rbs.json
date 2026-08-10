@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/install-and-configure-rbs",
+  "domain": "sharepoint",
+  "title": "Install and configure RBS with FILESTREAM in a SharePoint Server farm - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614195127",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573137.2/warc/CC-MAIN-20260614184557-20260614214557-00332.warc.gz",
+  "warc_digest": "QAHCTR4G2SVLXCL6DEAFP5CCMGX33ARG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bb713fa69e6cee34800a0e81db791827ffbd642134b328e3902b7ac9f01bc0e0",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-install-and-configure-rbs.md",
+  "harvested": "2026-08-10"
+}

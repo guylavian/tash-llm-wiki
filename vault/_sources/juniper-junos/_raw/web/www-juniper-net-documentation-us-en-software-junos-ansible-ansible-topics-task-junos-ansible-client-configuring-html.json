@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/task/junos-ansible-client-configuring.html",
+  "domain": "juniper-junos",
+  "title": "Set up Ansible for Junos OS Managed Nodes | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2024-12-08",
+  "captured_ts": "20241208004120",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NRQ6ATWBBAWPMEFTXISGXFSRCMSJ36TV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a662976ffeb51f322f28dbc38529187b367c29d280132f662ac08512398b6218",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-task-junos-ansible-client-configuring-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/accessibility-guidelines?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Accessibility guidelines for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717045311",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951878.72/warc/CC-MAIN-20260717042527-20260717072527-00404.warc.gz",
+  "warc_digest": "TYZB2CQKYG4PLHJDZTMIQBIVTFOZISA5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3245e0c8d846c679f80a7c1d4c91af7317cc0b67ae516d15e5792a5533f8f376",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-accessibility-guidelines-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

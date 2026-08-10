@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/f5-access-config-note-win10-1-2.html",
+  "domain": "f5-big-ip",
+  "title": "Configuration Notes: F5 Access for Microsoft Windows 10 and Windows 10 Mobile",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-08",
+  "captured_ts": "20260608112203",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572408.13/warc/CC-MAIN-20260608103055-20260608133055-00393.warc.gz",
+  "warc_digest": "JFR3AZWVIVCQ2GRZTADPIPQPHJOW33AJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f25a14cff38d10658d5c2a4e015eacc2741c219b0a3d94188846e7321555448d",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-f5-access-config-note-win10-1-2-html.md",
+  "harvested": "2026-08-10"
+}

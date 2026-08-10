@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Getting-Started/Activating_HEC.htm?TocPath=Getting%20Started%7CAccessing%20the%20Harmony%20Email%20%26%20Collaboration%20Administrator%20Portal%7C_____0",
+  "domain": "checkpoint",
+  "title": "Accessing the Harmony Email & Collaboration Administrator Portal",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309154753",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00070.warc.gz",
+  "warc_digest": "4ONTHI6QQ5WXAYHRHM5FG3OHAHJALCV2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3aff19159f7374c78cf9f69e414ebec10da51d21b8640e459770c2fb87d8afac",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-gett-abcfc54d.md",
+  "harvested": "2026-08-10"
+}

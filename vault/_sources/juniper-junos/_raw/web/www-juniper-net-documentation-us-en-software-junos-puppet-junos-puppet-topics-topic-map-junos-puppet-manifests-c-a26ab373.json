@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/topic-map/junos-puppet-manifests-creating-using.html",
+  "domain": "juniper-junos",
+  "title": "Puppet Manifests for Devices Running Junos OS | Puppet for Junos OS Administration Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-10-18",
+  "captured_ts": "20211018012115",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YSBCZXNWFRZS4OA4OKJJA3G6BHVCACUX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a95b792cdc600ff9ce3bdb01a5bc0ecde7bf1d0d0e69d0e9f8bc1bad0aea3e8d",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-topic-map-junos-puppet-manifests-c-a26ab373.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-commands-rpcs-executing.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Execute Commands and RPCs on Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2025-07-14",
+  "captured_ts": "20250714203725",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2STQD7LYX4MAZLWKIHZ4D2HAEJ3OF6WD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bacef5f261fad1fbfd8618a204fd7a888b289716edd14233823d34c19edb7476",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-commands-rpcs-d9c0836b.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/IaaS/WebAdminGuides/EN/CP_VMSS_for_Azure/Content/Topics-Azure-VMSS/Overview.htm",
+  "domain": "checkpoint",
+  "title": "Overview of CloudGuard Network for Azure VMSS",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-12-04",
+  "captured_ts": "20241204065424",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YUMFO2TBQLFGFFQK2NLCARAC3CXJIIM6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b493ef9391826f9c846c85229a1af6d83833570ef047d5c51d1ec0506cc4f8d7",
+  "body_file": "sc1-checkpoint-com-documents-iaas-webadminguides-en-cp-vmss-for-azure-content-topics-azure-vmss-overview-htm.md",
+  "harvested": "2026-08-10"
+}

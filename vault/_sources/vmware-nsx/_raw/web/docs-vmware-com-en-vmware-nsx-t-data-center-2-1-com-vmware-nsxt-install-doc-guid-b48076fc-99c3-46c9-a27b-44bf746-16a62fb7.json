@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.install.doc/GUID-B48076FC-99C3-46C9-A27B-44BF74609972.html",
+  "domain": "vmware-nsx",
+  "title": "Install Third-Party Packages on a KVM Host",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-04-14",
+  "captured_ts": "20210414030445",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RRDURSCHC4PRKTCY52CZUAXBPZXSYIVI",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1f9b4b7d023613875d75304821ffc313cf08cfbfae33e93636279e38f2ec2105",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-install-doc-guid-b48076fc-99c3-46c9-a27b-44bf746-16a62fb7.md",
+  "harvested": "2026-08-10"
+}

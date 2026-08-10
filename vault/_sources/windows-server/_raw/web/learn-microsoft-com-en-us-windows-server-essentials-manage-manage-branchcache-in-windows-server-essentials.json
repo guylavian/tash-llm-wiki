@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/manage/manage-branchcache-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Manage BranchCache in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-01-27",
+  "captured_ts": "20230127205851",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5IG2QVGJST26ARE5QRCMJZU4FOAYC6XE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bbc3bd2c30726858a6abd6f77f2ddef25173aecd9109f44c7da2971f4a14d319",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-manage-branchcache-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

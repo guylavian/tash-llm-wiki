@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/130204",
+  "domain": "checkpoint",
+  "title": "E88.00 Endpoint Security VPN Clients for macOS - Signature for automatic upgrade",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-07",
+  "captured_ts": "20260207075248",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505782.39/warc/CC-MAIN-20260207063120-20260207093120-00873.warc.gz",
+  "warc_digest": "4FG6ZXLJCNCTW3CGZ6WNS7KJBW5GYRIR",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e6e3f35cf6aad855a2b41e52dd4f4e0ad549f325e633f374fa6ec10ccbd3c82c",
+  "body_file": "support-checkpoint-com-results-download-130204.md",
+  "harvested": "2026-08-10"
+}

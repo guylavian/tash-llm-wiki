@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-object-cache-user-accounts?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure object cache user accounts in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513064725",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377585.61/warc/CC-MAIN-20260513060103-20260513090103-00375.warc.gz",
+  "warc_digest": "46RRNRVJBSJZCDPPJK66EDPM2N6UXYU2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4fdd433296cc3ed9ea85b7d168c1921b894ac215e10a7fb9d348659743d9e281",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-object-cache-user-accounts-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

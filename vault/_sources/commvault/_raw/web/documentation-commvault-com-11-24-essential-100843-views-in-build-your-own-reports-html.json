@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100843_views_in_build_your_own_reports.html",
+  "domain": "commvault",
+  "title": "Views in Build Your Own Reports",
+  "label": "Commvault product documentation",
+  "captured": "2023-12-03",
+  "captured_ts": "20231203195139",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JYJMC4Z64EO6Y7AZITQ4U4A54SKUJXPT",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "990845958629303b6b4b48620d5a03169773e1376569d3f7d842b18ecdbfec4c",
+  "body_file": "documentation-commvault-com-11-24-essential-100843-views-in-build-your-own-reports-html.md",
+  "harvested": "2026-08-10"
+}

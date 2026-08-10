@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-4F830C52-A6D5-4E67-B156-CD4FFF6B807E.html",
+  "domain": "vmware-nsx",
+  "title": "Using Policy-Based IPSec VPN",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-05-19",
+  "captured_ts": "20220519225928",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "N7VQICFA453L5JS6SW5NITNNRJADHHAE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d216040abfa770ba68cf9f7d8a90020315dc8ca776a78d5433d42642962e34a9",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-4f830c52-a6d5-4e67-b156-cd4fff6b807e-html.md",
+  "harvested": "2026-08-10"
+}

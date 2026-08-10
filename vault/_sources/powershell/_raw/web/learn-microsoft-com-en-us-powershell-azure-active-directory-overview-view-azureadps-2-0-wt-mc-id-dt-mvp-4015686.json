@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/overview?view=azureadps-2.0&WT.mc_id=DT-MVP-4015686",
+  "domain": "powershell",
+  "title": "Azure AD PowerShell overview | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-05-14",
+  "captured_ts": "20250514123136",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZUXOWCJ2GPWC7QDYI5OKTH57HPLIN5MF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "29a8dad97be71b576ecf4be5b5bf18afb6d0d1ca0f3bc20178d8b9b7a3a8a420",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-overview-view-azureadps-2-0-wt-mc-id-dt-mvp-4015686.md",
+  "harvested": "2026-08-10"
+}

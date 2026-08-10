@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/administration_and_configuration_tasks_using_system_roles_in_rhel/index",
+  "domain": "rhel",
+  "title": "Administration and configuration tasks using System Roles in RHEL Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2023-09-20",
+  "captured_ts": "20230920120555",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DDJ73PD7ZWPJGCG2MM6PCUMTQJRBUT7F",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e8622364756b50c53fdc56d98b55b2c62628713a22ead317326701b55d0fc344",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-administration-and-configuration-ta-a704ba26.md",
+  "harvested": "2026-08-10"
+}

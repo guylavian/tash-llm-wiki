@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-55971D2A-C9AD-495A-BC10-4435AB852E41.html",
+  "domain": "vmware-vsphere",
+  "title": "Subscription Usage and Billing",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-01-19",
+  "captured_ts": "20220119115654",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MJVEZ5OG3KZCMSHSM6G23NHGFO4WXFZ7",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5305bc7be4ad56fca93aa7b9409e59e601274fa0f528fd79d5d3cb1355962940",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-55971d2a-c9ad-495-22a728b4.md",
+  "harvested": "2026-08-10"
+}

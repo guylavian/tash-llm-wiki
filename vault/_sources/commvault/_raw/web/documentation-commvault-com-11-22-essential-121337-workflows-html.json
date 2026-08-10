@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/121337_workflows.html",
+  "domain": "commvault",
+  "title": "Workflows",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026213234",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GN3RCXTNO72Z7CL64FIDSGCE4JTGVI4J",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "17709293ae54a3d428db384233a0d723927f15b5898ca791cb5d16d1acb75415",
+  "body_file": "documentation-commvault-com-11-22-essential-121337-workflows-html.md",
+  "harvested": "2026-08-10"
+}

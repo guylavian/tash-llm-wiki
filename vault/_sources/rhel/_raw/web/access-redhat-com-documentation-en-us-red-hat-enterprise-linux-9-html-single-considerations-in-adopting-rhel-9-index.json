@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/considerations_in_adopting_rhel_9/index",
+  "domain": "rhel",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/considerations_in_adopting_rhel_9/index",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-06-03",
+  "captured_ts": "20240603042201",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RAEHK6VZ5VCGMMYEMHPDSG3ECYUWMDX2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddff48779d436f3d2ce14b4c209350bfdfa1d42db5f868fbb772761ccd3ff8fe",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-considerations-in-adopting-rhel-9-index.md",
+  "harvested": "2026-08-10"
+}

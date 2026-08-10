@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/inactivity-non-tcp-timeout-edit-interfaces.html",
+  "domain": "juniper-junos",
+  "title": "inactivity-non-tcp-timeout | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612111505",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572755.62/warc/CC-MAIN-20260612102657-20260612132657-00573.warc.gz",
+  "warc_digest": "ZX2GMR47E65MMC4E67NQ2XSTBPKL72GT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6d8f9245fa0962079033927244d14fc88a3dcaaa0812a61d73afbec26d0e16dc",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-inactivity-non-tcp-tim-ffe2903a.md",
+  "harvested": "2026-08-10"
+}

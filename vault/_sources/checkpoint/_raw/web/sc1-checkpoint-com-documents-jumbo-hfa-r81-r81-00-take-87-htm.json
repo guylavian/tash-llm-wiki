@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Jumbo_HFA/R81/R81.00/Take_87.htm",
+  "domain": "checkpoint",
+  "title": "R81 Jumbo Hotfix Take 87",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-11-30",
+  "captured_ts": "20231130162850",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Q2KDIPMZOECTW72DHWID2UM3O6CPUOHZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "745f0dce7c9e915412d926dd257ed5970753a49dfc489230e6239499de1e5ba2",
+  "body_file": "sc1-checkpoint-com-documents-jumbo-hfa-r81-r81-00-take-87-htm.md",
+  "harvested": "2026-08-10"
+}

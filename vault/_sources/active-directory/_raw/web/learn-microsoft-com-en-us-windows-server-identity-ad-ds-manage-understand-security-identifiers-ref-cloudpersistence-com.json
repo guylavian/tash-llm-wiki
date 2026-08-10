@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers?ref=cloudpersistence.com",
+  "domain": "active-directory",
+  "title": "Security Identifiers | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511041948",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377336.64/warc/CC-MAIN-20260511014922-20260511044922-00218.warc.gz",
+  "warc_digest": "GSQN3OVLEHPOKB6Q3AV4JDKL7LAB34OX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "005f295ba235f1812a3591cfd25706c6328198efb1918bf061e6260ee01849f0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-understand-security-identifiers-ref-cloudpersistence-com.md",
+  "harvested": "2026-08-10"
+}

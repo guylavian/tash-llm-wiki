@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-util-and-setieproxy",
+  "domain": "windows-server",
+  "title": "bitsadmin util and setieproxy | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513105021",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377589.60/warc/CC-MAIN-20260513090400-20260513120400-00692.warc.gz",
+  "warc_digest": "HQW2IYSJPW4FGUIB3GBVQG7HY6UFOMPS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5ab0d0f04fcb597fb5af042475070c6a62b098d3a148a5ded4605171acf6b45d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-bitsadmin-util-and-setieproxy.md",
+  "harvested": "2026-08-10"
+}

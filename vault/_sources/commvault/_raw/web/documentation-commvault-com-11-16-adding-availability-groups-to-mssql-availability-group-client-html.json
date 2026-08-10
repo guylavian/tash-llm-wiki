@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_availability_groups_to_mssql_availability_group_client.html",
+  "domain": "commvault",
+  "title": "Adding Availability Groups to an MSSQL Availability Group Client",
+  "label": "Commvault product documentation",
+  "captured": "2024-07-25",
+  "captured_ts": "20240725031653",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M2QHOXPVLYNNPMXLQJIV67Q33Q4QPX36",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "509d1bdf17df3fc0cffbcff0d19db858b8046253e11387a379896f469e874679",
+  "body_file": "documentation-commvault-com-11-16-adding-availability-groups-to-mssql-availability-group-client-html.md",
+  "harvested": "2026-08-10"
+}

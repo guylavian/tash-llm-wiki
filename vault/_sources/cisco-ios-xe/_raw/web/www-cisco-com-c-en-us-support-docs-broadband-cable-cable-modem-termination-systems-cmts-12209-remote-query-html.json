@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/broadband-cable/cable-modem-termination-systems-cmts/12209-remote-query.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configuring cable modem remote-query Command - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615015910",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573281.47/warc/CC-MAIN-20260615005945-20260615035945-00879.warc.gz",
+  "warc_digest": "SGFCS2DLYXZZ5LN3HJEQI5HECR6KPOZ3",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ee382c89340ce30263c2b32f789367e328365cf58266582d0f1778a091953c45",
+  "body_file": "www-cisco-com-c-en-us-support-docs-broadband-cable-cable-modem-termination-systems-cmts-12209-remote-query-html.md",
+  "harvested": "2026-08-10"
+}

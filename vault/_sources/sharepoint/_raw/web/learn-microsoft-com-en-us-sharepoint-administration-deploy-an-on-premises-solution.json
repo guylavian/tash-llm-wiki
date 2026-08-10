@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/sharepoint/administration/deploy-an-on-premises-solution",
+  "domain": "sharepoint",
+  "title": "Deploy a Business Connectivity Services on-premises solution in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2022-11-04",
+  "captured_ts": "20221104152827",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F422JTI5N7PII4Q223GRLP2HNWVJ3T4D",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4c54bdb9c6ed85bfd736cc3cdd1961ae06a1209eb4410fb0695868d83f2b8e65",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-deploy-an-on-premises-solution.md",
+  "harvested": "2026-08-10"
+}

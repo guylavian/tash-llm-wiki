@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/8.5_release_notes/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "8.5 Release Notes Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2023-09-28",
+  "captured_ts": "20230928210151",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LYBWG7HVM76DQUVQS5Q7RQG6W3TS5D5P",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2c9cd5309f0ba30afc99b312f9d88dabcc483645ce8a57252b4f0e22cdc9523b",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-8-5-release-notes-red-20hat-20build-28714395.md",
+  "harvested": "2026-08-10"
+}

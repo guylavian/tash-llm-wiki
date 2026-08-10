@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/audio-codecs-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Unified Messaging audio codecs: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214140745",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506469.31/warc/CC-MAIN-20260214123803-20260214153803-00703.warc.gz",
+  "warc_digest": "XZMOOCJWFE2NOAGENARM2F5BGZISU5RJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "69801317baf742c2f122a50a89ae3b73eea68589418638ed432f5c17aa207d71",
+  "body_file": "learn-microsoft-com-en-us-exchange-audio-codecs-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

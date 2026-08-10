@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/aip/setup-information-protection-client-powershell?view=azureipps",
+  "domain": "powershell",
+  "title": "https://learn.microsoft.com/en-us/powershell/azure/aip/setup-information-protection-client-powershell?view=azureipps",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2024-10-09",
+  "captured_ts": "20241009094413",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ODWIQXA74HP3VG2QEGOTGQEWMHL4CHHQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "864002da46abd9a133f83441a1d9f7cb4493da2002083e8b5f762f216161611a",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-aip-setup-information-protection-client-powershell-view-azureipps.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/391374/installing-qsfp28-sfp28-sfp-and-sfp-transceivers",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-07-28",
+  "captured_ts": "20210728234535",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YEWS65LQVBB7YWH63E4C4UEMVS737LBO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d61847aa332649e97f0e499bc3f850d795180cdf7425b9c2030019e04bcbed28",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-391374-installing-qsfp28-sfp28-s-62d57f41.md",
+  "harvested": "2026-08-10"
+}

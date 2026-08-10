@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_guide/hostname-",
+  "domain": "keycloak",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html/server_guide/hostname-",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-05-06",
+  "captured_ts": "20240506032346",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PTU2DU655Y3BU4NJ2CW7JYLFLB5TLB6U",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5aeed599bff23443837b2b2e72e0b5b1e440c01a5dd3a69d904a21b625b258be",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0-html-server-guide-hostname.md",
+  "harvested": "2026-08-10"
+}

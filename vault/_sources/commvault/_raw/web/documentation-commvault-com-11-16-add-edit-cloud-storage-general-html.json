@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/add_edit_cloud_storage_general.html",
+  "domain": "commvault",
+  "title": "Add / Edit Cloud Storage (General)",
+  "label": "Commvault product documentation",
+  "captured": "2024-09-11",
+  "captured_ts": "20240911053433",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WFBCZDTO2IQGBS2J7LFCY6NUQGR5RPPQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "370c10c8dc8f0166dc98c9e0c9a200f1471dfc5424ad1bc3b799c66a59d0b3e4",
+  "body_file": "documentation-commvault-com-11-16-add-edit-cloud-storage-general-html.md",
+  "harvested": "2026-08-10"
+}

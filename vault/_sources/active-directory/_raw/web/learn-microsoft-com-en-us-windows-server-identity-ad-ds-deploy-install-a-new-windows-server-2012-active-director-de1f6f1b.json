@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-new-windows-server-2012-active-directory-forest--level-200-",
+  "domain": "active-directory",
+  "title": "Install a New Windows Server 2012 Active Directory Forest (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-08-03",
+  "captured_ts": "20260803135437",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NSLWNUAHLOZADCAU6B6YUUCEHCM5W72Q",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c49feb7a70455dda8cf10503a359a89cedc275d5b202fa6d863d8ab45202c436",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-a-new-windows-server-2012-active-director-de1f6f1b.md",
+  "harvested": "2026-08-10"
+}

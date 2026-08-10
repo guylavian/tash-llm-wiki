@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools?tabs=server-manager%2Cpowershell&pivots=windows-client-11",
+  "domain": "windows-server",
+  "title": "Install and Manage Remote Server Administration Tools in Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-01-25",
+  "captured_ts": "20260125190949",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2RT5VDIZV46E5K7KJHS2YD4UPU32E6KX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "333cdee591ae635bae9cd05d367fa3d5ba4fa04bbb35707febfd630c3547e46e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-install-remote-server-administration-tools-tabs-server-m-9057669a.md",
+  "harvested": "2026-08-10"
+}

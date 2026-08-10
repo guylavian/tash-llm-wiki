@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/new-user-sample?WT.mc_id=EM-MVP-4039827&view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Create a new user | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2023-02-04",
+  "captured_ts": "20230204144715",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZNN5SHVKPPSUSHVBE3WCWIXUVLY7J3DL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d95e6216da3c4da49444d5f37d65c39b7579277104f0979201cc808b13507428",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-new-user-sample-wt-mc-id-em-mvp-4039827-view-azureadps-2-0.md",
+  "harvested": "2026-08-10"
+}

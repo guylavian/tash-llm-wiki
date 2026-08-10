@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/context-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "context | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216082531",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506830.95/warc/CC-MAIN-20260216071813-20260216101813-00230.warc.gz",
+  "warc_digest": "UMKVJ6DLLEJWE2MEAZUTCZNB6TEUI7UO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e367052549cd3df53adf5d8e2f8bb3948c4ef55cb64a6816b8074f326f2ad7a8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-context-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

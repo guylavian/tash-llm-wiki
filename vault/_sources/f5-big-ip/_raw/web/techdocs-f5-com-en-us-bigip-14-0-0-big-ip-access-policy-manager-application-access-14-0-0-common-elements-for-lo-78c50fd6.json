@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-application-access-14-0-0/common-elements-for-logging-topics.html",
+  "domain": "f5-big-ip",
+  "title": "Common Elements for Logging Topics",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411145328",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908634.36/warc/CC-MAIN-20260411133751-20260411163751-00013.warc.gz",
+  "warc_digest": "CTY7ACGQFYR537KZTWRN65AI5OYWXSXC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1ea7ed763058875f35c6ee1b40cfc3252b178f5a7dc0374923a35c5a21e21692",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-application-access-14-0-0-common-elements-for-lo-78c50fd6.md",
+  "harvested": "2026-08-10"
+}

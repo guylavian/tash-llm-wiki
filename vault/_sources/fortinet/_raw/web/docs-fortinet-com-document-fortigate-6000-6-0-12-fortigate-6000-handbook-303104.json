@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.12/fortigate-6000-handbook/303104",
+  "domain": "fortinet",
+  "title": "Change log | FortiGate-6000 6.0.12 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-05-28",
+  "captured_ts": "20250528121727",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZROW3POFHCAKUQJMNIQN7SYDUIKYLUFL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "95ff0d1e0bfa9053757a57e850d83988490acbde437302bb31b354058229d09e",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-12-fortigate-6000-handbook-303104.md",
+  "harvested": "2026-08-10"
+}

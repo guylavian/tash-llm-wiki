@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_automatic_database_log_backup_schedule_to_schedule_policy.html",
+  "domain": "commvault",
+  "title": "Adding an Automatic Database Log Backup Schedule to a Schedule Policy",
+  "label": "Commvault product documentation",
+  "captured": "2024-05-24",
+  "captured_ts": "20240524192849",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UINKP42IOG3OJHC6NHTWVALEASCW7VGW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "49bef33313a7aee4eafaab97f779146ecfa406834512e7f26d2a7cf4098d6fb1",
+  "body_file": "documentation-commvault-com-11-16-adding-automatic-database-log-backup-schedule-to-schedule-policy-html.md",
+  "harvested": "2026-08-10"
+}

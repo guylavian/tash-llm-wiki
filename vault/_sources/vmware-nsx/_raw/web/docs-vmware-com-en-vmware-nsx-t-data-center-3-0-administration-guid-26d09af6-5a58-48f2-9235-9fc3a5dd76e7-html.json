@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-26D09AF6-5A58-48F2-9235-9FC3A5DD76E7.html",
+  "domain": "vmware-nsx",
+  "title": "Networking in NSX Federation",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011204",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Z6O4XO5IZDVCUEZVCYHI4CVOKJXZ4K4O",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "645f266c7537c0b64564662005f56388c04365a5e7e1c9c3d077867798b111ed",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-26d09af6-5a58-48f2-9235-9fc3a5dd76e7-html.md",
+  "harvested": "2026-08-10"
+}

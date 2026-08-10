@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/incoming-email-planning?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Plan incoming email for a SharePoint Server farm - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610100233",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572575.51/warc/CC-MAIN-20260610082535-20260610112535-00078.warc.gz",
+  "warc_digest": "IOGDLWL26BBL73RPYZJCQKW7LFWMSYKN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3dfe00b221d18981cfc67d8f8740df68e30cead86d826fb44d76b0ce80bfdac7",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-incoming-email-planning-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/alerts-news/221599-cisco-secure-endpoint-global-threat-aler.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Secure Endpoint Global Threat Alerts (GTA) End of Service FAQ - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617140636",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687863316.94/warc/CC-MAIN-20260617122441-20260617152441-00346.warc.gz",
+  "warc_digest": "VPMYRDABZG5TZFSE44RDLPVUTZURS2XE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5c0d79a95e5d1832e18919120b2e6ae7127bc977a01e35ca232b6a2c8d912f5a",
+  "body_file": "www-cisco-com-c-en-us-support-docs-alerts-news-221599-cisco-secure-endpoint-global-threat-aler-html.md",
+  "harvested": "2026-08-10"
+}

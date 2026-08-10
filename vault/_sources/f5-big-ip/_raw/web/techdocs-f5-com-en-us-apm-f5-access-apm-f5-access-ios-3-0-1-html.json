@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-ios-3-0-1.html",
+  "domain": "f5-big-ip",
+  "title": "BIG-IP APM and F5 Access for iOS 3.0.1",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2025-03-27",
+  "captured_ts": "20250327160640",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JTREL5QRITISR5TWAL4YF5T2S2NBEPAI",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2b90e21b21fc24177b073f2e272dbf39aac475a1f48bd679cc80b102f5acb3c2",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-ios-3-0-1-html.md",
+  "harvested": "2026-08-10"
+}

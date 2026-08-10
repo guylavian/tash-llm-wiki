@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/learn-script-security%20",
+  "domain": "sccm",
+  "title": "Learn more about PowerShell script security - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-05-18",
+  "captured_ts": "20240518062659",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QKTHSPEDZIO53KXPHL7FPHELL3O4SSIU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5e592d0d5fca75cacb84785b4a25a46351341bf3a3b50776e6da579376ec2818",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-learn-script-security-20.md",
+  "harvested": "2026-08-10"
+}

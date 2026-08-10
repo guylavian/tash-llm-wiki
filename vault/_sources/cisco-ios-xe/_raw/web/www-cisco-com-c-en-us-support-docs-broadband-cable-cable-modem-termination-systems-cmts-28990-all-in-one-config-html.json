@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/broadband-cable/cable-modem-termination-systems-cmts/28990-all-in-one-config.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configuring DHCP, ToD, TFTP services on Cisco's CMTS: All-In-One Configuration - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510053319",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377249.17/warc/CC-MAIN-20260510041830-20260510071830-00165.warc.gz",
+  "warc_digest": "RR3N2QRQTKKA4X6RGEMFVXVPI37GXNFJ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6a75495108ef88161eee718959d6573118aba59b8a5d1da92dee24335de7affa",
+  "body_file": "www-cisco-com-c-en-us-support-docs-broadband-cable-cable-modem-termination-systems-cmts-28990-all-in-one-config-html.md",
+  "harvested": "2026-08-10"
+}

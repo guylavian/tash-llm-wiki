@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/designing-the-site-topology",
+  "domain": "active-directory",
+  "title": "Designing the Site Topology | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721113434",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664244020.68/warc/CC-MAIN-20260721093648-20260721123648-00580.warc.gz",
+  "warc_digest": "VHPHJ4ZZYFPOR6JE3QTEFCJWEOMWQKHY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0fd7e024d76e0536fc5c304602299e684d217398e190f9e9c398a821c651fe75",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-designing-the-site-topology.md",
+  "harvested": "2026-08-10"
+}

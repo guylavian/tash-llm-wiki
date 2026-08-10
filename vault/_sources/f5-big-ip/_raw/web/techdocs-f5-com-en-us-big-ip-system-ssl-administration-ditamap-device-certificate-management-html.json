@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/big-ip-system-ssl-administration-ditamap/device-certificate-management.html",
+  "domain": "f5-big-ip",
+  "title": "Device Certificate Management",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613185437",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572928.77/warc/CC-MAIN-20260613174313-20260613204313-00450.warc.gz",
+  "warc_digest": "VL5K6UOKKPW25JEF637OXNBIDEIAFPIF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3bf12c78518f64b15adb5a5a85b361cf2f3b950216519509b13a4200c0b2709e",
+  "body_file": "techdocs-f5-com-en-us-big-ip-system-ssl-administration-ditamap-device-certificate-management-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/ad-pshell-v2-version-history?https://docs.microsoft.com/en-us/powershell/azure/active-directory/overview?WT.mc_id=ITOPSTALK-blog-abartolo&view=azureadps-2.0",
+  "domain": "powershell",
+  "title": "Azure Active Directory PowerShell for Graph: Version release history | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314194624",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JIKQV2WOSHNMX7WN37M5Z4I2RFLPR4TW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "74701a4d5ed52f22fd4fbfb12505e2450590064d3a8e5a833cb9e2a271e82c50",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-ad-pshell-v2-version-history-https-docs-microsoft-co-5c97fd16.md",
+  "harvested": "2026-08-10"
+}

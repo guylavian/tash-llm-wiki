@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16/atm-xe-16-book/atm-hier-shape-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide - ATM Hierarchical Shaping ATM VC into VP Shaping [Cisco Cloud Services Router 1000V Series] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617153249",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687864152.89/warc/CC-MAIN-20260617153138-20260617183138-00855.warc.gz",
+  "warc_digest": "P2K5XXQSRIESH5NP2XYQBCB7US43M735",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "45059e21b61b59463795c11c6435526a2caaed5ba867d5e6afc56de902f26ad7",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-atm-xe-16-book-atm-hier-shape-xe-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/Mounting-MHO-in-Rack-MHO175.htm",
+  "domain": "checkpoint",
+  "title": "Mounting the Quantum Maestro Orchestrator MHO-175 in a Rack",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610123649",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00173.warc.gz",
+  "warc_digest": "Z2GS65H466UTQ7ZAJLUMAOLXKZLEMGSS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "013c7333f976643a322cebff7ee6178fe2d72525428c092dfe855eedde75350c",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-mounting-mho-in-rack-mho175-htm.md",
+  "harvested": "2026-08-10"
+}

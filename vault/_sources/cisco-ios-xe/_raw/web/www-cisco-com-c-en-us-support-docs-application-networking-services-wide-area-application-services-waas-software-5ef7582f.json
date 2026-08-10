@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_vwaas.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting vWAAS - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515050527",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VMIFJJUKBI2KMYD2PZ67GWYETLXPUSNU",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "17a5d9654e6b498b91ae822967f86268832f5eae1ba148a493a743c82e03b871",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-5ef7582f.md",
+  "harvested": "2026-08-10"
+}

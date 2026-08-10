@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/get-started?WT.mc_id=twitter&sharingId=31B61745D6C5806E",
+  "domain": "windows-server",
+  "title": "Get started with Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-08-30",
+  "captured_ts": "20240830220146",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JFHE477M53YFZ66WDCRW5AJUF63B7TIQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "18e64a5dcc46c4544d14dd4d6b5d2ec70ea52ac2300a393723861b0e777aef71",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-get-started-wt-mc-id-twitter-sharingid-31b61745d6c5806e.md",
+  "harvested": "2026-08-10"
+}

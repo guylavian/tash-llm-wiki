@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/virtualized-domain-controller-deployment-and-configuration",
+  "domain": "active-directory",
+  "title": "Virtualized Domain Controller Deployment and Configuration | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713075157",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951636.54/warc/CC-MAIN-20260713053705-20260713083705-00537.warc.gz",
+  "warc_digest": "CUYGIXZUK76VTGYSRPBYLUEOUNV7B2KX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "aa7eafed2b3ac6a856c96fae994a411d4c0220815cf9a8f7c30ca4f0e6aec406",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-virtual-dc-virtualized-domain-controller-dep-97ade9b1.md",
+  "harvested": "2026-08-10"
+}

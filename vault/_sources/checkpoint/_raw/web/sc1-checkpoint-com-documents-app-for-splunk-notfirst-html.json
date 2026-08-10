@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/App_for_Splunk/notfirst.html",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/App_for_Splunk/notfirst.html",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2022-10-08",
+  "captured_ts": "20221008224429",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IKXEP6R3L72LFO74Y73W7NTBRWL7L4SH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1cf079db5845263529c4fbd5bb1db84bc4f2d94081797a43e47061f8ee6ab5b5",
+  "body_file": "sc1-checkpoint-com-documents-app-for-splunk-notfirst-html.md",
+  "harvested": "2026-08-10"
+}

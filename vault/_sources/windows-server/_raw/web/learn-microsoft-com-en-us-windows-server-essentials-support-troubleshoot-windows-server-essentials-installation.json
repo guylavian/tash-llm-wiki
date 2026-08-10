@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-windows-server-essentials-installation",
+  "domain": "windows-server",
+  "title": "Troubleshoot Windows Server Essentials installation | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-09-25",
+  "captured_ts": "20230925173326",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WXVNH2HXBW6SBKI56OUKO6ENQGFWTRWG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "82c04b24029fa393fbe2d881c4a9a2b59610204211ac2ffb636a5e2b188af6af",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-windows-server-essentials-installation.md",
+  "harvested": "2026-08-10"
+}

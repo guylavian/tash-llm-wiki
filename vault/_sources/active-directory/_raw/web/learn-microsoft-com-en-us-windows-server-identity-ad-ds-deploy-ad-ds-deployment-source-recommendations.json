@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/ad-ds-deployment?source=recommendations",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/ad-ds-deployment?source=recommendations",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-02-26",
+  "captured_ts": "20230226034442",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SWQFTJK62DRJRC3MII7HJ3TWDDLC2MC2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "33922f735bb50da0d96692248fead53396dd56732e89c312b727eaea7b9fe258",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-ad-ds-deployment-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/security-policy-rule-optimization/enable-or-disable-policy-optimizer",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/security-policy-rule-optimization/enable-or-disable-policy-optimizer",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-08-22",
+  "captured_ts": "20250822162446",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "J6CUW2VGBZIB47LGROOFHQ7UQJ2NDMR2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4f7ea8a6266d4a2725fe008243f2640345f349a260a181ca64d0cba905dae6a0",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-security-policy-rule-optimization-enable-or-disable-po-fee5f6f8.md",
+  "harvested": "2026-08-10"
+}

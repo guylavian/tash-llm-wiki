@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-0C669734-1EDF-4838-904A-037EA8CA45FD.html",
+  "domain": "vmware-nsx",
+  "title": "Import a Certificate Revocation List",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-05-26",
+  "captured_ts": "20220526012907",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CS3JJETSLQKLPCGUDGB2ZGSQYCNQ3A2D",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "15f212085309dd6b1a20d73428b788c8e3ad3242ed4a7164fe42118c963d89fd",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-0c669734-1edf-4838-904a-037ea8ca45fd-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-0FB2E265-CDDB-4C14-AB21-32A0779B14D2.html",
+  "domain": "vmware-nsx",
+  "title": "Configuring BGP Graceful Restart",
+  "label": "VMware NSX documentation",
+  "captured": "2023-01-28",
+  "captured_ts": "20230128081509",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HI5SCTVOYL2XZUFHAY2AJECJY6ZSNLFR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ac0b61ff5feac15ac7a844add7f6baff680e6689935bbb5baeb79ae6f86edd61",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-0fb2e265-cddb-4c14-ab21-32a-d0ddb8cd.md",
+  "harvested": "2026-08-10"
+}

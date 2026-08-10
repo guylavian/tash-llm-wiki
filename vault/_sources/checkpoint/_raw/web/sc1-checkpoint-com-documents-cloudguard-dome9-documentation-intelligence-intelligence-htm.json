@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Intelligence/Intelligence.htm",
+  "domain": "checkpoint",
+  "title": "Cloud Detection and Response (CDR)",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515023154",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377776.6/warc/CC-MAIN-20260515004730-20260515034730-00107.warc.gz",
+  "warc_digest": "CZJRV6OIY2FEYEOBAQMBJBHHNPVVJL5U",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c5af103bf5a1bb264cff43b1724bd3c435d0dd2b9fd005bc04d3c4af5e51853c",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-intelligence-intelligence-htm.md",
+  "harvested": "2026-08-10"
+}

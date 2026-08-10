@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/12-3-0/vmware-tools-administration-12-3-0.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware Tools Administration",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610121818",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TFGVU7MGKMRFBRR2C3MHTJKFH7BDJ7BB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b90ef13d5ce65f772377c72f20b534c252a13cb6764e6de334e92c767cb547f8",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-tools-12-3-0-vmware-tools-administration-12-3-0-html.md",
+  "harvested": "2026-08-10"
+}

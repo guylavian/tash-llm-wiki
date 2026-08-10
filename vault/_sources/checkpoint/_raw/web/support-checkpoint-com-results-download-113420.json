@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/113420",
+  "domain": "checkpoint",
+  "title": "E84.60 SandBlast Agent client for 64 bit systems",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618170817",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866698.95/warc/CC-MAIN-20260618163205-20260618193205-00184.warc.gz",
+  "warc_digest": "BC7CDP4GDWBXIF26JCTQHFW7RTRW4GCY",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "488a3a152058248efc0aa8e8ac44e65f1f50b988d00ddd99e7989edfbad11e25",
+  "body_file": "support-checkpoint-com-results-download-113420.md",
+  "harvested": "2026-08-10"
+}

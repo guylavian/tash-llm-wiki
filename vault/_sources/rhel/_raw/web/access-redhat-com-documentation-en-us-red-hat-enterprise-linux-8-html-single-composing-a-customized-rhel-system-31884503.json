@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/composing_a_customized_rhel_system_image/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Composing a customized RHEL system image Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2022-04-27",
+  "captured_ts": "20220427035141",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VJR76ZNFKTCXYM24X33N6A5FEEPYP3AN",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6b8b950b7df61beb4a7bcdb1faa8e5739efec5e8e7282c71061e73d87fcb2c27",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-composing-a-customized-rhel-system-31884503.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-5000/7.0.0/forticontroller",
+  "domain": "fortinet",
+  "title": "https://docs.fortinet.com/document/fortigate-5000/7.0.0/forticontroller",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-07-24",
+  "captured_ts": "20220724023905",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KIAXEORXVPETBUXOFKLXD35C6526GKO5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c715563ebc9cfa135c30aaa613fb9e87564d7af4ed83de9ca34599e56c9da0f2",
+  "body_file": "docs-fortinet-com-document-fortigate-5000-7-0-0-forticontroller.md",
+  "harvested": "2026-08-10"
+}

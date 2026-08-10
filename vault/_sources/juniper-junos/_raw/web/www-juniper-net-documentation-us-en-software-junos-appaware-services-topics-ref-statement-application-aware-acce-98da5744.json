@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/application-aware-access-list-fields-edit-accounting-options.html",
+  "domain": "juniper-junos",
+  "title": "application-aware-access-list-fields | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720161500",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664238402.89/warc/CC-MAIN-20260720151718-20260720181718-00906.warc.gz",
+  "warc_digest": "LQAW522E574ZXWEFOHUMOJBR6MOERJQH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a213c8c31b6f25ca1dcc7efee4aae38e37d639e290438c4249b261a8780d6b74",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-application-aware-acce-98da5744.md",
+  "harvested": "2026-08-10"
+}

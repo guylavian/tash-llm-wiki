@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/add-the-viva-engage-embed-widget-to-a-sharepoint-page",
+  "domain": "sharepoint",
+  "title": "Add the Viva Engage Embed widget to a SharePoint page - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714084543",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951692.32/warc/CC-MAIN-20260714060659-20260714090659-00837.warc.gz",
+  "warc_digest": "L7T3C2A72NRKJKKRUBBSEUVRVZF6D6NP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "718534d53a9904ab6a8257fa110cab8f8f4bc8c7c5da62abde3b2ea532cba15b",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-the-viva-engage-embed-widget-to-a-sharepoint-page.md",
+  "harvested": "2026-08-10"
+}

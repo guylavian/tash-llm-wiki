@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/107106",
+  "domain": "checkpoint",
+  "title": "LOM firmware v2.8",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614064023",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573077.44/warc/CC-MAIN-20260614061428-20260614091428-00888.warc.gz",
+  "warc_digest": "2OLWNDLCVFJS3ZNDJ7PFBRK6YBSXA4BB",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a8901348b6559b1b03c8218fd5063022d6742751b63ea2eb81a37319de9d3b75",
+  "body_file": "support-checkpoint-com-results-download-107106.md",
+  "harvested": "2026-08-10"
+}

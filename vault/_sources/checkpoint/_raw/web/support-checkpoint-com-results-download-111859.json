@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/111859",
+  "domain": "checkpoint",
+  "title": "EPPatcher_for_users",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2024-07-02",
+  "captured_ts": "20240702030351",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YG7FT2I7ON5S6VXA4ZSX6DKDOOQHWSDC",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cc30d91011302a06145ef89caaddb3eb3a550740393d1ca730b6c5731fef6ffc",
+  "body_file": "support-checkpoint-com-results-download-111859.md",
+  "harvested": "2026-08-10"
+}

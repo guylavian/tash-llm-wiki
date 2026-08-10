@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/101478_pruning_archived_files_from_private_metrics_reporting_server.html",
+  "domain": "commvault",
+  "title": "Pruning Archived Files From the Private Metrics Reporting Server",
+  "label": "Commvault product documentation",
+  "captured": "2022-09-29",
+  "captured_ts": "20220929122732",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IPN7RZQLUXNHN2E65L2GTRVT6ZVUFWYO",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c7f445292b8662265e50ae674d278f57912ea361db0ca884cc5f698aca70e4d",
+  "body_file": "documentation-commvault-com-11-24-essential-101478-pruning-archived-files-from-private-metrics-reporting-server-html.md",
+  "harvested": "2026-08-10"
+}

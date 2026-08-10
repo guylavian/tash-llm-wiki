@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-7/atm-xe-16-7-book/atm-snmp-oam-enh-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.7.x - Configuring ATM SNMP Trap and OAM Enhancements [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716145149",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951807.1/warc/CC-MAIN-20260716130425-20260716160425-00751.warc.gz",
+  "warc_digest": "4EXX4RLMGYQXGIVUMDN7ZMKYO36X27JI",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f5bef83e0bc9058571f6635f17ad2221af057aa09335773aa6bbcb8f69116c77",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-7-atm-xe-16-7-book-atm-snmp-oam-enh-xe-html.md",
+  "harvested": "2026-08-10"
+}

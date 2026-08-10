@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html-single/server_guide/configuration~",
+  "domain": "keycloak",
+  "title": "Server Guide Red Hat build of Keycloak 22.0 | Red Hat Customer Portal",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-05-10",
+  "captured_ts": "20240510105251",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UW6FTMCZ26LZLXUJOCLV7VB7LKW7LGGU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2114e5b46a01ccfff67182d13340b17a52466bef42e0d80a0bda867b392e230b",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0-html-single-server-guide-configuration.md",
+  "harvested": "2026-08-10"
+}

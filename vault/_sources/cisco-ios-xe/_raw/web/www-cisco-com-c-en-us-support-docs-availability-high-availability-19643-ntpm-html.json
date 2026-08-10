@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/19643-ntpm.html",
+  "domain": "cisco-ios-xe",
+  "title": "Use Best Practices for Network Time Protocol - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511150035",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PSUPFWXZNM37YYCYJM2IHXYI3CTQIUAN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3f33db8494158bd66e11065492744661c87f52ef4dc09c96d516d4d59e118c27",
+  "body_file": "www-cisco-com-c-en-us-support-docs-availability-high-availability-19643-ntpm-html.md",
+  "harvested": "2026-08-10"
+}

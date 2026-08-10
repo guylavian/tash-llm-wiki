@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh-group-policy",
+  "domain": "windows-server",
+  "title": "Manage OpenSSH with Group Policy | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-07-10",
+  "captured_ts": "20250710040417",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2TQH4X7DWNZKSQL7322MLZEUOATNP6QY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2260bab379cd51a953dde7f1ba78bb16760dbf388c36daf4d24315b46121edd8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-group-policy.md",
+  "harvested": "2026-08-10"
+}

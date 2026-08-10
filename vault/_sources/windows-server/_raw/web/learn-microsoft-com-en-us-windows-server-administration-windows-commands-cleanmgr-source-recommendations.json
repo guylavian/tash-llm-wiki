@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cleanmgr?source=recommendations",
+  "domain": "windows-server",
+  "title": "cleanmgr | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-08",
+  "captured_ts": "20260208090849",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505897.13/warc/CC-MAIN-20260208065224-20260208095224-00567.warc.gz",
+  "warc_digest": "UQ43RSV6C3FNG7OCOIWC2LQZQRZJINFX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "357bf02335c3a0fa7dc9927b9cb3edf0a9eb2bff359d0bec5af682d76d93addc",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-cleanmgr-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

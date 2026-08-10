@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/3-0/getting-started-with-vmware-vsphere-container-storage-plug-in-3-0/updated-information-vsphere-csi-3-0.html",
+  "domain": "vmware-vsphere",
+  "title": "Updated Information",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-01-11",
+  "captured_ts": "20250111163050",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OFVOEIBSXTVPR72ZYJUHNY7V34OJIEQK",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "58c48c4df30b4f1b6aeff31c079455cf5abf18d47bf81375f35dbfab1071a685",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-3-0-getting-started-with-vmware-vsphere-be347bf9.md",
+  "harvested": "2026-08-10"
+}

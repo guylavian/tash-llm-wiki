@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/deploy-windows-server-essentials-experience-as-a-hosted-server",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-us/windows-server-essentials/install/deploy-windows-server-essentials-experience-as-a-hosted-server",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-10-06",
+  "captured_ts": "20241006080841",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3SAV3SLWQJKJELC6DZDRMOIHB7HK65RF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "62917e446926c874c691f92982a3a2f1bfd92b7fe4263ced2c837926e931aabd",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-deploy-windows-server-essentials-experience-as-a-hos-da6a0cb2.md",
+  "harvested": "2026-08-10"
+}

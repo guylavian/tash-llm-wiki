@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Harmony-Connect-App-User-Guide/Topics-Harmony-Connect-App-UG/User-Guide.htm",
+  "domain": "checkpoint",
+  "title": "Introduction to the Harmony Connect Agent",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-08-03",
+  "captured_ts": "20240803211332",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TX7H6Z4G2W6UPOR4UGB6PHM5K5D3TUKR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8ba8e22070eb037d5099eafd2a91b7c58675923a19c488be5b28cc21843c8c6f",
+  "body_file": "sc1-checkpoint-com-documents-infinity-portal-webadminguides-en-harmony-connect-app-user-guide-topics-harmony-con-805c58bf.md",
+  "harvested": "2026-08-10"
+}

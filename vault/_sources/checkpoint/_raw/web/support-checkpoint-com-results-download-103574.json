@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103574",
+  "domain": "checkpoint",
+  "title": "R81 SmartConsole Help Offline Package",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718212041",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952039.40/warc/CC-MAIN-20260718202140-20260718232140-00783.warc.gz",
+  "warc_digest": "BZ4TTRTU2HVWBMSM7PPAO2JXXHQBKTQZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "64559c5d661d36459ebc1a72c54fd46956c00052e3464f616fb4cdd791b985fb",
+  "body_file": "support-checkpoint-com-results-download-103574.md",
+  "harvested": "2026-08-10"
+}

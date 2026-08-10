@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/7979-cell-format-7979.html",
+  "domain": "cisco-ios-xe",
+  "title": "ATM Control Cells Illustrated - Idle Cells, Unassigned Cells, IMA Filler Cells and Invalid Cells - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-10-12",
+  "captured_ts": "20241012101349",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MDT3SXUD6KCZ434XRIQD2SUKIEGKYP5H",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e0fcb29f9d4c8334fdd37ff44b79dacc286e971f04df83c4c834b58c91dbff43",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-7979-cell-format-7979-html.md",
+  "harvested": "2026-08-10"
+}

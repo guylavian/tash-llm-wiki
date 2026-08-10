@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere.html",
+  "domain": "vmware-vsphere",
+  "title": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere.html",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-11-22",
+  "captured_ts": "20251122210627",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "67E6GJ6O7MIWBC6STLOCROW2WJDRHA5G",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3f3c84339189978b4e58b211a8f6c3e572624befc99580821dd3ff7f8650180a",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/certificates?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Digital certificates and encryption in Exchange Server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-17",
+  "captured_ts": "20260317045604",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687558749.86/warc/CC-MAIN-20260317021648-20260317051648-00397.warc.gz",
+  "warc_digest": "Q42ZHTE4FHVYJ74K3K7W4LHQGXP23EGF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d17d63e39db4791fa8ce9f3950ed98860a74db083bcd8d44a10ba37437830909",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-certificates-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

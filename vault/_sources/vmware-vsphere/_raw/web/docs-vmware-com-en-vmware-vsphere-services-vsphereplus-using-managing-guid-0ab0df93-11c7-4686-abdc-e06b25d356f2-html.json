@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-0AB0DF93-11C7-4686-ABDC-E06B25D356F2.html",
+  "domain": "vmware-vsphere",
+  "title": "Attempts to Authenticate User Fail with an Error",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218052104",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TXHI324MT7DCNQNOYCQADIAE5PVDMASU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "442cdf61753380f243cbe5d3d98aac3e2c20c72be3a95a07201151f837070bb9",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-0ab0df93-11c7-4686-abdc-e06b25d356f2-html.md",
+  "harvested": "2026-08-10"
+}

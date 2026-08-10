@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/permanent-virtual-circuits-pvc-switched-virtual-circuits-svc/24871-maxvp-vc-3-24871.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding the Maximum Number of Active Virtual Circuits on Cisco ATM Router Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-01-26",
+  "captured_ts": "20250126084916",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "E5ZOKLB3QPJIOLLJXGCS456RCPUZ7ZIP",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ab6e92f447e2cc9d4537c57c41db2ed96b7de9b2996c04da22d070fcb12ad5d7",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-permanent-virtual-circuits-pvc-switched-virtua-031f2c44.md",
+  "harvested": "2026-08-10"
+}

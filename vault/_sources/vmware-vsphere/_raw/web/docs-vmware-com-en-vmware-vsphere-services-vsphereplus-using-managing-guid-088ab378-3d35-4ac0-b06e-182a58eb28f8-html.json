@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-088AB378-3D35-4AC0-B06E-182A58EB28F8.html",
+  "domain": "vmware-vsphere",
+  "title": "Activate VMware Aria Automation Free Tier",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218014001",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YV5ET45VFJPXVQIG3KXILYK5POTBB2GQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "07df6defb03b7e56022ff3e2b0ced17ba816f8493fb4f785b51f121adccf78f3",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-088ab378-3d35-4ac0-b06e-182a58eb28f8-html.md",
+  "harvested": "2026-08-10"
+}

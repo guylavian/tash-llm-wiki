@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3/com.vmware.nsxt.install.doc/GUID-E7F7322D-D09B-481A-BD56-F1270D7C9692.html",
+  "domain": "vmware-nsx",
+  "title": "Create an IP Pool for Tunnel Endpoint IP Addresses",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-21",
+  "captured_ts": "20220121021937",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EV4CLNCXRKTCYXSMOXKNTK53BKQX62XR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a8188575728e80f5b675dcee5faacebfad40146e758fa70f1d336837b8df7f88",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-3-com-vmware-nsxt-install-doc-guid-e7f7322d-d09b-481a-bd56-f1270d7-95ea81d2.md",
+  "harvested": "2026-08-10"
+}

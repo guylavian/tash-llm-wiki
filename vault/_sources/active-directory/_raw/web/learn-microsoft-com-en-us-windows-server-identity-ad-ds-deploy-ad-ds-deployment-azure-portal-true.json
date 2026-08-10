@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/ad-ds-deployment?azure-portal=true",
+  "domain": "active-directory",
+  "title": "AD DS Deployment | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309191234",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WSGPDKI3BOTA5IT6KNP52WIHEZU323I6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a36343b13329a0bdde4f6018d17e8cc0163a60fd015a551c25c1bf1e8c59a89c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-ad-ds-deployment-azure-portal-true.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-1388AFFA-381C-4597-9614-C9586644EE3B.html",
+  "domain": "vmware-vsphere",
+  "title": "Collecting Logs",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218075228",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5JL5EN4BMA37L3DXZEEOYWEXGQWFYSGW",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d5c31468ba82445958a7edfcd6913f650af5eff10e92f4230b8561b4a6c9ed76",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-1388affa-381c-4597-9614-c9586644ee3b-html.md",
+  "harvested": "2026-08-10"
+}

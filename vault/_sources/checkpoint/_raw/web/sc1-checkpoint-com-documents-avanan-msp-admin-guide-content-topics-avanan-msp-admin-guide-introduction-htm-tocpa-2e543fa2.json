@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Avanan_MSP_Admin_Guide/Content/Topics-Avanan-MSP-Admin-Guide/Introduction.htm?TocPath=Introduction%7C_____0",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419044857",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00951.warc.gz",
+  "warc_digest": "7MLRU7IUU6VHJWU7SBIX5HP345EQ7GXX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9a547e940dca31aae7fa6cf97fb4da5ce6077dca84b49463c270670353f130a5",
+  "body_file": "sc1-checkpoint-com-documents-avanan-msp-admin-guide-content-topics-avanan-msp-admin-guide-introduction-htm-tocpa-2e543fa2.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/clear-application-identification-application-system-cache.html",
+  "domain": "juniper-junos",
+  "title": "clear services application-identification application-system-cache | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413181121",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908780.58/warc/CC-MAIN-20260413163432-20260413193432-00858.warc.gz",
+  "warc_digest": "HHI4ZY7EQGFCLG6WPDIIX4M2UVFHGF2R",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b0e11fe39df965559de077813e9c82a6009d59c895b1a02eee57fbf6f7c528c2",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-clear-application-identi-a2164a37.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/monitoring_images.html",
+  "domain": "openshift",
+  "title": "Monitoring Images | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-25",
+  "captured_ts": "20211025034521",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LRJZJ6MEOAWQ3QLGQ7NWV2SNPPAVA26T",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3e74c66b7e27d9c486e3b0515cda222c5bffe1dd9ebdc93a4f6953ad5beb9add",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-monitoring-images-html.md",
+  "harvested": "2026-08-10"
+}

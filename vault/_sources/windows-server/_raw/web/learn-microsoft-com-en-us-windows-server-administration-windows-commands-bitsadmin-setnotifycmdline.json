@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-setnotifycmdline",
+  "domain": "windows-server",
+  "title": "bitsadmin setnotifycmdline | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615085142",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573310.71/warc/CC-MAIN-20260615071330-20260615101330-00320.warc.gz",
+  "warc_digest": "TESUUYDPFKGDM5KTT6WAUBAY2IXZIZFZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7939f8abceb8f31499b5aee5e543e86ab8534d1d6d6ba054eaa5fca583baaa62",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-bitsadmin-setnotifycmdline.md",
+  "harvested": "2026-08-10"
+}

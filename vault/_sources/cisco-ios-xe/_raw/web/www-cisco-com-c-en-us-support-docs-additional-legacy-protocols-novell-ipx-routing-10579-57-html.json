@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/additional-legacy-protocols/novell-ipx-routing/10579-57.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding IPX-EIGRP - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-07-21",
+  "captured_ts": "20240721015356",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7C6K3OZ6R555ROISJU57SVUEVNTPTHNB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d5f9a46b81959468f4e83b64c92a15b9c254b13d873df3a84f168dbabacbed58",
+  "body_file": "www-cisco-com-c-en-us-support-docs-additional-legacy-protocols-novell-ipx-routing-10579-57-html.md",
+  "harvested": "2026-08-10"
+}

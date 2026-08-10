@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/persistent-application-settings-in-ews-in-exchange",
+  "domain": "exchange",
+  "title": "Persistent application settings in EWS in Exchange | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-09",
+  "captured_ts": "20260509180959",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377191.12/warc/CC-MAIN-20260509160131-20260509190131-00972.warc.gz",
+  "warc_digest": "TQU4BWHRKROSBK7HRQEDBZKXRYEZQSB7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9b9502a3f1639b7440908b6c30453afd998dbce5594a7aa8c30627aade2f82f2",
+  "body_file": "learn-microsoft-com-en-us-exchange-client-developer-exchange-web-services-persistent-application-settings-in-ews-ff4914c1.md",
+  "harvested": "2026-08-10"
+}

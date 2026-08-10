@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/Custom-Metrics.htm?tocpath=_____7",
+  "domain": "checkpoint",
+  "title": "Custom Metrics",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417094252",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "S6722UC5IDB6ULUFQYLDDGQ2NN3MUGWE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cc5a282fe1861afb1f66ddc31a25a7c06a235170801845139280783bc6401c0a",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-custom-metrics-htm-tocpath-7.md",
+  "harvested": "2026-08-10"
+}

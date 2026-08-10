@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-7m/release/notes/15-7-3-m-rel-notes.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-7m/release/notes/15-7-3-m-rel-notes.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-04-13",
+  "captured_ts": "20250413102637",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GVUTUVJ7MB6NVPLKCJTHUCZP5SEP52DF",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "20ab191c300e868f35540baf5a7518e66c5ebe9b00234d7f7211bbc21495971b",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-7m-release-notes-15-7-3-m-rel-notes-html.md",
+  "harvested": "2026-08-10"
+}

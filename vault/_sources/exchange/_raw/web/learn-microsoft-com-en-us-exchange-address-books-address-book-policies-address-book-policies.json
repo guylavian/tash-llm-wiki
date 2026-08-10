@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-book-policies/address-book-policies",
+  "domain": "exchange",
+  "title": "Address book policies in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412073530",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908669.31/warc/CC-MAIN-20260412050224-20260412080224-00290.warc.gz",
+  "warc_digest": "LSQWSP4ZDTAFC4TFRZHC5JEJC5VUKH24",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8f11d072c97e4f79dd7673b8dcb5bd5d21db4b6086bd7b9d924829d6a58e217d",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-book-policies-address-book-policies.md",
+  "harvested": "2026-08-10"
+}

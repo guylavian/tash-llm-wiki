@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/306129/ssl-vpn-load-balancing",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-12-09",
+  "captured_ts": "20221209200732",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YULWFKVMV75OQ34YCS7QKNKZH6PCIOYD",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bae4de9e35c1c85ad4c98e6518ebb99839a55f45f6862876dc48eaf20c320e9b",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-306129-ssl-vpn-load-balancing.md",
+  "harvested": "2026-08-10"
+}

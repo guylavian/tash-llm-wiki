@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_appnav.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting AppNav - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-09-28",
+  "captured_ts": "20230928154043",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LSHXBBNBXNHVKQD3ZIX44UB5U4VMNFI7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "04a8022bcda633f2ba32b612746cd2b635e69aabef459ca4d5455769c436ce3d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-4a478d18.md",
+  "harvested": "2026-08-10"
+}

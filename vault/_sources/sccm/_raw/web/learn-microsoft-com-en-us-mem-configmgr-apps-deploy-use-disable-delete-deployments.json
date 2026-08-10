@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/disable-delete-deployments",
+  "domain": "sccm",
+  "title": "Disable and delete app deployments - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2023-05-17",
+  "captured_ts": "20230517193020",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JY45H7NVPGD6QT35BPOZ76BALSBO3ZWE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "35bb3302297f17272dea4ec88f9af4b3c3d7d5fbfec9b18dca9afa115c22cc0a",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-disable-delete-deployments.md",
+  "harvested": "2026-08-10"
+}

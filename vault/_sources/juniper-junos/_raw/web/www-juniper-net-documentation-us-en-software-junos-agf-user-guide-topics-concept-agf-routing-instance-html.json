@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-routing-instance.html",
+  "domain": "juniper-junos",
+  "title": "Routing Instances | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617133903",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687863316.94/warc/CC-MAIN-20260617122441-20260617152441-00080.warc.gz",
+  "warc_digest": "LOVPLYZNBGFQGBX5IBYNDJTWXKMQIXJD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9adafc2461f6f741bb1fdd955e070d4e906a1f56558560c19540792767e7c31f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-routing-instance-html.md",
+  "harvested": "2026-08-10"
+}

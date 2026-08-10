@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/get-started?source=recommendations",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/get-started?source=recommendations",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-06-04",
+  "captured_ts": "20240604225152",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B423ZX5MK7XZMUUUMERZF6TBZJUPNCME",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8cae19cdb1b06a3c681b48951da85e2a2aecf3350c7c84df88a7b5456df7dcee",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-get-started-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

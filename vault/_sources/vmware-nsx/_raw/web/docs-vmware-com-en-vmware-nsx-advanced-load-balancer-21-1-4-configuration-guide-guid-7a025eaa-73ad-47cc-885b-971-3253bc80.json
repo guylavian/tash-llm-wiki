@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-7A025EAA-73AD-47CC-885B-97155D69B5DA.html",
+  "domain": "vmware-nsx",
+  "title": "Service Engine Failure Detection",
+  "label": "VMware NSX documentation",
+  "captured": "2023-01-28",
+  "captured_ts": "20230128080905",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M7CV4IR7RLE4KOSFCDHV77ODLOFBGNYR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ea0e098a6dff0ee3b4199eb9612c68957b2dd632eeca1f168f8ee780f9fc7a19",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-7a025eaa-73ad-47cc-885b-971-3253bc80.md",
+  "harvested": "2026-08-10"
+}

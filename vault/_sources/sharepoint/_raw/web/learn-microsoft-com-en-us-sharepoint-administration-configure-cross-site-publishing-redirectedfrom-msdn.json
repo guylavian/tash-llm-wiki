@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-cross-site-publishing?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure cross-site publishing in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609203600",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FW4OR52QEPM23HYOFO5X6NAOGXTFREBF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e9b84a270de3749ab5260cb3787b70845c8af0442af4c71a4c32149c6838fbfe",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-cross-site-publishing-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

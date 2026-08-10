@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.12/fortigate-6000-handbook/512201",
+  "domain": "fortinet",
+  "title": "Installing firmware from the BIOS after a reboot | FortiGate-6000 5.6.12 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-05-28",
+  "captured_ts": "20250528121657",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DWBPMDFZMWTJTGBS65TXYKLK7SO25TTS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "623aacd5aac1f990b282809dafd622ba1b75c92b54a9960e7c84315bff1f2333",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-12-fortigate-6000-handbook-512201.md",
+  "harvested": "2026-08-10"
+}

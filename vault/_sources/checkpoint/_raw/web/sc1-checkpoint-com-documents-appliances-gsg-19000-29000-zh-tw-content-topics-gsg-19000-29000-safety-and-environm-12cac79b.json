@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_19000_29000/zh-TW/Content/Topics-GSG-19000-29000/Safety-and-Environmental-Notices.htm",
+  "domain": "checkpoint",
+  "title": "安全、環境及電子輻射聲明",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-01-20",
+  "captured_ts": "20260120181406",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MN5NM5OH4LDLZJYT6XPFKLSMORNT5OYF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5277fac35389f8ea6f8ac2eef22a0befae14223029da841716b43fb7ee34be68",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-19000-29000-zh-tw-content-topics-gsg-19000-29000-safety-and-environm-12cac79b.md",
+  "harvested": "2026-08-10"
+}

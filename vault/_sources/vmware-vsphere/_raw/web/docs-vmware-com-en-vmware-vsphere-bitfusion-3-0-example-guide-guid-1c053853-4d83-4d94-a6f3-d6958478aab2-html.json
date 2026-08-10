@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/3.0/Example-Guide/GUID-1C053853-4D83-4D94-A6F3-D6958478AAB2.html",
+  "domain": "vmware-vsphere",
+  "title": "Install TensorFlow",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-11-29",
+  "captured_ts": "20211129071617",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DJDK4YNCSWW5SDAZWUPLZIGBHOYOCKSF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6548cd3b6db747bd36c4673a9b63b38254a87289788c9c5a5a42c3eb4d7592a6",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-3-0-example-guide-guid-1c053853-4d83-4d94-a6f3-d6958478aab2-html.md",
+  "harvested": "2026-08-10"
+}

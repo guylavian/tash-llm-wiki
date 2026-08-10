@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bbdsl/configuration/xe-16-7/bba-xe-16-7-book/bba-agg-ppp-atm-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Broadband Access Aggregation and DSL Configuration Guide, Cisco IOS XE Fuji 16.7.x - Providing Protocol Support for Broadband Access Aggregation of PPP over ATM Sessions [Cisco ASR 1000 Series Aggrega",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418235654",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909333.67/warc/CC-MAIN-20260418220012-20260419010012-00355.warc.gz",
+  "warc_digest": "NPBFA753OM7ZYPWWSY37SKK3Y4T4A4WE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f9ac7621bb121001b043f91f49546923cd1d0c13380b0b754db8bcd6c9399b25",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bbdsl-configuration-xe-16-7-bba-xe-16-7-book-bba-agg-ppp-atm-xe-html.md",
+  "harvested": "2026-08-10"
+}

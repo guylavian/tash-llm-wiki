@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-ios-3-0-1/c_edge_client_chapter_title_addl_config_info/c_f5_access_starting_from_url.html",
+  "domain": "f5-big-ip",
+  "title": "About starting the client from a URL scheme",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-06",
+  "captured_ts": "20260606231332",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572237.40/warc/CC-MAIN-20260606220434-20260607010434-00976.warc.gz",
+  "warc_digest": "R6G47R7HJTPC65RGDIHOV74UXNYLLXAP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2dd036aa595a32a035c9f5a462ce895010d0e90ba248473219a353a48516fa5e",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-ios-3-0-1-c-edge-client-chapter-title-addl-config-info-c-f5-ac-39f8243d.md",
+  "harvested": "2026-08-10"
+}

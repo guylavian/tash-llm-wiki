@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-pptp-alg.html",
+  "domain": "juniper-junos",
+  "title": "PPTP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717152405",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951910.51/warc/CC-MAIN-20260717133809-20260717163809-00828.warc.gz",
+  "warc_digest": "PPVWCU4IM7QAEZTIMOUFXRNGZ673SIO6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4684a4a50871d22901585c163d262f4a42879c49af1ac41c3860c33db5608b6c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-pptp-alg-html.md",
+  "harvested": "2026-08-10"
+}

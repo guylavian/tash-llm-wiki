@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/command-line-syntax-key",
+  "domain": "windows-server",
+  "title": "Command-line syntax key | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520203310",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377098.93/warc/CC-MAIN-20260520183634-20260520213634-00579.warc.gz",
+  "warc_digest": "LAHA6Q5RWTS2ULM5LWHRONKLNGEHTU4X",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c1d3e72047d186774210850fb5256772288d9555174adfc772b70a433d5928b1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-command-line-syntax-key.md",
+  "harvested": "2026-08-10"
+}

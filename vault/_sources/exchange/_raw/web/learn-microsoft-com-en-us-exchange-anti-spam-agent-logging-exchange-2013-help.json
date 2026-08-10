@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/anti-spam-agent-logging-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Anti-spam agent logging: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-16",
+  "captured_ts": "20260416003313",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908932.43/warc/CC-MAIN-20260415213810-20260416003810-00882.warc.gz",
+  "warc_digest": "VX652MJTN4O7DUOG4AV25BENCY7FFVR3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "792284b144c8bc4efef3da0eaf31657c3c3abf10e8efb6c4ab58996359da0e9c",
+  "body_file": "learn-microsoft-com-en-us-exchange-anti-spam-agent-logging-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

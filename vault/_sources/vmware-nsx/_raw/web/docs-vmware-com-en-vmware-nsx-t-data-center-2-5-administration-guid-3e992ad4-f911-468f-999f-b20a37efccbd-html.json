@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-3E992AD4-F911-468F-999F-B20A37EFCCBD.html",
+  "domain": "vmware-nsx",
+  "title": "Add IKE Profiles",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-05-28",
+  "captured_ts": "20220528005403",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DVAHMWNK6AYRF35D2ITNPC2UUW6325ZR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3549da1f7379c1fc06d4d73d973976364bdac3d6d1287e23ea4e4052bceefbeb",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-3e992ad4-f911-468f-999f-b20a37efccbd-html.md",
+  "harvested": "2026-08-10"
+}

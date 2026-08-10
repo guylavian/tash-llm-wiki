@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Managing-Quarantine/End-user-quarantine-digest.htm?TocPath=Managing%20Quarantine%7CEnd-User%20Daily%20Quarantine%20Report%20(Digest)%7C_____1",
+  "domain": "checkpoint",
+  "title": "End-User Daily Quarantine Report (Digest)",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-02-18",
+  "captured_ts": "20260218181218",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395865719.90/warc/CC-MAIN-20260218171358-20260218201358-00219.warc.gz",
+  "warc_digest": "6NBVDYZ7TTXSQ4KA7ED2Z6WES72VR4DV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8adaa547e148d77f30ece0bc71ceabc012d33f177c2fab28a548b025b45e0422",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-mana-590be012.md",
+  "harvested": "2026-08-10"
+}

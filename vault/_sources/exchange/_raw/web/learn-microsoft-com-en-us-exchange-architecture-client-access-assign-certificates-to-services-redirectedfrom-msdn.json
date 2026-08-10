@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/assign-certificates-to-services?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Assign certificates to Exchange Server services | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714071526",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951692.32/warc/CC-MAIN-20260714060659-20260714090659-00776.warc.gz",
+  "warc_digest": "HNCLHF7LB36FE337E7RL4AJRO4KYMXZG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2dde7a2ee7121e2248c1982532a5c21965c5907672359c7ed5dd25e925167de2",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-assign-certificates-to-services-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

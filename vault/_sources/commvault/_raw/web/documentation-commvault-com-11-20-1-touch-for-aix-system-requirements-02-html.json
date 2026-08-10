@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/1_touch_for_aix_system_requirements_02.html",
+  "domain": "commvault",
+  "title": "1-Touch for AIX: System Requirements",
+  "label": "Commvault product documentation",
+  "captured": "2025-05-17",
+  "captured_ts": "20250517032045",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AEHGHUCOJ7OQGOSBCKSDCHRM6ZYCCJEO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d8721673034772a7e013f8b48653ade6028c1793f58db0b93281c9e84ccb265e",
+  "body_file": "documentation-commvault-com-11-20-1-touch-for-aix-system-requirements-02-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/100805",
+  "domain": "checkpoint",
+  "title": "Check Point R80.30 Cloudguard for NSX-T Service Chaining with Take 10 of R80.30 Jumbo Hotfix",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718211926",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952039.40/warc/CC-MAIN-20260718202140-20260718232140-00077.warc.gz",
+  "warc_digest": "TBVOYQYNO55HJYMPJAY3PE3WAA5227JW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d47c76b4100cd5796cbc1f38e7e9eca5862bad1412dfe08b952229c1cce120d3",
+  "body_file": "support-checkpoint-com-results-download-100805.md",
+  "harvested": "2026-08-10"
+}

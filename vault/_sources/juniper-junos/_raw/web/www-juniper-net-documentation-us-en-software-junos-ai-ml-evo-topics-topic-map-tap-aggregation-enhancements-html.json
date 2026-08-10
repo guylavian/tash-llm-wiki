@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/tap-aggregation-enhancements.html",
+  "domain": "juniper-junos",
+  "title": "TAP Aggregation Enhancements | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314133202",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278922.74/warc/CC-MAIN-20260314125656-20260314155656-00145.warc.gz",
+  "warc_digest": "RFV2BY72GOLST3RX6LYNPIZ4UKKUMNJ5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e7004dac7c8df877a12026b2357e4299078bac8b965ba0f530ceaae0c11e416b",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-tap-aggregation-enhancements-html.md",
+  "harvested": "2026-08-10"
+}

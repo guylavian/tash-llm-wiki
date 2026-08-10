@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.11/fortigate-6000-release-notes/267706/introduction",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Release Notes | FortiGate-6000 5.6.11 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-02-25",
+  "captured_ts": "20210225195643",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4JVGWVOGBJ2QHH4JGNM5MIUBT4WUHL7H",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f21ccc9144ef45e326104f0c5c1e7968a567dc98eac2f2980b952ffb44d50fcf",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-11-fortigate-6000-release-notes-267706-introduction.md",
+  "harvested": "2026-08-10"
+}

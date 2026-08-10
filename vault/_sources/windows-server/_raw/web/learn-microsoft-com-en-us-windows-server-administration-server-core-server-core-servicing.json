@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-servicing",
+  "domain": "windows-server",
+  "title": "Configure Windows Server Core Windows Update | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713103606",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951639.34/warc/CC-MAIN-20260713084117-20260713114117-00132.warc.gz",
+  "warc_digest": "VTO7HXPMLHE2NYMYU2IZDSCR6PANWQXU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3ffb901826ce8375e66ff24b812efcf8b3d8dd585936d6db113cd400a5012aae",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-core-server-core-servicing.md",
+  "harvested": "2026-08-10"
+}

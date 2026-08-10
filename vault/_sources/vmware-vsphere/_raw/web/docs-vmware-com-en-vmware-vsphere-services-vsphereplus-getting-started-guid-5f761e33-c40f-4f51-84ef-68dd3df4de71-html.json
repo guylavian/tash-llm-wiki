@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-5F761E33-C40F-4F51-84EF-68DD3DF4DE71.html",
+  "domain": "vmware-vsphere",
+  "title": "Connect Your vCenter",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218014627",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GCSCYHI4NHCO7B4B5C3R4I3PML5MFA4U",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "57036cdca453c24ac52697df72bf0cd701956298eb5340fabe68f4d5d422c061",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-5f761e33-c40f-4f51-84ef-68dd3df4de71-html.md",
+  "harvested": "2026-08-10"
+}

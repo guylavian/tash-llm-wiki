@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/import",
+  "domain": "windows-server",
+  "title": "import diskshadow | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422034223",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209748.93/warc/CC-MAIN-20260422010744-20260422040744-00774.warc.gz",
+  "warc_digest": "XQUBUIWUMKYFMBLSI4BI5FFJSJGRVPV5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2a7ac2580b4eef50a9c37d08d7e7833139d0e04888cf83fc3927a4e077fac8db",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-import.md",
+  "harvested": "2026-08-10"
+}

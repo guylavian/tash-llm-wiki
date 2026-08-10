@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/Kubernetes.htm?Highlight=kubernetes",
+  "domain": "checkpoint",
+  "title": "Onboard a Kubernetes Cluster",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507165713",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2MBNRFEW6KZSRBWDEPIX55E55GE6B2HW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "027fee5cc1d2f2e8b36adfc5c3d7f1f03aede8504e95dc035e032d107d358ce2",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-kubernetes-htm-highlight-kubernetes.md",
+  "harvested": "2026-08-10"
+}

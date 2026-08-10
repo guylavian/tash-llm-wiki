@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_and_managing_cloud-init_for_rhel_9/index",
+  "domain": "rhel",
+  "title": "Configuring and managing cloud-init for RHEL 9 Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-05-22",
+  "captured_ts": "20240522115201",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "23JRLPIBSV6TQNC624BNVXZ7XPMD5X6O",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5b4d21cc3f5d29fe708f9bae73ac327b4b095342df19846ff97d1c735aa0cff5",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-and-managing-cloud-init-0a71ddbe.md",
+  "harvested": "2026-08-10"
+}

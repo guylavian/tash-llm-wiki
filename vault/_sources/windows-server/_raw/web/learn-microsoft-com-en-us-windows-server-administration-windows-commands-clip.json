@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/clip",
+  "domain": "windows-server",
+  "title": "clip | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510144710",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377298.13/warc/CC-MAIN-20260510133223-20260510163223-00249.warc.gz",
+  "warc_digest": "SV35RADZAHECSJCD32TAWNP4KT6OSMIE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "475070de4a4577bc4f8f0580eccac8df3e13a7d06cd7456be11c195c139fc677",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-clip.md",
+  "harvested": "2026-08-10"
+}

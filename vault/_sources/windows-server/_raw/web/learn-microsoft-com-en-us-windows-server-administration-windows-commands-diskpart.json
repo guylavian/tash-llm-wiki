@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskpart",
+  "domain": "windows-server",
+  "title": "diskpart | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610014210",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572521.56/warc/CC-MAIN-20260609231516-20260610021516-00217.warc.gz",
+  "warc_digest": "NMUG4IMYZACRQPL33FMKBTDHPQMZBTZT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2c3ebb566dccff27d44ae0aad9f7b72f24f59ce0b6fb43b4c68d523f9729af88",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-diskpart.md",
+  "harvested": "2026-08-10"
+}

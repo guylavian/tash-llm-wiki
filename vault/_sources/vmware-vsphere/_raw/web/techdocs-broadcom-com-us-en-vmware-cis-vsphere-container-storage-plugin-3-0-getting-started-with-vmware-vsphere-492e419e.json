@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/3-0/getting-started-with-vmware-vsphere-container-storage-plug-in-3-0/using-vsphere-container-storage-plug-in/provisioning-block-volumes-with-vsphere-container-storage-plug-in/use-xfs-file-system-with-vsphere-container-storage-plug-in.html",
+  "domain": "vmware-vsphere",
+  "title": "Use XFS File System with vSphere Container Storage Plug-in",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-03-13",
+  "captured_ts": "20250313080654",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VWE24MUCPSOWJRKJ64GKB2UZ7ILZ4RMQ",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "61ce35ef3bc3782c0a36dc77b2250735079211707d596cb8683def493a051959",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-3-0-getting-started-with-vmware-vsphere-492e419e.md",
+  "harvested": "2026-08-10"
+}

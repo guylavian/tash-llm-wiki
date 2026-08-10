@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/LOM_HTML5_Card_AdminGuide/Content/Topics-LOM-HTML5-Card-AG/Introduction.htm?tocpath=_____3",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515023937",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377776.6/warc/CC-MAIN-20260515004730-20260515034730-00809.warc.gz",
+  "warc_digest": "OVR2NJTI2CFWDLC2FRJXMT24CAEIS24N",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "65884cdb31672fd611628dd0a645dda7a6c2e763f21c49227772642aeeff5c54",
+  "body_file": "sc1-checkpoint-com-documents-appliances-lom-html5-card-adminguide-content-topics-lom-html5-card-ag-introduction-b9db5b94.md",
+  "harvested": "2026-08-10"
+}

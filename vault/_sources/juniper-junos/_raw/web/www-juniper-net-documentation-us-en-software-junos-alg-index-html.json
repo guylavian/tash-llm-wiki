@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/index.html",
+  "domain": "juniper-junos",
+  "title": "Application Layer Gateways User Guide | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209104646",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505971.8/warc/CC-MAIN-20260209102646-20260209132646-00848.warc.gz",
+  "warc_digest": "7SQ4CU4QZ3AL2KSSE6HW2WQTJBEAFC4E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "251aa25a3c8245f7e01503dd3d974141549d56b9af506c8c711677ee8aef6be5",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-index-html.md",
+  "harvested": "2026-08-10"
+}

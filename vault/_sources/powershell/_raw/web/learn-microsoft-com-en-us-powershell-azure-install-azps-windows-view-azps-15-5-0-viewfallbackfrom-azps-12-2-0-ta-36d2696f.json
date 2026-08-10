@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/install-azps-windows?view=azps-15.5.0&viewFallbackFrom=azps-12.2.0&tabs=powershell&pivots=windows-psgallery",
+  "domain": "powershell",
+  "title": "Install Azure PowerShell on Windows | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411062914",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908543.7/warc/CC-MAIN-20260411041343-20260411071343-00587.warc.gz",
+  "warc_digest": "GYB7E6XT247LTNWSLDRB7PFS3F6AY2RH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4052a40c696ffe2a8a92c96490a482af5d92c604f11d38d95f26af7451c2808c",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-install-azps-windows-view-azps-15-5-0-viewfallbackfrom-azps-12-2-0-ta-36d2696f.md",
+  "harvested": "2026-08-10"
+}

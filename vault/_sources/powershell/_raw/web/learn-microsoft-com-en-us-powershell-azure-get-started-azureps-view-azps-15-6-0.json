@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/get-started-azureps?view=azps-15.6.0",
+  "domain": "powershell",
+  "title": "Get started with Azure PowerShell | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616101529",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687857298.70/warc/CC-MAIN-20260616081454-20260616111454-00662.warc.gz",
+  "warc_digest": "OXMTXV7EEI6LQGPP3GZ35YEFM7DVMFXL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d84eb2ac218ef48035804560f91756926c26b2fd61ed683255ae0d3669b6b42f",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-get-started-azureps-view-azps-15-6-0.md",
+  "harvested": "2026-08-10"
+}

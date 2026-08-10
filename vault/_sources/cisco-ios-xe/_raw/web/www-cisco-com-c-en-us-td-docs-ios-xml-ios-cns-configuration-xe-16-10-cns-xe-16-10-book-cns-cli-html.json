@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cns/configuration/xe-16-10/cns-xe-16-10-book/cns-cli.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Networking Services Configuration Guide, Cisco IOS XE Gibraltar 16.10.x - Cisco Networking Services Interactive CLI [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414100406",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908790.18/warc/CC-MAIN-20260414081010-20260414111010-00923.warc.gz",
+  "warc_digest": "IEUGAFYBQPQ7BU7OYVNPEDFQRULKZB6R",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c2b7a0a9175776022aa7097b1ed505fbf39d6dad4822f84f88b5988bc7021508",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cns-configuration-xe-16-10-cns-xe-16-10-book-cns-cli-html.md",
+  "harvested": "2026-08-10"
+}

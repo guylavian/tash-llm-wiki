@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Example-Guide/GUID-ABB4A0B1-F26E-422E-85C5-BA9F2454363A.html",
+  "domain": "vmware-vsphere",
+  "title": "Install NVIDIA CUDA on Ubuntu",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-12-04",
+  "captured_ts": "20211204030210",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7I3QD5PVHWLO23OCI2E4RE2PCMKVYESP",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1bedd74d20ba1cfda17c98ced46c54a814fa2c9576a13b108e921b76c0323102",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-example-guide-guid-abb4a0b1-f26e-422e-85c5-ba9f2454363a-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers?ref=blog.sath.com",
+  "domain": "active-directory",
+  "title": "Security Identifiers | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718112651",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952013.5/warc/CC-MAIN-20260718110748-20260718140748-00524.warc.gz",
+  "warc_digest": "4OUE6QR5DFTKOTHV4TM4HQYCIHL4XU3I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "005f295ba235f1812a3591cfd25706c6328198efb1918bf061e6260ee01849f0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-understand-security-identifiers-ref-blog-sath-com.md",
+  "harvested": "2026-08-10"
+}

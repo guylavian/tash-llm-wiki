@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-B660B5A5-DE37-4776-9FE1-BADAF06AEDA9.html",
+  "domain": "vmware-vsphere",
+  "title": "Using vSphere Bitfusion with the Command-Line Interface",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-10-19",
+  "captured_ts": "20211019213604",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PJFRSCBZBKXCQLS2N3MFQTVTJMK3FT7L",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9156dde79f766b4cdaa35b9673671a8a0f2164a791963a26cf2c2d86e5ec139b",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-b660b5a5-de37-4776-9fe1-badaf06aeda9-html.md",
+  "harvested": "2026-08-10"
+}

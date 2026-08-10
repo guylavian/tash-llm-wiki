@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/anti-spam-protection-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Anti-spam protection: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-15",
+  "captured_ts": "20260715230911",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951757.6/warc/CC-MAIN-20260715214819-20260716004819-00273.warc.gz",
+  "warc_digest": "CONZXTVVA72BVST623PHUXWFT3WSKIMQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "efd6416b369591ea0143d4e2c8602f7832fe7ebd7af5612781cc6803c36e9256",
+  "body_file": "learn-microsoft-com-en-us-exchange-anti-spam-protection-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

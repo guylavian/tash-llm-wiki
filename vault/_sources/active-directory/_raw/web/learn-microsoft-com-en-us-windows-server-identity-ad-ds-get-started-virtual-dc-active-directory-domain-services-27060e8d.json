@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview?utm_source=cyberpath-hq.com&utm_medium=blog&utm_campaign=APTs%3A+Tactics%2C+Techniques%2C+and+Procedures&utm_content=Active+Directory",
+  "domain": "active-directory",
+  "title": "Active Directory Domain Services overview | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518095227",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213680053.74/warc/CC-MAIN-20260518083157-20260518113157-00386.warc.gz",
+  "warc_digest": "3X65NHGF5ASIUXV2QUSQ6F26OOMNRNVV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8c2f7f0d9803bfdf27b6015b1ed1da45166daeeb1eb7303ab810be4b0e17f274",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-virtual-dc-active-directory-domain-services-27060e8d.md",
+  "harvested": "2026-08-10"
+}

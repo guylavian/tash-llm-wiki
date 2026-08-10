@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-16-6/ce-xe-16-6-book/ce-active-ha-support.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Everest 16.6 - VXLAN-MCLAG Active-Active High Availability Support [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419092252",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909379.39/warc/CC-MAIN-20260419072330-20260419102330-00336.warc.gz",
+  "warc_digest": "PIO2VQ3LWO6CIU4SZZAUMB4DXSSOLGNL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d7dafd76610c138699cf2daf941fd71b633810f60409cbe2f32df23658b351d1",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-16-6-ce-xe-16-6-book-ce-active-ha-support-html.md",
+  "harvested": "2026-08-10"
+}

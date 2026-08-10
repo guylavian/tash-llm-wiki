@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/add-sss-cdn",
+  "domain": "sharepoint",
+  "title": "Add SharePoint Success Site content to your M365 Learning Pathways solution - SharePoint in Microsoft 365 | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2024-02-27",
+  "captured_ts": "20240227164225",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OS7KOW56VSPH3FJP63F6Q3ELKX73OVHB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1841ff5334d966c47007e58addc4cbf9826f03075c122f564423c5ba48183de9",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-add-sss-cdn.md",
+  "harvested": "2026-08-10"
+}

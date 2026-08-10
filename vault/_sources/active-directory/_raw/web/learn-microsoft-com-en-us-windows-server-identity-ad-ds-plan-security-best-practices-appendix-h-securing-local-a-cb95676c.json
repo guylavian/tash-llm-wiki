@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-h--securing-local-administrator-accounts-and-groups",
+  "domain": "active-directory",
+  "title": "Appendix H - Securing Local Administrator Accounts and Groups | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716200513",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951847.87/warc/CC-MAIN-20260716191244-20260716221244-00081.warc.gz",
+  "warc_digest": "KRKLERIZ4TDBDM7XDEQU5BMON7EAMZLF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e60a4ac94923938312097453cd9037193f0602546dd40c622b7fe05cf463590c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-appendix-h-securing-local-a-cb95676c.md",
+  "harvested": "2026-08-10"
+}

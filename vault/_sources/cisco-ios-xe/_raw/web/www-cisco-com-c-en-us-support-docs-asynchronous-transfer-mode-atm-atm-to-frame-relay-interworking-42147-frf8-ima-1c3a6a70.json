@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-to-frame-relay-interworking/42147-frf8-ima-42147.html",
+  "domain": "cisco-ios-xe",
+  "title": "Frame Relay to ATM Service Interworking (FRF.8) on the 7200 Series Router Using Inverse Multiplexing Over ATM (IMA) - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-02-18",
+  "captured_ts": "20250218224251",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EEXW3R5QV4JN627CRILKB2KAP6YMAIKV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ab5e35634087a0f57fcd0d39b6f79a2102f2c0645f3d948bc4fb910c71d9c1a2",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-to-frame-relay-interworking-42147-frf8-ima-1c3a6a70.md",
+  "harvested": "2026-08-10"
+}

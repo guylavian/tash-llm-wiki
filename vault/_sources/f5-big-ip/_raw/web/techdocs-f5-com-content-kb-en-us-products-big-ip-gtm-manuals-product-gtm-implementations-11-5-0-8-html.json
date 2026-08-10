@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_gtm/manuals/product/gtm-implementations-11-5-0/8.html",
+  "domain": "f5-big-ip",
+  "title": "Placing BIG-IP GTM in front of a Pool of DNS Servers",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-07-10",
+  "captured_ts": "20260710204246",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951411.48/warc/CC-MAIN-20260710191904-20260710221904-00564.warc.gz",
+  "warc_digest": "DHZF7YT6YOTDH6F4GOR45ILMVLBFRL66",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fc8d45402425107663dd2250dd8cad67971cd321d611e68f44b9177b957eff50",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-gtm-manuals-product-gtm-implementations-11-5-0-8-html.md",
+  "harvested": "2026-08-10"
+}

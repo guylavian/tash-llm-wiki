@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/assessment-and-deployment-kit-for-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-us/windows-server-essentials/install/assessment-and-deployment-kit-for-windows-server-essentials",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-10-04",
+  "captured_ts": "20241004190935",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NIBCW6BPLRQUXO7O4DX3H3TCKUAQOXOK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1c680009dd2c2e08308581762aee69f8169ccc0957812d698775894bf2079bb1",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-assessment-and-deployment-kit-for-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

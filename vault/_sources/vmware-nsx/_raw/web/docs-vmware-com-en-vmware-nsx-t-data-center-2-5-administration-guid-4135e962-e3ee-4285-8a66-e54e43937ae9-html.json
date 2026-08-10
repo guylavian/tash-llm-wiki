@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-4135E962-E3EE-4285-8A66-E54E43937AE9.html",
+  "domain": "vmware-nsx",
+  "title": "Import a CA Certificate",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-05-26",
+  "captured_ts": "20220526014013",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FYEJ4P5UYMUVPE2MVV5EP3YXTVZSHDPC",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b74aa91431e05777fc3b2a4073804211e197cc4417762b84cf8e5530e8eff97b",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-4135e962-e3ee-4285-8a66-e54e43937ae9-html.md",
+  "harvested": "2026-08-10"
+}

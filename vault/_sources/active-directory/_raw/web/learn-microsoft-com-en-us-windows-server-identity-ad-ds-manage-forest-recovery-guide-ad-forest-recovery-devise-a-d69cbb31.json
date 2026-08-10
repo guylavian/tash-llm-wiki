@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-devise-a-plan?ref=thesoloadmin.com",
+  "domain": "active-directory",
+  "title": "AD Forest Recovery - Devising an AD Forest Recovery Plan | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711232540",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951526.76/warc/CC-MAIN-20260711225559-20260712015559-00574.warc.gz",
+  "warc_digest": "X55ONB7FLF6TEJOA6OS66L3NQ5HOH4ER",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ac7f1d0d59036a9481355cf4e6b78a99c7f5b05c178cee88580429b7d6edaa7b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-forest-recovery-guide-ad-forest-recovery-devise-a-d69cbb31.md",
+  "harvested": "2026-08-10"
+}

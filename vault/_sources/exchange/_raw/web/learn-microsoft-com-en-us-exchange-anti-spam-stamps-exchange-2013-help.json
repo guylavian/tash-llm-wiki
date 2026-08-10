@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/anti-spam-stamps-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Anti-spam stamps: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2024-04-12",
+  "captured_ts": "20240412192838",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FFKZAUGFA3H6Z64237CSEA43KCC4C4RQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "92b33ec3dff39a5a03e5860db4435ed4cc1c73a8515466d986215fbb57f88b6e",
+  "body_file": "learn-microsoft-com-en-us-exchange-anti-spam-stamps-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

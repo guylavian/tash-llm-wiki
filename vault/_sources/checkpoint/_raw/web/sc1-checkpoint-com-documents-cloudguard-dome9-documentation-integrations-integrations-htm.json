@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Integrations/Integrations.htm",
+  "domain": "checkpoint",
+  "title": "Integration Hub",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419042330",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00883.warc.gz",
+  "warc_digest": "SL4AAWWEFRLZPBMGGCGMFZUHOXMWJ7OI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "07ae1de51d476cc05b145726ce4e52aa78a7dd1fc20bb64c786c463e4fa902ad",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-integrations-integrations-htm.md",
+  "harvested": "2026-08-10"
+}

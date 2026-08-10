@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/enterprise-intranet-collaboration-performance-and-capacity",
+  "domain": "sharepoint",
+  "title": "Estimate performance and capacity requirements for enterprise intranet collaboration environments (SharePoint Server 2013) - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420110939",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909777.74/warc/CC-MAIN-20260420083801-20260420113801-00863.warc.gz",
+  "warc_digest": "R5MXDIU62JLXYIU4STG6HDW7L2FFJHHF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "81f87a787a239efe61fa808051530e2504a5f1c6845621c9c10304994f138831",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-enterprise-intranet-collaboration-performance-and-capacity.md",
+  "harvested": "2026-08-10"
+}

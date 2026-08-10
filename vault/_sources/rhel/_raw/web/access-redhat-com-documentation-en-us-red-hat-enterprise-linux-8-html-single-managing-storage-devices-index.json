@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux//8/html-single/managing_storage_devices/index",
+  "domain": "rhel",
+  "title": "Managing storage devices Red Hat Enterprise Linux 8 | Red Hat Customer Portal",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425204116",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AKUV3RJ7KRRA5OZH4GSRHOISU2MBOTMB",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1bcb769f8506d47eb643835599b75602a68624facef1cce1ece64e2a762db948",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-managing-storage-devices-index.md",
+  "harvested": "2026-08-10"
+}

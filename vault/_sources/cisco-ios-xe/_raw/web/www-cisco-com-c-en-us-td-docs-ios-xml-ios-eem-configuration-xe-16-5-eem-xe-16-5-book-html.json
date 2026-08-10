@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/eem/configuration/xe-16-5/eem-xe-16-5-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Embedded Event Manager Configuration Guide, Cisco IOS XE Everest 16.5 - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-05-18",
+  "captured_ts": "20230518021105",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2FOMV5E4X35FYTFCZZU5LZWA3ZP4IWOE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b70d9e29290a8ce39f6d14fd3be7e1fba48a7e25eb51eefd60d076b7d787a281",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-eem-configuration-xe-16-5-eem-xe-16-5-book-html.md",
+  "harvested": "2026-08-10"
+}

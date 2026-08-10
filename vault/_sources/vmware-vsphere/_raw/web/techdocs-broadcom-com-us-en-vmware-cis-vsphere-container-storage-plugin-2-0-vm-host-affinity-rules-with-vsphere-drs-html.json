@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/2-0/vm-host-affinity-rules-with-vsphere-drs.html",
+  "domain": "vmware-vsphere",
+  "title": "VM-Host Affinity Rules with vSphere DRS",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-01-11",
+  "captured_ts": "20250111165049",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2RJOOF565OGCFB5BDSQJHUYDW5CAUMRW",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c162ee4b9b5fbbc4f62e63ba088c37899fc2c3f0d73ceea862e0ea0c4f061576",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-2-0-vm-host-affinity-rules-with-vsphere-drs-html.md",
+  "harvested": "2026-08-10"
+}

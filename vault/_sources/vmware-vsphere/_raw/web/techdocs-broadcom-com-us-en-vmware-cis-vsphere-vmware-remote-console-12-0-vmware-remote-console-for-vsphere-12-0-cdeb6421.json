@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vmware-remote-console/12-0/vmware-remote-console-for-vsphere-12-0/installing-vmware-remote-console/access-vsphere-virtual-machines-with-vmware-remote-console.html",
+  "domain": "vmware-vsphere",
+  "title": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vmware-remote-console/12-0/vmware-remote-console-for-vsphere-12-0/installing-vmware-remote-console/access-vsphere-virtual-machines-with-vmware-remote-console.html",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-08-01",
+  "captured_ts": "20260801173813",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NQR72XU3W25TUJTCHIDN7KZYCY2TNAQY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0ca16de6f7bec8cd7f55e4443f256bd1a2c23ae263b1b2c5f1a839b179dbf165",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vmware-remote-console-12-0-vmware-remote-console-for-vsphere-12-0-cdeb6421.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-disclaimer.html",
+  "domain": "juniper-junos",
+  "title": "Junos PyEZ Disclaimer | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2024-08-06",
+  "captured_ts": "20240806054539",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2ZOZOBR6N4FI4T7IS7PHK2U56ZVF626O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b86ce124117cf6d0dd9e10b489174105b0f535421cbcdc16e8146d9915cdab93",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-disclaimer-html.md",
+  "harvested": "2026-08-10"
+}

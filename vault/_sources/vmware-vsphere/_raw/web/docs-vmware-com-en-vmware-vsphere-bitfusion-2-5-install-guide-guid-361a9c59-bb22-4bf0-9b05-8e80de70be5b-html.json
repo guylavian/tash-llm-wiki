@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-361A9C59-BB22-4BF0-9B05-8E80DE70BE5B.html",
+  "domain": "vmware-vsphere",
+  "title": "Generate a Client Authentication Token",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-02-25",
+  "captured_ts": "20210225230235",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RJDMU75QLUXSIL5NT7GKB55OEDBDW5E3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c5db03391c79e323733ed86a71799be6e5747c66e140a6ae7403786abd3e429c",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-install-guide-guid-361a9c59-bb22-4bf0-9b05-8e80de70be5b-html.md",
+  "harvested": "2026-08-10"
+}

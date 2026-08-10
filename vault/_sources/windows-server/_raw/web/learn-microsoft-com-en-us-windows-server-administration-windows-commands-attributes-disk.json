@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attributes-disk",
+  "domain": "windows-server",
+  "title": "attributes disk | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-11",
+  "captured_ts": "20260711030636",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951438.39/warc/CC-MAIN-20260711012733-20260711042733-00106.warc.gz",
+  "warc_digest": "BYDCU7VE7RDX62GPJAZWFXLFWHBA27AF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "723ccc72ab52383a8101812410954080b2ffe4d639411d9f90aa3fd51cbc4a90",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-attributes-disk.md",
+  "harvested": "2026-08-10"
+}

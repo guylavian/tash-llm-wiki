@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/task/junos-ansible-device-facts-retrieving.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible to Retrieve Facts from Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2025-08-15",
+  "captured_ts": "20250815230407",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "REN6TUEVCPWPSZZEA2U6QCICMN6QKYZO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "29fdc345ca5c2db3f5b48bc8ada2f6a709a15c529251a8ef246d2840b58529cc",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-task-junos-ansible-device-facts-retrie-8ae1ec90.md",
+  "harvested": "2026-08-10"
+}

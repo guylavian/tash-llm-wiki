@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-usage-and-health-data-collection?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure usage and health data collection in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614035638",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572979.7/warc/CC-MAIN-20260614030624-20260614060624-00498.warc.gz",
+  "warc_digest": "FHO4QUL4IRQICTRDTFNXKLQ4JS3JVDHS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "75abf9fe4007e41c1f370b674d9e753ea5ab17494f1b5d0b1b525ba8ae020ad5",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-usage-and-health-data-collection-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

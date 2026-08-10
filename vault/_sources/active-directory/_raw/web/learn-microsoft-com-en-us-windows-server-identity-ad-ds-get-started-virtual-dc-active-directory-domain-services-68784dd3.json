@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview?ref=diogoferreira.pt",
+  "domain": "active-directory",
+  "title": "Active Directory Domain Services overview | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417123801",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909127.26/warc/CC-MAIN-20260417112009-20260417142009-00104.warc.gz",
+  "warc_digest": "MHLZIEWCJVD2NUAB7VOMRVENFLX2IWQG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2880d0bccf64a801a945d7b4fa9d8c12c3525dc0a2dd5af3dd4cf826892e960e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-virtual-dc-active-directory-domain-services-68784dd3.md",
+  "harvested": "2026-08-10"
+}

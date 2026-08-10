@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/active-directory-server/",
+  "domain": "windows-server",
+  "title": "Performance Tuning Active Directory Servers | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314015616",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00605.warc.gz",
+  "warc_digest": "7QH5TUPUUEL7JJXWQVQ7U7QO77I4OEYT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3e79d1220b3944292c5b4df3434b0739a389bac220b1dea019dc76bfd2a98f90",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-active-directory-server.md",
+  "harvested": "2026-08-10"
+}

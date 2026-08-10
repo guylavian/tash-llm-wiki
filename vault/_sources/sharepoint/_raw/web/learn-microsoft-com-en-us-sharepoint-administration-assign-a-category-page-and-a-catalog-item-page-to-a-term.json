@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/assign-a-category-page-and-a-catalog-item-page-to-a-term",
+  "domain": "sharepoint",
+  "title": "Assign a category page and a catalog item page to a term in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2024-07-02",
+  "captured_ts": "20240702212106",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QTLQ6ZD7KCVIJKIQUVFGSEBNXH2LW7YL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "55b9e144676458341fe345854d78649851e830420e9822446e28dc8a8345f72d",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-assign-a-category-page-and-a-catalog-item-page-to-a-term.md",
+  "harvested": "2026-08-10"
+}

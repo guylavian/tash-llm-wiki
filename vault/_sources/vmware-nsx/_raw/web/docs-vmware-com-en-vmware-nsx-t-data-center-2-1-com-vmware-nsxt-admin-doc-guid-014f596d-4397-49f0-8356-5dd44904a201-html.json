@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-014F596D-4397-49F0-8356-5DD44904A201.html",
+  "domain": "vmware-nsx",
+  "title": "Add a Communication Profile",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-09",
+  "captured_ts": "20210509025306",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3JHEJ5TDFQU4CQUBN455OPQQCPNJLVQF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c662bb1865af72ec4ecd36d590218ddc7755656646c3b7c732ee3d3bdaab8ae0",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-014f596d-4397-49f0-8356-5dd44904a201-html.md",
+  "harvested": "2026-08-10"
+}

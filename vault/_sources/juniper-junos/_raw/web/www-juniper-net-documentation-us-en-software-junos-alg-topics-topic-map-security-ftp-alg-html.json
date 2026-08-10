@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-ftp-alg.html",
+  "domain": "juniper-junos",
+  "title": "FTP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-17",
+  "captured_ts": "20260317000457",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687557377.84/warc/CC-MAIN-20260316231414-20260317021414-00954.warc.gz",
+  "warc_digest": "4WXPP22XQGE57UU4W46DIOFMSRBBUTNI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cd2bd434731cccba49af001e9535ed8c0224338de0368620067f80347faeac89",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-ftp-alg-html.md",
+  "harvested": "2026-08-10"
+}

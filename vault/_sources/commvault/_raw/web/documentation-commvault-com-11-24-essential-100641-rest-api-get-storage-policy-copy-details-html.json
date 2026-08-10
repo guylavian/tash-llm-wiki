@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100641_rest_api_get_storage_policy_copy_details.html",
+  "domain": "commvault",
+  "title": "REST API - GET Storage Policy Copy Details",
+  "label": "Commvault product documentation",
+  "captured": "2023-10-01",
+  "captured_ts": "20231001113021",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "72MHICKVV7LXPLW7DP7WTRDDUN26ICM5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "58468bfc8527629af5d8a49f5edbef7ac9f74fb057469c318549aececc308807",
+  "body_file": "documentation-commvault-com-11-24-essential-100641-rest-api-get-storage-policy-copy-details-html.md",
+  "harvested": "2026-08-10"
+}

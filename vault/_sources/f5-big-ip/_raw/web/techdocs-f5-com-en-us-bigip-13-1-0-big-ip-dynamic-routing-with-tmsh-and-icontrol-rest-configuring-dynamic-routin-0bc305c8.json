@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-dynamic-routing-with-tmsh-and-icontrol-rest/configuring-dynamic-routing-with-tmsh/restoring-the-original-zebos-routing-configuration-from-tmsh.html",
+  "domain": "f5-big-ip",
+  "title": "Restore the original ZebOS routing configuration from tmsh",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508152927",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376840.35/warc/CC-MAIN-20260508134831-20260508164831-00938.warc.gz",
+  "warc_digest": "RVYG54SGWV22LZWUU6JBIJAVWBJZX5HZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "711d9d004f62ee275a619fc1155e87bc87f782e058e2952fa005a68415fd6648",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-dynamic-routing-with-tmsh-and-icontrol-rest-configuring-dynamic-routin-0bc305c8.md",
+  "harvested": "2026-08-10"
+}

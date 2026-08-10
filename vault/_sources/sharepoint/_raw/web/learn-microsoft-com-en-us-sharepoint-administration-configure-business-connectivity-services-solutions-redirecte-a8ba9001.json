@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-business-connectivity-services-solutions?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure Business Connectivity Services solutions for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-01-10",
+  "captured_ts": "20260110112235",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "A36OWI2Y2HUDB45T7SRNPPBMNF5WTMGS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fed9bbcd9fd0d43b869735884a00455e337251676ff94f1042a6ba62ebdcc88b",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-business-connectivity-services-solutions-redirecte-a8ba9001.md",
+  "harvested": "2026-08-10"
+}

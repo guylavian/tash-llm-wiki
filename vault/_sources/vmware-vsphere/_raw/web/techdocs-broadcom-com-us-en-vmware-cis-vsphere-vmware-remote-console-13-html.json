@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vmware-remote-console/13.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware Remote Console 13",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610030939",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6Y7F7C6LBDTAMJEIX3SEJAPDCG53F6X6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4e5aa3fe8cd88f1c271bedcbab450fa5bd7a1449f86c8e68ece1f88e87eb3df6",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vmware-remote-console-13-html.md",
+  "harvested": "2026-08-10"
+}

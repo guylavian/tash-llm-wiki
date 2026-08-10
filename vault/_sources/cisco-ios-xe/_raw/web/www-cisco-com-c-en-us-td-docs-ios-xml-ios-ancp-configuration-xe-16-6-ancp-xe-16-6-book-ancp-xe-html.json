@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/ancp/configuration/xe-16-6/ancp-xe-16-6-book/ancp-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Access Node Control Protocol Configuration Guide, Cisco IOS XE Everest 16.6 - Access Node Control Protocol [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2024-10-09",
+  "captured_ts": "20241009215629",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6D4X2XBBRGQROGEOC7TXW3CJSC5J5SL7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c138ab6357cef7e06d737b7379cf2805b4f889c717a0f9469ffdf7fac1e5be27",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-ancp-configuration-xe-16-6-ancp-xe-16-6-book-ancp-xe-html.md",
+  "harvested": "2026-08-10"
+}

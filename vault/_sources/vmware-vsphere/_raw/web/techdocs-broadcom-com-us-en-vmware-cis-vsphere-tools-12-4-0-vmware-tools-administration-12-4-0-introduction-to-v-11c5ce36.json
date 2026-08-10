@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/tools/12-4-0/vmware-tools-administration-12-4-0/introduction-to-vmware-tools/vmware-tools-device-drivers.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware Tools Device Drivers",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611235837",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C4YSFFVPBDYUESRJZUZ4SNL7W5MFA2DH",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b4d29d61fc05c1057404c3252d4c5fe9bf54c7fdb75fb16fc00fa112b229dd50",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-tools-12-4-0-vmware-tools-administration-12-4-0-introduction-to-v-11c5ce36.md",
+  "harvested": "2026-08-10"
+}

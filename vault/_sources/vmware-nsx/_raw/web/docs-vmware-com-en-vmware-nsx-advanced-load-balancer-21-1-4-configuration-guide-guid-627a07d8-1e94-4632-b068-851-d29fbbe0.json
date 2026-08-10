@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Configuration_Guide/GUID-627A07D8-1E94-4632-B068-85167253CABD.html",
+  "domain": "vmware-nsx",
+  "title": "BGP Community Support on NSX Advanced Load Balancer",
+  "label": "VMware NSX documentation",
+  "captured": "2023-02-01",
+  "captured_ts": "20230201135228",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LFMVIWMERDKN62X2DKMOYMCP2KWLKGLL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "118413f7855ac0c92784de74d7df1d6c90a7a606785508b5801e998704473343",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-configuration-guide-guid-627a07d8-1e94-4632-b068-851-d29fbbe0.md",
+  "harvested": "2026-08-10"
+}

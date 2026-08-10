@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/anti-virus-software-in-the-operating-system-on-exchange-servers-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Anti-virus software in the operating system on Exchange servers | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714123037",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951707.11/warc/CC-MAIN-20260714121256-20260714151256-00758.warc.gz",
+  "warc_digest": "YQODTPQKXSVX4DVGJOR744XN7I75X375",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c2edf0822943d7dfa62bf94620fb1fb6a7ad1eeaac892b58ca6bbf9930bfc038",
+  "body_file": "learn-microsoft-com-en-us-exchange-anti-virus-software-in-the-operating-system-on-exchange-servers-exchange-2013-e6d634f8.md",
+  "harvested": "2026-08-10"
+}

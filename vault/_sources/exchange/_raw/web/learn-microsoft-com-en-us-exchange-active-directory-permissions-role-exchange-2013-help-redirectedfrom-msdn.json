@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/active-directory-permissions-role-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Active Directory Permissions role: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315201638",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687552035.91/warc/CC-MAIN-20260315193729-20260315223729-00675.warc.gz",
+  "warc_digest": "FBXF7GAJMTZMI4MGASO4WHQGX3LGVPDD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8341806d3334cfcad731d9a6c894fe1149c7c5482bcd9f048f5739f5dd9a0408",
+  "body_file": "learn-microsoft-com-en-us-exchange-active-directory-permissions-role-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

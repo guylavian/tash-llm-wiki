@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/evpn-vxlan-ipv4-ipv6-underlay.html",
+  "domain": "juniper-junos",
+  "title": "IPv6 Underlay for an IPv4 EVPN-VXLAN Fabric | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314121402",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278909.30/warc/CC-MAIN-20260314115621-20260314145621-00263.warc.gz",
+  "warc_digest": "KXOQXVBH5EL4IN4HLKZF34Q7MATTILH7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "44398e9ba30c7d5e55782070719bc4392ba61846845e866428f3f086344e8231",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-evpn-vxlan-ipv4-ipv6-underlay-html.md",
+  "harvested": "2026-08-10"
+}

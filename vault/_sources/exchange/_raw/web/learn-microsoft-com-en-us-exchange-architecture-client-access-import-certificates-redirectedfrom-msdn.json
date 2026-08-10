@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/import-certificates?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Import or install a certificate on an Exchange server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-22",
+  "captured_ts": "20260422111956",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806210750.80/warc/CC-MAIN-20260422103113-20260422133113-00967.warc.gz",
+  "warc_digest": "2674KR7APZGUOEEKXAVAMZPA562W5MWR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "64c1f1ac68aed7071fba60789ea8d8146cd86c02460f1ad62658896357bd447a",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-import-certificates-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/ip-over-atm/10479-mtu-atm.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding Maximum Transmission Unit (MTU) on ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-07-07",
+  "captured_ts": "20260707114516",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "P52YJHHDX6BWKZB6NENQ665D4CTOWXHE",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5a4a61ef58cf930ac348f5fc4c6d9fbb35cae0d9f76293c08d109a7c9da76d58",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-ip-over-atm-10479-mtu-atm-html.md",
+  "harvested": "2026-08-10"
+}

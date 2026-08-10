@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Jumbo_HFA/R81.10/R81.10/R81.10_Downloads.htm",
+  "domain": "checkpoint",
+  "title": "R81.10 Jumbo Hotfix Accumulator Downloads",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309153539",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WSZKA3DCRNXXGDHDGK7Z4U5KGW75ND33",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "317601f6663e4ebe33097e7ae6374a933d6cd1f53e1a0bdb13416eb7df02c5c9",
+  "body_file": "sc1-checkpoint-com-documents-jumbo-hfa-r81-10-r81-10-r81-10-downloads-htm.md",
+  "harvested": "2026-08-10"
+}

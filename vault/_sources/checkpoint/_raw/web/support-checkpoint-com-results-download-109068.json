@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/109068",
+  "domain": "checkpoint",
+  "title": "Check Point R81 Gaia Fresh Install and Upgrade",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414175734",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JJWBBNKF7TPAC5WOWG5HXJQU4X2ZKWXA",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "410ff3d7bdf510cdaa7bf835c63cacb7a8a887aa72e5fcb821371a73c98ba324",
+  "body_file": "support-checkpoint-com-results-download-109068.md",
+  "harvested": "2026-08-10"
+}

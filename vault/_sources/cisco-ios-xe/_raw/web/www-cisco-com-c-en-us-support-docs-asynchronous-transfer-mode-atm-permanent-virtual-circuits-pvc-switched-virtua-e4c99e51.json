@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/permanent-virtual-circuits-pvc-switched-virtual-circuits-svc/6337-atmloopback.html",
+  "domain": "cisco-ios-xe",
+  "title": "Understanding Loopback Modes on Cisco Routers - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610065840",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "E77LYKH5PRQJJPMTOQDLYQEUZHZ6B7CB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cc4d96fa0ee8458bfc3f772e34b6186467d2599527d4db369899d0807de7fc3e",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-permanent-virtual-circuits-pvc-switched-virtua-e4c99e51.md",
+  "harvested": "2026-08-10"
+}

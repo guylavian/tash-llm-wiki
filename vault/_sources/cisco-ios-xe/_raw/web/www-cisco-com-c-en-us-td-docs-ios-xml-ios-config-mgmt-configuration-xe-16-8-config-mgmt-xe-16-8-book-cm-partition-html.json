@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/config-mgmt/configuration/xe-16-8/config-mgmt-xe-16-8-book/cm-partition.html",
+  "domain": "cisco-ios-xe",
+  "title": "Managing Configuration Files Configuration Guide, Cisco IOS XE Fuji 16.8.x - Configuration Partitioning [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420164106",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806204855.70/warc/CC-MAIN-20260420145251-20260420175251-00221.warc.gz",
+  "warc_digest": "CHL6UH522KNI6QZUNLPW4HQ7CVIXNB2U",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ac3be0f92961cb8c8366b3bc334357059fcd53d633b941de33fbab1decec992f",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-config-mgmt-configuration-xe-16-8-config-mgmt-xe-16-8-book-cm-partition-html.md",
+  "harvested": "2026-08-10"
+}

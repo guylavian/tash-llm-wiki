@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Windows-server/identity/ad-ds/plan/security-best-practices/reducing-the-active-directory-attack-surface",
+  "domain": "active-directory",
+  "title": "Reducing the Active Directory Attack Surface | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-12-05",
+  "captured_ts": "20221205121903",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F2AN5JDMMYXLJBSMNNZ4BKT7TZ64PPBW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "56e41fc379b0b1b1c7237d50d517adeb0d53f81797cbda2b423a34ee269d5c4f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-reducing-the-active-directo-247ea2d8.md",
+  "harvested": "2026-08-10"
+}
