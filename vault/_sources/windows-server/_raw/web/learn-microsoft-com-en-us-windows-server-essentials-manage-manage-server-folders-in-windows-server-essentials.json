@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/manage/manage-server-folders-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Manage Server Folders in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-03-25",
+  "captured_ts": "20230325091926",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6JDX57JDLC7WHGPDSRZRRW2PCU4PSW23",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d6f1c2990727530e1cb6c3f5901e27b8b6449f30c6367ec21a49d9cf97df9457",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-manage-server-folders-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

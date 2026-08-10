@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/call",
+  "domain": "windows-server",
+  "title": "call | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-15",
+  "captured_ts": "20260215180620",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506573.55/warc/CC-MAIN-20260215160456-20260215190456-00767.warc.gz",
+  "warc_digest": "MVVJTGJ743DCGM26PYSHVB2PXD6DS4R3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5e5f7aa2632de2b88714243b519e249cb8412a26b9e464314660a65d0aabbdff",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-call.md",
+  "harvested": "2026-08-10"
+}

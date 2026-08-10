@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/ip-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "ip | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517210715",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678843.89/warc/CC-MAIN-20260517202058-20260517232058-00598.warc.gz",
+  "warc_digest": "DLUQ4B7CFHOJTGIG26FJKVCMEUYV4CER",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "adfc357dff61867e2f5a18f57f2004cf0fbb09306d56d812c1ab919122bfc170",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-ip-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

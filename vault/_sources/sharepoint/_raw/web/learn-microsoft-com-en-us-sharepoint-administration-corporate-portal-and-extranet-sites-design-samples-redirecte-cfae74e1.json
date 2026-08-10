@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/corporate-portal-and-extranet-sites-design-samples?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "SharePoint Server design samples Corporate portal and extranet sites - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510115013",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377288.18/warc/CC-MAIN-20260510102809-20260510132809-00981.warc.gz",
+  "warc_digest": "BCTNSDMQII66BJO62VHMGHSQOAR63Z6N",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b66eed1e21371a03b57fdaaa0b6bed52508b3c877d0238173c8d0ccf87f060e5",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-corporate-portal-and-extranet-sites-design-samples-redirecte-cfae74e1.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-application-access-14-0-0/integrating-application-access-and-secure-web-gateway.html",
+  "domain": "f5-big-ip",
+  "title": "Integrating Application Access and Secure Web Gateway",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508140553",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376840.35/warc/CC-MAIN-20260508134831-20260508164831-00995.warc.gz",
+  "warc_digest": "GX7ROL2QSLUHFQTRZMZDOUL6PPR3KA4O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3f823321d8e96f60193a86fd1ce521742fbbd0f4d88ff11c5c0a775baf58467d",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-application-access-14-0-0-integrating-applicatio-7e2c8daf.md",
+  "harvested": "2026-08-10"
+}

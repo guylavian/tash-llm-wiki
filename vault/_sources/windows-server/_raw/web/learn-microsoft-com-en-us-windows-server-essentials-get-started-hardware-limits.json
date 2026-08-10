@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/hardware-limits",
+  "domain": "windows-server",
+  "title": "Hardware limits for Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-12-07",
+  "captured_ts": "20241207143206",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3U5SS2VISSIHOTEM3NCU2OP3IVID5VMN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9b36762a573bbdc9f25b37425f8c28b8a556606d28d8a4f54a6f6a156ab71a79",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-hardware-limits.md",
+  "harvested": "2026-08-10"
+}

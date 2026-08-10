@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/122861",
+  "domain": "checkpoint",
+  "title": "CloudGuard Container info collector",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2024-04-23",
+  "captured_ts": "20240423013439",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Z6PH2XCRI6GG33QZAPEGWHWIJFAV3OA3",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "08696c6f07ae92a84e37681f3319fa3d555fcaa60ebd1577d0b7ad3c62682f48",
+  "body_file": "support-checkpoint-com-results-download-122861.md",
+  "harvested": "2026-08-10"
+}

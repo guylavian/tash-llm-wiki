@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/get-started/release-notes",
+  "domain": "windows-server",
+  "title": "Release Documentation for Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-12-03",
+  "captured_ts": "20231203004227",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5AAZW753VNTWI4R6ADUKYY42UAOT2TAS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ff2f95678845534ed36585510c87ce234f0ea01a4b03e3a3777f431a8f7168f2",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-release-notes.md",
+  "harvested": "2026-08-10"
+}

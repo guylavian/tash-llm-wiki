@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/assembly_replace-master-host.html",
+  "domain": "openshift",
+  "title": "Replacing a master host | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-03-05",
+  "captured_ts": "20210305111734",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "55WUXQB7C7XCY5DZYYIVFI6E4N2G5ZJM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "af16ec29d9d3a9417eff72a963936c55e3421e10d2811b2e3b572b210f6c8fc3",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-assembly-replace-master-host-html.md",
+  "harvested": "2026-08-10"
+}

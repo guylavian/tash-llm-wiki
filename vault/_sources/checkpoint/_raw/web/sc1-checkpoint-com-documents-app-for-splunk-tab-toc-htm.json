@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/App_for_Splunk/tab_toc.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/App_for_Splunk/tab_toc.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-12-31",
+  "captured_ts": "20231231052941",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GQB34UQURQKFCEXSO7SCW37JKYOUMANA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "71390a95bb6ebdba5149799dfdb6b3edbfaf696a079acbb634fddc361060963d",
+  "body_file": "sc1-checkpoint-com-documents-app-for-splunk-tab-toc-htm.md",
+  "harvested": "2026-08-10"
+}

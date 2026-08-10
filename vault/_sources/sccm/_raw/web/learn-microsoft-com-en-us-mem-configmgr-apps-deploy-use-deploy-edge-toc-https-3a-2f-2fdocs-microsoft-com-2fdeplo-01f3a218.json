@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/deploy-edge?toc=https%3A%2F%2Fdocs.microsoft.com%2FDeployEdge%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2FDeployEdge%2Fbreadcrumb%2Ftoc.json",
+  "domain": "sccm",
+  "title": "Deploy and update Microsoft Edge, version 77 and later - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2023-08-15",
+  "captured_ts": "20230815193709",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KXLKECS7Y5ZU26J7UKFDW2G6CMIETWQY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "50a244f1de85de5171ecc51b262b163e67ff930c22766e8e36d0b6a8c4b8b6da",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-deploy-edge-toc-https-3a-2f-2fdocs-microsoft-com-2fdeplo-01f3a218.md",
+  "harvested": "2026-08-10"
+}

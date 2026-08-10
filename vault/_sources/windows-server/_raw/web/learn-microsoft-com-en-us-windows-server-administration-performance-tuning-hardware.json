@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/hardware/",
+  "domain": "windows-server",
+  "title": "Server Hardware Performance Considerations | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314014728",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00390.warc.gz",
+  "warc_digest": "CIZDJTUZL4S7IAEA3UNVETR2735IZMBI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "57b008d43e3bc761a27b0b56f7c8ad3ca761ffddbcf6124d851a90a616a9ee48",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-hardware.md",
+  "harvested": "2026-08-10"
+}

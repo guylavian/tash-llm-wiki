@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/103207",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 Cloudguard for Openstack Security Gateway Unsecured",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716080154",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951789.73/warc/CC-MAIN-20260716065712-20260716095712-00686.warc.gz",
+  "warc_digest": "ILZWI6Y7KHAFCGHHGBMY2JJH6GBOCI43",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7589a127a6f8296832207d3b3ce581d206cc0baa48d62edcdb8331a6f7cb3568",
+  "body_file": "support-checkpoint-com-results-download-103207.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Infinity_Portal/WebAdminGuides/EN/Harmony-Connect-Fortinet-SD-WAN-Integration-Guide/Topics-CGC-Fortinet/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-08-03",
+  "captured_ts": "20240803082759",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FWLG34XIA435YPTQHCEDC3BWJCBEBIEA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "50903428e341a284375366f0944753f70361bf746b098c8d883f3751c3a61449",
+  "body_file": "sc1-checkpoint-com-documents-infinity-portal-webadminguides-en-harmony-connect-fortinet-sd-wan-integration-guide-a43eafc2.md",
+  "harvested": "2026-08-10"
+}

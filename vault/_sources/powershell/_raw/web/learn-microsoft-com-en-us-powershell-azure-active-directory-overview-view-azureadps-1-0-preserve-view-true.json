@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/overview?view=azureadps-1.0&preserve-view=true",
+  "domain": "powershell",
+  "title": "MSOnline PowerShell overview | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2022-12-02",
+  "captured_ts": "20221202233225",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CKSGCS4DADWNYB6UBVS3NJPJTS2JMQV3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "30c3dcb55ff5d4426dcf428d200bc4e60e5c38340b4c099ca7f2a4410e2acca4",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-overview-view-azureadps-1-0-preserve-view-true.md",
+  "harvested": "2026-08-10"
+}

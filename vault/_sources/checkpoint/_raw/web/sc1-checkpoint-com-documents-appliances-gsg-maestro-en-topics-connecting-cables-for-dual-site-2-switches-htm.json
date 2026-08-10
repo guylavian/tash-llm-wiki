@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/Connecting-Cables-for-Dual-Site-2-Switches.htm",
+  "domain": "checkpoint",
+  "title": "Dual Site with two Switches",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515015511",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YDKCY2DF5EOAWRE5GNC6PF56GIKQQ374",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "47f9dee64ad3cbfd83dc366a36911fae84a8f1b0cc982c55fa406fd8c31aed4a",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-connecting-cables-for-dual-site-2-switches-htm.md",
+  "harvested": "2026-08-10"
+}

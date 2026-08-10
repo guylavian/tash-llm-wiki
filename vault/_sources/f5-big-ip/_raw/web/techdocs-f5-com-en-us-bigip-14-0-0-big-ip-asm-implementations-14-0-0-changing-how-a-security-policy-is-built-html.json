@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/changing-how-a-security-policy-is-built.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Changing How a Security Policy is Built",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-17",
+  "captured_ts": "20210517033706",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "P43ZU52EYC2WMLFIKAI5OONUEOHHSKZ3",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7c9ecc4576f96be756a15a627324e4fc7ad6e47140148326eb67d6852752778c",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-changing-how-a-security-policy-is-built-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/bsm/configuration/xe-3sg/bsm-xe-3sg-book/bsm-time-calendar-set.html",
+  "domain": "cisco-ios-xe",
+  "title": "Basic System Management Configuration Guide, Cisco IOS XE Release 3.3SG - Setting Time and Calendar Services [Support] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415140007",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908893.6/warc/CC-MAIN-20260415120952-20260415150952-00484.warc.gz",
+  "warc_digest": "HI6MBCXZHK34UJXANVZP7ODKLXKZNJKB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "71620031b73cd08f402870f2837eed106934a9a51cd6e426634a57c953abb556",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-bsm-configuration-xe-3sg-bsm-xe-3sg-book-bsm-time-calendar-set-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/edge-transport-servers/edge-transport-servers?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Edge Transport servers | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-10",
+  "captured_ts": "20260410205950",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908497.1/warc/CC-MAIN-20260410185402-20260410215402-00507.warc.gz",
+  "warc_digest": "SNQRGNSDNOX6QLDJDS7TGAF42MWCCIVK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c8f1d38c4905f7c759e543ec9b523c67bf6427af03aa3fd6681a52aacaf74a45",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-edge-transport-servers-edge-transport-servers-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

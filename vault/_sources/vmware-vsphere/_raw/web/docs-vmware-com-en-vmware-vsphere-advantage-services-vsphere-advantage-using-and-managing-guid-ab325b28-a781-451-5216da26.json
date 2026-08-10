@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-using-and-managing/GUID-AB325B28-A781-451E-90A6-27DABAA3B6AE.html",
+  "domain": "vmware-vsphere",
+  "title": "vCenter Server Updates",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-06-30",
+  "captured_ts": "20220630114521",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X6LPA3CCSIOGM6BSZEAE2HOW2NMUWAMK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fb047a350b2d7ea702320bbca8881181b25bddd8d8aea12b5f053068423bca4d",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-using-and-managing-guid-ab325b28-a781-451-5216da26.md",
+  "harvested": "2026-08-10"
+}

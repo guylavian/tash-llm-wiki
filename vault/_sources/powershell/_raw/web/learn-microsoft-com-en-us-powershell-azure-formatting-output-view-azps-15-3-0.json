@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/formatting-output?view=azps-15.3.0",
+  "domain": "powershell",
+  "title": "Format Azure PowerShell cmdlet output | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315032227",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687279113.13/warc/CC-MAIN-20260315011158-20260315041158-00705.warc.gz",
+  "warc_digest": "LQFGB3DTESY2CQP4R66XA2ACCK57DAAP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f19e34c56750d42d629bbd6d12bc122ab8580b10f002bd381a60ac3970c6c792",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-formatting-output-view-azps-15-3-0.md",
+  "harvested": "2026-08-10"
+}

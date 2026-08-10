@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1/Administration_Guide/GUID-05EFF39F-ECB5-4E5C-975E-8822BEF3782A.html",
+  "domain": "vmware-nsx",
+  "title": "Additional Options for Flexible Upgrades",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218051229",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4GZN3PMWL5L4PUFDB7GUZGJD5MYAHEKV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f712f7dcedc057d726bd26aef32e84558524686dca211d80db2d74e0daea4a6b",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-administration-guide-guid-05eff39f-ecb5-4e5c-975e-8822-54103df8.md",
+  "harvested": "2026-08-10"
+}

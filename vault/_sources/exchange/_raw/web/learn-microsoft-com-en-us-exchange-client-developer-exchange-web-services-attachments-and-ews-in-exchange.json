@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/attachments-and-ews-in-exchange",
+  "domain": "exchange",
+  "title": "Attachments and EWS in Exchange | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-14",
+  "captured_ts": "20260514210153",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377666.57/warc/CC-MAIN-20260514184119-20260514214119-00342.warc.gz",
+  "warc_digest": "P2T7A2GRXQLCGINTFNNTHQGWVG7QHWS5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "21e27991b64252cf44d2a562450ad093670820a78d21fac01b77e85dc23a692f",
+  "body_file": "learn-microsoft-com-en-us-exchange-client-developer-exchange-web-services-attachments-and-ews-in-exchange.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-Metrics/Skyline-Metrics-Repository.htm?tocpath=Skyline%20Metrics%20Repository%7C_____0",
+  "domain": "checkpoint",
+  "title": "Skyline Metrics Repository",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515023821",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F2RTAR5WVECQ25WDBEIZZKHL62PDQMOI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7b4f4dda95bcd7f3946444393c9d4fce607570e915b16799e9cbb38486b410a1",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-metrics-skyline-metrics-repository-htm-tocpath-sk-07dc2188.md",
+  "harvested": "2026-08-10"
+}

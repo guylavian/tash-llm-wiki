@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/8-0/getting-started-with-esxcli-8-0/running-host-management-commands-in-the-esxi-shell/remote-esxi-shell-access-with-ssh.html",
+  "domain": "vmware-vsphere",
+  "title": "Remote ESXi Shell Access with SSH",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-07-05",
+  "captured_ts": "20260705012758",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TUOEI7R6OJY563VOFGIATHTH3F4T5P6V",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "852301488e2fe5e00ebc826efc8937f9fcdcc0c73dab8a6fc77428d0dc97bd72",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-8-0-getting-started-with-esxcli-8-0-running-ho-e208825d.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/120374",
+  "domain": "checkpoint",
+  "title": "E86.20 Endpoint Security VPN Clients for macOS - Disc Image (DMG)",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2024-09-03",
+  "captured_ts": "20240903053449",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QAOTIY5TPHL5QAU2JOK3DHZXNRVN2UWZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7c61630c70290cbd24a0557a98bc8afbd011b62bdc4acaee8d18f2ea0a3f74b2",
+  "body_file": "support-checkpoint-com-results-download-120374.md",
+  "harvested": "2026-08-10"
+}

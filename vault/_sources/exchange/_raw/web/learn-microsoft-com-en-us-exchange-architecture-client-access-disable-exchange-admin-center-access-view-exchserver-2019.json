@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/disable-exchange-admin-center-access?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Turn off access to the Exchange admin center | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-17",
+  "captured_ts": "20260217091422",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395858750.94/warc/CC-MAIN-20260217073908-20260217103908-00120.warc.gz",
+  "warc_digest": "YCURPAGCNVGCGI6TON25M2PINVKF474Q",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6e0f3a9d17a6abd72798b6f1f45856e94377147e40f3afe5851c8eb448336dde",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-disable-exchange-admin-center-access-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

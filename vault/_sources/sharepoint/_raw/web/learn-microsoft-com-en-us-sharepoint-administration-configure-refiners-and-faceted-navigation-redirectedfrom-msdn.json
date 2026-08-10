@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-refiners-and-faceted-navigation?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure refiners and faceted navigation in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714131450",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951707.11/warc/CC-MAIN-20260714121256-20260714151256-00042.warc.gz",
+  "warc_digest": "5RK6VYXGPTW57S6YTL2EL4E7TT4ZHT7O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "472fa409a2235757bedf70361ac084c9d9c4574df248230a641c9d6d574f9c76",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-refiners-and-faceted-navigation-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

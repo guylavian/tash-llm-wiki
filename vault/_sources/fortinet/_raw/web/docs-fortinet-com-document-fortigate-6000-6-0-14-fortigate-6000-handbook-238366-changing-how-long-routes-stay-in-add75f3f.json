@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/238366/changing-how-long-routes-stay-in-a-cluster-unit-routing-table",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-11-30",
+  "captured_ts": "20221130133335",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XMXDPIPD7CYSEQ4MHORTZXU4KTXUTY7H",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "50bdd7dfc15a37e0476ad03fcb2bb7dd45020629f1b4c5725ce73e4cf83a5904",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-238366-changing-how-long-routes-stay-in-add75f3f.md",
+  "harvested": "2026-08-10"
+}

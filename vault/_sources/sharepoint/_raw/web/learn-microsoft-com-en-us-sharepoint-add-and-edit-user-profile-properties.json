@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/add-and-edit-user-profile-properties",
+  "domain": "sharepoint",
+  "title": "Add and edit user profile properties in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614052256",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572979.7/warc/CC-MAIN-20260614030624-20260614060624-00369.warc.gz",
+  "warc_digest": "VIHZQFDIGZTCQ3ECJ7YB7PG77OCHK3TD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5369f5592fec87cd0ab7b6514c5b958638aa5982bd4c305fab757647f511e2d6",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-add-and-edit-user-profile-properties.md",
+  "harvested": "2026-08-10"
+}

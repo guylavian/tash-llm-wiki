@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/introduction-to-active-directory-domain-services-ad-ds-virtualization-level-100",
+  "domain": "active-directory",
+  "title": "Safely virtualizing Active Directory Domain Services (AD DS) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713091854",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951639.34/warc/CC-MAIN-20260713084117-20260713114117-00156.warc.gz",
+  "warc_digest": "AYBRFBN4LBFG4HRMAXM5KOVLIPSTJMFR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "15941ea236f83cce0d338cfab3d5ca5a84ae30ea36d6eff0c13e7b8117c3f3fe",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-introduction-to-active-directory-domain-services-ad-ds-v-03cd3efd.md",
+  "harvested": "2026-08-10"
+}

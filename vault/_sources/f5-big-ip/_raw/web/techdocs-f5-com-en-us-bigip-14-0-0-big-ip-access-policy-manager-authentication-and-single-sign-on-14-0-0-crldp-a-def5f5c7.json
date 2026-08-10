@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0/crldp-authentication.html",
+  "domain": "f5-big-ip",
+  "title": "CRLDP Authentication",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508151853",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376840.35/warc/CC-MAIN-20260508134831-20260508164831-00439.warc.gz",
+  "warc_digest": "IQACNUKB6IQYTMP5WFXCSVTN5IOMDBF5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "39a0ca4a0b2714f7177fe87005b95201aac80081c53282288982cf3c669c752f",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-authentication-and-single-sign-on-14-0-0-crldp-a-def5f5c7.md",
+  "harvested": "2026-08-10"
+}

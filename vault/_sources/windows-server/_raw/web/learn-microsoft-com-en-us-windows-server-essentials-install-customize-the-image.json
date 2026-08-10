@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/customize-the-image",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-us/windows-server-essentials/install/customize-the-image",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-04-18",
+  "captured_ts": "20240418165231",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DTPF3KFP2GHU4A2NHHIJ2N4ZZCXC2PGR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9a0bfa2d2a029fb880ef1604b15b9ea2e17be1574dabff04b8328a829c586d9f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-customize-the-image.md",
+  "harvested": "2026-08-10"
+}

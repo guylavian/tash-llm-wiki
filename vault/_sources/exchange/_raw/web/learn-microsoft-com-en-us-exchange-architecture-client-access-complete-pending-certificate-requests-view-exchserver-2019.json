@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/complete-pending-certificate-requests?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/complete-pending-certificate-requests?view=exchserver-2019",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2024-09-09",
+  "captured_ts": "20240909182649",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SHT5A3MFJJHYFJOYWKLIZSAGREDNKIHU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "de06d6f025bd79b7b9af86b4956042eed167158b047418ea46c11bd964bda057",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-complete-pending-certificate-requests-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

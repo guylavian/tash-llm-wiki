@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/cloud-systems-management/smart-call-home/215210-troubleshooting-certficate-exipry-alert.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshooting Certificate Expiry alert of Smart Call Home Certificate on Collaboration Products - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-01-19",
+  "captured_ts": "20230119095151",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GXFXZWPZZKXTMIHXNRDLQBCE622Y2AM7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "90549049a3cc9aadc3b7acfa731829800deb4e77d7b753263f6d3e7f9bbd94cf",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-smart-call-home-215210-troubleshooting-certficate-ex-327fd095.md",
+  "harvested": "2026-08-10"
+}

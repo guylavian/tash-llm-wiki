@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core",
+  "domain": "windows-server",
+  "title": "What is Server Core? | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-15",
+  "captured_ts": "20260215151722",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506551.76/warc/CC-MAIN-20260215130209-20260215160209-00949.warc.gz",
+  "warc_digest": "EHM32E2GKF5UBI6D7N2NNC5OWIP6UPI4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1b02241ebf4ec44c59624148763feab921a32224715fbf2a4dec52a73d34d425",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-core-what-is-server-core.md",
+  "harvested": "2026-08-10"
+}

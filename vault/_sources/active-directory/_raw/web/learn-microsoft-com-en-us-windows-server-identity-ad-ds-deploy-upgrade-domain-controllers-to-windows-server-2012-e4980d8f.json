@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers-to-windows-server-2012-r2-and-windows-server-2012?redirectedfrom=MSDN",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/upgrade-domain-controllers-to-windows-server-2012-r2-and-windows-server-2012?redirectedfrom=MSDN",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-09-29",
+  "captured_ts": "20220929182445",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ULVJCDD2U3BUSNWJCPBBKB3BILSZDMVN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ddf7aac04f4ef71ee11c82786534ba10f5e104b734cc3633dc54dd489128c235",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-upgrade-domain-controllers-to-windows-server-2012-e4980d8f.md",
+  "harvested": "2026-08-10"
+}

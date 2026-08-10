@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/334825/changing-the-fortigate-6301f-and-6501f-log-disk-and-raid-configuration",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-12-07",
+  "captured_ts": "20221207042424",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X4SJSC6E2LU5XFFZFEJ326GLFO7AUIWX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6240c6faa34e2804fe67f9c92d36d3c04194c2eccba60abe7e60dd8f0d9bf4b8",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-334825-changing-the-fortigate-6301f-and-bed6449f.md",
+  "harvested": "2026-08-10"
+}

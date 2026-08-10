@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/endlocal",
+  "domain": "windows-server",
+  "title": "endlocal | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613115821",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572877.37/warc/CC-MAIN-20260613112816-20260613142816-00865.warc.gz",
+  "warc_digest": "4LVBDZCH6G5HL5XMEY4SLD443QMOC3XD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cabfa37c2fb38ebef768e0dfd860452d1e076ba47635e65a96886feebb9d59b5",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-endlocal.md",
+  "harvested": "2026-08-10"
+}

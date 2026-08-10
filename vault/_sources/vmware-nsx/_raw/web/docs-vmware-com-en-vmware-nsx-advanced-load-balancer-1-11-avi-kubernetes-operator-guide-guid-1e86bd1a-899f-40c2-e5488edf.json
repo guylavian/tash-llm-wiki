@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/1.11/Avi-Kubernetes-Operator-Guide/GUID-1E86BD1A-899F-40C2-A931-29310B2B340F.html",
+  "domain": "vmware-nsx",
+  "title": "AKO Design and Deployment",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-17",
+  "captured_ts": "20241217183309",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ICRZJNB5VSL3CSAURNGOGTNIBXRMMJZ5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a880ee5e7e267b5ba09559c3fa130b77d04774e32ddc8907d885794fa0a60277",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-1-11-avi-kubernetes-operator-guide-guid-1e86bd1a-899f-40c2-e5488edf.md",
+  "harvested": "2026-08-10"
+}

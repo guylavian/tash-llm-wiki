@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/create-ca-certificate-requests?redirectedfrom=MSDN&view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Create an Exchange Server certificate request for a certification authority | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2022-12-01",
+  "captured_ts": "20221201074105",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PE6VHMT3GSLLFMDUGLSIJRY6E2XUJJNT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1fa5aa05fe0afc0c42108db7553c75c9b02e773a6e16e83aabc7c4d75be55a33",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-create-ca-certificate-requests-redirectedfrom-msdn-f2c05336.md",
+  "harvested": "2026-08-10"
+}

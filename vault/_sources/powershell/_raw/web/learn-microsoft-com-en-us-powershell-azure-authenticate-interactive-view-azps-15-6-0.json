@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-interactive?view=azps-15.6.0",
+  "domain": "powershell",
+  "title": "Sign in to Azure PowerShell interactively | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611045654",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572613.18/warc/CC-MAIN-20260611030515-20260611060515-00213.warc.gz",
+  "warc_digest": "E5KL7NKQXAA3ERH5RAMPZX2SLQEOWWCS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "df282a7358484f9c973959b9411bd63858aeaa98df336e5f85e8c5712f4279a6",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-authenticate-interactive-view-azps-15-6-0.md",
+  "harvested": "2026-08-10"
+}

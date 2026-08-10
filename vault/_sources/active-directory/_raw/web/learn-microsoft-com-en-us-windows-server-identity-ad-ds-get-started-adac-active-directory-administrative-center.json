@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/active-directory-administrative-center",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/adac/active-directory-administrative-center",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-12-12",
+  "captured_ts": "20221212225034",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MSOMNK44ZWUZAD6C2OGLWRDVM4UPBQ3U",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6e81df4d8702ccf69c722f445de8418428188555c20b6ccd8390b557074a2c68",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-adac-active-directory-administrative-center.md",
+  "harvested": "2026-08-10"
+}

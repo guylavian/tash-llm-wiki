@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.12/fortigate-6000-handbook/699521/whats-new",
+  "domain": "fortinet",
+  "title": "What's New | FortiGate-6000 6.0.12 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-06-20",
+  "captured_ts": "20250620161016",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SG3DIJJ7BCKC7JMRBCHYPEGNUOMW6MAD",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8c1679ea52fd8cde60644c6856100e09f46ce680cabd4b6ca895e877f052c287",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-12-fortigate-6000-handbook-699521-whats-new.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/index.html",
+  "domain": "juniper-junos",
+  "title": "Junos PyEZ Developer Guide | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2024-12-08",
+  "captured_ts": "20241208001041",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HFPKSFHJ4HSHXEHY6X2RHXSZGJTH5EC3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "eb6719e9d3eae21b2634bf2e281ee7eb85799d903ff5bd42c51fc0407a2b2c2f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-index-html.md",
+  "harvested": "2026-08-10"
+}

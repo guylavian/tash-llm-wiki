@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-getting-started/GUID-E64F5E6C-E4A3-411D-9787-161D24E73D04.html",
+  "domain": "vmware-vsphere",
+  "title": "Prepare Your vSphere Environment",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-01-19",
+  "captured_ts": "20220119163346",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VEWJDCGE4RBKJQMN7MRDTGCJDBSYKN3A",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "74b664292be111fc7d8f951991a528057014210e6160454464b5e9a0ca2fdf45",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-getting-started-guid-e64f5e6c-e4a3-411d-9-c55cdd5b.md",
+  "harvested": "2026-08-10"
+}

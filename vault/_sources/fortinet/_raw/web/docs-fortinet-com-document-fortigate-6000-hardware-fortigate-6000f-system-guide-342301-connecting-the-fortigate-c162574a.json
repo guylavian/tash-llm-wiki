@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/342301/connecting-the-fortigate-6000f-to-power",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-07-29",
+  "captured_ts": "20210729002643",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "V3NBLFBNMLTQSL66C6VHAA5KI2IRJ7IQ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "dd0d3b180545639bf3445a84155c891bd2d3b0482dfdcc419df79ba97429df53",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-342301-connecting-the-fortigate-c162574a.md",
+  "harvested": "2026-08-10"
+}

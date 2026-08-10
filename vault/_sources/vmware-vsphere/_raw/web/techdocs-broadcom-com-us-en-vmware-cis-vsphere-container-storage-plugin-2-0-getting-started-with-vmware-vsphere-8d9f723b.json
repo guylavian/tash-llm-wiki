@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/2-0/getting-started-with-vmware-vsphere-container-storage-plug-in-2-0/vsphere-container-storage-plug-in-deployment/upgrading-vsphere-container-storage-plug-in.html",
+  "domain": "vmware-vsphere",
+  "title": "UpgradingvSphere Container Storage Plug-in",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-01-11",
+  "captured_ts": "20250111165551",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VWSWKIUILXP62LWJWKXE4NKJITHADGL6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3929f40cc7e46f03e26571c3bb46698b36f8329b44f70fa88d10a721c448f6d6",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-2-0-getting-started-with-vmware-vsphere-8d9f723b.md",
+  "harvested": "2026-08-10"
+}

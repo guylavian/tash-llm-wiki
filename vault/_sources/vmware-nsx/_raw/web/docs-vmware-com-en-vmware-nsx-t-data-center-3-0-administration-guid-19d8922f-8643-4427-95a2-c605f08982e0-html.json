@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-19D8922F-8643-4427-95A2-C605F08982E0.html",
+  "domain": "vmware-nsx",
+  "title": "Endpoint Protection Use Case",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011243",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NDSMXIAEHIGUN4WYQJ2EPWWDPGQPNXGX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0052cb19758995026d7b543abd5ec2860f0fb5d6935c365054e1cf6f2d006619",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-19d8922f-8643-4427-95a2-c605f08982e0-html.md",
+  "harvested": "2026-08-10"
+}

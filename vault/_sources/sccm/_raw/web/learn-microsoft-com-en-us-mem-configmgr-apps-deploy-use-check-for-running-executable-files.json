@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/check-for-running-executable-files",
+  "domain": "sccm",
+  "title": "Check for running executable files - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2024-07-18",
+  "captured_ts": "20240718175314",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3DFRNEAO3M74VZWL5MSKEE3RYMVLXOTC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4169cb8823383a486c2a4ed4ed0e35be998f2e1e761a1d373f4e8b89e9dd6b71",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-check-for-running-executable-files.md",
+  "harvested": "2026-08-10"
+}

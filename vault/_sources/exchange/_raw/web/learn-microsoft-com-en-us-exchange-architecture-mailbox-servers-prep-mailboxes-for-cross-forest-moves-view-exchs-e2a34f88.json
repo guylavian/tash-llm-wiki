@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/mailbox-servers/prep-mailboxes-for-cross-forest-moves?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Prepare mailboxes for cross-forest move requests | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-15",
+  "captured_ts": "20260715231127",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951757.6/warc/CC-MAIN-20260715214819-20260716004819-00662.warc.gz",
+  "warc_digest": "Y6YWZCA3YUS7OYGTNVLO42NAXUYQSHNG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3e1f00a97b1d5de9eec165b0a7922d7327ff1391aff54b81ac252a0f81efe2c7",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-mailbox-servers-prep-mailboxes-for-cross-forest-moves-view-exchs-e2a34f88.md",
+  "harvested": "2026-08-10"
+}

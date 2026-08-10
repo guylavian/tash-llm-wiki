@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/maintain-profile-synchronization?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Maintain user profile synchronization settings in SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209121050",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505971.8/warc/CC-MAIN-20260209102646-20260209132646-00443.warc.gz",
+  "warc_digest": "SDZVYR6FWFHKSTZBB2X7QT5TK3TE3ZP3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "802bce67ffc35e43fa050de22ddc8f2afc55d7d3f73c43965cbaa28b2c9cb6fe",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-maintain-profile-synchronization-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

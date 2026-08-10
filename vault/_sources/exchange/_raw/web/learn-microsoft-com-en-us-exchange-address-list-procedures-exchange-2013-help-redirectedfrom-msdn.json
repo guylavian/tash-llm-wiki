@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-list-procedures-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Address list procedures: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615164641",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573381.9/warc/CC-MAIN-20260615163408-20260615193408-00667.warc.gz",
+  "warc_digest": "HECQYUITFJ6B55E6EPCVMYINI4JMLQTL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1b1872f19645274da65b94b7672b2bb5329aaf074015b8e1fb336d233b292f66",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-list-procedures-exchange-2013-help-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

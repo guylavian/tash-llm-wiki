@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/appendix-m--document-links-and-recommended-reading",
+  "domain": "active-directory",
+  "title": "Appendix M - Document Links and Recommended Reading | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413030343",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908720.29/warc/CC-MAIN-20260413010038-20260413040038-00591.warc.gz",
+  "warc_digest": "R6IWZ3IDGT6SAEYWXQ7CSLTXNM5JR7KP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ebcb8c06a99719d31e0aded6bb783fe5aeac870882e4b568e8c12429935b8f8a",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-appendix-m-document-links-and-recommended-reading.md",
+  "harvested": "2026-08-10"
+}

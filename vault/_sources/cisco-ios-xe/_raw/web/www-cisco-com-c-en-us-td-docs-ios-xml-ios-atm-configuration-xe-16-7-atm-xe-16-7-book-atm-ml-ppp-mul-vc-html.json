@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-7/atm-xe-16-7-book/atm-ml-ppp-mul-vc.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.7.x - ATM Multilink PPP Support on Multiple VCs [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718083553",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951994.33/warc/CC-MAIN-20260718080335-20260718110335-00714.warc.gz",
+  "warc_digest": "BR4PXVPR4446LFRGQQ3IN4NSWVMCLXLD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "bc9b995a95f677f390fd3763fb575a3a0d688dd3343f69b868df92b32674ae9d",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-7-atm-xe-16-7-book-atm-ml-ppp-mul-vc-html.md",
+  "harvested": "2026-08-10"
+}

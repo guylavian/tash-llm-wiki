@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-08930EDF-C0BE-435C-A9EC-CA1303A9AA30.html",
+  "domain": "vmware-nsx",
+  "title": "Configure Guest Inter-VLAN Routing",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-12-03",
+  "captured_ts": "20221203225741",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZXODXAYRGVZH42RWW65FW4KEE44VFGHT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e0cd76b76593aadcfc7b781f5a5cefa5d851e926e7e7720df454cfdfd74537d6",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-08930edf-c0be-435c-a9ec-ca1303a9aa30-html.md",
+  "harvested": "2026-08-10"
+}

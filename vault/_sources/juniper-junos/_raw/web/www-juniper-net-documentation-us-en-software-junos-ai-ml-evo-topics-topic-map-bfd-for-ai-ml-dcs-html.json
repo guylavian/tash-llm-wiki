@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/bfd-for-ai-ml-dcs.html",
+  "domain": "juniper-junos",
+  "title": "BFD for AI-ML Data Centers | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-10",
+  "captured_ts": "20260410125023",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908371.10/warc/CC-MAIN-20260410112043-20260410142043-00243.warc.gz",
+  "warc_digest": "7PPGT4TSP5CYHXACB3EWWPAB3CK5SOBR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "629ef6c5cfbfa80eb37afd12b73ab9b08f24ba45c293bebaa93403d7012dd275",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-bfd-for-ai-ml-dcs-html.md",
+  "harvested": "2026-08-10"
+}

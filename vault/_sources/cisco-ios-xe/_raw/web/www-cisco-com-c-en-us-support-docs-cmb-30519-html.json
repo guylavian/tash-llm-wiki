@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cmb/30519.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Applied Mitigation Bulletin: Microsoft Security Bulletin Release for September 2013 - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419055304",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00419.warc.gz",
+  "warc_digest": "UH3PG6ZEFFR3F3VGHFB27MLDOUBKSSHV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "20b626066da87b42632bfcb0d05deb56efd0bf2ac285ba17b15a932dd54682c1",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cmb-30519-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/1.11/Avi-Kubernetes-Operator-Guide/GUID-1116B964-CB1B-4BBE-A559-A9790C44BA85.html",
+  "domain": "vmware-nsx",
+  "title": "Setting up Routing Rules using CRDs",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218100848",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "34EVXNRWMCE7M4JMO5WS3Y5NP5GCTCCX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ee4c38beb042564a24b6452134d4b3847ee3504b8bd88e9cd54abf54c57cd027",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-1-11-avi-kubernetes-operator-guide-guid-1116b964-cb1b-4bbe-09850a58.md",
+  "harvested": "2026-08-10"
+}

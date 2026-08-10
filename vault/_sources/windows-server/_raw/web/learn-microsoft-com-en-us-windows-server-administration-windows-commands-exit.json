@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/exit",
+  "domain": "windows-server",
+  "title": "exit | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210222244",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506119.32/warc/CC-MAIN-20260210200815-20260210230815-00367.warc.gz",
+  "warc_digest": "OWNGBMO3NWPMJXV5UWDQNJEEOWAMKHPP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4b0786855acbc762d062a8e6de1e67fe9ad598cd27f2d4ad4bce5882e7da0525",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-exit.md",
+  "harvested": "2026-08-10"
+}

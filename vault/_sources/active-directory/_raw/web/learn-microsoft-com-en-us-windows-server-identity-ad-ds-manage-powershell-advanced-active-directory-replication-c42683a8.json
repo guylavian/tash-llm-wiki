@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/powershell/advanced-active-directory-replication-and-topology-management-using-windows-powershell--level-200-",
+  "domain": "active-directory",
+  "title": "Advanced Active Directory Replication and Topology Management Using Windows PowerShell (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510123739",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377288.18/warc/CC-MAIN-20260510102809-20260510132809-00509.warc.gz",
+  "warc_digest": "22TK6UGSAFHXSLASQSG354ZXEFOL2JAI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8e3ba66b326697c0ffd8b83416509e6eea32dbc4b9fbf95483bcb462ee56fdff",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-powershell-advanced-active-directory-replication-c42683a8.md",
+  "harvested": "2026-08-10"
+}

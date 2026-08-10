@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5access-chromeos-1-0-0/c_edge_client_chapter_title_addl_config_info.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Additional Access Policy Manager Configuration Information",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026210403",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ASMSLUS4SGMDFSOIDQMPK7W66T53ARHI",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e65cf15d63aea9e4e2d9f322e7cc071c5c2917e9b69df7234e64945f33a593fe",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5access-chromeos-1-0-0-c-edge-client-chapter-title-addl-config-info-html.md",
+  "harvested": "2026-08-10"
+}

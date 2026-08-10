@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/6-5/automation-sdks-programming-guide.html",
+  "domain": "vmware-vsphere",
+  "title": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/6-5/automation-sdks-programming-guide.html",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-02-05",
+  "captured_ts": "20260205132514",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MZLEPX2RLLADUOB2ZAC67JKOVB7ETMHR",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "42d9ab411ed42744dc3379771dbe73a286277f19a78063d73cc6bc8c11581eb2",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-6-5-automation-sdks-programming-guide-html.md",
+  "harvested": "2026-08-10"
+}

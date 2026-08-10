@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/113431",
+  "domain": "checkpoint",
+  "title": "SandBlast Agent Remediation Manager for Administrators",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311105615",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5ADT6QKHTLJVG3AULKW6HVSU7EX5LBTF",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "24b70546269bb7ae264ae3cab5d0bb3a0b8dc3c6b76192e6473cb7ca0688bf04",
+  "body_file": "support-checkpoint-com-results-download-113431.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_the_cifs_ao.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting the CIFS AO - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615080444",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573310.71/warc/CC-MAIN-20260615071330-20260615101330-00654.warc.gz",
+  "warc_digest": "LAQ3JBKPSWK2H3K223ZUKDY3WXBNBESL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5f75003b577aacea0ea6d47e85c26dbf2aea6df27caedd810b749694d265a269",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-3673fb27.md",
+  "harvested": "2026-08-10"
+}

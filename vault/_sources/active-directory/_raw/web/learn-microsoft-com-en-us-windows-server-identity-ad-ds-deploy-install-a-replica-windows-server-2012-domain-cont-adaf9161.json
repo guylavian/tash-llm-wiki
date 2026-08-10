@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-replica-windows-server-2012-domain-controller-in-an-existing-domain--level-200-",
+  "domain": "active-directory",
+  "title": "Install a Replica Windows Server 2012 Domain Controller in an Existing Domain (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515020418",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "D2ZDG4DNFV3BWOEIHRETKH7DVW5FZ6AL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "706c49a8ed8f4af5472130a78bbd1690fc910440dab331f1afaaa43f461ec559",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-a-replica-windows-server-2012-domain-cont-adaf9161.md",
+  "harvested": "2026-08-10"
+}

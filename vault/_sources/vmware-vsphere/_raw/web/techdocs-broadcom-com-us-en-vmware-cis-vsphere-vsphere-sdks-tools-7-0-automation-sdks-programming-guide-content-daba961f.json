@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/7-0/automation-sdks-programming-guide/content-library-service/content-library-support-for-ovf-and-ova-packages/working-with-ovf-and-ova-templates-in-a-content-library/upload-an-ovf-or-ova-package-to-a-library-from-a-local-file-system/python-example-of-uploading-an-ova-package-to-a-library-item.html",
+  "domain": "vmware-vsphere",
+  "title": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/7-0/automation-sdks-programming-guide/content-library-service/content-library-support-for-ovf-and-ova-packages/working-with-ovf-and-ova-templates-in-a-content-library/upload-an-ovf-or-ova-package-to-a-library-from-a-local-file-system/python-example-of-uploading-an-ova-package-to-a-library-item.html",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722172031",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PVHCJ3ITQQCA2CBAN3RPDRSAEHIGJM45",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "98cf641f0a60d1de6f2ad3aaec03831a04b1ccc82a688432bb09ad7e78454ce4",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-7-0-automation-sdks-programming-guide-content-daba961f.md",
+  "harvested": "2026-08-10"
+}

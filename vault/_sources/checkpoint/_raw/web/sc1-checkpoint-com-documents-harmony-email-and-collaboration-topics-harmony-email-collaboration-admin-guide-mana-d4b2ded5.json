@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Managing-Security-Events/User-Reported-Phishing-Emails.htm",
+  "domain": "checkpoint",
+  "title": "Automatic Ingestion of End User Reports",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419044142",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00941.warc.gz",
+  "warc_digest": "QN7LZTVN5OXVSKTO3BE25PJEVOZQ6NVT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3811d0fec9fc5d3d4e64a29f46331952bd1454a33864d1542e53b133c8eec675",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-mana-d4b2ded5.md",
+  "harvested": "2026-08-10"
+}

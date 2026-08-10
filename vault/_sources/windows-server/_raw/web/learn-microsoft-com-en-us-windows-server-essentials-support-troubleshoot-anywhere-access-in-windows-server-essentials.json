@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-anywhere-access-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-anywhere-access-in-windows-server-essentials",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2022-09-29",
+  "captured_ts": "20220929183904",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OKUR4QGH5H4HQQJVTYQILMQRQOZAVPDK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9abf48b1cdd42bb60900b9ac9fdb1066c67cd4c2b6ca490ce034cbac7372a4a9",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-anywhere-access-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

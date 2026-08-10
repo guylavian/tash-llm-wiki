@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-upf.html",
+  "domain": "juniper-junos",
+  "title": "User Plane Function | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617161218",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687864152.89/warc/CC-MAIN-20260617153138-20260617183138-00155.warc.gz",
+  "warc_digest": "GL3TLEBOLPIO7DOMOZN2AX3Q6LNUTSEQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ce82f4f1fb0c2a7ee844572ab41a314c0ab4372a72021e9ff6b1e01310b138bf",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-upf-html.md",
+  "harvested": "2026-08-10"
+}

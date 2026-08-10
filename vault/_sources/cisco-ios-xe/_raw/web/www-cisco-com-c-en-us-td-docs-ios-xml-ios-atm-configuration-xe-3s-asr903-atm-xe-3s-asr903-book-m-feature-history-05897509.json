@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-3s/asr903/atm-xe-3s-asr903-book/m-feature-history-atm-xe3s.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Release 3S (ASR 900 Series Routers) - Feature History [Cisco IOS XE 3S] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-14",
+  "captured_ts": "20260514112115",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GCM422CYSYZODMEDONGJF3QJRCCT6DNY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5f246408e7630a53f4b6bd103c7a6969476981c84ca2472401114aaedd12b9ac",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-3s-asr903-atm-xe-3s-asr903-book-m-feature-history-05897509.md",
+  "harvested": "2026-08-10"
+}

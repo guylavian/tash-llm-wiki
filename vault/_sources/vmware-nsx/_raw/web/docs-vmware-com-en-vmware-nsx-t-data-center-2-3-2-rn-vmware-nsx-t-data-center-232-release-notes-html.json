@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3.2/rn/VMware-NSX-T-Data-Center-232-Release-Notes.html",
+  "domain": "vmware-nsx",
+  "title": "VMware NSX Container Plug-in 2.3.2 Release Notes",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-20",
+  "captured_ts": "20220120172205",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2HDGQPMFGSDKGWTC5DMMLKJDCJJOQYRX",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "587ec96187dae0314721a002eebf6da80927342ba98363f6174e1bd27fb9ba19",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-3-2-rn-vmware-nsx-t-data-center-232-release-notes-html.md",
+  "harvested": "2026-08-10"
+}

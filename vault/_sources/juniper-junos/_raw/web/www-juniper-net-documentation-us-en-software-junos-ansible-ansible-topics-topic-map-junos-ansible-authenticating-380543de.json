@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-authenticating-users.html",
+  "domain": "juniper-junos",
+  "title": "Authenticate Users Executing Ansible Modules on Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306091556",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2W6OODES6UE2AVUILU3YIQU4GUWQCFIS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "55004cc837b16b5f0c3f4052c9b31f27715a5e9c1be2ab52530553a8a0a63c24",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-authenticating-380543de.md",
+  "harvested": "2026-08-10"
+}

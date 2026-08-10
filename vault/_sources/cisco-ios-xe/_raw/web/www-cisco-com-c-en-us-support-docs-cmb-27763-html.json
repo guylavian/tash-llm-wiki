@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cmb/27763.html",
+  "domain": "cisco-ios-xe",
+  "title": "Identifying and Mitigating Exploitation of the Cisco Unified IP Phone Local Kernel System Call Input Validation Vulnerability - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414030519",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908784.42/warc/CC-MAIN-20260414015447-20260414045447-00148.warc.gz",
+  "warc_digest": "QAGKP5YK4UJ7WNSIJJ6OFE7HGBGST7ZL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ad27323c4a6bcc25482bbd8837951140247df1680bc3ef4a9a58a50544cf748c",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cmb-27763-html.md",
+  "harvested": "2026-08-10"
+}

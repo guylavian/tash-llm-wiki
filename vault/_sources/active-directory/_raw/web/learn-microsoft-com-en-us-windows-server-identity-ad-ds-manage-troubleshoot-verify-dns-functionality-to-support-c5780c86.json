@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/verify-dns-functionality-to-support-directory-replication",
+  "domain": "active-directory",
+  "title": "Verify DNS Functionality to Support Directory Replication | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612055407",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572696.53/warc/CC-MAIN-20260612041041-20260612071041-00959.warc.gz",
+  "warc_digest": "P5OODEVICSMWNDOBUAFGDNOVGBQPPI35",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f29a5957597ffab589ae00df9806c34a9e4023f24808e6116fef422e34749dad",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-troubleshoot-verify-dns-functionality-to-support-c5780c86.md",
+  "harvested": "2026-08-10"
+}

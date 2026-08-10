@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk",
+  "domain": "windows-server",
+  "title": "chkdsk | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521042825",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377120.66/warc/CC-MAIN-20260521035034-20260521065034-00759.warc.gz",
+  "warc_digest": "D4AKOEK2D2JITDDF2EPB4M6OGS7SPTZS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "336b5e2d8caf1fc5b3c77c47f49469239e6eebc147bcd11900619b4ceae02575",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-chkdsk.md",
+  "harvested": "2026-08-10"
+}

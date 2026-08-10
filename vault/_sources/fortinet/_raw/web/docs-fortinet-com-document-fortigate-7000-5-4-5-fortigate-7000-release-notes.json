@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-7000/5.4.5/fortigate-7000-release-notes",
+  "domain": "fortinet",
+  "title": "FortiGate-7000 Release Notes | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-08-02",
+  "captured_ts": "20210802061227",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PDOWMTSSMLRSUHITFIJ4TW6B7N5DAJP5",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "43e70859a2b3cc678ba0dc6f63fb6eb6d19371f39ae780618aac2fdb9215898e",
+  "body_file": "docs-fortinet-com-document-fortigate-7000-5-4-5-fortigate-7000-release-notes.md",
+  "harvested": "2026-08-10"
+}

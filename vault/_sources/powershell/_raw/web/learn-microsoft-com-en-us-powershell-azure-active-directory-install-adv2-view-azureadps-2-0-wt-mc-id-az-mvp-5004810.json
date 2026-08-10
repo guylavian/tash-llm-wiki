@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/install-adv2?view=azureadps-2.0&WT.mc_id=AZ-MVP-5004810",
+  "domain": "powershell",
+  "title": "Install AzureAD PowerShell for Graph | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713062521",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951636.54/warc/CC-MAIN-20260713053705-20260713083705-00234.warc.gz",
+  "warc_digest": "RPLIMY5TDB6KP3MJFRX6QNL2NSJCKQON",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4d57b1ea7c510004322d3654a830dda120b5a2359214d02692ad52108b9b6219",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-install-adv2-view-azureadps-2-0-wt-mc-id-az-mvp-5004810.md",
+  "harvested": "2026-08-10"
+}

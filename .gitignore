@@ -65,3 +65,24 @@ log/
 # ...EXCEPT the committed eval goldens, which happen to use the .out extension and are
 # asserted byte-identical by _meta/tests/selftest.py. Never ignore these.
 !_meta/eval/*.out
+# CI scratch — L0 writes its eval report here; the durable record is BASELINE.md
+_meta/eval/*.report.txt
+
+# Terraform — state, provider binaries and FILLED tfvars (they name accounts and CIDRs).
+# example.tfvars is the committed template; anything else is an operator's real environment.
+_meta/deploy/terraform/.terraform/
+_meta/deploy/terraform/*.tfstate*
+_meta/deploy/terraform/*.tfvars
+!_meta/deploy/terraform/example.tfvars
+_meta/specs/DEPLOY-INPUTS.local.md
+
+# Overnight session bookkeeping — status/resume anchors, not content
+OVERNIGHT-STATUS.md
+OVERNIGHT-REPORT.md
+
+# UI build outputs. dist/ is rebuilt by `npm run build` and baked into the image at
+# docker build time; node_modules is never content.
+_meta/ui/node_modules/
+_meta/ui/dist/
+_meta/ui/test/.toStrip.generated.mjs
+_meta/ui/test/.console.generated.mjs

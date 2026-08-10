@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-intranet-and-team-sites",
+  "domain": "sharepoint",
+  "title": "Test Lab Guide Configure intranet and team sites for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315083319",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687548524.64/warc/CC-MAIN-20260315072004-20260315102004-00209.warc.gz",
+  "warc_digest": "ECLK2JFBREDEEZX3LDWEVEXY3TTWYI2D",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b5af90fcbb70894b18c03304bfa7c17d9875c989227b6db16db5e53100e8a697",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-intranet-and-team-sites.md",
+  "harvested": "2026-08-10"
+}

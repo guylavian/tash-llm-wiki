@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diantz",
+  "domain": "windows-server",
+  "title": "diantz | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719084210",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952076.41/warc/CC-MAIN-20260719083842-20260719113842-00177.warc.gz",
+  "warc_digest": "H4LPLZXFHUYWDQUYF5NX25R3HQUCCHRE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7b36f2045d89e593a4144f482f451f92efcb398e349d083dfc5a32fbaccf12bb",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-diantz.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-computer-monitoring-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Troubleshoot computer monitoring in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2022-10-06",
+  "captured_ts": "20221006051042",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YK6RMNOSNDZ4BO3XVJMZ7GV3SHUCMRBQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "754bccdf0d4455b5594c6891367186d6b454e45a40497d814468ec6ec8b0cbc5",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-computer-monitoring-in-windows-server-e-c84289f1.md",
+  "harvested": "2026-08-10"
+}

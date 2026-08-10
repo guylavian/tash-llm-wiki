@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Windows-server/identity/ad-ds/manage/component-updates/introduction",
+  "domain": "active-directory",
+  "title": "Introduction | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-12-06",
+  "captured_ts": "20221206142651",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HMBE2TEBXMVIHB3E2CCQT2FNUISQWHK2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f62a0529fc8fe4bcb03b7dc59d33fa4539b43745763d2a22e285fe9f1c22279b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-component-updates-introduction.md",
+  "harvested": "2026-08-10"
+}

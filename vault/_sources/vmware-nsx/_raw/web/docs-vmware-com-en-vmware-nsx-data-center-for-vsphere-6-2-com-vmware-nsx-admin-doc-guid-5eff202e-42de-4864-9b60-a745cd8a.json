@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-5EFF202E-42DE-4864-9B60-C5FF280457F6.html",
+  "domain": "vmware-nsx",
+  "title": "Transport Zones",
+  "label": "VMware NSX documentation",
+  "captured": "2021-12-06",
+  "captured_ts": "20211206124403",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QTWQ6PWZ2Q25PR6C727ZV4LNLATWHI2T",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "34f82bc261260f918f54d5c42d7873e6f7741b337d3e4a69def9b28a88504f78",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-5eff202e-42de-4864-9b60-a745cd8a.md",
+  "harvested": "2026-08-10"
+}

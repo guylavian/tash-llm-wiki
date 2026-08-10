@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Managing-Quarantine/admin-quarantine-release.htm",
+  "domain": "checkpoint",
+  "title": "Admin Quarantine Release Process",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610131448",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00773.warc.gz",
+  "warc_digest": "SLEX373VTVA5MFMIU7G6J356DKJKO73E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c9f012f4aeed085ef53aa4b8bd4f1766c3309cc22177ab095523525983fbdcf2",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-mana-24bab54a.md",
+  "harvested": "2026-08-10"
+}

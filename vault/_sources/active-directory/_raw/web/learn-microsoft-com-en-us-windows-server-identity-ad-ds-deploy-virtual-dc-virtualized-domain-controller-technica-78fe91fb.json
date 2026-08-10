@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/virtual-dc/virtualized-domain-controller-technical-reference--level-300-",
+  "domain": "active-directory",
+  "title": "Virtualized Domain Controller Technical Reference (Level 300) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216203308",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395507998.82/warc/CC-MAIN-20260216192700-20260216222700-00348.warc.gz",
+  "warc_digest": "T7QK4Q3QQPRFTIXFDJH3A4OTVZEHCPPJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3da990c074af6fa994506f262b746cbe9164909e3cedbbb682230ec561d40749",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-virtual-dc-virtualized-domain-controller-technica-78fe91fb.md",
+  "harvested": "2026-08-10"
+}

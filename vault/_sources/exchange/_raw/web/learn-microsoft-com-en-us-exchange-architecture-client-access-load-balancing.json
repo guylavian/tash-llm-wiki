@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/load-balancing",
+  "domain": "exchange",
+  "title": "Load balancing in Exchange Server | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610224053",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572588.43/warc/CC-MAIN-20260610204624-20260610234624-00328.warc.gz",
+  "warc_digest": "WD2YHHAA2JS25MMSADEH6DKNIPOTTDIC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "65ae74ee9d17974260b63069e8882bcf6f43ab0aabda976be8a317d56399a62e",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-load-balancing.md",
+  "harvested": "2026-08-10"
+}

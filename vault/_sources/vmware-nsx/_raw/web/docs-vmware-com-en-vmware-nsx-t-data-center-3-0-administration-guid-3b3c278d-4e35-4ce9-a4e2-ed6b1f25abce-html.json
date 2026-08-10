@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-3B3C278D-4E35-4CE9-A4E2-ED6B1F25ABCE.html",
+  "domain": "vmware-nsx",
+  "title": "Manage a Firewall Exclusion List",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219010613",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ODZOJZGM2Y4MYZL7J334FZW7P5XXTG4B",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a7a237bb590eed027121c259197315f1cd91188daa51b31ecac7657b3e83f835",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-3b3c278d-4e35-4ce9-a4e2-ed6b1f25abce-html.md",
+  "harvested": "2026-08-10"
+}

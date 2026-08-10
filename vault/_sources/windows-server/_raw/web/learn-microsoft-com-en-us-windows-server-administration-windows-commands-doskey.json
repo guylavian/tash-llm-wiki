@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/doskey",
+  "domain": "windows-server",
+  "title": "doskey | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513023626",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377557.42/warc/CC-MAIN-20260512235458-20260513025458-00192.warc.gz",
+  "warc_digest": "WYA7RHMV54ZB5VBGPH65VCMPPICPSLNH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fd833ec7fa76c7d0f4317f22f52a50e3d38a2e0c44861411ab338644bb4e4309",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-doskey.md",
+  "harvested": "2026-08-10"
+}

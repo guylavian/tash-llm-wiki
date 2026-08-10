@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/backup-and-recovery-overview",
+  "domain": "sharepoint",
+  "title": "Overview of backup and recovery in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214122202",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506458.56/warc/CC-MAIN-20260214093615-20260214123615-00520.warc.gz",
+  "warc_digest": "TDGODBDUKKE6C565YNPSAIOOA6OWCYCF",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dbfc7d762c1634a3ae8fb8a81e38b4d07157373c185080a0ce6b2773be30be1d",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-backup-and-recovery-overview.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/topic-map/junos-puppet-apply-group.html",
+  "domain": "juniper-junos",
+  "title": "Puppet for Junos OS apply_group Defined Resource Type | Puppet for Junos OS current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2022-12-08",
+  "captured_ts": "20221208163231",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZEOM6HOZEHRZYQMIA3QA7Y4QFKS2Y343",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b111bbbf73e9957a2e781d0619da49bc03e3e1355081fe9fa9cf4c758f099fd8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-topic-map-junos-puppet-apply-group-html.md",
+  "harvested": "2026-08-10"
+}

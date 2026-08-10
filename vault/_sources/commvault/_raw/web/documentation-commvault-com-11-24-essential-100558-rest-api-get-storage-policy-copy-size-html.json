@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100558_rest_api_get_storage_policy_copy_size.html",
+  "domain": "commvault",
+  "title": "REST API - GET Storage Policy Copy Size",
+  "label": "Commvault product documentation",
+  "captured": "2023-11-29",
+  "captured_ts": "20231129130038",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YO26WGBD3MOXHOM2K3DFBRZM5GMKEUT6",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "57b79790e81ad8b4ca1d40b6c8a0b7cd190c771ee051ae63749b6010919686d8",
+  "body_file": "documentation-commvault-com-11-24-essential-100558-rest-api-get-storage-policy-copy-size-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/overview?preserve_view=true&view=azureadps-1.0",
+  "domain": "powershell",
+  "title": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/overview?preserve_view=true&view=azureadps-1.0",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-03-06",
+  "captured_ts": "20250306115258",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XNXAWIRZEGRSDEU7M5PW35AYXKOZJGL7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1eae1ae7f35b33485dbb22bf80af938369385b77a50ce86f018f4f5ee184c89a",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-overview-preserve-view-true-view-azureadps-1-0.md",
+  "harvested": "2026-08-10"
+}

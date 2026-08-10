@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/security-xlat-alg-traffic-support-understanding.html",
+  "domain": "juniper-junos",
+  "title": "Understanding 464XLAT ALG Traffic Support | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-16",
+  "captured_ts": "20260616125729",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687859770.73/warc/CC-MAIN-20260616112149-20260616142149-00286.warc.gz",
+  "warc_digest": "EPUR5UDPMIBOZ2ZOFDWTVZKMQLWLPP42",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e3cc325d666676a10f7f7e5e67f53aae8cb874ad9a8822e8b620d66c6e1b1939",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-security-xlat-alg-traffic-support-understa-cac3272c.md",
+  "harvested": "2026-08-10"
+}

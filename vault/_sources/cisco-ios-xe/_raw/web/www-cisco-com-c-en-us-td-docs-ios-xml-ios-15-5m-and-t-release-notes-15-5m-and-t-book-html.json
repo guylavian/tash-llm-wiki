@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-5m-and-t/release/notes/15-5m-and-t-book.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cross Platform Release Notes for Cisco IOS Release 15.5M&T - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513201507",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6CADL37IFR4Q2R5HKLYGLVNSQ5ODBCAC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "28e98e5cb57385a0a2550f7b0275bc7078cfd1f19ca1615f9223a7732ab42ba1",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-5m-and-t-release-notes-15-5m-and-t-book-html.md",
+  "harvested": "2026-08-10"
+}

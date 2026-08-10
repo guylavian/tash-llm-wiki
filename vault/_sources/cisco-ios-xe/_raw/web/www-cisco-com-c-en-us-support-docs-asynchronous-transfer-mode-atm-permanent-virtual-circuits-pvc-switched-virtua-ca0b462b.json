@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/permanent-virtual-circuits-pvc-switched-virtual-circuits-svc/10435-d3e3-tshoot.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshooting Line Problems and Errors on DS-3 and E3 ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511212305",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2ENTRQGIYZJ76B7FHXAGRNR22VLIPR2Y",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "dc10955883c5ced6d7f7f5fb99c6b9d76323a3baec1b0568c0e92d5e8b8ef244",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-permanent-virtual-circuits-pvc-switched-virtua-ca0b462b.md",
+  "harvested": "2026-08-10"
+}

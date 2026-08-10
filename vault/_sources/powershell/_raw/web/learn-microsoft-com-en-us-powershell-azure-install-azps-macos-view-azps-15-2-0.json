@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/install-azps-macos?view=azps-15.2.0",
+  "domain": "powershell",
+  "title": "Install Azure PowerShell on macOS | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209220035",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506012.47/warc/CC-MAIN-20260209194113-20260209224113-00415.warc.gz",
+  "warc_digest": "4NCCMEPEQ4ZWR3W35K3C5URLIN4FBVVP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "141fad6a0403d6e1a9e10b184e5d5ee7a0d86b242eacab7771ac729cc511ffdd",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-install-azps-macos-view-azps-15-2-0.md",
+  "harvested": "2026-08-10"
+}

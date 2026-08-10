@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/windows-server/administration/overview",
+  "domain": "windows-server",
+  "title": "Windows Server management overview | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-05-11",
+  "captured_ts": "20230511222342",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IAPI6SFKWK45LJFP5UFSPTDR3VBDTGVN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9472cda52a72b825f5d157b7e11ea6f3e81cd69f240d585cd70a9138712fe335",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-overview.md",
+  "harvested": "2026-08-10"
+}

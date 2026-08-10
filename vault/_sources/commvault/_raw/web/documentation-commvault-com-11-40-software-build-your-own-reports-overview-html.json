@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/build_your_own_reports_overview.html",
+  "domain": "commvault",
+  "title": "Build Your Own Reports Overview",
+  "label": "Commvault product documentation",
+  "captured": "2026-04-08",
+  "captured_ts": "20260408112806",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4BBRGMI7PJOA3XGVWHVJC7OTKCIH44HG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c3901f550a00538aa8a764e067ee65352d2d16730f520c881871ddde894fd055",
+  "body_file": "documentation-commvault-com-11-40-software-build-your-own-reports-overview-html.md",
+  "harvested": "2026-08-10"
+}

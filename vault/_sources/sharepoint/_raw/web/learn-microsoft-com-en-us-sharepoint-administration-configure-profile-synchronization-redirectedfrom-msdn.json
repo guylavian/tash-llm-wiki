@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-profile-synchronization?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Synchronize user and group profiles in SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720222034",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664238611.86/warc/CC-MAIN-20260720212324-20260721002324-00534.warc.gz",
+  "warc_digest": "NI7YGZFGSYBOCWVVV7TC7NJXJUNN6V64",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "db384f7c30ea3ccefab0ecef4e6e4e0bdaabe58b06daca838551b2a58db08fc7",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-profile-synchronization-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114186",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 CloudGuard Security Management for Oracle Private Cloud Appliance",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618113939",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866113.84/warc/CC-MAIN-20260618101702-20260618131702-00284.warc.gz",
+  "warc_digest": "L7PY3SUUJEQEF5GAUURON2B2TEMICWQA",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a23d483f41642cc2bc2faad95d4ccc0e88c869a1805256a93690e3627d48f08d",
+  "body_file": "support-checkpoint-com-results-download-114186.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-90123270-854B-4AC3-B067-5A9685443E1C.html",
+  "domain": "vmware-nsx",
+  "title": "Single Role for All Tenants",
+  "label": "VMware NSX documentation",
+  "captured": "2022-07-07",
+  "captured_ts": "20220707143927",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7DYCDJSR2MB6I4VFH7CJ437OP5KQK5EV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8d10216fd1576f999422f6dab2aa0cc02974a3daa6e5eca976400f75f54bc90a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-90123270-854b-4ac3-b067-5a-0991a36d.md",
+  "harvested": "2026-08-10"
+}

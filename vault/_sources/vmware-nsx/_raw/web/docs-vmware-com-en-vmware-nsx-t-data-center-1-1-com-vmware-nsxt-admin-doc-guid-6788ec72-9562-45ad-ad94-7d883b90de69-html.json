@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-6788EC72-9562-45AD-AD94-7D883B90DE69.html",
+  "domain": "vmware-nsx",
+  "title": "NSX Manager",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-09",
+  "captured_ts": "20210509025723",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XSPBL7CD5O26TVHLRKW4MR4KWORTUFQS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "478b468264e5e2a8f8ab80f00ff9fb63676098cd0e80a22cfe258afb16685124",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-6788ec72-9562-45ad-ad94-7d883b90de69-html.md",
+  "harvested": "2026-08-10"
+}

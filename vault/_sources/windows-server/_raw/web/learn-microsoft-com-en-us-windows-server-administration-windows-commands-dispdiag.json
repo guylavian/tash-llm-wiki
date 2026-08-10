@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dispdiag",
+  "domain": "windows-server",
+  "title": "dispdiag | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613053721",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572803.65/warc/CC-MAIN-20260613051426-20260613081426-00478.warc.gz",
+  "warc_digest": "A6X5M6KHYZV65DVVW2MPLQMP7FZLPFJA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c39d89c8aaeeaf04776968efa6c5a26aa79e6b47779b6034e63ed7b64f9e30ba",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-dispdiag.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-salt/salt-developer/topics/example/junos-salt-device-configuring.html",
+  "domain": "juniper-junos",
+  "title": "Example: Using Salt to Configure Devices Running Junos OS | Salt for Junos OS Developer Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-11-30",
+  "captured_ts": "20211130234001",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "POYW4OSPWNK6RYIPAJW4RNGYX5YVZBZS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "646490d9cf89094d98a7f531007f8ce506f6feccc8fe123cef7cca2df8b41b04",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-salt-salt-developer-topics-example-junos-salt-device-configuring-html.md",
+  "harvested": "2026-08-10"
+}

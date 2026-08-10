@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Getting-Started/Getting-started-with-CloudGuard.htm",
+  "domain": "checkpoint",
+  "title": "Getting Started with CloudGuard",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417091943",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00567.warc.gz",
+  "warc_digest": "KEL44ABXAMWL7TYX7AOPDWYPFHIHOZI4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f937902760e181bc3183bcb36808880a3a85cccfbc149f3010d4bce2a90ae470",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-getting-started-getting-started-with-cloudguard-htm.md",
+  "harvested": "2026-08-10"
+}

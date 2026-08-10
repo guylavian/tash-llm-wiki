@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/high_availability.html",
+  "domain": "openshift",
+  "title": "High Availability | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-06-20",
+  "captured_ts": "20210620074324",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6F5X4YZENNPNVUZO3FDGCE5RARIWC75X",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4275fbb406155bd54e9ba8cae7a94c4055c44536d09fc7527be986ca2f5d083c",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-high-availability-html.md",
+  "harvested": "2026-08-10"
+}

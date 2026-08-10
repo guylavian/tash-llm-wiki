@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/get-started/creating-windows-embedded-applications",
+  "domain": "sccm",
+  "title": "Create Windows Embedded applications - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-10-07",
+  "captured_ts": "20221007164237",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RPP4XC6PJ7HM4PIP5HNSIZCBLZH4WHT3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9fb820e8ca911ca0aae501e920db3c785813ae1462791eb0ce9a5d113f783f43",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-get-started-creating-windows-embedded-applications.md",
+  "harvested": "2026-08-10"
+}

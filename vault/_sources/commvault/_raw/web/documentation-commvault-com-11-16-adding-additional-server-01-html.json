@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_additional_server_01.html",
+  "domain": "commvault",
+  "title": "Adding an Additional Server",
+  "label": "Commvault product documentation",
+  "captured": "2024-05-22",
+  "captured_ts": "20240522225701",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZETKW53RH3JQBQJC3GIL47RZE4456IRS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "df8e8c403f13e1ff710ce1729957379d7c08c3f3a5ab799e87394615009600b6",
+  "body_file": "documentation-commvault-com-11-16-adding-additional-server-01-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.12/fortigate-6000-handbook/539085",
+  "domain": "fortinet",
+  "title": "Interface groups and changing data interface speeds | FortiGate-6000 5.6.12 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2023-09-22",
+  "captured_ts": "20230922062132",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3RNPMZQGZTK3JQWMFN7UNYW2JX5W25BB",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1f1e89a1cb38710d116faa2e864e009726abe0e41c7f989a4f8faa3d77ff07c2",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-12-fortigate-6000-handbook-539085.md",
+  "harvested": "2026-08-10"
+}

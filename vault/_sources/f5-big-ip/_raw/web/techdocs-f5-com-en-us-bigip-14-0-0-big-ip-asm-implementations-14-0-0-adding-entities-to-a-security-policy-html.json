@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/adding-entities-to-a-security-policy.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Adding Entities to a Security Policy",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507151909",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JNMKSHDWYMKX6MGURWAMLZJQJZUKLBMO",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9d33948a0c3c43e5ea2efdb205b6a8e7e6b9739872c3d8ecebc7cac1c6c39b5c",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-adding-entities-to-a-security-policy-html.md",
+  "harvested": "2026-08-10"
+}

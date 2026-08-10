@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/",
+  "domain": "windows-server",
+  "title": "Performance Tuning Hyper-V Servers | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511020835",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377336.64/warc/CC-MAIN-20260511014922-20260511044922-00188.warc.gz",
+  "warc_digest": "FHZ4VNYLGDGLLC2IR3BG7XD73KRD32DL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "16dc4fdde64addd39565a7aac4b3bce6f277d7f381343e874afd498f1d409bf2",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server.md",
+  "harvested": "2026-08-10"
+}

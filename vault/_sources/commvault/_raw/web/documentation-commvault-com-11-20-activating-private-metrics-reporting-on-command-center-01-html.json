@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/activating_private_metrics_reporting_on_command_center_01.html",
+  "domain": "commvault",
+  "title": "Activating Private Metrics Reporting on the Command Center",
+  "label": "Commvault product documentation",
+  "captured": "2025-05-12",
+  "captured_ts": "20250512014715",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M2IMHBP7TI2ZSFXEX5JFUXXMPKXI5JQP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2bbba205ba4d43851522970685a38e8198e48c8a5aa9ddaf8f47a7938e3c3fb2",
+  "body_file": "documentation-commvault-com-11-20-activating-private-metrics-reporting-on-command-center-01-html.md",
+  "harvested": "2026-08-10"
+}

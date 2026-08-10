@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-C15C7063-09F6-4C86-8A34-04D350F0D0D4.html",
+  "domain": "vmware-vsphere",
+  "title": "Enable the vSphere Bitfusion Client",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-02-25",
+  "captured_ts": "20210225224423",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JQAS434SW5ZTPHSPBOJAT2XJUQ6LNEUA",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "946cf8c9c3f8a4c20cac445cfaca81a22f0d3d9b22de9fa5c528d9adb066e183",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-install-guide-guid-c15c7063-09f6-4c86-8a34-04d350f0d0d4-html.md",
+  "harvested": "2026-08-10"
+}

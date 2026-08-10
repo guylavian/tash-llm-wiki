@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_firewalls_and_packet_filters/index",
+  "domain": "rhel",
+  "title": "Configuring firewalls and packet filters Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425210948",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SR63W5OFZVKF26O4ZTRSW4TSTFTBFWY2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "047a1ba6ae53bf296b2ac5711402bcc527a264ad5edcd3bbeb4b8e9338e52c7f",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-firewalls-and-packet-fi-29da0917.md",
+  "harvested": "2026-08-10"
+}

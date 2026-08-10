@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-1409548E-C26E-4AAE-9B6F-CFDCC6798175.html",
+  "domain": "vmware-nsx",
+  "title": "DHCP",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-06",
+  "captured_ts": "20241206212504",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "435WXV4PM6ZUD6R7KZ2ZIYWA6LZUTX2A",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "39bf9708edda501c79feef6699355ca28abc30b76a006c427682d9c8fae0f265",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-1409548e-c26e-4aae-9b6f-cfdcc6798175-html.md",
+  "harvested": "2026-08-10"
+}

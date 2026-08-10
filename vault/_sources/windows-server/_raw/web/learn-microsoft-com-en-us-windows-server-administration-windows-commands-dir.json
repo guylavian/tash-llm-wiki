@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dir",
+  "domain": "windows-server",
+  "title": "dir | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411075343",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908568.25/warc/CC-MAIN-20260411071803-20260411101803-00244.warc.gz",
+  "warc_digest": "UN2JUURQFBDNPUHAYCL3QXGBDXIXD5VD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ae3c3ac70b197eb6680e9fab0f3ca2868a0e98bd49d4af0829dc6e4b928b908f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-dir.md",
+  "harvested": "2026-08-10"
+}

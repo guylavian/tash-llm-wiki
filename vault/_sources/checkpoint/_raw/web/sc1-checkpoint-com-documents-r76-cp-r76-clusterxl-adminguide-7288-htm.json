@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_ClusterXL_AdminGuide/7288.htm",
+  "domain": "checkpoint",
+  "title": "Synchronizing Connection Information Across the Cluster",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-10-31",
+  "captured_ts": "20231031185121",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4TE2RCXHAD7QFGCH77BMFFFPURIQGPUJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e5cee2c46f9190d81a35917b579a5af4ba6b9a6dfc78292385baf8f38c2152ad",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-clusterxl-adminguide-7288-htm.md",
+  "harvested": "2026-08-10"
+}

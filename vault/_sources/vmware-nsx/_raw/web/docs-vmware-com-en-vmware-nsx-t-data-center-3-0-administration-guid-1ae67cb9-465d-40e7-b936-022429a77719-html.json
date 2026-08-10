@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-1AE67CB9-465D-40E7-B936-022429A77719.html",
+  "domain": "vmware-nsx",
+  "title": "Create SLAAC and DAD Profiles for IPv6 Address Assignment",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011245",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "W7AYXM3ERVZ6ZCG3SZBGFPAZMPB2T57M",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "28465f628a8e20980723799d2c8c6c02c9d88f713666ac84f84f9415e821ab7d",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-1ae67cb9-465d-40e7-b936-022429a77719-html.md",
+  "harvested": "2026-08-10"
+}

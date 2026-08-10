@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-2C022ED8-075E-48F1-8F0C-648F038AF68A.html",
+  "domain": "vmware-nsx",
+  "title": "Working with Events and Alarms",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011215",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YHJY2OQJ4SZK5QXLLUPOSQBWB4DLFGIT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "346d6f325519c0a67b0e8ca0001895bf81e83b32d44efd17d07288f71d40f64a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-2c022ed8-075e-48f1-8f0c-648f038af68a-html.md",
+  "harvested": "2026-08-10"
+}

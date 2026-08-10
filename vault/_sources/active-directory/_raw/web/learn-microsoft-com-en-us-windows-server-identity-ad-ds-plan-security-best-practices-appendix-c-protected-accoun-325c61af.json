@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/appendix-c--protected-accounts-and-groups-in-active-directory",
+  "domain": "active-directory",
+  "title": "Appendix C - Protected Accounts and Groups in Active Directory | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417094524",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00245.warc.gz",
+  "warc_digest": "4YZEECALCWK775NOCU2GHCGVCKKPEGXL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f9d63e1b2774d814b969f90d224fd3b48d9ae084d3f0d92d41fe9f9a3f212c1c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-appendix-c-protected-accoun-325c61af.md",
+  "harvested": "2026-08-10"
+}

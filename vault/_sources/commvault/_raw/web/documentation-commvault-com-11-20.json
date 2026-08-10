@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/",
+  "domain": "commvault",
+  "title": "Documentation",
+  "label": "Commvault product documentation",
+  "captured": "2025-03-06",
+  "captured_ts": "20250306224242",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "42HB63ZURMAEFAGKDHEO3UNVNPH72VB6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d224c5f89b73a4bc21a2ba8a5aca8d9d0da9b4a84875c34303f2feebe2f9332a",
+  "body_file": "documentation-commvault-com-11-20.md",
+  "harvested": "2026-08-10"
+}

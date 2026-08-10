@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Managing-Quarantine/restore-from-quarantine.htm",
+  "domain": "checkpoint",
+  "title": "Requesting a Restore from Quarantine - End-User Experience",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610122333",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00073.warc.gz",
+  "warc_digest": "JV4ZHHNMNJHB4KHVV5CR4FRB45JI2X5I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f73b3b1f94421141233bc1a2f44efd384a993b1cf50594baf9937ee3781fc9a1",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-mana-c4683b44.md",
+  "harvested": "2026-08-10"
+}

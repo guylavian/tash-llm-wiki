@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/document-farm-configuration-settings",
+  "domain": "sharepoint",
+  "title": "Document farm configuration settings in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519232557",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376970.26/warc/CC-MAIN-20260519211040-20260520001040-00359.warc.gz",
+  "warc_digest": "AL7IM7D2IYMLR6T6W3GYBO5DLJGH7Y3I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8dc92308ee95b013c2ee80cf999f72d3b8d9eaa8b47497dbb7db95c56deffa26",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-document-farm-configuration-settings.md",
+  "harvested": "2026-08-10"
+}

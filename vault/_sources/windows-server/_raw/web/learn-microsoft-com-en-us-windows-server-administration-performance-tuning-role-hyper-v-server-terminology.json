@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/terminology",
+  "domain": "windows-server",
+  "title": "Hyper-V terminology | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214173448",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506470.30/warc/CC-MAIN-20260214154248-20260214184248-00999.warc.gz",
+  "warc_digest": "XY4D3DGQTEYBVAWKNJWAUV7KXCXKP5RK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6de2a00a4de60613706a4b444ac381711b20f7bfbc4388f9ed2a96057fb9bf06",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-terminology.md",
+  "harvested": "2026-08-10"
+}

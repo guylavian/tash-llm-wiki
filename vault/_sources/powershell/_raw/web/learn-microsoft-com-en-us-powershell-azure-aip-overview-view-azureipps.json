@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/aip/overview?view=azureipps",
+  "domain": "powershell",
+  "title": "Overview of PowerShell for information protection - Microsoft Learn | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-05-12",
+  "captured_ts": "20260512123653",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377458.28/warc/CC-MAIN-20260512114017-20260512144017-00793.warc.gz",
+  "warc_digest": "PR2ECTS724JGEDHGRIBCT746T5XIPV6O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9931897b357f4ad118ca9c17af033475ae1d7b56d0ca328a6f9ffc033d8b5847",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-aip-overview-view-azureipps.md",
+  "harvested": "2026-08-10"
+}

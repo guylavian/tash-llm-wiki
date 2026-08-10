@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/inactivity-tcp-timeout-edit-interfaces.html",
+  "domain": "juniper-junos",
+  "title": "inactivity-tcp-timeout | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721163914",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664244948.99/warc/CC-MAIN-20260721154245-20260721184245-00645.warc.gz",
+  "warc_digest": "4XWAHNMOPFBRNGBD2I2E7NL3P2VKAA52",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ce59b45036f2614c59566e1a955dfe5f1ea4e46bd13f90414fc8817519529140",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-inactivity-tcp-timeout-9fe908fe.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskshadow?ref=calnus.com",
+  "domain": "windows-server",
+  "title": "Diskshadow | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421180455",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806209265.68/warc/CC-MAIN-20260421154153-20260421184153-00748.warc.gz",
+  "warc_digest": "FUIO5ICEWZKOT7DGA6BU2AILFGQNWGIY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ebe2870b76ae3e65d111932ceda8f0aaaa9a2b84ffb83a307554fa48ba97f241",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-diskshadow-ref-calnus-com.md",
+  "harvested": "2026-08-10"
+}

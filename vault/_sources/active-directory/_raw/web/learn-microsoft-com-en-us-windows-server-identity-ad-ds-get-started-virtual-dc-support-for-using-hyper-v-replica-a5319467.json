@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/support-for-using-hyper-v-replica-for-virtualized-domain-controllers",
+  "domain": "active-directory",
+  "title": "Support for using Hyper-V Replica for virtualized domain controllers | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-10",
+  "captured_ts": "20260510145405",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377298.13/warc/CC-MAIN-20260510133223-20260510163223-00643.warc.gz",
+  "warc_digest": "C2CUUH7WJWCLZ6XLP6F6QFRKEFTQQYUU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9da06b1be13fc094281e600e406ad89a0a7fbe8d9e3d2d82bdcddb30460c1d67",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-get-started-virtual-dc-support-for-using-hyper-v-replica-a5319467.md",
+  "harvested": "2026-08-10"
+}

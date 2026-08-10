@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/smg/xe-16-10/b-sem-16-10-1/b-sem-16-10-1_chapter_0110.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Error Messages Guide For Access and Edge Routers, Cisco IOS XE Gibraltar 16.10.1 - SBC_MPS through TMQ [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-03-15",
+  "captured_ts": "20250315045120",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UGGHQFNG2DUN57XHHBFJOK3W7W7VNK23",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5c16f8d68b6c0524a2e8645fd08d4de90711bd484fbf13dcf6e3927074680552",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-smg-xe-16-10-b-sem-16-10-1-b-sem-16-10-1-chapter-0110-html.md",
+  "harvested": "2026-08-10"
+}

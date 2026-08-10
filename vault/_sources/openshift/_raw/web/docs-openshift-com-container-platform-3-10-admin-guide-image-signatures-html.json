@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/image_signatures.html",
+  "domain": "openshift",
+  "title": "Image Signatures | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-27",
+  "captured_ts": "20211027125942",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H4JHVHFTMAJZS3ICBR6LLZASIOYIUHLT",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "543771b72bdf910755736781e0590e112acbbb0b575eee8bc301356363c6fb1c",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-image-signatures-html.md",
+  "harvested": "2026-08-10"
+}

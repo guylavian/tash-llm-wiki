@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/kerberos-auth-for-load-balanced-client-access?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Configure Kerberos authentication for load-balanced Client Access services | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520224446",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377106.75/warc/CC-MAIN-20260520213931-20260521003931-00228.warc.gz",
+  "warc_digest": "4FGFSRCVUQ6WAWWYGXDIUSQ73HSK36EY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ba24612528633aa46a702845da3a4dde77d1f233bd0812968469c11aa849e273",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-kerberos-auth-for-load-balanced-client-access-redi-a30122bc.md",
+  "harvested": "2026-08-10"
+}

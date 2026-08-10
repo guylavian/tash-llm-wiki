@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Jumbo_HFA/R80.40/R80.40/Take_198.htm",
+  "domain": "checkpoint",
+  "title": "R80.40 Jumbo Hotfix Take 198",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-11-30",
+  "captured_ts": "20231130184118",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IJ5IKFQJ5UD6K7WIAWQV7Z5SZ6HXYZM4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4c947db012d9f5b1dfc9e48ace6eaa6140ff429037d944514e3dd1d95d331371",
+  "body_file": "sc1-checkpoint-com-documents-jumbo-hfa-r80-40-r80-40-take-198-htm.md",
+  "harvested": "2026-08-10"
+}

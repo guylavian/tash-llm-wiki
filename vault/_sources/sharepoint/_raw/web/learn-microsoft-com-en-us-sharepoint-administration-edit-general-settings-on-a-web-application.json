@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/edit-general-settings-on-a-web-application",
+  "domain": "sharepoint",
+  "title": "Edit general settings on a web application in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-19",
+  "captured_ts": "20260719104633",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952076.41/warc/CC-MAIN-20260719083842-20260719113842-00927.warc.gz",
+  "warc_digest": "KZWP3UYSDBQWJFNM5IZO2NC7DSHL4UP2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8fb95cf63e4d82e39175b04e11fec1f4d8640728ab8f492b51963c78f425d37b",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-edit-general-settings-on-a-web-application.md",
+  "harvested": "2026-08-10"
+}

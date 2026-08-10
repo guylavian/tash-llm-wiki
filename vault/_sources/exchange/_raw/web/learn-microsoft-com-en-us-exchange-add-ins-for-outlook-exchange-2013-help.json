@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/add-ins-for-outlook-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Add-ins for Outlook: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511034305",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377336.64/warc/CC-MAIN-20260511014922-20260511044922-00186.warc.gz",
+  "warc_digest": "3LQOZ4O6DYRBRWYNXVSYT4Y2DAKL5CK4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ae1baa12f3269e5d53ec697dbc287f5397491acc49bc8d4ba8ed78104c50712f",
+  "body_file": "learn-microsoft-com-en-us-exchange-add-ins-for-outlook-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

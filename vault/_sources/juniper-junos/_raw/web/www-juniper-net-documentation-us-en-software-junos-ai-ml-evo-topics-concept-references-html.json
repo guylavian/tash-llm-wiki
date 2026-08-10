@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/concept/references.html",
+  "domain": "juniper-junos",
+  "title": "Recommended Release | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-10",
+  "captured_ts": "20260310134358",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277833.29/warc/CC-MAIN-20260310115014-20260310145014-00751.warc.gz",
+  "warc_digest": "T2YQCN7BYNJQBHEZ2TIRVQNSM43FJEYE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "311f6e46463a2666ca76f52721dabb414515332524036797b2124d556fca61cd",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-concept-references-html.md",
+  "harvested": "2026-08-10"
+}

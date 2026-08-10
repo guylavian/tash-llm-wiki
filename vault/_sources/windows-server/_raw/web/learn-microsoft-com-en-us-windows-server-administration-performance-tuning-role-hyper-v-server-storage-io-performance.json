@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/role/hyper-v-server/storage-io-performance",
+  "domain": "windows-server",
+  "title": "Hyper-V storage I/O performance | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517161256",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678516.83/warc/CC-MAIN-20260517140959-20260517170959-00783.warc.gz",
+  "warc_digest": "D4K3Z4YZSGY7C3SVUJEATLE45V6M2ZKG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3c4802f59b2ad4dc61ad9aef36de078d2c3a0e43ebeeca58cef74af6d5483bf4",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-role-hyper-v-server-storage-io-performance.md",
+  "harvested": "2026-08-10"
+}

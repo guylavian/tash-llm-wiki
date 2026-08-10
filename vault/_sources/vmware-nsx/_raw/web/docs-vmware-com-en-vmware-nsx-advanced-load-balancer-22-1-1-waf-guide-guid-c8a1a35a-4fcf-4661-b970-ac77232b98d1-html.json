@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1.1/WAF_Guide/GUID-C8A1A35A-4FCF-4661-B970-AC77232B98D1.html",
+  "domain": "vmware-nsx",
+  "title": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1.1/WAF_Guide/GUID-C8A1A35A-4FCF-4661-B970-AC77232B98D1.html",
+  "label": "VMware NSX documentation",
+  "captured": "2023-05-21",
+  "captured_ts": "20230521192213",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ULKICWGJPXVQQE6XCZ7RJ3OV7WSCOH5H",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cf7b50ba34fbbbd45eef08dcc165bbf8e5340b6631715266bcc42ee178fddc20",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-1-waf-guide-guid-c8a1a35a-4fcf-4661-b970-ac77232b98d1-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/port-mapping-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "port-mapping | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-10",
+  "captured_ts": "20260210034258",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506036.58/warc/CC-MAIN-20260210014720-20260210044720-00019.warc.gz",
+  "warc_digest": "JF27Z374O4WC6BSMTS77CZ6HN3UAD2FZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "57e0bac2a7898b7fa00e589dfe70b228248e386cb923a6758452aa1e872eb888",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-port-mapping-edit-serv-bbd261c7.md",
+  "harvested": "2026-08-10"
+}

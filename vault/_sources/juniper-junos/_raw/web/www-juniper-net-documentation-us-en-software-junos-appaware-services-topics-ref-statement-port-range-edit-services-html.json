@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/port-range-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "port-range | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720133822",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664232824.83/warc/CC-MAIN-20260720121414-20260720151414-00956.warc.gz",
+  "warc_digest": "L6URWEO2HN44SXKHSOJRDWEHHESFTSSG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4f2494e9650946649a287f1589b4bf94cea29db837447b034e81f674efae57ee",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-port-range-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

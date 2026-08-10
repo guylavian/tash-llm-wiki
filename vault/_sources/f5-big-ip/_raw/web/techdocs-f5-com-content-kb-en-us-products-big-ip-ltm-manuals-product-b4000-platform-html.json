@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/content/kb/en-us/products/big-ip_ltm/manuals/product/b4000-platform.html",
+  "domain": "f5-big-ip",
+  "title": "Platform Guide: 4000 Series",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2024-11-04",
+  "captured_ts": "20241104115022",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "G3G2B2C2RP2BIFUUAVVC5NGGR7UEJWVW",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "760f69ba826511dce826ddd7b0978330111e4756c75c106b8857101319e08ee2",
+  "body_file": "techdocs-f5-com-content-kb-en-us-products-big-ip-ltm-manuals-product-b4000-platform-html.md",
+  "harvested": "2026-08-10"
+}

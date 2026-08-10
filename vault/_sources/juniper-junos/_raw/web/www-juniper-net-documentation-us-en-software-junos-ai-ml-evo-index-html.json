@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/index.html",
+  "domain": "juniper-junos",
+  "title": "AI-ML Data Center Feature Guide | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-06",
+  "captured_ts": "20260306094144",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277398.2/warc/CC-MAIN-20260306074427-20260306104427-00271.warc.gz",
+  "warc_digest": "QH6RN7SFEXMBMY75ISMI7BA7G7OQUGB5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "faaa100075403316216726adfbca20999948d9424f6b26e8df59d293e7106a10",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-index-html.md",
+  "harvested": "2026-08-10"
+}

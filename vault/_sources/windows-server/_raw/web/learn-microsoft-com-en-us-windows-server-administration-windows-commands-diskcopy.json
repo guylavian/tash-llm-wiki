@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskcopy",
+  "domain": "windows-server",
+  "title": "diskcopy | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521132129",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377162.4/warc/CC-MAIN-20260521130052-20260521160052-00331.warc.gz",
+  "warc_digest": "HRFWPFNTNYOIQZVPY7XN56PY4XJ4G25A",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f1f5e2e814c8dbb85094fc944f5726782f6b3c1a480c7896adc9ff3c119c9bad",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-diskcopy.md",
+  "harvested": "2026-08-10"
+}

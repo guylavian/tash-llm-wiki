@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-a-new-windows-server-2012-active-directory-forest--level-200-?WT.mc_id=modinfra-39512-orthomas",
+  "domain": "active-directory",
+  "title": "Install a New Windows Server 2012 Active Directory Forest (Level 200) | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2025-11-14",
+  "captured_ts": "20251114182143",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FPGTLJPIGN4RAUNIZV672LPI4GBT6YID",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a29e17086f4799fe929dfe40eae5d2d80aa014427ce3a47fadf7fb6a02755b38",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-a-new-windows-server-2012-active-director-15a4960a.md",
+  "harvested": "2026-08-10"
+}

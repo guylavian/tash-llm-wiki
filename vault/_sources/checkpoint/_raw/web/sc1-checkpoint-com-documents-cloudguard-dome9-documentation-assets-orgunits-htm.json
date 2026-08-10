@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Assets/OrgUnits.htm",
+  "domain": "checkpoint",
+  "title": "Organizational Units",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-10-16",
+  "captured_ts": "20211016182737",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DX3QIVMA7HAZ2JFHSGB5D6UHG2OTBB7L",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0a8f973ef4c0a5e8864c357091e8441d93e1add1e98488aa68cf790303f32629",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-assets-orgunits-htm.md",
+  "harvested": "2026-08-10"
+}

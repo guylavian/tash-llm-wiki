@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/?WT.mc_id=thomasmaurer-blog-thmaure",
+  "domain": "windows-server",
+  "title": "Windows Server 2022 Performance Tuning Guidelines | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713094226",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951639.34/warc/CC-MAIN-20260713084117-20260713114117-00340.warc.gz",
+  "warc_digest": "QUGB2RLUSLH2Z7HIKU46B5HGFZPGPI4G",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4b12ce921f46f758446ee95053beda28970a6c947cabea301b7d7dede5f21d71",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-wt-mc-id-thomasmaurer-blog-thmaure.md",
+  "harvested": "2026-08-10"
+}

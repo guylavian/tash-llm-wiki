@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/clean?utm_source=openai",
+  "domain": "windows-server",
+  "title": "clean | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610071847",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572537.33/warc/CC-MAIN-20260610052232-20260610082232-00956.warc.gz",
+  "warc_digest": "3MIMRZF5WVYV5KDLQEXC5EBHRQXMSKO6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "159c534ed8ad01dda2fd1f8e727ae8b418ce226f1ffd95bf431c2dd875bb640e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-clean-utm-source-openai.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/mailbox-servers/managed-store/managed-store?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Managed Store in Exchange 2016 and Exchange 2019 | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-04-15",
+  "captured_ts": "20260415202405",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908913.4/warc/CC-MAIN-20260415182819-20260415212819-00501.warc.gz",
+  "warc_digest": "D6PA2INS3CHJIJRIR4LIRUSN7BQREESY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7e632f538e345d8088eeaa59986069760c153817df6eb77e4d9fc2e47242f46b",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-mailbox-servers-managed-store-managed-store-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-site-mailboxes-in-sharepoint?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure site mailboxes in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413180022",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908780.58/warc/CC-MAIN-20260413163432-20260413193432-00552.warc.gz",
+  "warc_digest": "V3Y4YJRRPXB4YWQEP5P7OBO6EEQ35CXH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4549936270461cb67dae88fb16e3f75bc719585c96e95e2b0be057a35a82063f",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-site-mailboxes-in-sharepoint-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

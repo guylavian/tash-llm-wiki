@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server/identity/ad-ds/plan/integrating-ad-ds-into-an-existing-dns-infrastructure",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-US/windows-server/identity/ad-ds/plan/integrating-ad-ds-into-an-existing-dns-infrastructure",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2022-09-30",
+  "captured_ts": "20220930184202",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RWETJSBBK2A7FAXAIK77WIVCU4F7DMTX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8519a34aa10b4fc7a00b9f1b7f8ab33f8f686d8603cdc706ff49dc39c4fda81e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-integrating-ad-ds-into-an-existing-dns-infrastructure.md",
+  "harvested": "2026-08-10"
+}

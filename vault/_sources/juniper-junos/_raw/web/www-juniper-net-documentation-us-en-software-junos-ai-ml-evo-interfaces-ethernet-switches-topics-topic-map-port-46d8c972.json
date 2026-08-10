@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/interfaces-ethernet-switches/topics/topic-map/port-quality-metric.html",
+  "domain": "juniper-junos",
+  "title": "Customize Egress Port Link Quality Metrics for DLB | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-12",
+  "captured_ts": "20260312143755",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278259.60/warc/CC-MAIN-20260312124909-20260312154909-00193.warc.gz",
+  "warc_digest": "HVAMD7YXMARTJENINYCCBDOAXKVQW5M6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "b2fa51b438adf08bdc85ca96e916e141bfd22c3ca0f7deccb68f1f396d6226bd",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-interfaces-ethernet-switches-topics-topic-map-port-46d8c972.md",
+  "harvested": "2026-08-10"
+}

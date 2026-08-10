@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/availability/high-availability/213664-configure-cmx-high-availability.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configure CMX High Availability - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521210325",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DDQWY6TACPKJOVYHUKUYOEWYIDDCFLPD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4eb85eef49c4db7ab757bd0f2b43e119f37bae97f2c8d6969ee561ff997aca53",
+  "body_file": "www-cisco-com-c-en-us-support-docs-availability-high-availability-213664-configure-cmx-high-availability-html.md",
+  "harvested": "2026-08-10"
+}

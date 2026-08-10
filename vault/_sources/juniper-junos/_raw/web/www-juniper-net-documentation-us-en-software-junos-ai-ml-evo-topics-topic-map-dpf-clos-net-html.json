@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/dpf-clos-net.html",
+  "domain": "juniper-junos",
+  "title": "BGP Deterministic Path Forwarding in a CLOS Network | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-16",
+  "captured_ts": "20260316081234",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687554056.66/warc/CC-MAIN-20260316075206-20260316105206-00501.warc.gz",
+  "warc_digest": "TAM5TC3XFDWV7FWE73IMN4KMY5PMXDF2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "42f672da158245bae2aef7787fddfcf2ac8a24a14e64346485c78c4ea75b3375",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-dpf-clos-net-html.md",
+  "harvested": "2026-08-10"
+}

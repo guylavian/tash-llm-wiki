@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/connect-a-publishing-site-to-a-catalog",
+  "domain": "sharepoint",
+  "title": "Connect a publishing site to a catalog in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-02-06",
+  "captured_ts": "20260206233040",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505610.3/warc/CC-MAIN-20260206211956-20260207001956-00102.warc.gz",
+  "warc_digest": "PSOOTIV2NIOO2DAMH5NDB2XAHLC7LXTC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d3430cdf5fb2cc74d63222c9342ef8e515a2a56b692e7f5f16650cbb6ea5450a",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-connect-a-publishing-site-to-a-catalog.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/how-to-configure-protected-accounts",
+  "domain": "active-directory",
+  "title": "Guidance about how to configure protected accounts | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413002521",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908715.64/warc/CC-MAIN-20260412215615-20260413005615-00841.warc.gz",
+  "warc_digest": "EHRSWMZEJ6KDX7TDE5EI5VXVV5MLABMC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8107ffa34d14271bc5e0196ba35c004d62351cf47bb775d90b5314fc939a8f4e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-how-to-configure-protected-accounts.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/backup-and-recovery-planning?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Plan for backup and recovery in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2022-11-15",
+  "captured_ts": "20221115031615",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6KXHS5FZRNEJGHEQYIU3S2GMRKV36GLT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b56762044112c81091d3d05bf4f466ccd1ca8a4cc51d2c9d40dc0450c71960a1",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-backup-and-recovery-planning-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

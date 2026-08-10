@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-4m-and-t/release/notes/15-4m-and-t-book/154-2TCAVS.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cross Platform Release Notes for Cisco IOS Release 15.4M&T - Bugs for Cisco IOS Release 15.4(2)T [Cisco IOS 15.4M&T] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-06-05",
+  "captured_ts": "20230605180908",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AGMZ6LIEXVNFOW5UES37GAZBTFS7LIDO",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "dcd12849541b756efe834e48f805fecbac2bbc8bc52b77c4fc1b9e8ecbe83713",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-4m-and-t-release-notes-15-4m-and-t-book-154-2tcavs-html.md",
+  "harvested": "2026-08-10"
+}

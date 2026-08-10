@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/interfaces-ethernet-switches/topics/topic-map/configure-flowset-table-size.html",
+  "domain": "juniper-junos",
+  "title": "Configure Flowset Table Size in DLB Flowlet Mode | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-17",
+  "captured_ts": "20260217181520",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395862114.78/warc/CC-MAIN-20260217165019-20260217195019-00751.warc.gz",
+  "warc_digest": "CN4NUDH4M5ZFS25HHSBEVKHFNQPABPED",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "44e0eac64c6bab4d748018ff0cff63740e66afa1d1548a7abd4174633de0fc74",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-interfaces-ethernet-switches-topics-topic-map-confi-e1052d68.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/services/vsphere-advantage-getting-started/GUID-E58BB9FB-3BF5-4657-9F61-BD14E3189D3A.html",
+  "domain": "vmware-vsphere",
+  "title": "Get Support",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-05-23",
+  "captured_ts": "20220523235136",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4IM2TMBBRJMAFIBAXSS2XPIIFUI2TAL3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1dbe66a09b10b145b2a0f5ca0c47ed6c7e2a817ab6a9c304d162b80fa9720fcc",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-services-vsphere-advantage-getting-started-guid-e58bb9fb-3bf5-4657-9-74eb7021.md",
+  "harvested": "2026-08-10"
+}

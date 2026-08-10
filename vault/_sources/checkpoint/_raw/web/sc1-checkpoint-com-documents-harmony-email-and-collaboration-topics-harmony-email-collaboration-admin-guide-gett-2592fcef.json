@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Getting-Started/Managing-Users.htm?TocPath=Getting%20Started%7CAssigning%20Roles%20and%20Permissions%7C_____4",
+  "domain": "checkpoint",
+  "title": "Managing Users, Roles and their Permissions",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610115841",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00405.warc.gz",
+  "warc_digest": "OHDYLY7XEBL3IF3UCZZSB3P4OBQX7GSC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d03dc7716e08b217ff36c0901215f186a10594e4d819d1d23ebc67214fbf8299",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-gett-2592fcef.md",
+  "harvested": "2026-08-10"
+}

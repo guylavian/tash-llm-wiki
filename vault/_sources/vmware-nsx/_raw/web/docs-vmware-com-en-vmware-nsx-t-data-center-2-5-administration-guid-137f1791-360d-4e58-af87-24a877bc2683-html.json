@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-137F1791-360D-4E58-AF87-24A877BC2683.html",
+  "domain": "vmware-nsx",
+  "title": "Add IPSec Profiles",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-18",
+  "captured_ts": "20220118114251",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PYXWICOZG7HP2NNFQK7JF52MEOYFHPH6",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "69d15efa68ef5dae971597d997820374a67193f86b65f019a02a0d45c9d6b40e",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-137f1791-360d-4e58-af87-24a877bc2683-html.md",
+  "harvested": "2026-08-10"
+}

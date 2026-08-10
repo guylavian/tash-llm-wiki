@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cmb/cisco-amb-20110928-ipsla.html",
+  "domain": "cisco-ios-xe",
+  "title": "Identifying and Mitigating Exploitation of the Cisco IOS Software IP Service Level Agreement Vulnerability - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417160345",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909149.82/warc/CC-MAIN-20260417143000-20260417173000-00243.warc.gz",
+  "warc_digest": "UF5HW5EM3TCCFROP3YEXNKSU3YZLY7BT",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "21114c4826417477158c4de6f9f3d9444e21d73e725c5088b9d3781cab17e6b6",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cmb-cisco-amb-20110928-ipsla-html.md",
+  "harvested": "2026-08-10"
+}

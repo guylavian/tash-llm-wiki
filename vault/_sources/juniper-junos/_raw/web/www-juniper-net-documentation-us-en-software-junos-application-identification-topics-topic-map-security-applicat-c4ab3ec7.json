@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/security-application-qos.html",
+  "domain": "juniper-junos",
+  "title": "Application QoS | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714154559",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951715.36/warc/CC-MAIN-20260714151556-20260714181556-00440.warc.gz",
+  "warc_digest": "P4HJAWAWIVGJ6SHGP2S437GX7RY754CE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "38521a2a3bd29217b2973086029b25bab46a2c019c9fb007968f18720e5e7650",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-security-applicat-c4ab3ec7.md",
+  "harvested": "2026-08-10"
+}

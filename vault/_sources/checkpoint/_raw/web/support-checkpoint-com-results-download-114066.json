@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/114066",
+  "domain": "checkpoint",
+  "title": "Check Point R80.40 CloudGuard Security Gateway OVA for Oracle Private Cloud Appliance",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618174547",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866698.95/warc/CC-MAIN-20260618163205-20260618193205-00261.warc.gz",
+  "warc_digest": "RZPMHO3QFUZAUQ2UEFSGALT4WR2B5QKD",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2b0fc47c84f6dc59949ded4abcc74078b24485452fa1c18cf41259cf61fc5bd6",
+  "body_file": "support-checkpoint-com-results-download-114066.md",
+  "harvested": "2026-08-10"
+}

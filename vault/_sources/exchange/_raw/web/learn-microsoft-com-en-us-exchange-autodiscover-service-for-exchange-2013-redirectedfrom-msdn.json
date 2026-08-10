@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/autodiscover-service-for-exchange-2013?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Autodiscover service for Exchange 2013 | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-05",
+  "captured_ts": "20260605222232",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572080.85/warc/CC-MAIN-20260605214811-20260606004811-00361.warc.gz",
+  "warc_digest": "UNV4H4OKSKCSK6QGQVFAWPAU4XA6U6PA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0b032977c6155372e979d00f8659c4f563aa676569682d80dfad4252f4137143",
+  "body_file": "learn-microsoft-com-en-us-exchange-autodiscover-service-for-exchange-2013-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

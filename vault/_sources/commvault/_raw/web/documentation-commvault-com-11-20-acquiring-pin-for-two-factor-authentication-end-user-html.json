@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/acquiring_pin_for_two_factor_authentication_end_user.html",
+  "domain": "commvault",
+  "title": "Acquiring a PIN for Two-Factor Authentication (End-User)",
+  "label": "Commvault product documentation",
+  "captured": "2025-06-17",
+  "captured_ts": "20250617110909",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XFFNG7KGZLK3EZ2SO6FYNX4DCTYQ73FJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ab16b8ef7b27f9cf0cb4cbf2528a523eb0bd7076ac29b0782e7b9c2816998754",
+  "body_file": "documentation-commvault-com-11-20-acquiring-pin-for-two-factor-authentication-end-user-html.md",
+  "harvested": "2026-08-10"
+}

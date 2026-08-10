@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/hide-sharepoint-server-social-features",
+  "domain": "sharepoint",
+  "title": "Hide SharePoint Server social features - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-13",
+  "captured_ts": "20260713045117",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951631.64/warc/CC-MAIN-20260713023251-20260713053251-00276.warc.gz",
+  "warc_digest": "GLYW5RFC6JLQI2B7P3SK2FNMCOOGA2RQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4ec800157b5b4f5bdf33be356dd5c934bf1c362f6e4f05344a2548a5333d01a2",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-hide-sharepoint-server-social-features.md",
+  "harvested": "2026-08-10"
+}

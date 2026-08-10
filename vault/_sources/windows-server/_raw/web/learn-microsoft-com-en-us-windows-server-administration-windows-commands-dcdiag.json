@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dcdiag",
+  "domain": "windows-server",
+  "title": "dcdiag | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-10",
+  "captured_ts": "20260710150520",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951376.37/warc/CC-MAIN-20260710131147-20260710161147-00011.warc.gz",
+  "warc_digest": "6XXYQJ6ER7W53GK5VW4NYCJ5DNP346V3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ea8430907f4a015e0dd895b9375a5ea4a7518f60c586688cd9e88c4d2b08d8ce",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-dcdiag.md",
+  "harvested": "2026-08-10"
+}

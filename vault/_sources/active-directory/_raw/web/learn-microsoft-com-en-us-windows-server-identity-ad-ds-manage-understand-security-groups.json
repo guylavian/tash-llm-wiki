@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-groups",
+  "domain": "active-directory",
+  "title": "Active Directory Security Groups | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-11",
+  "captured_ts": "20260511224754",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377391.46/warc/CC-MAIN-20260511201502-20260511231502-00442.warc.gz",
+  "warc_digest": "2SRPRCZM7ZWWV3KBFP5MFAN7VGOLDEQ5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6f8065825fe9ed65d4e44d23d6b3ecc0ab11b367c3efdf8aa528467e2d6fd60f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-understand-security-groups.md",
+  "harvested": "2026-08-10"
+}

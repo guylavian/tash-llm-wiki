@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/prime-access-registrar/213606-replacement-of-catalyst-3850-switch-cp.html",
+  "domain": "cisco-ios-xe",
+  "title": "Replacement of Catalyst 3850 Switch - CPAR - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413055959",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908721.20/warc/CC-MAIN-20260413040425-20260413070425-00839.warc.gz",
+  "warc_digest": "KXFDTVDXPSPCHS3R2P6G7JLHHL45LOZN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "acbc522852ba298c4c9566b520ee46e8d516cad98953331ea0d0966b1121dce5",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-prime-access-registrar-213606-replacement-of-catalys-dd630077.md",
+  "harvested": "2026-08-10"
+}

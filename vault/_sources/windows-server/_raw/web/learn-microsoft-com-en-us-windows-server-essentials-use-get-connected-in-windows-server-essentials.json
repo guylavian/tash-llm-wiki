@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/use/get-connected-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Get Connected in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-01-21",
+  "captured_ts": "20250121035734",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TYRZN4KF2WXSCMNKGM4T4GY6LFO7SVPI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5044ab5184e126491f7b7b79d61f89368960552a5c23a3042272a807da8bb20f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-use-get-connected-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

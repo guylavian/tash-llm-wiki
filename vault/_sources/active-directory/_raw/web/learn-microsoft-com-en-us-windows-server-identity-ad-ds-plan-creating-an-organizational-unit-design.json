@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/creating-an-organizational-unit-design",
+  "domain": "active-directory",
+  "title": "Creating an Organizational Unit Design | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-19",
+  "captured_ts": "20260219020022",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395866101.97/warc/CC-MAIN-20260218231914-20260219021914-00112.warc.gz",
+  "warc_digest": "6W44JJMMSMUPGLEWE74KEXUDACZYGSJQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2b23a6a00dc531c883edfd385b4d46e4dfa525ee707bdab5305a19a76beb199a",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-creating-an-organizational-unit-design.md",
+  "harvested": "2026-08-10"
+}

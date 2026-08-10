@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.42/software/list_of_innovation_update_releases_in_11_42.html",
+  "domain": "commvault",
+  "title": "List of Innovation Update Releases in 11.42",
+  "label": "Commvault product documentation",
+  "captured": "2026-05-18",
+  "captured_ts": "20260518031839",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213679103.88/warc/CC-MAIN-20260518022707-20260518052707-00889.warc.gz",
+  "warc_digest": "AQ62MKCXJY4DY5RPX2A5SQIBZD2JZ3RB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "87774f8ebbef573c69b337f21d6957e81299312d5a271d5ac0a310f93c1fa7b7",
+  "body_file": "documentation-commvault-com-11-42-software-list-of-innovation-update-releases-in-11-42-html.md",
+  "harvested": "2026-08-10"
+}

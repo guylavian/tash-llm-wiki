@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-6/atm-xe-16-6-book/atm-ml-ppp-mul-vc.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Everest 16.6 - ATM Multilink PPP Support on Multiple VCs [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513042436",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377561.52/warc/CC-MAIN-20260513025801-20260513055801-00304.warc.gz",
+  "warc_digest": "LP3RS7O6IBBYYOVED7HNANNDNJHQU6LL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "267bd25a10a557c1157fc76072a198ae2b2d9867116046ffadfde9b43a715ef7",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-6-atm-xe-16-6-book-atm-ml-ppp-mul-vc-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.20/activating_metrics_reporting_server_for_licensing_limit_for_tenants.html",
+  "domain": "commvault",
+  "title": "Activating the Metrics Reporting Server for Licensing Limit for Tenants",
+  "label": "Commvault product documentation",
+  "captured": "2025-07-19",
+  "captured_ts": "20250719172501",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C2LLOHNXCKJ7PWKYUK2X3Y5IKX3XB45J",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "650a007039d2044794544c801b8b91fb0e9c8d328bd5f44b2d637c58ad5eb414",
+  "body_file": "documentation-commvault-com-11-20-activating-metrics-reporting-server-for-licensing-limit-for-tenants-html.md",
+  "harvested": "2026-08-10"
+}

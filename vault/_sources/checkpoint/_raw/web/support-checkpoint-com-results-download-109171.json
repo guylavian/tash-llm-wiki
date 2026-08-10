@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/109171",
+  "domain": "checkpoint",
+  "title": "R80.30 Management Release for Carrier Security (Firewall-1 GX) & CGNAT - Upgrade Pacakge",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418130002",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909279.69/warc/CC-MAIN-20260418123419-20260418153419-00682.warc.gz",
+  "warc_digest": "ATDI7U7IFKEPOS6KFHTQTVUPTL4JK2ZM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2b8ff2767b4d5bee95235c51333180308a00211a8719ba09876046b3f8bae2a3",
+  "body_file": "support-checkpoint-com-results-download-109171.md",
+  "harvested": "2026-08-10"
+}

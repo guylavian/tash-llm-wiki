@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-special-identities-groups",
+  "domain": "active-directory",
+  "title": "Special Identity Groups | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-07",
+  "captured_ts": "20260207182128",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505847.18/warc/CC-MAIN-20260207154055-20260207184055-00306.warc.gz",
+  "warc_digest": "QANPDTKJB45WH7NN5Z22F4O77XVVMULO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "80839bd262ca6e6b05ac5896cab1954e51b8286337a9ae70a8eed41285255006",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-understand-special-identities-groups.md",
+  "harvested": "2026-08-10"
+}

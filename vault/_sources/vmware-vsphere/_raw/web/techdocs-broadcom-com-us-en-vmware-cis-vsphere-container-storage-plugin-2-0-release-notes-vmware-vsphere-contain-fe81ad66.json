@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/2-0/release-notes/vmware-vsphere-container-storage-plugin-25-release-notes.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware vSphere Container Storage Plug-in 2.5 Release Notes",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-03-13",
+  "captured_ts": "20250313045811",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YQ3OUUP2KS427VHF3FG2JDKFXNVMVJQ3",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "66028f98d400d1c0c0ccc3f5f7711883f8b3eff7d5d7e22030567ddeb813e877",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-2-0-release-notes-vmware-vsphere-contain-fe81ad66.md",
+  "harvested": "2026-08-10"
+}

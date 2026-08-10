@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-F9267871-A4BF-4859-94E1-BEACFCA5CE53.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware Cloud Gateway Requirements",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-09",
+  "captured_ts": "20241209112936",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "55Z34DN67AUOKCVMNW2N7XNKSBKKO5XS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0a894b5b667c5cfd6a49613d0dd7d809305c01f742ed9c9d9b29f396ad81cbfe",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-f9267871-a4bf-4859-94e1-beacfca5ce53-html.md",
+  "harvested": "2026-08-10"
+}

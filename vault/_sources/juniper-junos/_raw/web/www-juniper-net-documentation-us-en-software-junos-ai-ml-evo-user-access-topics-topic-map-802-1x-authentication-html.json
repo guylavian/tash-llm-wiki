@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/user-access/topics/topic-map/802-1x-authentication.html",
+  "domain": "juniper-junos",
+  "title": "802.1X Authentication on Layer 2 Interfaces | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520020547",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376977.1/warc/CC-MAIN-20260520001339-20260520031339-00401.warc.gz",
+  "warc_digest": "ETDUSVNKNGSWWULET6QANBTH5Z7KGKJX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "00ef267f0451718a300778286d3e78a27f4eee7b6688c1a9c9d48eccfc01864c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-user-access-topics-topic-map-802-1x-authentication-html.md",
+  "harvested": "2026-08-10"
+}

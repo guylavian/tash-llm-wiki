@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-334997CA-6EB5-4B3C-854E-1385CC5033B8.html",
+  "domain": "vmware-nsx",
+  "title": "Create a Region from Global Manager",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219010613",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WJIVZHMINH37UFCQURZ3WDZXOAY5XEYU",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f2ee111e10d0910ae47d34d02c644ef9f5657186cb647c6d8e6ba1912482e986",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-334997ca-6eb5-4b3c-854e-1385cc5033b8-html.md",
+  "harvested": "2026-08-10"
+}

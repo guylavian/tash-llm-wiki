@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_and_managing_high_availability_clusters/index?lb_target=production",
+  "domain": "rhel",
+  "title": "Configuring and managing high availability clusters Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2022-05-18",
+  "captured_ts": "20220518133433",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FQIZDLIRB6CKWPXQZHSKPZV4UUJJL5H2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3cd0d5a7738965131bc01fc28bdaaac4f61381b8605c5b8aa60e4e905ff60abd",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-and-managing-high-avail-0d06e905.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/mem/configmgr/core/plan-design/diagnostics/frequently-asked-questions",
+  "domain": "sccm",
+  "title": "Diagnostic and usage data FAQ - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-12-20",
+  "captured_ts": "20221220133144",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EHWC5WYH6IBK5ECWYCRETWPFPV44BZ4P",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "00dd1bf936b6b0e33afc46a34be4b21e69a2d7a065ac8d49b098076794f1a461",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-core-plan-design-diagnostics-frequently-asked-questions.md",
+  "harvested": "2026-08-10"
+}

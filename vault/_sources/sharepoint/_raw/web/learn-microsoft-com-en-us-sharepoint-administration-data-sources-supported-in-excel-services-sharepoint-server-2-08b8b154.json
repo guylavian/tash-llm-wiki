@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/data-sources-supported-in-excel-services-sharepoint-server-2013?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Data sources supported in Excel Services (SharePoint Server 2013) - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-17",
+  "captured_ts": "20260517143811",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213678516.83/warc/CC-MAIN-20260517140959-20260517170959-00879.warc.gz",
+  "warc_digest": "IG2K7K7JKDMICHETTEKDR7A2L6C5R6VY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "110d1fa81a8ca0935248fdbbd9e4f0ac07c3cf8aa8a01e78083ce17a0eeff8ee",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-data-sources-supported-in-excel-services-sharepoint-server-2-08b8b154.md",
+  "harvested": "2026-08-10"
+}

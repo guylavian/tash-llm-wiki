@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/security-application-identification-overview.html",
+  "domain": "juniper-junos",
+  "title": "Application Identification on SRX Series Firewalls | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-12",
+  "captured_ts": "20260712155019",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951602.30/warc/CC-MAIN-20260712141702-20260712171702-00285.warc.gz",
+  "warc_digest": "GFV6V745J3JIKD7BPCXUOHI35UXNA64F",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "29fd0fcdb42ab8e61dabbc8f7d6b92ab12d4f60682a47699cf1099ccac8d7efc",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-security-applicat-4a505c15.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/apm-f5-access/apm-f5-access-android-3-0-9/c_f5_access_chapter_title_configuring.html",
+  "domain": "f5-big-ip",
+  "title": "Configuring Access Policy Manager for F5 Access",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617062656",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687862097.79/warc/CC-MAIN-20260617060931-20260617090931-00460.warc.gz",
+  "warc_digest": "SGDI45JN2HWFZHRWASG5KTJXS7J5MIQR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a88295b969106434b98c86b0c8c42c0786ba2fa7ef97356c2643456ec9433f2f",
+  "body_file": "techdocs-f5-com-en-us-apm-f5-access-apm-f5-access-android-3-0-9-c-f5-access-chapter-title-configuring-html.md",
+  "harvested": "2026-08-10"
+}

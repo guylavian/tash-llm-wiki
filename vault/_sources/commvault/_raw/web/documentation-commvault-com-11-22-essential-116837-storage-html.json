@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/116837_storage.html",
+  "domain": "commvault",
+  "title": "Storage",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026202810",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XVH526AWTKNSBLZ6G645R4CAYLKWNZVF",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "8e6f9f16fe44059c54e38beba4fe8a40bd0be32f701acb5bc949dae3879d9cb3",
+  "body_file": "documentation-commvault-com-11-22-essential-116837-storage-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/1.11/Avi-Kubernetes-Operator-Guide/GUID-8BBA3FD3-6F82-4071-8A17-927C8C00FCB7.html",
+  "domain": "vmware-nsx",
+  "title": "Overview",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218073537",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "E5QNCEHRYS64FIBUVBIXMBJKUI44NPAR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f4f9cd2015acc6a80e4dce871458bf90fc153f36f6b7d8b710af7788eea3bd51",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-1-11-avi-kubernetes-operator-guide-guid-8bba3fd3-6f82-4071-574e40d9.md",
+  "harvested": "2026-08-10"
+}

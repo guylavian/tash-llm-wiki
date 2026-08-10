@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/prime-infrastructure/115622-ppr.html",
+  "domain": "cisco-ios-xe",
+  "title": "Password Recovery for Cisco Prime Infrastructure (Appliances Only) - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413175805",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908780.58/warc/CC-MAIN-20260413163432-20260413193432-00709.warc.gz",
+  "warc_digest": "C3W2FILHDIE5YIL5IJY4RSSLECUNOPZC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c0b33101e47639ef880369ffcfe5eb3c7978b95e599c656ff5beb40b324cd3bf",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-prime-infrastructure-115622-ppr-html.md",
+  "harvested": "2026-08-10"
+}

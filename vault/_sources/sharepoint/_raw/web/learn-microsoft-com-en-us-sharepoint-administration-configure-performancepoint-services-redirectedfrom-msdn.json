@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-performancepoint-services?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure PerformancePoint Services - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615175604",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573381.9/warc/CC-MAIN-20260615163408-20260615193408-00957.warc.gz",
+  "warc_digest": "T5YL6VCSVY7CA4BDPB2QR3Z5NK7YKZUU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2a5557c98537033890e8da2786b3e90c4beece5f6fccb388b764af52cd795982",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-performancepoint-services-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

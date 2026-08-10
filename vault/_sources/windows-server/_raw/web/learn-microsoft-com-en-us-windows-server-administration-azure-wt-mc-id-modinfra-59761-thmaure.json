@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/azure?WT.mc_id=modinfra-59761-thmaure",
+  "domain": "windows-server",
+  "title": "Windows Server and Azure Management | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2025-06-26",
+  "captured_ts": "20250626012858",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "D5V2VLNUVB7G3EXDMYOENA4ZA6JZ7NU4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b23b9e6a4de6b07e705bdedf12004738d95983a2f72aa7890bd1fb9465caab9d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-azure-wt-mc-id-modinfra-59761-thmaure.md",
+  "harvested": "2026-08-10"
+}

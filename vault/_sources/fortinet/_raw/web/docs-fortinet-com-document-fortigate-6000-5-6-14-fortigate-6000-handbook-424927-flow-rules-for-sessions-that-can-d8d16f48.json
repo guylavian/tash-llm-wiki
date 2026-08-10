@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.14/fortigate-6000-handbook/424927/flow-rules-for-sessions-that-cannot-be-load-balanced",
+  "domain": "fortinet",
+  "title": "Flow rules for sessions that cannot be load balanced | FortiGate-6000 5.6.14 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2024-05-24",
+  "captured_ts": "20240524002140",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LZ3R3ESTJ45H6G6C7EW6LR5XKP3ZK475",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "02f08e6543cd563dd21a5b8da9a056342a6426608434c1f3667f4db56590b9e8",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-14-fortigate-6000-handbook-424927-flow-rules-for-sessions-that-can-d8d16f48.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/enable-heuristics-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "enable-heuristics | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209203441",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506012.47/warc/CC-MAIN-20260209194113-20260209224113-00210.warc.gz",
+  "warc_digest": "HJOHB2KP6DTLEDLIVDHRGDCM33QFJGU7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cfa5e0f571e360b75e1e132ab0daaccfc0c90a1ff782dbdfcb5e168d412649b4",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-enable-heuristics-edit-e3bdf0ac.md",
+  "harvested": "2026-08-10"
+}

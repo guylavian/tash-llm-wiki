@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-16-12/ce-xe-16-12-book/ce-ether-vc-infra-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Gibraltar 16.12.x - Configuring Ethernet Virtual Connections on the Cisco ASR 1000 Series Router [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2023-04-21",
+  "captured_ts": "20230421052321",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KOJSCCHTHYTLFFJUIIHTFE7PROP45HGM",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5ab6d386107b2eec4dd2072ffffa03e69aa3152dcd4609a42eb6213416337701",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-16-12-ce-xe-16-12-book-ce-ether-vc-infra-xe-html.md",
+  "harvested": "2026-08-10"
+}

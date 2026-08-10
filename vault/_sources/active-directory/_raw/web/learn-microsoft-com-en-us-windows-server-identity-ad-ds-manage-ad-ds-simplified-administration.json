@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-ds-simplified-administration",
+  "domain": "active-directory",
+  "title": "AD DS Simplified Administration | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216211251",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395507998.82/warc/CC-MAIN-20260216192700-20260216222700-00175.warc.gz",
+  "warc_digest": "OAAXT753GZC3KQHTA2S4NQ47AJ46WVB7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a25985652def945abc44702151bb430582e427466356facf64a7bad5bfba9f42",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-ad-ds-simplified-administration.md",
+  "harvested": "2026-08-10"
+}

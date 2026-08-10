@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/guest-operating-system-installation-guide/1-0/windows-operating-systems/windows-11.html",
+  "domain": "vmware-vsphere",
+  "title": "Windows 11",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610161645",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "37BWDE6VRJ7BZ7RNO6IY5SALT2JRIF7R",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "31f4728d370dacee6e15b20d69329e765dc179aa2524a2bded904362ad80ef20",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-guest-operating-system-installation-guide-1-0-windows-operating-s-501c8c2d.md",
+  "harvested": "2026-08-10"
+}

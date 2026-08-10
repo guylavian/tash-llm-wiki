@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/hardware/fortigate-6000f-system-guide/362908/connecting-to-individual-fpc-consoles",
+  "domain": "fortinet",
+  "title": "FortiGate-6000F System Guide | FortiGate-6000 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2021-01-23",
+  "captured_ts": "20210123044059",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5ARRQKN53T2ORWDV3GWIINMSUOT5LIWJ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "403bd3e7b81967377c2f2c11aca8f1d4e6260ac3eec37d7537c1a223a7078fa7",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-hardware-fortigate-6000f-system-guide-362908-connecting-to-individual-47965976.md",
+  "harvested": "2026-08-10"
+}

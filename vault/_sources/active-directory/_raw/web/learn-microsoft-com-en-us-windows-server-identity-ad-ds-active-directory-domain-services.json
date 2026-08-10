@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-domain-services",
+  "domain": "active-directory",
+  "title": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-domain-services",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-08-03",
+  "captured_ts": "20230803030516",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Q3IHKUP76XRLHHKJETG7DF6CWZV5PI7R",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2e32b9aa692be255d7f29214c0aa1d9932325c20e8e620fce982c1fd9a4faff0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-active-directory-domain-services.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/disaster_recovery/index.html",
+  "domain": "commvault",
+  "title": "Disaster Recovery",
+  "label": "Commvault product documentation",
+  "captured": "2022-07-02",
+  "captured_ts": "20220702013128",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "T2ND3AQPOUXQWTODWUGS5H3ZZNXEIPPV",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "30c40db1babc22dbeb3c51e3f69a690f6752ad5595fae2b85942b4a903e3f34c",
+  "body_file": "documentation-commvault-com-11-24-disaster-recovery-index-html.md",
+  "harvested": "2026-08-10"
+}

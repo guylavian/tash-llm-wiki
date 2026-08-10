@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/topic-map/dropped-packet-notifications.html",
+  "domain": "juniper-junos",
+  "title": "Dropped Packet Notifications to Aid in System Performance Tuning | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418011632",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909216.76/warc/CC-MAIN-20260417235941-20260418025941-00837.warc.gz",
+  "warc_digest": "5LL5MULILIW66YR3FYFPQI2ZIUUBHHIV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8f0535cd41c6b8941760dadc6c8d60d3ff10fc545b3982e54ba2f0a204e8af70",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-topic-map-dropped-packet-notifications-html.md",
+  "harvested": "2026-08-10"
+}

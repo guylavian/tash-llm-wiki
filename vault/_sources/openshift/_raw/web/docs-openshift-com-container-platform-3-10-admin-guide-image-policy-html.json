@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/image_policy.html",
+  "domain": "openshift",
+  "title": "Image Policy | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-10-20",
+  "captured_ts": "20211020073803",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C6ZXZDGZL6IE43C5XTGVJTGCYPQ3LSY5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9d359e9f36af8d30609a382c401489b18496bca333bbf147d564796a14a67fa0",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-image-policy-html.md",
+  "harvested": "2026-08-10"
+}

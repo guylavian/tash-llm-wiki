@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_waas_express.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting WAAS Express - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-06-05",
+  "captured_ts": "20230605212954",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GWBSU6QWDT5OBKPIE2E4ZDLS62FWGDWC",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "19e4f4bf260b264da5d6ae4a62d196e4363f41c66c81959b3607f1e733f5f6d7",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-bbe4184c.md",
+  "harvested": "2026-08-10"
+}

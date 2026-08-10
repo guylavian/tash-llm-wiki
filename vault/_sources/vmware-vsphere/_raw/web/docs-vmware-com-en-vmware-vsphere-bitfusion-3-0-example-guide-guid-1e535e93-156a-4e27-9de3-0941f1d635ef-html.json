@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/3.0/Example-Guide/GUID-1E535E93-156A-4E27-9DE3-0941F1D635EF.html",
+  "domain": "vmware-vsphere",
+  "title": "Installing NVIDIA CUDA",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-11-21",
+  "captured_ts": "20211121153944",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EKMDUEPYQQHYSLOTI2XPYKQ5A4OWITQG",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ab45d88cf0b7437b136b9f5d6bf12609607a507a2b9bc6a8dcd184d103f86798",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-3-0-example-guide-guid-1e535e93-156a-4e27-9de3-0941f1d635ef-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/sklnctl.htm",
+  "domain": "checkpoint",
+  "title": "CLI Syntax for 'sklnctl'",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610115152",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00553.warc.gz",
+  "warc_digest": "CNAESHMN54HNKBXZCHOKLKGKI6QGAYRJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d30b10b4a370277ea7a60e9098d0a3e8322ade724072e37e3030837da4266783",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-sklnctl-htm.md",
+  "harvested": "2026-08-10"
+}

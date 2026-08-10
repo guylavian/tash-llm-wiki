@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/az-predictor?view=azps-15.2.0",
+  "domain": "powershell",
+  "title": "Intelligent context-aware command completion with Az Predictor | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214104428",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506458.56/warc/CC-MAIN-20260214093615-20260214123615-00283.warc.gz",
+  "warc_digest": "74OOWVZV2HJFQSF7JOHE62DOX3WSTEYD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "eee2aba0f04fb56e30005dbd658fb5eaef10d113971a6e3acbb8480a98000f32",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-az-predictor-view-azps-15-2-0.md",
+  "harvested": "2026-08-10"
+}

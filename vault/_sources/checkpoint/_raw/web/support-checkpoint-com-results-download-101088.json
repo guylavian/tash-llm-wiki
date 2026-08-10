@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/101088",
+  "domain": "checkpoint",
+  "title": "R80.40 SmartConsole - CPUSE offline package for Management Server",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618165621",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866698.95/warc/CC-MAIN-20260618163205-20260618193205-00431.warc.gz",
+  "warc_digest": "NBGFVTQWGYKI23HFD44O6XB23C5ZMATW",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4f2d6b791916060e6907b98ae6e115494d939eab25e89cbb0ebd1511abbea560",
+  "body_file": "support-checkpoint-com-results-download-101088.md",
+  "harvested": "2026-08-10"
+}

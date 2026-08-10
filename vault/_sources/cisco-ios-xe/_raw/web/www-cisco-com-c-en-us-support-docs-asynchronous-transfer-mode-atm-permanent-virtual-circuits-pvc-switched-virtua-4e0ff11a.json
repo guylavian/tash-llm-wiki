@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/permanent-virtual-circuits-pvc-switched-virtual-circuits-svc/10434-crc-tshooting.html",
+  "domain": "cisco-ios-xe",
+  "title": "CRC Troubleshooting Guide for ATM Interfaces - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-03-31",
+  "captured_ts": "20250331203248",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XPFRWKAJPVHSXREEIHDO3NZIEWYCZP6V",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5d74dd3928b89b13315ff9d9e11ebf20b282f5bc9a7f974938707e1c5b988511",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-permanent-virtual-circuits-pvc-switched-virtua-4e0ff11a.md",
+  "harvested": "2026-08-10"
+}

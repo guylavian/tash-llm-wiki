@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/install-and-manage-apps-for-sharepoint-server?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Install and manage apps for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-05",
+  "captured_ts": "20260605223930",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572080.85/warc/CC-MAIN-20260605214811-20260606004811-00505.warc.gz",
+  "warc_digest": "35YSWFMMEE7TFAX6QYET6NIZZOCHSQN2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6506bec4121af582a4a43be0b21369f267e9d68c58794f37f02acd497c0cd402",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-install-and-manage-apps-for-sharepoint-server-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/concept/junos-puppet-overview.html",
+  "domain": "juniper-junos",
+  "title": "Understanding Puppet for Junos OS | Puppet for Junos OS Administration Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2022-01-25",
+  "captured_ts": "20220125181322",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HIUMO45QIBIOHPVZYIAETQFECHVIFJZS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d653bf6598254eaee2d9c49106e7ae9ea4d1e81f536f77ace60d8621f1a51218",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-concept-junos-puppet-overview-html.md",
+  "harvested": "2026-08-10"
+}

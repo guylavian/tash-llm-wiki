@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-modeling-results",
+  "domain": "active-directory",
+  "title": "Group Policy Modeling and Results in Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314063249",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278888.78/warc/CC-MAIN-20260314043913-20260314073913-00728.warc.gz",
+  "warc_digest": "3QQZEH66GYCEHHQCPFQRTFCULOQNQYQB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "71c7b8d7319e749b940e88285dbe055760223380a15c53e0faa4031df058829c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-group-policy-group-policy-modeling-results.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-316B18CB-63C1-46C3-A9C1-002A75A3F0FB.html",
+  "domain": "vmware-nsx",
+  "title": "Enable and Disable L2 VPN Path MTU Discovery",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011200",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "T7XW3NLFWHWOB6QX2Y2LGNC4OGQGFI6L",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3129482e072f5e269bdc808c50d979e5230cc8325b1d724ddd5cc6fc04800d01",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-316b18cb-63c1-46c3-a9c1-002a75a3f0fb-html.md",
+  "harvested": "2026-08-10"
+}

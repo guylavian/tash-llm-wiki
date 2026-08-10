@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Best_Practices/CP_R80.20_Best_Practices_for_Threat_Prevention/Content/Topics/Introduction.htm",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2022-12-26",
+  "captured_ts": "20221226214407",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EL64XPXVXZNPOB5CDKQZNUQ3KFGXD63P",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5a3a9410c9cdce3799e698356f44a9f372f0d8d92d6426f1bbba2bd8f98c9cb7",
+  "body_file": "sc1-checkpoint-com-documents-best-practices-cp-r80-20-best-practices-for-threat-prevention-content-topics-introd-8cb0f534.md",
+  "harvested": "2026-08-10"
+}

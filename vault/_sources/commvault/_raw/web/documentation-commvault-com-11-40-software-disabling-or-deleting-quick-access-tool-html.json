@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.40/software/disabling_or_deleting_quick_access_tool.html",
+  "domain": "commvault",
+  "title": "Disabling or Deleting the Quick Access Tool",
+  "label": "Commvault product documentation",
+  "captured": "2026-01-26",
+  "captured_ts": "20260126175825",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NVVASJEI2U6EVBFLH227LLXMGIHKM5TN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "49159aa005d441291aeab57e5c91999c2f924fb07d23b0824fa4806445327eba",
+  "body_file": "documentation-commvault-com-11-40-software-disabling-or-deleting-quick-access-tool-html.md",
+  "harvested": "2026-08-10"
+}

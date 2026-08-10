@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/ipv6-alg-support-icmp-understanding.html",
+  "domain": "juniper-junos",
+  "title": "Understanding IPv6 ALG Support for ICMP | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412125400",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908676.56/warc/CC-MAIN-20260412111925-20260412141925-00041.warc.gz",
+  "warc_digest": "GHXO4SUTG3TNRFHWPUJDX4B2NZDFUZRZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9fef3f5c356ad16767d0c6775a461244267ee1330f60d983a7599e7187f779fa",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-ipv6-alg-support-icmp-understanding-html.md",
+  "harvested": "2026-08-10"
+}

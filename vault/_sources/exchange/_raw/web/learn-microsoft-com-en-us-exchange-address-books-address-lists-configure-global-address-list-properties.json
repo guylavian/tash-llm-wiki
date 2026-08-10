@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/address-books/address-lists/configure-global-address-list-properties",
+  "domain": "exchange",
+  "title": "Configure global address list properties in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2025-08-25",
+  "captured_ts": "20250825065632",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DVGBGK2ZXK7XOZHTL42FUWBMMJGEFUTP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "45fa2388732c9244c0a57b5da274adfd23db36aaee407523f0c4025942c7c973",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-lists-configure-global-address-list-properties.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Avanan_Admin_Guide/Topics-Harmony-Email-Collaboration-Admin-Guide/Email-Security-Portal.htm?TocPath=Managing%20Quarantine%7CEnd-User%20Quarantine%20Portal%20(Email%C2%A0Security%20Portal)%7C_____0",
+  "domain": "checkpoint",
+  "title": "End-User Portal (Avanan Portal)",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610123315",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00687.warc.gz",
+  "warc_digest": "CMHKJGQAVETYUSLEVB24KBAJF6NN5PVK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1cfd5635298659f242a459d6358c005fbdd0a469cc9255d4d724d8b2f82a9343",
+  "body_file": "sc1-checkpoint-com-documents-avanan-admin-guide-topics-harmony-email-collaboration-admin-guide-email-security-po-867e34b0.md",
+  "harvested": "2026-08-10"
+}

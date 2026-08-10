@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/concept/junos-puppet-support-matrix.html",
+  "domain": "juniper-junos",
+  "title": "Puppet for Junos OS Supported Platforms | Puppet for Junos OS Administration Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-06-24",
+  "captured_ts": "20210624072540",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "I2U7BEAOZHQNEOU2TABDUYNEDOALQO7V",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fa26cf65c602736468779c74ff154a45e7637c65533b005d494c4ac9ac0372e3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-concept-junos-puppet-support-matrix-html.md",
+  "harvested": "2026-08-10"
+}

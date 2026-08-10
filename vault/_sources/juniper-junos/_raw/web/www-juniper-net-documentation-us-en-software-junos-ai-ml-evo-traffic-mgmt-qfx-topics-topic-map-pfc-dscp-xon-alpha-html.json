@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/traffic-mgmt-qfx/topics/topic-map/pfc-dscp-xon-alpha.html",
+  "domain": "juniper-junos",
+  "title": "Customize PFC X-ON Threshold and Per-Queue Alpha Values | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-08",
+  "captured_ts": "20260208082319",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505897.13/warc/CC-MAIN-20260208065224-20260208095224-00062.warc.gz",
+  "warc_digest": "C76HGTJFRA3H6H3YE7EPQNBRZYTOUPC5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4870e6737f3fab915698f97abd13d8c9ffd49313376d83655e0c298078b4e7b8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-traffic-mgmt-qfx-topics-topic-map-pfc-dscp-xon-alpha-html.md",
+  "harvested": "2026-08-10"
+}

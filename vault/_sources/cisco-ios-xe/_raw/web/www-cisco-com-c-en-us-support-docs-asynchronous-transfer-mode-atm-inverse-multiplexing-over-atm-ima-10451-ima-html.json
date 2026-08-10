@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/inverse-multiplexing-over-atm-ima/10451-ima.html",
+  "domain": "cisco-ios-xe",
+  "title": "Inverse Multiplexing Over ATM (IMA) on Cisco 2600 and 3600 Routers - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-06-27",
+  "captured_ts": "20240627164146",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XBCUD5J4TKEVBG5IEY5LICQRR7IFRV2D",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ead0dbb99bdff84349811f0e42382e2e1880237ba7f443b8be79c8f60a892180",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-inverse-multiplexing-over-atm-ima-10451-ima-html.md",
+  "harvested": "2026-08-10"
+}

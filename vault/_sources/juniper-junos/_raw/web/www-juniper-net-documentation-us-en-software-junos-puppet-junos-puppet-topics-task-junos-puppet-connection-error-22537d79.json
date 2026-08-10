@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-puppet/junos-puppet/topics/task/junos-puppet-connection-errors-troubleshooting.html",
+  "domain": "juniper-junos",
+  "title": "Troubleshoot Connection and Certificate Errors on Puppet Clients | Puppet for Junos OS current | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2022-06-26",
+  "captured_ts": "20220626115939",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OLCHBPLQUQJJUY7SHWQ3HFRWZFVQRSQA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4ee017269172c747b90a6d2a4026eb90cede11bc1f7a8488f4d6b9c8dd199ee2",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-puppet-junos-puppet-topics-task-junos-puppet-connection-error-22537d79.md",
+  "harvested": "2026-08-10"
+}

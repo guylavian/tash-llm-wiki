@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/essential/129795_newsletter_for_new_features_in_feature_release_1121.html",
+  "domain": "commvault",
+  "title": "Newsletter for New Features in Feature Release 11.21",
+  "label": "Commvault product documentation",
+  "captured": "2021-03-03",
+  "captured_ts": "20210303181925",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WVYC4E54HY2GY3A2UAQEJJCO7O4G3VQ4",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ce69ba7817931e0e92e11fd1e1c91db98d609b1dc717dac73bb6f4fb2facdf29",
+  "body_file": "documentation-commvault-com-11-21-essential-129795-newsletter-for-new-features-in-feature-release-1121-html.md",
+  "harvested": "2026-08-10"
+}

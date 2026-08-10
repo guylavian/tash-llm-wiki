@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/22.1/Administration_Guide/GUID-048FB4F5-CC1F-4C42-9945-48EB0A196AC4.html",
+  "domain": "vmware-nsx",
+  "title": "Extended Granular RBAC",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-04",
+  "captured_ts": "20241204021434",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LCWAY7NVNBJRTCNYKNDCZTM25EACPMKN",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fdd1496c79fca5622dbecb61c4e4f3661517984b76147b96d401ad62263ffd69",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-22-1-administration-guide-guid-048fb4f5-cc1f-4c42-9945-48eb-3c812686.md",
+  "harvested": "2026-08-10"
+}

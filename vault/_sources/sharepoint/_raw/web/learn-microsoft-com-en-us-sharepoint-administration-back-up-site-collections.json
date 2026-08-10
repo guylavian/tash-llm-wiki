@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-site-collections",
+  "domain": "sharepoint",
+  "title": "Back up site collections in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610085049",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572575.51/warc/CC-MAIN-20260610082535-20260610112535-00995.warc.gz",
+  "warc_digest": "BRTAG3C6XMTYQVWDWHS3F2YO4G3M5JYA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c63f91b464d742e1afab559fc645e2586980458df8828fcf131ffc00a220a38d",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-site-collections.md",
+  "harvested": "2026-08-10"
+}

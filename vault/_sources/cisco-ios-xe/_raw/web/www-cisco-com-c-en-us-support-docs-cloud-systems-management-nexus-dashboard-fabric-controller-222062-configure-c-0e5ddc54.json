@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/nexus-dashboard-fabric-controller/222062-configure-credentials-in-bulk-via-xml.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configure Credentials in Bulk Via XML - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-20",
+  "captured_ts": "20260420164021",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806204855.70/warc/CC-MAIN-20260420145251-20260420175251-00421.warc.gz",
+  "warc_digest": "36VKQYJ6QZWUFPFUATPTNAFZJVEAK275",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "51da9797542cbec317a2cf853ed64f8d16a55f15c1f5f5f00aab755b7f0d68bc",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-nexus-dashboard-fabric-controller-222062-configure-c-0e5ddc54.md",
+  "harvested": "2026-08-10"
+}

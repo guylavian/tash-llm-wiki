@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/Install-Active-Directory-Domain-Services--Level-100-",
+  "domain": "active-directory",
+  "title": "Install Active Directory Domain Services on Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-05-08",
+  "captured_ts": "20260508100750",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5YGZGN3EZW62ZX4QOFDPLO5D6554VP6X",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f56a19433a1a3fa08d0e8f3caec8e0c9fc26c33e5e7575a2021e7ac8aff4f7e7",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-install-active-directory-domain-services-level-100.md",
+  "harvested": "2026-08-10"
+}

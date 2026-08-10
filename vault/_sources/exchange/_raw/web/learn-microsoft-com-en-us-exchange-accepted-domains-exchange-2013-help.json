@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/accepted-domains-exchange-2013-help",
+  "domain": "exchange",
+  "title": "Accepted domains: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720023013",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663952230.43/warc/CC-MAIN-20260719235946-20260720025946-00353.warc.gz",
+  "warc_digest": "M5GNOD7BBMLDP7W2XF4XPF5ZSQ2GQXUO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0d6e2c012d74c29c444ae3f2063e1159019856d1c85191fb1575fcbd6b8d878c",
+  "body_file": "learn-microsoft-com-en-us-exchange-accepted-domains-exchange-2013-help.md",
+  "harvested": "2026-08-10"
+}

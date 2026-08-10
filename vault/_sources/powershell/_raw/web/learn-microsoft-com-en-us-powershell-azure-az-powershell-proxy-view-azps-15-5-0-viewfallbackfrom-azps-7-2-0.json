@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/az-powershell-proxy?view=azps-15.5.0&viewFallbackFrom=azps-7.2.0",
+  "domain": "powershell",
+  "title": "Use the Az PowerShell module behind a proxy | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513201705",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377616.21/warc/CC-MAIN-20260513181310-20260513211310-00766.warc.gz",
+  "warc_digest": "24DPFIKH6KXQFAFHMNLF32NATRLZCZPZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d08c67d49689cd503d10b8f6ef26b7629cd24c421ac51f76d55d18bdca86082e",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-az-powershell-proxy-view-azps-15-5-0-viewfallbackfrom-azps-7-2-0.md",
+  "harvested": "2026-08-10"
+}

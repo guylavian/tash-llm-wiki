@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/101123",
+  "domain": "checkpoint",
+  "title": "R80.40 Exchange Agent",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716080036",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951789.73/warc/CC-MAIN-20260716065712-20260716095712-00201.warc.gz",
+  "warc_digest": "MQ7BJZNIZNX523FP4XWBGL26FT2HF3WR",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c7b0a0c7a64c2b91a22fe133619f46f240959976ec301134efb34ed424e2e8e6",
+  "body_file": "support-checkpoint-com-results-download-101123.md",
+  "harvested": "2026-08-10"
+}

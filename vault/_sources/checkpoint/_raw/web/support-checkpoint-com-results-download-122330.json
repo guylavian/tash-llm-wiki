@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/122330",
+  "domain": "checkpoint",
+  "title": "E86.30 Capsule Docs Mac Editor",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519032213",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681532.96/warc/CC-MAIN-20260519025109-20260519055109-00984.warc.gz",
+  "warc_digest": "IHQYFQYRTV3XXILOH4H6VPZMEAOLUN62",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "33477189bd62ed85b1d7bedcac46db4b94ffd855f52f2baafbd67d71960a8db8",
+  "body_file": "support-checkpoint-com-results-download-122330.md",
+  "harvested": "2026-08-10"
+}

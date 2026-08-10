@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/cls",
+  "domain": "windows-server",
+  "title": "cls | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414221135",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908812.57/warc/CC-MAIN-20260414203710-20260414233710-00377.warc.gz",
+  "warc_digest": "NPJIDVQOMNBD7PT4RNIZGEKS73YNQV6E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a4a5433687b9f4bad2e0220bf0079e755f0d28d354483f0d73cb083537ca8d7b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-cls.md",
+  "harvested": "2026-08-10"
+}

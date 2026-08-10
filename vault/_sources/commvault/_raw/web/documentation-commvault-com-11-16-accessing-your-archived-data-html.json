@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/accessing_your_archived_data.html",
+  "domain": "commvault",
+  "title": "Accessing Your Archived Data",
+  "label": "Commvault product documentation",
+  "captured": "2024-08-06",
+  "captured_ts": "20240806235018",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "GDS3IX66WPYKVTLYQPPD4JT4ZFC774U6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9b2fb7438208ef940401cf6de295c5ccb337aeee6ad029b6cd56e970ade7f4a2",
+  "body_file": "documentation-commvault-com-11-16-accessing-your-archived-data-html.md",
+  "harvested": "2026-08-10"
+}

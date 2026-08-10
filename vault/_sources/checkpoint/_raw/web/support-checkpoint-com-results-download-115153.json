@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/115153",
+  "domain": "checkpoint",
+  "title": "Check Point R81.10 Upgrade Package for Scalable Platforms",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519030334",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681532.96/warc/CC-MAIN-20260519025109-20260519055109-00979.warc.gz",
+  "warc_digest": "4DPCTLUYU3UX6UVRMMUSZP7VGUMQUFI5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3ff741aeab41ec354bd534b368382d45efa6040e8b33e429722b1644ba0be222",
+  "body_file": "support-checkpoint-com-results-download-115153.md",
+  "harvested": "2026-08-10"
+}

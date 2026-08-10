@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/application-edit-services-rule.html",
+  "domain": "juniper-junos",
+  "title": "application (Including in Rule) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-14",
+  "captured_ts": "20260414092338",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908790.18/warc/CC-MAIN-20260414081010-20260414111010-00404.warc.gz",
+  "warc_digest": "RD6TVGV2IX5DTC5VDPN3RSGB5VODFUGN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "8e1ba2313e1a4a1857e13ba983005149072a36e1ae09adc3f7000792495c4946",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-application-edit-servi-daeec07f.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-9BF32B42-4C2A-41B4-B2D2-335138626DD7.html",
+  "domain": "vmware-nsx",
+  "title": "Exclude Objects from Firewall Enforcement",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-11",
+  "captured_ts": "20210511053733",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X6IFGTGEHQ74ELYPUP7MPU5EQMEURDZP",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b0d5e463b128dc3b74775108f3853e620c8c6a9bee1398788c6b799fd14e6048",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-9bf32b42-4c2a-41b4-b2d2-335138626dd7-html.md",
+  "harvested": "2026-08-10"
+}

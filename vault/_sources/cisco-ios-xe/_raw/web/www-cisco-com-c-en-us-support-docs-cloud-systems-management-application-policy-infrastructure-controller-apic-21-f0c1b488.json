@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/218039-troubleshoot-aci-management-and-core-ser.html",
+  "domain": "cisco-ios-xe",
+  "title": "Troubleshoot ACI Management and Core Services - Pod Policies - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421063846",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806206404.90/warc/CC-MAIN-20260421062046-20260421092046-00131.warc.gz",
+  "warc_digest": "O7Y7P2J6IKNV7IROSAFOAU24F3Z27CFR",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2ec3fc7c454f836441ecf0aca0e89aed3f0b43d4536be4414aedf194cc92605d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-21-f0c1b488.md",
+  "harvested": "2026-08-10"
+}

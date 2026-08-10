@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/cos/topics/topic-map/ecn-per-queue.html",
+  "domain": "juniper-junos",
+  "title": "ECN Packets per Queue | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315194650",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687552035.91/warc/CC-MAIN-20260315193729-20260315223729-00969.warc.gz",
+  "warc_digest": "HTV57TGRQMLAMP6BJIXSDKZ6URFLV63I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2c267467ea73a9a0d8acfab2a157fbbe1837684ab34ceccf828d1f32e384396f",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-cos-topics-topic-map-ecn-per-queue-html.md",
+  "harvested": "2026-08-10"
+}

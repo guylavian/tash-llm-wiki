@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/client-access/create-self-signed-certificates",
+  "domain": "exchange",
+  "title": "Create a new Exchange Server self-signed certificate | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612125542",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572755.62/warc/CC-MAIN-20260612102657-20260612132657-00759.warc.gz",
+  "warc_digest": "DG2YU6OTK3EZY7STOEWQUXKFESMG2IPC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "751a814b07d4d44b31a3e4f35ca4a600aa5c8c337bb8ffd6342cca07b66e362d",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-create-self-signed-certificates.md",
+  "harvested": "2026-08-10"
+}

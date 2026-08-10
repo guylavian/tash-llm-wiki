@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-36E39C9D-9F81-4BE4-B233-E8D1D1D362C4.html",
+  "domain": "vmware-nsx",
+  "title": "Attributes",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-05-27",
+  "captured_ts": "20220527155955",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "4NYVT74HF2EZOJEOMPH6WCSWJIZFMYMS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fba4e8efcca2a7d81866e6039d2fb7396ab2dd7240345edb35929cf4ba2a8d5a",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-36e39c9d-9f81-4be4-b233-e8d1d1d362c4-html.md",
+  "harvested": "2026-08-10"
+}

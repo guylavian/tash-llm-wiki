@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/copy?utm_source=xp&utm_medium=blog&utm_campaign=content",
+  "domain": "windows-server",
+  "title": "copy | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216103656",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395507113.91/warc/CC-MAIN-20260216101950-20260216131950-00224.warc.gz",
+  "warc_digest": "HEEDLVZROKMCEGNX23D2ZL6W3HUPV5VG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "864547be3eb8e6f5cbf8962a0a8c5961a5c07e8fdb800fe0dc82a42e9081c155",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-copy-utm-source-xp-utm-medium-blog-utm-db5e8418.md",
+  "harvested": "2026-08-10"
+}

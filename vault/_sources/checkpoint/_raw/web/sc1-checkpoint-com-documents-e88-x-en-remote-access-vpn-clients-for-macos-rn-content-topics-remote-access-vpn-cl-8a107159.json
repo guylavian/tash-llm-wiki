@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/E88.x/EN/Remote_Access_VPN_Clients_for_macOS_RN/Content/Topics-Remote_Access_VPN_Clients_for_macOS_RN/Release-Map.htm?tocpath=_____5",
+  "domain": "checkpoint",
+  "title": "Release Map",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313202500",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278790.46/warc/CC-MAIN-20260313192625-20260313222625-00819.warc.gz",
+  "warc_digest": "W7OXUKJZ227VJB6NCXVJP7P43FAJZG56",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "13917b9acf355bc5043e1a8c1030f04ce11a4d24fadd0809709cbe0e0966ca55",
+  "body_file": "sc1-checkpoint-com-documents-e88-x-en-remote-access-vpn-clients-for-macos-rn-content-topics-remote-access-vpn-cl-8a107159.md",
+  "harvested": "2026-08-10"
+}

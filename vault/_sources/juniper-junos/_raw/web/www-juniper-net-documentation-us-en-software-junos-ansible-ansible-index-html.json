@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/index.html",
+  "domain": "juniper-junos",
+  "title": "Ansible for Junos OS Developer Guide | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216030629",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BXF53J23WCU6N7WX25KGZGQO3CWWTNKO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "359dca6ca6b707fceeae71ab679eb81ada1e1b36b5e9c3c7edee3160986ce028",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-index-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-manager/manage-multiple-remote-servers-with-server-manager",
+  "domain": "windows-server",
+  "title": "Manage Multiple, remote Servers with Server Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412123059",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908676.56/warc/CC-MAIN-20260412111925-20260412141925-00155.warc.gz",
+  "warc_digest": "5MBQYPQREBDC7V7ZDOL3SQTL4THMVYG4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ec53d7cb999c77720ab32a8cdc9b513d1cc87769c404e66add1f8ed5ee4d2421",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-manager-manage-multiple-remote-servers-with-serve-4c48bb2e.md",
+  "harvested": "2026-08-10"
+}

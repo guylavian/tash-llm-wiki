@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/index-edit-services-application-identification.html",
+  "domain": "juniper-junos",
+  "title": "index (Nested Applications) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-10",
+  "captured_ts": "20260310094616",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277830.28/warc/CC-MAIN-20260310084452-20260310114452-00071.warc.gz",
+  "warc_digest": "WCY4OD5K2BU4X2GOHYQVWYWA3AUEU725",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "13391f6b32f4ac596f33f07f5437fa51e7cd6d0a283842153ebfb5ca8c0f38d7",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-index-edit-services-ap-27b62b60.md",
+  "harvested": "2026-08-10"
+}

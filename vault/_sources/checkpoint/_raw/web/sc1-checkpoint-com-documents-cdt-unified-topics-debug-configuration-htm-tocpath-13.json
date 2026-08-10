@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CDT/Unified/Topics/Debug-Configuration.htm?tocpath=_____13",
+  "domain": "checkpoint",
+  "title": "Debug Configuration",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-03-09",
+  "captured_ts": "20260309154602",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277757.3/warc/CC-MAIN-20260309141421-20260309171421-00909.warc.gz",
+  "warc_digest": "L4VEXWIZTQAFUD26SGTCNFYDOTHRW5TG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "42dc56d1debc3538e69bebac4f2a550fe2930e4b550455d5ae86427d8b02c6d0",
+  "body_file": "sc1-checkpoint-com-documents-cdt-unified-topics-debug-configuration-htm-tocpath-13.md",
+  "harvested": "2026-08-10"
+}

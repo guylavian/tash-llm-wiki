@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V1_WiFi6/EN/Content/Topics-V1-WiFi6/DSL-SFP.htm",
+  "domain": "checkpoint",
+  "title": "DSL SFP Transceiver",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515014533",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VSWWJHPYCB3BXYXDLGBEGVYNWFQYOF46",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1bf27e0e9627fb65563d0093a41599ed9d9913f59dfc5ff326222ecc3932fe76",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v1-wifi6-en-content-topics-v1-wifi6-dsl-sfp-htm.md",
+  "harvested": "2026-08-10"
+}

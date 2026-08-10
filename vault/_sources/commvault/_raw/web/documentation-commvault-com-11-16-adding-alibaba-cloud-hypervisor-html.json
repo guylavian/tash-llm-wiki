@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_alibaba_cloud_hypervisor.html",
+  "domain": "commvault",
+  "title": "Adding an Alibaba Cloud Hypervisor",
+  "label": "Commvault product documentation",
+  "captured": "2024-07-24",
+  "captured_ts": "20240724121559",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IMOWRBEEA2L7PGKRTZZ7YQVD5I5BBAJU",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "76e0d929b68837c398e5722714689316bc98fa0839b3c99a44d08a5e7cd49ca0",
+  "body_file": "documentation-commvault-com-11-16-adding-alibaba-cloud-hypervisor-html.md",
+  "harvested": "2026-08-10"
+}

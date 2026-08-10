@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.openshift.com/container-platform/3.10/admin_guide/limits.html",
+  "domain": "openshift",
+  "title": "Setting Limit Ranges | Cluster Administration | OpenShift Container Platform 3.10",
+  "label": "OpenShift Container Platform documentation",
+  "captured": "2021-02-24",
+  "captured_ts": "20210224210640",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WBD6Y4Z63VY5KCYRLXBPEI5T6LBVQA3J",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2cdf4469a403f130bc1a06ff6455edf532c018564492b6c3b54df37b7e0d14c9",
+  "body_file": "docs-openshift-com-container-platform-3-10-admin-guide-limits-html.md",
+  "harvested": "2026-08-10"
+}

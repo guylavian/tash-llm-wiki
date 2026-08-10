@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-visual-policy-editor-14-0-0/tcl-usage.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Tcl Usage",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-07-19",
+  "captured_ts": "20210719214403",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5WD6KWB6YBENVFDIXBTNHR2AF3HHNHKX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "54a13881e9f752177efc978392c1be93bdfac7a7a4830d2fb5cc8b13ad3b57a8",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-visual-policy-editor-14-0-0-tcl-usage-html.md",
+  "harvested": "2026-08-10"
+}

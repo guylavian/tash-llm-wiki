@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/xe-3s/ce-xe-3s-book/ce-active-ha-support.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS XE Release 3S - VXLAN-MCLAG Active-Active High Availability Support [Cisco IOS XE 3S] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-21",
+  "captured_ts": "20260421132628",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775806207228.54/warc/CC-MAIN-20260421123315-20260421153315-00624.warc.gz",
+  "warc_digest": "NXSIZIOYOKX2RTEZSJLYJR3366IAAIGA",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ce036822476fc85d16ce4840e6053defa61e6e7ad3df81435dc2d9621e717616",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-xe-3s-ce-xe-3s-book-ce-active-ha-support-html.md",
+  "harvested": "2026-08-10"
+}

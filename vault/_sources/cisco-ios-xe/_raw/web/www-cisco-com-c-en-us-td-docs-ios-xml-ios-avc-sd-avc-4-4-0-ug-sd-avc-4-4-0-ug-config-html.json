@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/avc/sd-avc/4-4-0/ug/sd-avc-4-4-0-ug/config.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco SD-AVC User Guide, Release 4.4.0 - Configuring Network Devices [Support] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413214854",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908781.55/warc/CC-MAIN-20260413193854-20260413223854-00876.warc.gz",
+  "warc_digest": "7YFFNXHVSBFXJURSQMMVFJS5MMCYTIFB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "86770601a8566d79d8e818fb9b3e95a35e647069fa92906cb99b5dbadb0edf6a",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-avc-sd-avc-4-4-0-ug-sd-avc-4-4-0-ug-config-html.md",
+  "harvested": "2026-08-10"
+}

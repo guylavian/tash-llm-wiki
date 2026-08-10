@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/topics/concept/optics-pre-fec-ber-rate.html",
+  "domain": "juniper-junos",
+  "title": "Optics Pre-FEC BER Rate | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615170714",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573381.9/warc/CC-MAIN-20260615163408-20260615193408-00083.warc.gz",
+  "warc_digest": "XSIBZ7FAB3XDL7M2WY66A2VOZIGRNAWH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ab037a1cda0d61ff77d7c5e601a1d3b01e399ac554ae65f2a167acb30bdd3e22",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-topics-concept-optics-pre-fec-ber-rate-html.md",
+  "harvested": "2026-08-10"
+}

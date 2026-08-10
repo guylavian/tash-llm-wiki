@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/bi-capabilities-in-excel-and-excel-services?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Business intelligence capabilities in Excel Service (SharePoint Server 2013) - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313075143",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JBFDAMINBATMJBHCW7QBRNJTPHNZQS34",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9f1f9e36279c83ece33a947513e76ba7b4f425f207665f54a5e1f3ab21469a3e",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-bi-capabilities-in-excel-and-excel-services-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

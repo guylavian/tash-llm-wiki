@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/integrations/VeloCloud/check-point-VeloCloud-integration.html",
+  "domain": "checkpoint",
+  "title": "Check Point-VeloCloud Integration Guide",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-11-01",
+  "captured_ts": "20231101053727",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DIOMBYYPXAU4DAHWLOANOPKIQQR23445",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "761e5ab47a91f24e25cd937c8f7f5e35286e0cd23aeb8aa38eff0b85cc3a593a",
+  "body_file": "sc1-checkpoint-com-documents-integrations-velocloud-check-point-velocloud-integration-html.md",
+  "harvested": "2026-08-10"
+}

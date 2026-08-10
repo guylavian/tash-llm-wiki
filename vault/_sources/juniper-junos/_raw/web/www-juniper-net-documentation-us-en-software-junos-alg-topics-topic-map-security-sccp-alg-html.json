@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-sccp-alg.html",
+  "domain": "juniper-junos",
+  "title": "SCCP ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-13",
+  "captured_ts": "20260413012744",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908720.29/warc/CC-MAIN-20260413010038-20260413040038-00139.warc.gz",
+  "warc_digest": "OARWAMDNQXADOG4H5UXY7XPNBN6M3NXZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6801dfc2402f83a35dce0a4b24f3fb339b79a444005d1b80e1dcfae30687225e",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-sccp-alg-html.md",
+  "harvested": "2026-08-10"
+}

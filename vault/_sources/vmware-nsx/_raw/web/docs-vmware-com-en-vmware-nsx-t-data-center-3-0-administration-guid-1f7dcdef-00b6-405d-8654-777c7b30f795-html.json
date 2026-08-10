@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-1F7DCDEF-00B6-405D-8654-777C7B30F795.html",
+  "domain": "vmware-nsx",
+  "title": "Create Gateway Policies and Rules from Global Manager",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2025-01-20",
+  "captured_ts": "20250120070639",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B4CUUA6ODJEBCZG7R6G3S6WO3Q6PFHNS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cdacecd9da5748b64f60555bf00e22d147c8ab86055ff47d6e5d22ef9b2bc9a1",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-1f7dcdef-00b6-405d-8654-777c7b30f795-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/111590/load-balancing-fragmented-icmp-packets",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-11-27",
+  "captured_ts": "20221127182007",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "24NFLWEQNXEOCZ5LH5WBXEBG5BFHGZDB",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6656cd83b09759e3e17eb0808847b7819406c1efb06932b72098fa73e3340a35",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-111590-load-balancing-fragmented-icmp-packets.md",
+  "harvested": "2026-08-10"
+}

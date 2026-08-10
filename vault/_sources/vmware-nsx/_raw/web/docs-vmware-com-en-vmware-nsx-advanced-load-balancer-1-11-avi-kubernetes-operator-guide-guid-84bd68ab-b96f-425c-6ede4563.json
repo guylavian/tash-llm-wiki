@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/1.11/Avi-Kubernetes-Operator-Guide/GUID-84BD68AB-B96F-425C-8323-3A249D6AC8B2.html",
+  "domain": "vmware-nsx",
+  "title": "Gateway API - v1beta1",
+  "label": "VMware NSX documentation",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218075940",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X7ADD5SQ5AVG6P2PFCBJUDYJ3T6OKX5G",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ad03d59606f23c0ad94232b6ac5f022d0b6500ad1ae171e0c1686dcc1f5b8c2c",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-1-11-avi-kubernetes-operator-guide-guid-84bd68ab-b96f-425c-6ede4563.md",
+  "harvested": "2026-08-10"
+}

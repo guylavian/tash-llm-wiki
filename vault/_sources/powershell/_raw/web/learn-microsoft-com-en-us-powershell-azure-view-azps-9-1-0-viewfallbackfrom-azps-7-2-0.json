@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/?view=azps-9.1.0&viewFallbackFrom=azps-7.2.0",
+  "domain": "powershell",
+  "title": "Azure PowerShell Documentation | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2022-11-29",
+  "captured_ts": "20221129160141",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DJBMNFBUIBCF3JY6OKP3JMPCM2TMCM7B",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bd36de8451e69063caf267c6b486bd122b64ed7d175d410548a33d1236ff0ce2",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-view-azps-9-1-0-viewfallbackfrom-azps-7-2-0.md",
+  "harvested": "2026-08-10"
+}

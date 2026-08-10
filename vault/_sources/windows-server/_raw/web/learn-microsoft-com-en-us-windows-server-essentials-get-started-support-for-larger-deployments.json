@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/support-for-larger-deployments",
+  "domain": "windows-server",
+  "title": "Support for larger deployments | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-04-15",
+  "captured_ts": "20240415051202",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BUJY3Q57LQIAKEKAJPOZ6ODUDICFHVDQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "04cef385e1fb2fc36cf0e40341231a6d64ae00034b6a9e380728763bbbda64c7",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-support-for-larger-deployments.md",
+  "harvested": "2026-08-10"
+}

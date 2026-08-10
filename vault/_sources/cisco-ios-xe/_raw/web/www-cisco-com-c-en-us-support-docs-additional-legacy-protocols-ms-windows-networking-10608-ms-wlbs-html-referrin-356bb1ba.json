@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/additional-legacy-protocols/ms-windows-networking/10608-ms-wlbs.html?referring_site=bodynav",
+  "domain": "cisco-ios-xe",
+  "title": "MS Windows Load Balancing Server: Issues with Switching and Routing - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-10-03",
+  "captured_ts": "20241003232915",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AN4XEU5AHCVWK7XP52XJZ77YNSYJTUQY",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6ad0e1824d67fa93990863ef092d9d998c88b28e5d7cd912f4213fb1e3df8dd0",
+  "body_file": "www-cisco-com-c-en-us-support-docs-additional-legacy-protocols-ms-windows-networking-10608-ms-wlbs-html-referrin-356bb1ba.md",
+  "harvested": "2026-08-10"
+}

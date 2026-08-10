@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-3s/asr903/atm-xe-3s-asr903-book/atm-xe-n-1-pvc-map.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Release 3S (ASR 900 Series Routers) - N:1 PVC Mapping to PWE with Nonunique VPIs [Cisco IOS XE 3S] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-16",
+  "captured_ts": "20260416153734",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TGGFWLMP7GPLUSXYBF26ORLSVQR3AFIO",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1d527ce4f534822766200c0e5bde7a1bfc9e4998fe8c93f1c84d9fdaa324662e",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-3s-asr903-atm-xe-3s-asr903-book-atm-xe-n-1-pvc-map-html.md",
+  "harvested": "2026-08-10"
+}

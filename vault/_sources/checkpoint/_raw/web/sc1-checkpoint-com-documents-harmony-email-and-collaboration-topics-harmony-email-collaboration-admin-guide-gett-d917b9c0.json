@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Getting-Started/Onboarding-next-steps.htm",
+  "domain": "checkpoint",
+  "title": "Onboarding Next Steps",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417081941",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00597.warc.gz",
+  "warc_digest": "UWR45CTDB2EGRAXXLJ5TTWHOGGBIJNBV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f797b6c3af5ac020e34973381b2a6c44ad33afcaa4d93637e7dbd955572d13af",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-gett-d917b9c0.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Harmony_Email_and_Collaboration/Topics-Harmony-Email-Collaboration-Admin-Guide/Getting-Started/Getting_Started.htm?TocPath=Getting%20Started%7C_____0",
+  "domain": "checkpoint",
+  "title": "Getting Started",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417083041",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00227.warc.gz",
+  "warc_digest": "YCMDARYQJJ4OP6XASB2Z6BGG5DNZVH4D",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3dd504ffd61cd66aab231e597643feaaf69b0a0752b0379e6d0127299c4ab116",
+  "body_file": "sc1-checkpoint-com-documents-harmony-email-and-collaboration-topics-harmony-email-collaboration-admin-guide-gett-9f908272.md",
+  "harvested": "2026-08-10"
+}

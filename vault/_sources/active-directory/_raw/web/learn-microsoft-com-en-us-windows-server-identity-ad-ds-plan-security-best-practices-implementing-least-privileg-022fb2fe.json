@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/security-best-practices/implementing-least-privilege-administrative-models?utm_source=chatgpt.com",
+  "domain": "active-directory",
+  "title": "Implementing Least-Privilege Administrative Models | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412175226",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908696.60/warc/CC-MAIN-20260412153740-20260412183740-00250.warc.gz",
+  "warc_digest": "N7E53KYL7ALSMLATD3EYH362KDPNKXTR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d00065db5217dc8f4c957a9a08f4494d0d1195bb8232feb8b5be136a12ca13af",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-security-best-practices-implementing-least-privileg-022fb2fe.md",
+  "harvested": "2026-08-10"
+}

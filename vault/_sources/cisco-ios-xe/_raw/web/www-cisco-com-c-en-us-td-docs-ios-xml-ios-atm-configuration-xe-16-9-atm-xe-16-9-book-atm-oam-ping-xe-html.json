@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/xe-16-9/atm-xe-16-9-book/atm-oam-ping-xe.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS XE Fuji 16.9.x - ATM OAM Ping [Cisco ASR 1000 Series Aggregation Services Routers] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-07-16",
+  "captured_ts": "20260716023959",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951777.60/warc/CC-MAIN-20260716005118-20260716035118-00513.warc.gz",
+  "warc_digest": "F2LV4DWA4QYRXR6DUH5IVCUTP7JW5ZQM",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "03ec0ff7ee75bb8ed2387965edf9bebc55fbb144006c4be2d470744cf606eeec",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-xe-16-9-atm-xe-16-9-book-atm-oam-ping-xe-html.md",
+  "harvested": "2026-08-10"
+}

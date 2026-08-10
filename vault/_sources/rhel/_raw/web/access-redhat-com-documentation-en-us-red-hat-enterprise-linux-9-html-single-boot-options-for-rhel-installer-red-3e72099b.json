@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/boot_options_for_rhel_installer/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Boot options for RHEL Installer Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-09-28",
+  "captured_ts": "20230928234157",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EFOHT3XSZYSOI3JI7GWTHO2FHQ7HM47A",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "367d2e548673a585c81efbd050750bb94753a2c7176a3d648be400f5862cdd74",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-boot-options-for-rhel-installer-red-3e72099b.md",
+  "harvested": "2026-08-10"
+}

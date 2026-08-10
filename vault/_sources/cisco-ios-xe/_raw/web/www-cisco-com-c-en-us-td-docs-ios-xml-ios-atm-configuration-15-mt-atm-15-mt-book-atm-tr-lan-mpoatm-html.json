@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/15-mt/atm-15-mt-book/atm-tr-lan-mpoatm.html",
+  "domain": "cisco-ios-xe",
+  "title": "Asynchronous Transfer Mode Configuration Guide, Cisco IOS Release 15M&T - Configuring Token Ring LAN Emulation MPOA [Cisco IOS 15.5M&T] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611173350",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572654.3/warc/CC-MAIN-20260611153841-20260611183841-00716.warc.gz",
+  "warc_digest": "2ALRGBJFIUG2J42Y6EK5HULTAWTX7GZA",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6518ee9c6e8b4703e52b01791d94f93aa5fec9e1005c5da916c2111dd17b4127",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-15-mt-atm-15-mt-book-atm-tr-lan-mpoatm-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-an-environment-for-apps-for-sharepoint?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure an environment for apps for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-18",
+  "captured_ts": "20260718053947",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951968.49/warc/CC-MAIN-20260718050035-20260718080035-00834.warc.gz",
+  "warc_digest": "TXPBWAZSRB6DW5BFPS4S4XPMC7NZ7HEG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "3f704c3fe30bdf203a3c5ea1b3c0b8b08066a6f892ebd6763d4fdb233cf41ea6",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-an-environment-for-apps-for-sharepoint-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

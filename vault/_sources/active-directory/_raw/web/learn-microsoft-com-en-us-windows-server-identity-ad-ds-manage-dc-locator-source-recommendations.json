@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/dc-locator?source=recommendations",
+  "domain": "active-directory",
+  "title": "Locating Active Directory Domain Controllers in Windows and Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315063402",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687544433.50/warc/CC-MAIN-20260315041327-20260315071327-00287.warc.gz",
+  "warc_digest": "5BRO4XG3IKVH75HLRPWP2RL2NT74BB5O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f0c370a0d06ac42730d175abdd76308ed9f1060c77b62cff7e74f403ffc557b4",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-dc-locator-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/8-0/ovf-tool-user-s-guide/using-ovf-tool-commands/command-line-options.html",
+  "domain": "vmware-vsphere",
+  "title": "Command-Line Options",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-07-09",
+  "captured_ts": "20260709000110",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RTULOQUKG6OTQRCS22HLY3GRJTUBHWCG",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "91f3d74c848fd8ef8d91320190ece02f7bcebdaaaef987e2947be46f68446cef",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-8-0-ovf-tool-user-s-guide-using-ovf-tool-comma-4534e4cc.md",
+  "harvested": "2026-08-10"
+}

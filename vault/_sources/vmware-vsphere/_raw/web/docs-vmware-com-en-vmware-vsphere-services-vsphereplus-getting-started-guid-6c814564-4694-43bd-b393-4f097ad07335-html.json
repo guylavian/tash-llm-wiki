@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-6C814564-4694-43BD-B393-4F097AD07335.html",
+  "domain": "vmware-vsphere",
+  "title": "Connect Your vCenter to VMware Cloud Gateway",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-17",
+  "captured_ts": "20241217213036",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5UXNACN3UQVAHLBZGOWSEPLH5IPF5JRP",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5fc123a0e65c60d56f28fa8f1e0e810d0fb1041880364fefad6d955b9d4b7a02",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-6c814564-4694-43bd-b393-4f097ad07335-html.md",
+  "harvested": "2026-08-10"
+}

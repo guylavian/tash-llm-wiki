@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/atm-signaling/10412-atm-scrambling.html",
+  "domain": "cisco-ios-xe",
+  "title": "When Should Scrambling Be Enabled on ATM Virtual Circuits? - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-02-16",
+  "captured_ts": "20250216162509",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LD5ATD3CKSQG26YJ546VGUIA2IXN4VBD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b9e54dc547512845318a3d95f4c6f0f12361d3cf913c5eb77981cb94b75f764d",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-atm-signaling-10412-atm-scrambling-html.md",
+  "harvested": "2026-08-10"
+}

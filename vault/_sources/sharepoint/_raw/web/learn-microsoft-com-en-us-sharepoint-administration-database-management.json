@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/database-management",
+  "domain": "sharepoint",
+  "title": "Manage databases in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419131324",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909379.49/warc/CC-MAIN-20260419103210-20260419133210-00109.warc.gz",
+  "warc_digest": "L2XIWXM3TPEBAPH3RTHVRB5PX7YDV24I",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "81ffddc897d6418e243debf7dc3a343b7f63d5d07690d8c74485d4c4e2d0e6ae",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-database-management.md",
+  "harvested": "2026-08-10"
+}

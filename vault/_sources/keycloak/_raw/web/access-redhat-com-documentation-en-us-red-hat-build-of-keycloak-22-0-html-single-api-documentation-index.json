@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_build_of_keycloak/22.0/html-single/api_documentation/index",
+  "domain": "keycloak",
+  "title": "API Documentation Red Hat build of Keycloak 22.0 | Red Hat Customer Portal",
+  "label": "Red Hat build of Keycloak documentation (html-single)",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425220207",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "B5ZTKGZ7GABRSKCVX2VNU6SHMKMNXP2D",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c075672c623b0425f8605630f93b3131122b634a6f8c0ca0892b88abf4424a8",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-build-of-keycloak-22-0-html-single-api-documentation-index.md",
+  "harvested": "2026-08-10"
+}

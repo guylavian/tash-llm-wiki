@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-446089A8-D223-4BA5-878E-C77CB715DE67.html",
+  "domain": "vmware-vsphere",
+  "title": "View vSphere Bitfusion Server Logs",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-04-10",
+  "captured_ts": "20210410135840",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "XHM3GBFAHOF4SFV4E7PAHRTY7PIP2OOF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "310d007660cd8613fc49cff7046a045b203b0bcb34e1d88e78b52add3adfa38e",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-446089a8-d223-4ba5-878e-c77cb715de67-html.md",
+  "harvested": "2026-08-10"
+}

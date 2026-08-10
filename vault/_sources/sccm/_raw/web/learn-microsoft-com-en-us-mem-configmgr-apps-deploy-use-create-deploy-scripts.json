@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/create-deploy-scripts",
+  "domain": "sccm",
+  "title": "Create and run scripts - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-02-21",
+  "captured_ts": "20250221171540",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CRZJSURB3WPZGGQ5HQJV5XOA7IHSIMK4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c439a9212fef024205465b732fc7309626fedef2d6037d6250931245afd92bbe",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-create-deploy-scripts.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/215015-qos-in-cisco-aci-within-a-pod.html",
+  "domain": "cisco-ios-xe",
+  "title": "QoS in Cisco ACI within a POD - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513103401",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "5SZYMK4OERJ7TCUSSPLWRYIY7RE2APJP",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "743bc01abd6e21679d91026bd32399c1b0d558ae95405a5f943aa512cb2e0c05",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-application-policy-infrastructure-controller-apic-21-6d3a2cbd.md",
+  "harvested": "2026-08-10"
+}

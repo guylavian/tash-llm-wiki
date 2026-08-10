@@ -1,0 +1,20 @@
+{
+  "url": "http://www.cisco.com/c/en/us/support/docs/cloud-systems-management/iot-field-network-director/210446-Prepare-csv-Comma-Separated-Value-fil.html",
+  "domain": "cisco-ios-xe",
+  "title": "Prepare .csv (Comma-Separated Value) Files to Import New Devices on FND - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2022-10-12",
+  "captured_ts": "20221012000329",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AQYNGQXRF47APZF7KGFKOKTVHNJGTMIL",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "55bec975e64d1df40a1663aa5d006fc47206e5310229b0e053226ec5696187a0",
+  "body_file": "www-cisco-com-c-en-us-support-docs-cloud-systems-management-iot-field-network-director-210446-prepare-csv-comma-dc14ca8e.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/schema-updates",
+  "domain": "active-directory",
+  "title": "Schema updates in Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-07",
+  "captured_ts": "20260707230559",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IZHVQWJCAUYWISGQFJWWRVI67U4SUHGY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b5a10f31ca63e7187af2d421513ea1e9f15a364769b24b812fc0d259ec3a0eee",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-deploy-schema-updates.md",
+  "harvested": "2026-08-10"
+}

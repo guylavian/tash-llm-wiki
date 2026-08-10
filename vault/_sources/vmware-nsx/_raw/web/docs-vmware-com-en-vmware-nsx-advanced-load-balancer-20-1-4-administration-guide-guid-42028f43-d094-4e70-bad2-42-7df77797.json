@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-42028F43-D094-4E70-BAD2-42615E0A9BBA.html",
+  "domain": "vmware-nsx",
+  "title": "Instructions",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-27",
+  "captured_ts": "20220527034012",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "U3KYXO4IH4VEABODQJR6MUFPNSYTSDFE",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0b96ca5cb03732794e7878b7e0be1b77fc1dde0e0da13c8e8c11ecd6b6c7b94c",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-42028f43-d094-4e70-bad2-42-7df77797.md",
+  "harvested": "2026-08-10"
+}

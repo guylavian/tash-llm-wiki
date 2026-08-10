@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/concept/alg-vrf-routing-instances.html",
+  "domain": "juniper-junos",
+  "title": "Understanding ALG Support for VRF Routing Instance | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418002426",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909216.76/warc/CC-MAIN-20260417235941-20260418025941-00991.warc.gz",
+  "warc_digest": "ONFNGJ6BL2SDX6OEVB3JOLMV6E44SEKT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0a3e10c161ce5baf9dd2c26e50d4d031fc8d6c451dc8f7a7f9f4efde9b543561",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-concept-alg-vrf-routing-instances-html.md",
+  "harvested": "2026-08-10"
+}

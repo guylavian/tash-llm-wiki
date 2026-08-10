@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/how-to-switch-workloads",
+  "domain": "sccm",
+  "title": "https://learn.microsoft.com/en-us/mem/configmgr/comanage/how-to-switch-workloads",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2025-03-01",
+  "captured_ts": "20250301145148",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HJVLSK5SJARYCZ63YXPNTFMKIKMIB5CS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bf404863f1f585e2c8e75dd5201b15b5bb204714e4ac7fb2bd38e61f6a4d6769",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-comanage-how-to-switch-workloads.md",
+  "harvested": "2026-08-10"
+}

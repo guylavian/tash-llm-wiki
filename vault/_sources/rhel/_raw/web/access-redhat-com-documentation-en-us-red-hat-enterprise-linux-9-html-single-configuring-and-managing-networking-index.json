@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_and_managing_networking/index",
+  "domain": "rhel",
+  "title": "Configuring and managing networking Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-03-04",
+  "captured_ts": "20240304104227",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PSP6JX5FAZYAMG3NNK2GDCN2JQ3KTCIO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "aabe773b67eb00e04d40c4f5a1c2ba9474faa59919b3eb98c7d0248384f2fbb4",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-and-managing-networking-index.md",
+  "harvested": "2026-08-10"
+}

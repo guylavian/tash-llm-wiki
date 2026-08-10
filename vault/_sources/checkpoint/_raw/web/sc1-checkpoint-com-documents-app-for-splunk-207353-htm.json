@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/App_for_Splunk/207353.htm",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2021-12-08",
+  "captured_ts": "20211208030629",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Y6C3WED7D4RGGIU367X7GMRIKQNSV5KO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "34c3c25c61cc49bd681ceb51330fa666744b5809627aade17fc49d7a4bbaa82d",
+  "body_file": "sc1-checkpoint-com-documents-app-for-splunk-207353-htm.md",
+  "harvested": "2026-08-10"
+}

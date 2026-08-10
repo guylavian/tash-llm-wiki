@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/app-id-overview",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/app-id-overview",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-08-25",
+  "captured_ts": "20250825192840",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QWHFJQSEVT4FKIPKFRPYRKSSSUYZVSV5",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f90b00fb55196c6ac88f714922e6113c907e661f3af1c51d1e135a716cb8c98f",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-app-id-overview.md",
+  "harvested": "2026-08-10"
+}

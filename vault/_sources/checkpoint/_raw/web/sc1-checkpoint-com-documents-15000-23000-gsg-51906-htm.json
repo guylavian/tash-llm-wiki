@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/15000_23000_GSG/51906.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/15000_23000_GSG/51906.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2022-09-02",
+  "captured_ts": "20220902144306",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EGHHAOZ5Y5TP3JKRI4OZ45BGS63KHF3F",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ffa4c821aa4c37975842c9692c9d4dba64c9389381958b3843e8f75c08cb5cc1",
+  "body_file": "sc1-checkpoint-com-documents-15000-23000-gsg-51906-htm.md",
+  "harvested": "2026-08-10"
+}

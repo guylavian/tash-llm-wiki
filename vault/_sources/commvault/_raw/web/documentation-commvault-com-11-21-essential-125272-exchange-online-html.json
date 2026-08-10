@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/essential/125272_exchange_online.html",
+  "domain": "commvault",
+  "title": "Exchange Online",
+  "label": "Commvault product documentation",
+  "captured": "2021-10-26",
+  "captured_ts": "20211026213740",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3ORDXAUMS4AYPRH2OHEZUBUWVUIWSULF",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6aa74198a2bdc909675c14f739a62c5a67990cfe7b7a36c65661452af9db71de",
+  "body_file": "documentation-commvault-com-11-21-essential-125272-exchange-online-html.md",
+  "harvested": "2026-08-10"
+}

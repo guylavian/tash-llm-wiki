@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/active_directory_01.html",
+  "domain": "commvault",
+  "title": "Active Directory",
+  "label": "Commvault product documentation",
+  "captured": "2024-05-25",
+  "captured_ts": "20240525165204",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LKNA7DSKMUJ6KV6R6NDATTCFQCLVG2IJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4252f8f0753f393b813c315189f1e2ab34fe9213468471018139d338bdb6a2d1",
+  "body_file": "documentation-commvault-com-11-16-active-directory-01-html.md",
+  "harvested": "2026-08-10"
+}

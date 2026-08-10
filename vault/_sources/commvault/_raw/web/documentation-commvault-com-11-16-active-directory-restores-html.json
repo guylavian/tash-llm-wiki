@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/active_directory_restores.html",
+  "domain": "commvault",
+  "title": "Active Directory Restores",
+  "label": "Commvault product documentation",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425074540",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "IIFH3HN77SQBSO4MC47A3KGE5QKROLJG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "64e4a78ff76b7c06264d6e367675c5b5a26c01683911022c66ad452be2d09e3f",
+  "body_file": "documentation-commvault-com-11-16-active-directory-restores-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/manage/overview-of-the-launchpad-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Overview of the Launchpad in Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-02-07",
+  "captured_ts": "20230207140457",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "55F6G7MXMSRYTZFNCMMG2GXZPNFAJI5Z",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b5f90661c9f40fb3805f8fe12d3ff7a541ac2323f32a9b8cfb55fea5ee010308",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-manage-overview-of-the-launchpad-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

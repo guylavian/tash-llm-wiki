@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/global-architectures?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Global architectures for SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519094738",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376876.49/warc/CC-MAIN-20260519085724-20260519115724-00663.warc.gz",
+  "warc_digest": "UESBZP47RO4OZPWWHHGC2TV54H4VCXY7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e94f0acec7eea1e9c3b786c9b591fbc370a41f039721d3d3788ae997f7a5887b",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-global-architectures-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

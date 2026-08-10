@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/automatic-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "automatic | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411234222",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908654.63/warc/CC-MAIN-20260411225202-20260412015202-00074.warc.gz",
+  "warc_digest": "2NPIBSTUK64IKXZDG7T4JI235DVEWANW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4313e8330c6d16be42e8d00e86f5618c4ab37f5eb9d5079ea1703fa9d8e131b6",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-automatic-edit-services-html.md",
+  "harvested": "2026-08-10"
+}

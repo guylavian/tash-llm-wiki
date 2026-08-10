@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/201014-Configure-Youtube-Traffic-Optimization-w.html",
+  "domain": "cisco-ios-xe",
+  "title": "Configure Youtube Traffic Optimization with Akamai Connect - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-03-03",
+  "captured_ts": "20240303064651",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NUOKX4SAQPALCDCGYIISXXZHT4632JIF",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4d30b0aca3cb085a4a13e889e1267f866deb578792fadb3e7b4859b10ac8a08b",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-5217ea17.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/manually-synchronizing-application-security-configurations.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Manually Synchronizing Application Security Configurations",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507102628",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Y2AEDOMGFF7F4VWMVJAADXWIQ6PZ6BIX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b9cd34599e92f63a86fa069058ecefab6f77b3e8bbafe9dd4dd40c06017b3851",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-manually-synchronizing-application-security-bec1042f.md",
+  "harvested": "2026-08-10"
+}

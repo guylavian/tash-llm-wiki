@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/OpenSSH/openssh-overview",
+  "domain": "windows-server",
+  "title": "OpenSSH for Windows overview | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-08-07",
+  "captured_ts": "20260807120720",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6IQGLE7S5BH5OW4V4IGC35C7SBXESWO7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ce19cff907339920bb0f8432b11efc96c1e102aa48205ed1e38d0c3b872a3d38",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-overview.md",
+  "harvested": "2026-08-10"
+}

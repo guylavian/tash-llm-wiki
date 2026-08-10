@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-D907BC98-B6F7-4097-9116-152C235A4A9F.html",
+  "domain": "vmware-nsx",
+  "title": "Clustering Patched Controllers",
+  "label": "VMware NSX documentation",
+  "captured": "2022-08-14",
+  "captured_ts": "20220814001800",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YUZKOSB3NCV7LKQZ4XUVCILEXV35FHTO",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1e0827b6940369f8eac1a49ee6d40c3c4273f23ef28a7678614d59ecc2158fec",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-d907bc98-b6f7-4097-9116-15-20055edd.md",
+  "harvested": "2026-08-10"
+}

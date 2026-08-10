@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-asm-implementations-14-0-0/managing-ip-address-exceptions.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Managing IP Address Exceptions",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-17",
+  "captured_ts": "20210517031828",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TAWE7BRH5KHRGFEWZH5QDMULKI5GGZAT",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "301f0d8388018911a704a949f21460fa440858fafedc1fcb11632df1755fdf45",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-asm-implementations-14-0-0-managing-ip-address-exceptions-html.md",
+  "harvested": "2026-08-10"
+}

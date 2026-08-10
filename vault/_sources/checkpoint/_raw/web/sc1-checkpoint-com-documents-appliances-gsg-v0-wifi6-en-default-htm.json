@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_V0_WiFi6/EN/Default.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/Appliances/GSG_V0_WiFi6/EN/Default.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609212433",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MYB6M7DGB2UHCDBMR3X7ZTHDPNM5QOYY",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "add808e04ad9d760687662c51f6881d786d84f3087312c94d16aa567cdefc915",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-v0-wifi6-en-default-htm.md",
+  "harvested": "2026-08-10"
+}

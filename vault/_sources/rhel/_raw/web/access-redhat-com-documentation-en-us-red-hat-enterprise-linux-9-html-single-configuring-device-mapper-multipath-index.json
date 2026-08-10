@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/configuring_device_mapper_multipath/index",
+  "domain": "rhel",
+  "title": "Configuring device mapper multipath Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2024-04-25",
+  "captured_ts": "20240425214911",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YQ6L4ACUGWADBP3K7UCF5CF4KXCEO6AK",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e8a1b7e564886f4c7052ec3de37de56fc5c27096e02e6b74386fe0ef610de520",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-configuring-device-mapper-multipath-index.md",
+  "harvested": "2026-08-10"
+}

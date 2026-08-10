@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Workload-Protection/Kubernetes-Containers/Kubernetes-Containers.htm",
+  "domain": "checkpoint",
+  "title": "Kubernetes Containers",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417083439",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909106.3/warc/CC-MAIN-20260417081244-20260417111244-00551.warc.gz",
+  "warc_digest": "ND47LVMIZS2CNZ34VU7Y2YVWKAND7UP7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5b09e95e798aac24631b8476b95c489d4bb8e1bad452fca0b507d24791d50fe9",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-workload-protection-kubernetes-containers-kubernetes-873cd37f.md",
+  "harvested": "2026-08-10"
+}

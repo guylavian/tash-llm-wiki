@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.21/essential/127698_getting_started_with_qumulo_file_storage_for_cifs.html",
+  "domain": "commvault",
+  "title": "Getting Started with Qumulo File Storage for CIFS",
+  "label": "Commvault product documentation",
+  "captured": "2021-01-19",
+  "captured_ts": "20210119074954",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "MJBDFVRSO3NMQHKFOUWH5OU2VGNWOF4F",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "35925543555fdfbc3140f8061ed6aad6cf4e4f9ecc520a2dd9f367e64be0520f",
+  "body_file": "documentation-commvault-com-11-21-essential-127698-getting-started-with-qumulo-file-storage-for-cifs-html.md",
+  "harvested": "2026-08-10"
+}

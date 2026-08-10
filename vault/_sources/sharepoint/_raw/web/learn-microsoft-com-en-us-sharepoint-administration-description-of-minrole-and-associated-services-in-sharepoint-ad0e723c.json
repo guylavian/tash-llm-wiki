@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/description-of-minrole-and-associated-services-in-sharepoint-server-2016?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Description of MinRole and associated services in SharePoint Servers 2016, 2019, and Subscription Edition - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311070406",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277973.85/warc/CC-MAIN-20260311061144-20260311091144-00226.warc.gz",
+  "warc_digest": "777BSPQJI32YTAWWZ3AUDQNDHYGB5275",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e0290f6ac4e331387a68f5a46464896d8f227545f68d3a46b5ab27ba24344c12",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-description-of-minrole-and-associated-services-in-sharepoint-ad0e723c.md",
+  "harvested": "2026-08-10"
+}

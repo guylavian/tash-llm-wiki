@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/troubleshooting_optimization.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Troubleshooting Optimization - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2023-10-02",
+  "captured_ts": "20231002192242",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TOA7AUZH4RJAETIWR7XX2IJFYPV66HVS",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "33a9db9141cdfeb473d7c8f26c8f5bd0f877016c92b610663eda6974a1023d2f",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-b7cf29e2.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-dynamic-routing-with-tmsh-and-icontrol-rest/configuring-dynamic-routing-with-tmsh/moving-zebos-bgp-and-bfd-routing-configuration-to-tmsh.html",
+  "domain": "f5-big-ip",
+  "title": "Move ZebOS BGP and BFD routing configuration to tmsh",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520124452",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377075.59/warc/CC-MAIN-20260520122757-20260520152757-00497.warc.gz",
+  "warc_digest": "6HYUXI3JTJRNSA7YLNZ7YU3UWWCPVJDR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a4dab21ac5fa13e3c36349656ebffc869bce0859fcad402681e7f5053ace5743",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-dynamic-routing-with-tmsh-and-icontrol-rest-configuring-dynamic-routin-9d58f537.md",
+  "harvested": "2026-08-10"
+}

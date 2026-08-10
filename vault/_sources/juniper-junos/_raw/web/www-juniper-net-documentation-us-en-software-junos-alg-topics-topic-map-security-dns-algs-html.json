@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/alg/topics/topic-map/security-dns-algs.html",
+  "domain": "juniper-junos",
+  "title": "DNS ALG | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-09",
+  "captured_ts": "20260509181327",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377191.12/warc/CC-MAIN-20260509160131-20260509190131-00828.warc.gz",
+  "warc_digest": "6VQOMU37IBMPG5UD4K4JU7R5ODBP6VOP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c4507f9c21e86b79bd11cfd6ee50eba698676fbdc6dfde6625bb253b3a1a1dfd",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-alg-topics-topic-map-security-dns-algs-html.md",
+  "harvested": "2026-08-10"
+}

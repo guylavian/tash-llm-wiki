@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/110561",
+  "domain": "checkpoint",
+  "title": "Check Point R80.30 Cloudguard for NSX-T Service Insertion with Take 217 of R80.30 Jumbo Hotfix",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618180631",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866698.95/warc/CC-MAIN-20260618163205-20260618193205-00897.warc.gz",
+  "warc_digest": "6FVNL462EVXZLHJ4V22ZM2OSDTYCDP2B",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c0f021b1e31e6f05771a520f1752f7244cf930084bd34f255baf73709ed13513",
+  "body_file": "support-checkpoint-com-results-download-110561.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/9-0/ovf-tool-user-s-guide/vmware-ovf-tool/using-the-vmware-ovf-tool.html",
+  "domain": "vmware-vsphere",
+  "title": "Using the VMware OVF Tool",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2026-06-11",
+  "captured_ts": "20260611102234",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HSWXJIZKIKDBWQB4NFWR7HALPZ453ISV",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "cf18f1e8b8219cf97cf231e73f5f8ee225ab638a0b1763829b5a188dacad1190",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-vsphere-sdks-tools-9-0-ovf-tool-user-s-guide-vmware-ovf-tool-usin-08e891aa.md",
+  "harvested": "2026-08-10"
+}

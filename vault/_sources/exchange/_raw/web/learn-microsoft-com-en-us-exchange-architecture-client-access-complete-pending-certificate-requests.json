@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/complete-pending-certificate-requests",
+  "domain": "exchange",
+  "title": "Complete a pending Exchange Server certificate request | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613011244",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572800.0/warc/CC-MAIN-20260612225810-20260613015810-00502.warc.gz",
+  "warc_digest": "FTMQSIZQKZOFOYSQTOG4VKZZF7HVNOSP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5b21b9ccdb89d1589a00564dd7b321e9e4c23a69ba29967d0c660183d1509ba2",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-complete-pending-certificate-requests.md",
+  "harvested": "2026-08-10"
+}

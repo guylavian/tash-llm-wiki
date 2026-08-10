@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-13-1-0/big-ip-dynamic-routing-with-tmsh-and-icontrol-rest/advanced-routing-on-the-big-ip-system.html",
+  "domain": "f5-big-ip",
+  "title": "Advanced Routing on the BIG-IP system",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612142541",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572760.52/warc/CC-MAIN-20260612133503-20260612163503-00636.warc.gz",
+  "warc_digest": "NOBWDRHWPLMKFS4C7BSFO2NL5ORKAIKJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d998e63c63ad87144158fe4725460ed5e445ed22c4352dfa9ccb707b57ebfc7c",
+  "body_file": "techdocs-f5-com-en-us-bigip-13-1-0-big-ip-dynamic-routing-with-tmsh-and-icontrol-rest-advanced-routing-on-the-bi-68fb2170.md",
+  "harvested": "2026-08-10"
+}

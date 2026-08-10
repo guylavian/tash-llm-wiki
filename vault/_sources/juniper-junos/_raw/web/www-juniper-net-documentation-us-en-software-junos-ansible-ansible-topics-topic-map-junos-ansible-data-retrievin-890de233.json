@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/topic-map/junos-ansible-data-retrieving-using-junos-pyez-tables.html",
+  "domain": "juniper-junos",
+  "title": "Use Ansible with Junos PyEZ Tables to Retrieve Operational Information from Junos Devices | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2024-05-23",
+  "captured_ts": "20240523122209",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "FXIARRJCVUVCCD3B5T2L7W3VYNGMD2U6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e2d68e0daec0b53809efed7cd3ded6cfc7e36d396d0d6e967934c111b703089c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-topic-map-junos-ansible-data-retrievin-890de233.md",
+  "harvested": "2026-08-10"
+}

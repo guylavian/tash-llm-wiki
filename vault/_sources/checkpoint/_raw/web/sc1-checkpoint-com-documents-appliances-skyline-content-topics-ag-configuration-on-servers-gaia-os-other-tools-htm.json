@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/Skyline/Content/Topics-AG/Configuration-on-Servers-Gaia-OS-Other-Tools.htm",
+  "domain": "checkpoint",
+  "title": "Skyline Configuration on Check Point Servers that run Gaia OS - Other Monitoring Tools",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-21",
+  "captured_ts": "20260521142857",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KOJL7QJVUCNRQ3SDY3EKLJN3QKRP53O6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0793f558a27e5d0123f4e22a79745a198d56008d8eea702de1e2ceca42c771c0",
+  "body_file": "sc1-checkpoint-com-documents-appliances-skyline-content-topics-ag-configuration-on-servers-gaia-os-other-tools-htm.md",
+  "harvested": "2026-08-10"
+}

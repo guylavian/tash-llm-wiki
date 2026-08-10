@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/automation-changing-the-user-privilege-level-for-an-event-policy-action.html",
+  "domain": "juniper-junos",
+  "title": "Change the User Privilege Level for an Event Policy Action | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-20",
+  "captured_ts": "20260520191551",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377098.93/warc/CC-MAIN-20260520183634-20260520213634-00704.warc.gz",
+  "warc_digest": "JSVQXHJGDAOYTN36CJDMTUDLJCRACGRQ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "9cc3cf099e0bdfc068ee0ef2eb3f74732804dce355b626fc87eb50ee669d6cc3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-automation-scripting-topics-concept-automation-changing-the-u-9b3be8cf.md",
+  "harvested": "2026-08-10"
+}

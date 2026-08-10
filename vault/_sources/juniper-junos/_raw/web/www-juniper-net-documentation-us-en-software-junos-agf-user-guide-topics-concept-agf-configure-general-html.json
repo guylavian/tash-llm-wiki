@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-configure-general.html",
+  "domain": "juniper-junos",
+  "title": "Overview of Configuring AGF | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722023223",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664245959.84/warc/CC-MAIN-20260722005144-20260722035144-00533.warc.gz",
+  "warc_digest": "VUONLA7AJJCB34O4WEMAB42SSEJ2AT2J",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1a3e4e2d96e3849b7939e38e81cff3177acc9220875937cc17762098387ebb4d",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-configure-general-html.md",
+  "harvested": "2026-08-10"
+}

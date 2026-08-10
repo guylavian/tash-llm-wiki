@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-2144C361-8672-4CCF-BC11-05B1178D21B3.html",
+  "domain": "vmware-nsx",
+  "title": "Check License and Import NSX Serial Key",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-22",
+  "captured_ts": "20220522174157",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WRGUPGPROGANHRQA3ZMD4XD2KFUWXYD4",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6c5ce78fd0cccc375fdb9682c4eb7fc4f93331c6f8625460a0f6f0198c12605b",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-2144c361-8672-4ccf-bc11-05-4243fffa.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-service-application?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Back up service applications in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2024-09-09",
+  "captured_ts": "20240909114121",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZID6FAZLHVQYAR74HLXZ7MJUJ54K4PEB",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5078ae5a2518d7637666230762b30649b63d670a1f54374d7728409ff90c60ca",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-a-service-application-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

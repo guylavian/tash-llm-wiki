@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/demonstrate-forms-based-claims-authentication",
+  "domain": "sharepoint",
+  "title": "Test Lab Guide Demonstrate forms-based claims authentication for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-03-15",
+  "captured_ts": "20260315160803",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687550013.72/warc/CC-MAIN-20260315132852-20260315162852-00037.warc.gz",
+  "warc_digest": "Q4UWWQVIP2ZPXWT35O7B64AUOS626SAX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "e58e83e596f5a3a5dd90976b2b17ef6bb0990712ff43d0c514cea5894a4256b1",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-demonstrate-forms-based-claims-authentication.md",
+  "harvested": "2026-08-10"
+}

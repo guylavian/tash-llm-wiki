@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/Jumbo_HFA/R81.10/R81.10/Take_110.htm",
+  "domain": "checkpoint",
+  "title": "http://sc1.checkpoint.com/documents/Jumbo_HFA/R81.10/R81.10/Take_110.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-11-30",
+  "captured_ts": "20231130181347",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UQKSMWRJ46OK5ACO3XBK5AT5KUANKA6E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ebcf470be03f07a1fd5243cc7b219d0d6d3ac80327a4a684c54020499788c837",
+  "body_file": "sc1-checkpoint-com-documents-jumbo-hfa-r81-10-r81-10-take-110-htm.md",
+  "harvested": "2026-08-10"
+}

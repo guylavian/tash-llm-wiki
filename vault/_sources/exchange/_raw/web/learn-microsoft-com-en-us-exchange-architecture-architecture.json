@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/architecture",
+  "domain": "exchange",
+  "title": "Exchange Server architecture | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-02-27",
+  "captured_ts": "20260227124932",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6FOJMCP7ZJMZK6Z5SSFW7GNGUNHGNUUR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f732de8a172a2bcc52845eefa4b52bddf0ce64c59ba016cb599637791834b100",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-architecture.md",
+  "harvested": "2026-08-10"
+}

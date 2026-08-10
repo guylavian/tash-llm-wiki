@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-farm-configuration",
+  "domain": "sharepoint",
+  "title": "https://learn.microsoft.com/en-us/SharePoint/administration/back-up-a-farm-configuration",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2022-12-22",
+  "captured_ts": "20221222105857",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SAY276QWRGWNPSOSEV3F5WSRS7OXTO6O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a974f257f1045aab465392845831cd453ac4f1281b33143e35371408c018e858",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-back-up-a-farm-configuration.md",
+  "harvested": "2026-08-10"
+}

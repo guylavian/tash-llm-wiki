@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-file-history-in-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-US/windows-server-essentials/support/troubleshoot-file-history-in-windows-server-essentials",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2022-09-29",
+  "captured_ts": "20220929183936",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "BXYGL7Z5AVMOXPJJCACEZGJXCNKZ2MOR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9bdeb026fa55ff8db5192a241eb43b9149405b35c8650dc1fdca8221f602970c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-support-troubleshoot-file-history-in-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

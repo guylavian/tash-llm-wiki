@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/mem/configmgr/apps/deploy-use/simulate-application-deployments",
+  "domain": "sccm",
+  "title": "Simulate application deployments - Configuration Manager | Microsoft Learn",
+  "label": "Microsoft Learn — Configuration Manager documentation",
+  "captured": "2022-10-07",
+  "captured_ts": "20221007161127",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PURXHTZDO4WCEO5FOCUTNP5SOQ75ROZN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "26ad7c81ec6162bdf664ddfd5f657cd4f7b2de1deed02d249e1ae344ddbd817a",
+  "body_file": "learn-microsoft-com-en-us-mem-configmgr-apps-deploy-use-simulate-application-deployments.md",
+  "harvested": "2026-08-10"
+}

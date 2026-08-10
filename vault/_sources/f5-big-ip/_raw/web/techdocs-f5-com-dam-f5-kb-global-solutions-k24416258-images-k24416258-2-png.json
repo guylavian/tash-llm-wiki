@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/dam/f5/kb/global/solutions/k24416258_images/K24416258_2.png",
+  "domain": "f5-big-ip",
+  "title": "https://techdocs.f5.com/dam/f5/kb/global/solutions/k24416258_images/K24416258_2.png",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2026-02-09",
+  "captured_ts": "20260209055333",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OUQQVPMPTIW2DOVBPMTCHXQXUNGMYC2F",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "28bce811c658011db7c13e7abe8e2aefaa42cc1fb68e0c7f7626dd07ba8acf53",
+  "body_file": "techdocs-f5-com-dam-f5-kb-global-solutions-k24416258-images-k24416258-2-png.md",
+  "harvested": "2026-08-10"
+}

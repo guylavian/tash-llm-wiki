@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/5.6.14/fortigate-6000-handbook/691647/failover-protection",
+  "domain": "fortinet",
+  "title": "Failover protection | FortiGate-6000 5.6.14 | Fortinet Document Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2024-05-21",
+  "captured_ts": "20240521030859",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KODHNSCGOMPRIFOH4SFG3P5GUB6GS54L",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "772337e7a50501bdb80b1cfe2b7d2ddc1a285c1f2109b2d6c73888be511bc4af",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-5-6-14-fortigate-6000-handbook-691647-failover-protection.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/what-s-new",
+  "domain": "windows-server",
+  "title": "What's New in Windows Server 2016 Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-12-07",
+  "captured_ts": "20241207162417",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YTVPZZ2JB7NETZW6HDECOJCFHIDN6J6F",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d44471727cb8e8d2442c74b8feef5ebf5cda441112bd127fd3364638e75bc599",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-what-s-new.md",
+  "harvested": "2026-08-10"
+}

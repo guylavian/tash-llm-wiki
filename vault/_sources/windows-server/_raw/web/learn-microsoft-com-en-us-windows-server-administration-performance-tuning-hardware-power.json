@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/performance-tuning/hardware/power",
+  "domain": "windows-server",
+  "title": "Windows Server hardware power considerations | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-14",
+  "captured_ts": "20260314021726",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278881.67/warc/CC-MAIN-20260314013424-20260314043424-00751.warc.gz",
+  "warc_digest": "JRG5YKVAS3TPGJQUSPQU252TKF4VMVZP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "912a3c3472f5b2e8b02caff29e45bbb5f82efd21a46ed0aedd53861f99cdd0c0",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-performance-tuning-hardware-power.md",
+  "harvested": "2026-08-10"
+}

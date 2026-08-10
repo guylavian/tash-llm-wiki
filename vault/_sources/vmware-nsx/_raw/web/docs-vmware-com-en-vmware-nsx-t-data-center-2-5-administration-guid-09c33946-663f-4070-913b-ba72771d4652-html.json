@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-09C33946-663F-4070-913B-BA72771D4652.html",
+  "domain": "vmware-nsx",
+  "title": "Add an L2 VPN Server Service",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-07-07",
+  "captured_ts": "20220707100629",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "H7LCO3MM6TM7X2YFMXF5FVVD7UTU64IM",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b13b2ba41ffe8fa15ca35ae9b13dfe09b1cdb1945997062f0d9eefbd3c4974a5",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-09c33946-663f-4070-913b-ba72771d4652-html.md",
+  "harvested": "2026-08-10"
+}

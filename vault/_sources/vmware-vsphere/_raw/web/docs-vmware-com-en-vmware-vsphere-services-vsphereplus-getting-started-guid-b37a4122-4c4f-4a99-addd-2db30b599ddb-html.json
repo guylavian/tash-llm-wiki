@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-getting-started/GUID-B37A4122-4C4F-4A99-ADDD-2DB30B599DDB.html",
+  "domain": "vmware-vsphere",
+  "title": "Set Up vSphere+ Authentication",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-17",
+  "captured_ts": "20241217182224",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KLRNPSXDKHK3GSTHODGQAL6JHR3C6NE2",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b83c19466a863319c9bae699746e97cedb21c83dda5d55f96828263708d3ca6d",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-getting-started-guid-b37a4122-4c4f-4a99-addd-2db30b599ddb-html.md",
+  "harvested": "2026-08-10"
+}

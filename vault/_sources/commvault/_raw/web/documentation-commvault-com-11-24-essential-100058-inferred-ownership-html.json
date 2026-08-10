@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100058_inferred_ownership.html",
+  "domain": "commvault",
+  "title": "Inferred Ownership",
+  "label": "Commvault product documentation",
+  "captured": "2022-08-14",
+  "captured_ts": "20220814122010",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "DMY7MRHWV43U7RWMV37MSD5KVSHP6ZUM",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4b068ebda9ea3301a784aeb817840595db271a7763dca95e28547cf6000d6523",
+  "body_file": "documentation-commvault-com-11-24-essential-100058-inferred-ownership-html.md",
+  "harvested": "2026-08-10"
+}

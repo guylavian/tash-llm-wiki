@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/app-id-updates-workflow",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/app-id-updates-workflow",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-08-27",
+  "captured_ts": "20250827140937",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "JP3MOMJS5T2363JPLYGM4MMIPKAWOP77",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b46cd9fe1a52423a2f58ad099ccebd8f713b667f0f2bb8c516c35711815541af",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-manage-new-app-ids-introduced-in-content-releases-app-e17ecb09.md",
+  "harvested": "2026-08-10"
+}

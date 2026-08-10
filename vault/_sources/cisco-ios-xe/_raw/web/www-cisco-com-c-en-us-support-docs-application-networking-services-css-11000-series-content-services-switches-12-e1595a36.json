@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/css-11000-series-content-services-switches/12638-OSPF.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/css-11000-series-content-services-switches/12638-OSPF.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2024-09-27",
+  "captured_ts": "20240927003347",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZM3OGJ2FHIAIMJHA5TM6H7DYFJBPVZ3F",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b3584f980cf57093fc9607498c9f7cc3262a87ba5d47661b9b783951f2ec8a83",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-css-11000-series-content-services-switches-12-e1595a36.md",
+  "harvested": "2026-08-10"
+}

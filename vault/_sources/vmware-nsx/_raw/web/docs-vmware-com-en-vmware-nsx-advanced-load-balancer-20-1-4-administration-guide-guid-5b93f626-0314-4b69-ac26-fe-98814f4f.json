@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-5B93F626-0314-4B69-AC26-FE1E68B5365D.html",
+  "domain": "vmware-nsx",
+  "title": "Creating a Tenant",
+  "label": "VMware NSX documentation",
+  "captured": "2022-07-07",
+  "captured_ts": "20220707142235",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CZLZOQGLT3NDAOF3UBRBSB2SMNO5WGTV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "60252712a6b4f157603cb15d600b5bb13cff7a8a80a603bf86f25ae8c020ef56",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-5b93f626-0314-4b69-ac26-fe-98814f4f.md",
+  "harvested": "2026-08-10"
+}

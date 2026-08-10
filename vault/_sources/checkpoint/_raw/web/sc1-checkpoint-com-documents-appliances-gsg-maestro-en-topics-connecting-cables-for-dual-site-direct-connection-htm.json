@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/Connecting-Cables-for-Dual-Site-Direct-Connection.htm",
+  "domain": "checkpoint",
+  "title": "Dual Site with Direct Connection",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610123436",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572580.11/warc/CC-MAIN-20260610112837-20260610142837-00190.warc.gz",
+  "warc_digest": "SULXTUJC3YDLXQKCBXPNSNRP3IFXTYIP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "508c94416c855ab16a42c7d7118d97b1417caa21c80c285bfa56758942162a3d",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-connecting-cables-for-dual-site-direct-connection-htm.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.f5.com/en-us/bigip-14-0-0/big-ip-access-policy-manager-customization-14-0-0/resources-and-documentation.html",
+  "domain": "f5-big-ip",
+  "title": "AskF5 | Manual Chapter: Resources and Documentation",
+  "label": "F5 BIG-IP TechDocs",
+  "captured": "2021-05-07",
+  "captured_ts": "20210507172239",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UMMC3AUYDAZXCNQWX4NVJPE637TY6SOD",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f31c572e04e9ee66e0824e5148e6d762e2329e5bf490b70c3f9a0ed98cb4c1f3",
+  "body_file": "techdocs-f5-com-en-us-bigip-14-0-0-big-ip-access-policy-manager-customization-14-0-0-resources-and-documentation-html.md",
+  "harvested": "2026-08-10"
+}

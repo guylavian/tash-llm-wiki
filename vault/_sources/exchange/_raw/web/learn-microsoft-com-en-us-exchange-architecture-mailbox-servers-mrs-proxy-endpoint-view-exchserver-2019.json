@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/mailbox-servers/mrs-proxy-endpoint?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Enable the MRS Proxy endpoint for remote moves | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313105903",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687278506.48/warc/CC-MAIN-20260313101102-20260313131102-00359.warc.gz",
+  "warc_digest": "53LPBMNTDGKKKGG3G7LSHSKRVPY5L25V",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "cd2f53b81007835d0e692f960d20673a0ba120aac7e3892f2c02f0fd3eff00b0",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-mailbox-servers-mrs-proxy-endpoint-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

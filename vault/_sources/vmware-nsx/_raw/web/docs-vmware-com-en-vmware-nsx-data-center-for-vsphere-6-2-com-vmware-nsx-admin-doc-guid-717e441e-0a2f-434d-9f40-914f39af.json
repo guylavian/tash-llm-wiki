@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-717E441E-0A2F-434D-9F40-BF7700EDA5B8.html",
+  "domain": "vmware-nsx",
+  "title": "Contract a Transport Zone",
+  "label": "VMware NSX documentation",
+  "captured": "2021-11-27",
+  "captured_ts": "20211127154331",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "7Z5O4JVWT5Z44EJLYG2AWA5POIC26HX3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d81cbc95ed1194a798f63584ef8bb6ab62eda640ff5979b7ccf8013f8f36fa1b",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-717e441e-0a2f-434d-9f40-914f39af.md",
+  "harvested": "2026-08-10"
+}

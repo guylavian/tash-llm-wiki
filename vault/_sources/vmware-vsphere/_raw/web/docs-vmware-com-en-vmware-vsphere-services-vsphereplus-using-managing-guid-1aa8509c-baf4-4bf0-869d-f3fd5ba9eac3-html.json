@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere+/services/vsphereplus-using-managing/GUID-1AA8509C-BAF4-4BF0-869D-F3FD5BA9EAC3.html",
+  "domain": "vmware-vsphere",
+  "title": "View and Subscribe to the Service Status Page",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2024-12-18",
+  "captured_ts": "20241218065328",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "AIPPDGPGDPVJLSKA6LQ4RZBYJBUNDEYV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4ac57f548f33dfbe36d6b4675fe7b513dcd6d9b0ebb98c91ac235da07bc0f45f",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-services-vsphereplus-using-managing-guid-1aa8509c-baf4-4bf0-869d-f3fd5ba9eac3-html.md",
+  "harvested": "2026-08-10"
+}

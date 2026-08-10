@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-excel-services",
+  "domain": "sharepoint",
+  "title": "Configure Excel Services (SharePoint Server 2013) - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-09",
+  "captured_ts": "20260609004113",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572428.74/warc/CC-MAIN-20260608224308-20260609014308-00427.warc.gz",
+  "warc_digest": "ASGJ7IIGGBSZI56BBUG6QKW5HNX4D3PV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "aa3cdabf0f2e50776c5997f245410c98018d45c044c6211fe0a902c464a0f00f",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-excel-services.md",
+  "harvested": "2026-08-10"
+}

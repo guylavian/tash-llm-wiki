@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/about-documentation/accessibility?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Accessibility for people with disabilities | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617011613",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687861610.98/warc/CC-MAIN-20260616235429-20260617025429-00795.warc.gz",
+  "warc_digest": "NWUJ2RTZJ6KYSVCOS4YN6FT7IQ6HYAJP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f424fc48c8f36e13fc991d0b31762b9c66328d0683b4786b2cb3e39de90fbc8b",
+  "body_file": "learn-microsoft-com-en-us-exchange-about-documentation-accessibility-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

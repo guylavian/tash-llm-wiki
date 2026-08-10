@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/129752",
+  "domain": "checkpoint",
+  "title": "E87.70 Endpoint Security VPN Clients for macOS - Automatic Upgrade package (PKG)",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214010206",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506382.7/warc/CC-MAIN-20260214002731-20260214032731-00429.warc.gz",
+  "warc_digest": "7L7BR5FVFOM2J4CIDGIS4DL2SONCVFAN",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2e299afb0811de6ecfbba08f6f1efd5844b77ce9077112939505d6e25b38974f",
+  "body_file": "support-checkpoint-com-results-download-129752.md",
+  "harvested": "2026-08-10"
+}

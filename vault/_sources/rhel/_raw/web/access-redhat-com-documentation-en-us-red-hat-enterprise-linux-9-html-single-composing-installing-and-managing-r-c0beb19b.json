@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html-single/composing_installing_and_managing_rhel_for_edge_images/red%20hat%20build%20of%20node.js",
+  "domain": "rhel",
+  "title": "Composing, installing, and managing RHEL for Edge images Red Hat Enterprise Linux 9 | Red Hat Customer Portal",
+  "label": "RHEL 9 documentation (html-single)",
+  "captured": "2023-10-10",
+  "captured_ts": "20231010141002",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OULSEIZ7PBWCM4DTTDYUKDL5PSAK3RJD",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e04a4afe47265343bd4f9918a23b893447aea1c3113eac9f203c8dabf806b1f5",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-9-html-single-composing-installing-and-managing-r-c0beb19b.md",
+  "harvested": "2026-08-10"
+}

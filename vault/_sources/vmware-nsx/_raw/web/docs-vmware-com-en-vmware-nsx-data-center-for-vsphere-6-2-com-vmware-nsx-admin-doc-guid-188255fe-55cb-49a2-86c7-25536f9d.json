@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Data-Center-for-vSphere/6.2/com.vmware.nsx.admin.doc/GUID-188255FE-55CB-49A2-86C7-8B9465238758.html",
+  "domain": "vmware-nsx",
+  "title": "Collecting Guest Introspection Troubleshooting Data",
+  "label": "VMware NSX documentation",
+  "captured": "2021-11-30",
+  "captured_ts": "20211130183212",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CRGRGKKMODDQVJOX2T3GRC5D5JWMTHFR",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7b94fda658a1809fe1ef26d4d8aeb5a082fdb6f87edfa1a4435ffc135607b50b",
+  "body_file": "docs-vmware-com-en-vmware-nsx-data-center-for-vsphere-6-2-com-vmware-nsx-admin-doc-guid-188255fe-55cb-49a2-86c7-25536f9d.md",
+  "harvested": "2026-08-10"
+}

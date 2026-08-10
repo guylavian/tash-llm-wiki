@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-2A410298-6E09-4951-80D9-42D42F4F9D72.html",
+  "domain": "vmware-nsx",
+  "title": "Using NSX Cloud",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011221",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "T6WZR464PF2TIOCC3CNFQGQMA54LF46X",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a4999679c9054c4c69d275982613b135c5ccf5412fcb27851eaf2b23c2565dfe",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-2a410298-6e09-4951-80d9-42d42f4f9d72-html.md",
+  "harvested": "2026-08-10"
+}

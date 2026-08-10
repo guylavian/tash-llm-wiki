@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/115157",
+  "domain": "checkpoint",
+  "title": "R81.10 Portable SmartConsole for Windows",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617225256",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687864556.88/warc/CC-MAIN-20260617214645-20260618004645-00983.warc.gz",
+  "warc_digest": "YA5SWTVCVNA7GOGE7HKJXJENRB7JX6D3",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "dd151e746cb3eadd1e424e317131a214c10b3ec810c6448b275d3ee900f922b3",
+  "body_file": "support-checkpoint-com-results-download-115157.md",
+  "harvested": "2026-08-10"
+}

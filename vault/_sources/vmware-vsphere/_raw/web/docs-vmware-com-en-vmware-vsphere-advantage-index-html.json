@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Advantage/index.html",
+  "domain": "vmware-vsphere",
+  "title": "vSphere Advantage Documentation",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2022-01-19",
+  "captured_ts": "20220119181746",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EZFVXGIGBP5MFLLYDM7C53MA53JXBJ2F",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6257f00a02d3d2b7a4290ec01028641964e995a6716a741b13769bc195127170",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-advantage-index-html.md",
+  "harvested": "2026-08-10"
+}

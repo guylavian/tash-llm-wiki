@@ -1,0 +1,20 @@
+{
+  "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/container-storage-plugin/3-0/getting-started-with-vmware-vsphere-container-storage-plug-in-3-0/vsphere-container-storage-plug-in-concepts/compatibility-matrix-for-vsphere-container-storage-plug-in.html",
+  "domain": "vmware-vsphere",
+  "title": "Compatibility Matrices for vSphere Container Storage Plug-in",
+  "label": "Broadcom TechDocs — VMware vSphere",
+  "captured": "2025-07-19",
+  "captured_ts": "20250719090645",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "U62HBPXNTUON7MM33JSAPLUBWVWPR5I6",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "9bde1c3d6437a8c63866f7714230f95e82cd4b505b1f225923966d9f3936cbc1",
+  "body_file": "techdocs-broadcom-com-us-en-vmware-cis-vsphere-container-storage-plugin-3-0-getting-started-with-vmware-vsphere-57148c88.md",
+  "harvested": "2026-08-10"
+}

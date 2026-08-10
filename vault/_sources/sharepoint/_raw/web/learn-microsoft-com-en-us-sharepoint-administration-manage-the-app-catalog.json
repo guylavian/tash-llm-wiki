@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/manage-the-app-catalog",
+  "domain": "sharepoint",
+  "title": "Manage the App Catalog in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513011012",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377557.42/warc/CC-MAIN-20260512235458-20260513025458-00577.warc.gz",
+  "warc_digest": "S46IQEYI6WJIKA6BK5RMXRJ6TUTAJ636",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f2cc2318321267bbda61137cb952f8f20fe9ae0a84b5ef5192f524b64bfb5cf0",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-manage-the-app-catalog.md",
+  "harvested": "2026-08-10"
+}

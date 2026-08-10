@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-12617811-D760-48EF-A58E-8CB4AA227B21.html",
+  "domain": "vmware-nsx",
+  "title": "Configure a Firewall Exclusion List",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-06-09",
+  "captured_ts": "20220609052638",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NABLSRERTL7OWFE4636I67NAXVUGQO2O",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "85a3405744ba0c04082318704248f58a984f02b9b7ba868d0184529fde11e8b8",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-12617811-d760-48ef-a58e-8cb4aa227b21-html.md",
+  "harvested": "2026-08-10"
+}

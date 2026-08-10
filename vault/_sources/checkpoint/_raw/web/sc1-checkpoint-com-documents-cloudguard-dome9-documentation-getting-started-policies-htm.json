@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/CloudGuard_Dome9/Documentation/Getting-Started/Policies.htm",
+  "domain": "checkpoint",
+  "title": "Configuring CloudGuard Policies",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-05-15",
+  "captured_ts": "20260515024244",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377776.6/warc/CC-MAIN-20260515004730-20260515034730-00129.warc.gz",
+  "warc_digest": "LQ7U6LFXRN5TZUWNJMZDHLQYPA3MPORL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "af623fe33dd89a51e3dc2cce06e5d911dcae65ef5fd6cf9bb002e4b88e73bada",
+  "body_file": "sc1-checkpoint-com-documents-cloudguard-dome9-documentation-getting-started-policies-htm.md",
+  "harvested": "2026-08-10"
+}

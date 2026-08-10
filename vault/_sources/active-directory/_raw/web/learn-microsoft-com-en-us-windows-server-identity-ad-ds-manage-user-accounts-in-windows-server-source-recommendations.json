@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage-user-accounts-in-windows-server?source=recommendations",
+  "domain": "active-directory",
+  "title": "Manage User Accounts with Active Directory Users and Computers in Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-07-21",
+  "captured_ts": "20260721142558",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664244041.91/warc/CC-MAIN-20260721123947-20260721153947-00181.warc.gz",
+  "warc_digest": "MQSZAX75FOAVTAAUJJDFNSBRVC7FUZFV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6a6a91e3cc0067da07256f5d05442159b75f8159b2a76095042c5f12c9cd963d",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-user-accounts-in-windows-server-source-recommendations.md",
+  "harvested": "2026-08-10"
+}

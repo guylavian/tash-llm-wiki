@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/best-practices-for-sql-server-in-a-sharepoint-server-farm?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Best practices for SQL Server in a SharePoint Server farm - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722133837",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664246607.96/warc/CC-MAIN-20260722130324-20260722160324-00752.warc.gz",
+  "warc_digest": "H6RASOBZLUADDATPHURQ6VZBYEGRGCYT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c61db95248476c68467c622eaa78ee747266d4baeaba113cc4975b54396c43cd",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-best-practices-for-sql-server-in-a-sharepoint-server-farm-re-e7908706.md",
+  "harvested": "2026-08-10"
+}

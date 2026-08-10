@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_CLI_WebAdmin/84627.htm",
+  "domain": "checkpoint",
+  "title": "IPS Commands",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-07-16",
+  "captured_ts": "20230716064353",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "M4GHSSVLWUHOITUTDYPHUT66EEJH35JI",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f40469245292b0cfab37202495b65eb7398a92145978449dcd7998b0973380bf",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-cli-webadmin-84627-htm.md",
+  "harvested": "2026-08-10"
+}

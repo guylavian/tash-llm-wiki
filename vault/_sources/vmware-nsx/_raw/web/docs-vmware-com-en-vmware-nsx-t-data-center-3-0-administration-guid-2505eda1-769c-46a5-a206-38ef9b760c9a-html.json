@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-2505EDA1-769C-46A5-A206-38EF9B760C9A.html",
+  "domain": "vmware-nsx",
+  "title": "Create a DHCP Relay Service in Manager Mode",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011246",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6DBBAAYWU4GOYJYHS2X3EKWUTK6B3RFD",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "7051e4f7522e1ccf4f1e7a4c62f8e5e19b120458926097ee49511040b47399c5",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-2505eda1-769c-46a5-a206-38ef9b760c9a-html.md",
+  "harvested": "2026-08-10"
+}

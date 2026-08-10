@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/109200",
+  "domain": "checkpoint",
+  "title": "Check Point R81 DLP Agent for Microsoft Exchange Server",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-17",
+  "captured_ts": "20260617103852",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687862106.87/warc/CC-MAIN-20260617091630-20260617121630-00425.warc.gz",
+  "warc_digest": "BGNWE4B5S4DIUQW5QPODXFBQL2BBUVLI",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a6bea230435e4f6449c5115ba0d6360e45d0dd9251df2ddf6aa76fecf0907aee",
+  "body_file": "support-checkpoint-com-results-download-109200.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/junos-script-automation-commit-script-design-considerations.html",
+  "domain": "juniper-junos",
+  "title": "Design Considerations for XSLT Commit Scripts | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513043956",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377561.52/warc/CC-MAIN-20260513025801-20260513055801-00619.warc.gz",
+  "warc_digest": "LHJM6D33ME3TLM2YBSHQHC6VUJVZCJ24",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "862e8ae57460bce8449c837fa9f8667918050581849d25b02f03e42b78d8fbeb",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-automation-scripting-topics-concept-junos-script-automation-c-ee3c7a9f.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/20.1.4/Administration_Guide/GUID-DBC5147F-903A-4916-BA4C-F817FFE6CF52.html",
+  "domain": "vmware-nsx",
+  "title": "Deploying an VMware NSX Advanced Load Balancer Controller Cluster",
+  "label": "VMware NSX documentation",
+  "captured": "2022-05-19",
+  "captured_ts": "20220519131247",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NGGJJBCKZLL6MXEUHDVDCM2QAHELDXQL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "99b75edb05e8eee28211fa519ffd0ff23c546ca8f9e2967a86135122b04722b0",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-20-1-4-administration-guide-guid-dbc5147f-903a-4916-ba4c-f8-0658b295.md",
+  "harvested": "2026-08-10"
+}

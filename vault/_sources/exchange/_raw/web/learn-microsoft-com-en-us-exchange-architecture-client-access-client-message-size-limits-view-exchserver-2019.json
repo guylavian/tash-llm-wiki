@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/Exchange/architecture/client-access/client-message-size-limits?view=exchserver-2019",
+  "domain": "exchange",
+  "title": "Configure client-specific message size limits | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2024-04-23",
+  "captured_ts": "20240423055334",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ANS2TJRSTUBFTTQMHT45KWDF74ULCK6S",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f61d239cd379a68cbb9f5da5fb08337381d0e3912f9de98f3a1963187ca3ac67",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-client-access-client-message-size-limits-view-exchserver-2019.md",
+  "harvested": "2026-08-10"
+}

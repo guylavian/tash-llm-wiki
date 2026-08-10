@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/capacity-planning",
+  "domain": "sharepoint",
+  "title": "Capacity planning for SharePoint Server 2013 - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412133830",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908676.56/warc/CC-MAIN-20260412111925-20260412141925-00280.warc.gz",
+  "warc_digest": "MXZW6CCMIFVNAGOBA3TZBOEBEEHUQMHD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "50a9f077696539995441e95ee078336160ca37bac01b6892f761e677bba039b2",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-capacity-planning.md",
+  "harvested": "2026-08-10"
+}

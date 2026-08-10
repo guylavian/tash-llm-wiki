@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-23FB78F5-E0AF-40E3-9450-0B957B374383.html",
+  "domain": "vmware-nsx",
+  "title": "Event Catalog",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011227",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HDWFWPXXM4M7UQ4WBZ6JCF77GDINK5Q4",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d71e5cfc780d21b4a0d75e1e1b38f6d97866260dd36aa5f8a55f2ebcea8fab24",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-23fb78f5-e0af-40e3-9450-0b957b374383-html.md",
+  "harvested": "2026-08-10"
+}

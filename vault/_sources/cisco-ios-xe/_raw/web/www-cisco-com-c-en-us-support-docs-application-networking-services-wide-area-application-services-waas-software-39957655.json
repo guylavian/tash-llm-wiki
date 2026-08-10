@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/application-networking-services/wide-area-application-services-waas-software/413/understanding_the_waas_architecture_and_traffic_flow.html",
+  "domain": "cisco-ios-xe",
+  "title": "WAAS - Understanding the WAAS Architecture and Traffic Flow - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-06-10",
+  "captured_ts": "20260610052357",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572537.33/warc/CC-MAIN-20260610052232-20260610082232-00811.warc.gz",
+  "warc_digest": "I4PCBLVS5PVVOV3VC2RCVAR2UN3J2AUN",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "13e36011f388d5ff3e1a570300574636f3c93b32c83cd956ed8d7beb43c34db2",
+  "body_file": "www-cisco-com-c-en-us-support-docs-application-networking-services-wide-area-application-services-waas-software-39957655.md",
+  "harvested": "2026-08-10"
+}

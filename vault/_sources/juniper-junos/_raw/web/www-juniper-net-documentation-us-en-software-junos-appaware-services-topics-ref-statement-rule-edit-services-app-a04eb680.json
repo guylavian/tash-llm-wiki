@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/rule-edit-services-application-identification-rule-set.html",
+  "domain": "juniper-junos",
+  "title": "rule (Including in Rule Set) | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614100910",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573097.66/warc/CC-MAIN-20260614092242-20260614122242-00723.warc.gz",
+  "warc_digest": "FZAITRSITNBK4DGN4Z62KVKITXVGJQQ2",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c47d52f4e67be7bd7c9cff697da48ac3667f41c090c4d4ce348175eb2065bb4c",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-rule-edit-services-app-a04eb680.md",
+  "harvested": "2026-08-10"
+}

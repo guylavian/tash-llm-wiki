@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/show-services-flows.html",
+  "domain": "juniper-junos",
+  "title": "show services flows | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211064352",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506142.80/warc/CC-MAIN-20260211052019-20260211082019-00743.warc.gz",
+  "warc_digest": "5EG6ZI6KJMONWZWL57MUCJJ2DALSNEYL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "0180c60327567c0f3883940dc0bed714c7a7e0af49acec515e272b6ef58301af",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-show-services-flows-html.md",
+  "harvested": "2026-08-10"
+}

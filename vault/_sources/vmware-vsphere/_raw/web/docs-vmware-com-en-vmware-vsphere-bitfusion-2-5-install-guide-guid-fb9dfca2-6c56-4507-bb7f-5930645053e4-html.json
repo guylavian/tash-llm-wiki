@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-FB9DFCA2-6C56-4507-BB7F-5930645053E4.html",
+  "domain": "vmware-vsphere",
+  "title": "Updated Information",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-10-27",
+  "captured_ts": "20211027000504",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZXFTRWYBDE2R5EBWDBBDOPS5O7W4HOHT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "663aa3106290579518e8c8b9f31bc7283a6e0e77a53cf63a00e8eca4d57a8c64",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-install-guide-guid-fb9dfca2-6c56-4507-bb7f-5930645053e4-html.md",
+  "harvested": "2026-08-10"
+}

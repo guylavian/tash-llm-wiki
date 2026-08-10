@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/before-you-install-windows-server-essentials",
+  "domain": "windows-server",
+  "title": "Before You Install Windows Server Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-12-07",
+  "captured_ts": "20241207162417",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "W7THUMU4D3PWGJRHAAMK45WUMAKTFMU6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4db6708a87bf218d7757c4962ea1ab68aaf4c2783f22e93803e3e7a940a729f7",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-before-you-install-windows-server-essentials.md",
+  "harvested": "2026-08-10"
+}

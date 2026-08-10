@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/caching-and-performance-planning",
+  "domain": "sharepoint",
+  "title": "Plan for caching and performance in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613011727",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572800.0/warc/CC-MAIN-20260612225810-20260613015810-00302.warc.gz",
+  "warc_digest": "44PFLBBPMLOMF6G7CB5SA45RPXBZUAHZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "c99fb47277f3461e6c34a4a0961478d84708af0848a1e73cd65397d18c803774",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-caching-and-performance-planning.md",
+  "harvested": "2026-08-10"
+}

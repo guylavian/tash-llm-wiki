@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/113430",
+  "domain": "checkpoint",
+  "title": "E84.60 Check Point Capsule Docs Standalone Client",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618113226",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866113.84/warc/CC-MAIN-20260618101702-20260618131702-00215.warc.gz",
+  "warc_digest": "667KEEDIILXFEAYJW5CCHO4TAJMEZISH",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "748219933da161cb1eb141a7d989419b9073ad786387b91af0fc6adb95f2f1a0",
+  "body_file": "support-checkpoint-com-results-download-113430.md",
+  "harvested": "2026-08-10"
+}

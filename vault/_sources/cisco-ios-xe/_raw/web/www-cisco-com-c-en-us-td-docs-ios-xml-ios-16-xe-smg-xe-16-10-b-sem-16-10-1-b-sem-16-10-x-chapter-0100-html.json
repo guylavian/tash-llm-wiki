@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/smg/xe-16-10/b-sem-16-10-1/b-sem-16-10-x_chapter_0100.html",
+  "domain": "cisco-ios-xe",
+  "title": "System Error Messages Guide For Access and Edge Routers, Cisco IOS XE Gibraltar 16.10.1 - ISDN through MTRIE [Cisco IOS XE 16] - Cisco",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2024-04-30",
+  "captured_ts": "20240430072516",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "2JJSIHFBHXSXXRXW5TZ5JL3J4TFNDAQ7",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ee431262ccf927a72cec5064886ada21d5ffa4d9b802ad519fb42fbd394afd51",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-smg-xe-16-10-b-sem-16-10-1-b-sem-16-10-x-chapter-0100-html.md",
+  "harvested": "2026-08-10"
+}

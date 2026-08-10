@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/assign-or-remove-administrators-of-service-applications?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Assign or remove administrators of service applications in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2025-12-13",
+  "captured_ts": "20251213014632",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LDVGR2GSOQ7YEBEZGXX4ATU73BGEGTDR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "f2556bb3fd22c77615619a97b946b6e345ccce357624ab417c8799a1a0fca132",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-assign-or-remove-administrators-of-service-applications-redi-61b941cb.md",
+  "harvested": "2026-08-10"
+}

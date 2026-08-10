@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/dtrace",
+  "domain": "windows-server",
+  "title": "DTrace | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-05-13",
+  "captured_ts": "20260513110727",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377589.60/warc/CC-MAIN-20260513090400-20260513120400-00314.warc.gz",
+  "warc_digest": "FXSZMJCEPW5Q6SATUBK7APSQVQXZZA4O",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "30578f7ae9915e726e8d5f71c006bd0f89a89999f7d892865030e5e5c9f02b20",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-dtrace.md",
+  "harvested": "2026-08-10"
+}

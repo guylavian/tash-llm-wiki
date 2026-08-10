@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/agf-user-guide/topics/concept/agf-5g-overview.html",
+  "domain": "juniper-junos",
+  "title": "Overview of 5G | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714134758",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951707.11/warc/CC-MAIN-20260714121256-20260714151256-00962.warc.gz",
+  "warc_digest": "VVOBHYAFQPAPPE42OKS5L56N54KT7HYO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "395f57a4f52f83840df859b8fe89ec26ef931c7802d4cca22d2bbf06b33a14b8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-agf-user-guide-topics-concept-agf-5g-overview-html.md",
+  "harvested": "2026-08-10"
+}

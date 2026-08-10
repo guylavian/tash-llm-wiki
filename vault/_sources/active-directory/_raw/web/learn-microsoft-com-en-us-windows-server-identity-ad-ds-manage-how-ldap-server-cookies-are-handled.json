@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/how-ldap-server-cookies-are-handled",
+  "domain": "active-directory",
+  "title": "How LDAP server cookies are handled | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-06-15",
+  "captured_ts": "20260615031148",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573281.47/warc/CC-MAIN-20260615005945-20260615035945-00748.warc.gz",
+  "warc_digest": "UKU4UREPZKYBIQ4KDH6CUUOORPHROYFZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "fcfb98af33e338ccc1cbf4f1e924b56d8f88d8ae8468db0fb7bd879e70444c90",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-how-ldap-server-cookies-are-handled.md",
+  "harvested": "2026-08-10"
+}

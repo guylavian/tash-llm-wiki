@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/adding_amazon_hypervisor.html",
+  "domain": "commvault",
+  "title": "Adding an Amazon Hypervisor",
+  "label": "Commvault product documentation",
+  "captured": "2024-08-03",
+  "captured_ts": "20240803163348",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EIOGO32RTOEFIZNKKXCPOFFDBH6EV5WM",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "82ac33f581a40a64b7c36d4185b14f30dd2085404a42d44ffb5a65515b07a42d",
+  "body_file": "documentation-commvault-com-11-16-adding-amazon-hypervisor-html.md",
+  "harvested": "2026-08-10"
+}

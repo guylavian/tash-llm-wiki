@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/active-directory-domain-services?ref=blog.zsec.uk",
+  "domain": "active-directory",
+  "title": "Active Directory Domain Services | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2023-05-30",
+  "captured_ts": "20230530122806",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "C3VGGNYYG4KQUT7IZ3RQBRNLMAOZXBAH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "34ddc23b0a0e1f5a2e29822947e4dc5303fc7ba2e60b657f66311a628f04b5df",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-active-directory-domain-services-ref-blog-zsec-uk.md",
+  "harvested": "2026-08-10"
+}

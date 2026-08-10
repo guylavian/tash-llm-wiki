@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-ansible/ansible/topics/concept/junos-ansible-disclaimer.html",
+  "domain": "juniper-junos",
+  "title": "Ansible for Junos OS Disclaimer | Ansible for Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2025-07-14",
+  "captured_ts": "20250714203718",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "J23NQLFVHP5V3T5DUSWK4PIFBLI2XYYH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4fe7af0324e0f0c01ff799919043b29b6252f0e7bc77084ac33750bf3de498b3",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ansible-ansible-topics-concept-junos-ansible-disclaimer-html.md",
+  "harvested": "2026-08-10"
+}

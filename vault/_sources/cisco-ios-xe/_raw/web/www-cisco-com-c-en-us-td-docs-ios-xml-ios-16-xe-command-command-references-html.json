@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/command/command-references.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/16_xe/command/command-references.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2024-09-27",
+  "captured_ts": "20240927200702",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "364IT4FHYUA5F7FEBSYTH3BDAIKN3WAX",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "5c2546d6b5951edb34f00f6491abf2d044bfc4f4801be4689d8acd66c68fd9ac",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-16-xe-command-command-references-html.md",
+  "harvested": "2026-08-10"
+}

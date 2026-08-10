@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/get-started/what-s-new-19",
+  "domain": "windows-server",
+  "title": "What's New in Windows Server 2019 Essentials | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-12-07",
+  "captured_ts": "20241207162544",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QLEEAPNV7XED2MNUIRGNKAMJGTS4EY75",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "00be0287e6c5a9aeca86fd402f6f156fb42a5f28f1ec00270a3fd0086403ed2b",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-get-started-what-s-new-19.md",
+  "harvested": "2026-08-10"
+}

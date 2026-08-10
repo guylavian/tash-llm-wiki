@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-diagnostic-logging",
+  "domain": "sharepoint",
+  "title": "Configure diagnostic logging in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-06-13",
+  "captured_ts": "20260613212250",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572938.60/warc/CC-MAIN-20260613205123-20260613235123-00616.warc.gz",
+  "warc_digest": "JCNAOHE6NNQ2B74LGGD5VILDUGY2HMRK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "42d67bf44c79635abaf7358c26394fb07bdd6c92ac2207b028dc25f40e93c1c3",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-diagnostic-logging.md",
+  "harvested": "2026-08-10"
+}

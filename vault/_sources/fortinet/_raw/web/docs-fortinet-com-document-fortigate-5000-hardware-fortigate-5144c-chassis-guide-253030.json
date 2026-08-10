@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-5000/hardware/fortigate-5144c-chassis-guide/253030",
+  "domain": "fortinet",
+  "title": "Shelf Manager CLI | FortiGate-5000",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2025-05-13",
+  "captured_ts": "20250513145952",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PTIIWVJWNMGDVD2CT26AD3P2GBSZPTBL",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "10e849e7d82c2213b523164357542943714f2f98f2a3355c7d622f3b79f69cc2",
+  "body_file": "docs-fortinet-com-document-fortigate-5000-hardware-fortigate-5144c-chassis-guide-253030.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/doskey?ref=siliconheaven.info",
+  "domain": "windows-server",
+  "title": "doskey | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417121132",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909127.26/warc/CC-MAIN-20260417112009-20260417142009-00739.warc.gz",
+  "warc_digest": "UUBEQT72P4KHT7XZGZ3GYWMU6E7FEKBD",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4c1401e9f738bdfd4a9a400db0fb8078ae1ff969e0b44f3a8c74db52d8a3fa96",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-doskey-ref-siliconheaven-info.md",
+  "harvested": "2026-08-10"
+}

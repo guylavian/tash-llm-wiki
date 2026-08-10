@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/address-books/address-book-policies/turn-on-address-book-policy-routing",
+  "domain": "exchange",
+  "title": "Turn on address book policy routing in Exchange Online | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-07-14",
+  "captured_ts": "20260714012811",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951686.44/warc/CC-MAIN-20260713235832-20260714025832-00887.warc.gz",
+  "warc_digest": "FJ2SRXAMKYBESI47RI4S7KIUC6EWPZD6",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6df008c0b136b4f941710912857653211e8a378290628cba12e6e0467c332be3",
+  "body_file": "learn-microsoft-com-en-us-exchange-address-books-address-book-policies-turn-on-address-book-policy-routing.md",
+  "harvested": "2026-08-10"
+}

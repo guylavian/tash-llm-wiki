@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-A0B3667C-FB7D-413F-816D-019BFAD81AC5.html",
+  "domain": "vmware-nsx",
+  "title": "Backing Up and Restoring the NSX Manager",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-04-21",
+  "captured_ts": "20210421165847",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "S3YC2QPT7AC3CCS2LJCNXKTBY3EEHZ4X",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "018f3d293be75d3629b7d58aa57339cacc1e9d13897f4a6740bec4c0dbcea2f6",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-a0b3667c-fb7d-413f-816d-019bfad81ac5-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/User-Guide/GUID-EA481D8F-3F77-4E31-90CA-59C59DEB8D75.html",
+  "domain": "vmware-vsphere",
+  "title": "Monitoring the vSphere Bitfusion Environment",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-04-11",
+  "captured_ts": "20210411230338",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LPBWIK5COSG56SR55KIL6LWZ6YS5NC6Y",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4bea5f1d67bd5ed70fa6fcf04d1f7b2e118c246976d9473850c4b9c0dfc3ab54",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-user-guide-guid-ea481d8f-3f77-4e31-90ca-59c59deb8d75-html.md",
+  "harvested": "2026-08-10"
+}

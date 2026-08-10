@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-29998FC5-C1AB-40BC-B669-6E8E9937F345.html",
+  "domain": "vmware-nsx",
+  "title": "Features and Configurations Supported in Federation",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011218",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "E43YSGMX65ZMIGTGJBYWNZGNMCWWK7E4",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "23591ec46eab95e4f2a7dfa0a416b8087d853c99785d40281e9a1846740b289d",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-29998fc5-c1ab-40bc-b669-6e8e9937f345-html.md",
+  "harvested": "2026-08-10"
+}

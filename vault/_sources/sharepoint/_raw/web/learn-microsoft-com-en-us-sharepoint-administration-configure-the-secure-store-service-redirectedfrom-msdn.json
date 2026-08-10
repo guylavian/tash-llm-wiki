@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/SharePoint/administration/configure-the-secure-store-service?redirectedfrom=MSDN",
+  "domain": "sharepoint",
+  "title": "Configure the Secure Store Service in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-07-17",
+  "captured_ts": "20260717045122",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783663951878.72/warc/CC-MAIN-20260717042527-20260717072527-00607.warc.gz",
+  "warc_digest": "QXNVFVEAV7L2XI6ADYGMA7JMJDBGTZAA",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "7f93f93d17c613ad91eb3b3faacbab9d1f3fea5ae75b6fdfca16847ee2de7119",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-configure-the-secure-store-service-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

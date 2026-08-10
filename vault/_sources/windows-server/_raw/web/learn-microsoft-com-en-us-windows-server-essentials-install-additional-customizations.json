@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server-essentials/install/additional-customizations",
+  "domain": "windows-server",
+  "title": "https://learn.microsoft.com/en-us/windows-server-essentials/install/additional-customizations",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2024-09-17",
+  "captured_ts": "20240917122945",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YL67BE5YA3DF55ODLHIFH2KEGVBPBBZO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "0dd35afdbe65596e95f71f5b94374f6dc67d6c7b11f85ff9b43a5169d1ad7493",
+  "body_file": "learn-microsoft-com-en-us-windows-server-essentials-install-additional-customizations.md",
+  "harvested": "2026-08-10"
+}

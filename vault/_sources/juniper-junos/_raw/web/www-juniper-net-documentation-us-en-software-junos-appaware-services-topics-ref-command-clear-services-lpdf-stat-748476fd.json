@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/command/clear-services-lpdf-statistics-command.html",
+  "domain": "juniper-junos",
+  "title": "clear services local-policy-decision-function statistics | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614065805",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573077.44/warc/CC-MAIN-20260614061428-20260614091428-00380.warc.gz",
+  "warc_digest": "XUGRPL2TXJKTD73YL4FIZAEPHZ6RUIJL",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "5b035d4e6357546adec021eb7e4a2ea00f268425fc380d43b5f4d0f5701799a6",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-command-clear-services-lpdf-stat-748476fd.md",
+  "harvested": "2026-08-10"
+}

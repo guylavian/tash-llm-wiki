@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/monitor-new-app-ids",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/monitor-new-app-ids",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-09-06",
+  "captured_ts": "20250906185832",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LUCM56E5VZBRT6ZLMV5XOIYAEIWJAKLC",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "e7ab02fec7e08d07e2a1e58f21f8b0176ce02bce7479e2bb16e68aef8f0191a8",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-manage-new-app-ids-introduced-in-content-releases-moni-423f622e.md",
+  "harvested": "2026-08-10"
+}

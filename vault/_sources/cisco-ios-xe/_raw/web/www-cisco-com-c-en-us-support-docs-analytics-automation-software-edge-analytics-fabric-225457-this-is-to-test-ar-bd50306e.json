@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/analytics-automation-software/edge-analytics-fabric/225457-this-is-to-test-article-publish-with.html",
+  "domain": "cisco-ios-xe",
+  "title": "Cisco Workload Automation - This is to test article publish with Licensing how to - Cisco",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2026-04-17",
+  "captured_ts": "20260417194218",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YLDFEVTRNFEZVLELGBPHTQQDGJJYKEF2",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c21cc19e77cc4f406861b412b5e5d71657d09beb2f79f1cbaa3295c91bb13441",
+  "body_file": "www-cisco-com-c-en-us-support-docs-analytics-automation-software-edge-analytics-fabric-225457-this-is-to-test-ar-bd50306e.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-azureps?view=azps-11.2.0",
+  "domain": "powershell",
+  "title": "https://learn.microsoft.com/en-us/powershell/azure/authenticate-azureps?view=azps-11.2.0",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2024-02-01",
+  "captured_ts": "20240201164722",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "WJJHFU73LAT3NVTFNU6LMNDYDGQL4LFG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4743194da6e85d942598052c9921ed21500d5358c5797d758620d0d762dd1b94",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-authenticate-azureps-view-azps-11-2-0.md",
+  "harvested": "2026-08-10"
+}

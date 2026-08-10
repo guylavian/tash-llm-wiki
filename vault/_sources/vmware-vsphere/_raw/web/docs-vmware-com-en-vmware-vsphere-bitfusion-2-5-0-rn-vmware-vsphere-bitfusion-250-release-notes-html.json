@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5.0/rn/VMware-vSphere-Bitfusion-250-Release-Notes.html",
+  "domain": "vmware-vsphere",
+  "title": "VMware vSphere Bitfusion 2.5.0 Release Notes",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-08-04",
+  "captured_ts": "20210804012150",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "EHKCKICXSEIHUM5I6XBBTORH46WLBJ64",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "33bd89c7bb1667dea204adc05bb71396139531e7451e7a70a39e4fd53e5dd54a",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-0-rn-vmware-vsphere-bitfusion-250-release-notes-html.md",
+  "harvested": "2026-08-10"
+}

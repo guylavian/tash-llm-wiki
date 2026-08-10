@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/ai-ml-evo/bgp/topics/topic-map/bgp-link-bandwidth.html",
+  "domain": "juniper-junos",
+  "title": "BGP Link-Bandwidth Community | Junos OS Evolved | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-02-11",
+  "captured_ts": "20260211134154",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395506154.34/warc/CC-MAIN-20260211112802-20260211142802-00345.warc.gz",
+  "warc_digest": "SPQ354PETSOYI2GZE3THJKBQATLBYF2E",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6aa093119f605a3ba7a5e481febde07147f7d2ffe5ee0348010ceb489b2d65e8",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-ai-ml-evo-bgp-topics-topic-map-bgp-link-bandwidth-html.md",
+  "harvested": "2026-08-10"
+}

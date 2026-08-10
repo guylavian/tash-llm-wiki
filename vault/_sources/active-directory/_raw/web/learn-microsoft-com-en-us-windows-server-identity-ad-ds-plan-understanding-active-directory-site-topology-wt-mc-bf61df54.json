@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/plan/understanding-active-directory-site-topology?WT.mc_id=rramoscabral.com",
+  "domain": "active-directory",
+  "title": "Understanding Active Directory Site Topology | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-07",
+  "captured_ts": "20260207095911",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395505791.29/warc/CC-MAIN-20260207093355-20260207123355-00434.warc.gz",
+  "warc_digest": "3YBUJ7X27NE5B4YGDG4UGLOURU5MUVJZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "4af89b8c9d1d87799b6996deb2bad4c18f16ce616445781e1d8d9e8cbf4748c3",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-plan-understanding-active-directory-site-topology-wt-mc-bf61df54.md",
+  "harvested": "2026-08-10"
+}

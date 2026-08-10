@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/troubleshoot/troubleshooting-active-directory-replication-problems?source=docs",
+  "domain": "active-directory",
+  "title": "Troubleshooting Active Directory Replication Problems | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-03-05",
+  "captured_ts": "20260305112332",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277126.19/warc/CC-MAIN-20260305101436-20260305131436-00144.warc.gz",
+  "warc_digest": "GBCOGRSQITNN52HAGXH672YRI6MQYSFO",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "214be67ad0fa876123171dfc4eafe41b8ac55a5a6d148f4572f1345addc767cd",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-troubleshoot-troubleshooting-active-directory-rep-35f23b3b.md",
+  "harvested": "2026-08-10"
+}

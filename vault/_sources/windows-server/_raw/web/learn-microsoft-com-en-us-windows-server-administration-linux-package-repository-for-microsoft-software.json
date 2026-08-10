@@ -1,0 +1,20 @@
+{
+  "url": "http://learn.microsoft.com/en-us/windows-server/administration/linux-package-repository-for-microsoft-software",
+  "domain": "windows-server",
+  "title": "Linux Software Repository for Microsoft Products | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2023-01-13",
+  "captured_ts": "20230113022712",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "X3VVRSH7C7FEABIAHTN3M4RB3HEOP4L4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "568c68160e0645ad1936f3f9a1152ed997fde68193fbfa66f904a3a5b90184e8",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-linux-package-repository-for-microsoft-software.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-overview",
+  "domain": "active-directory",
+  "title": "Group Policy overview for Windows Server | Microsoft Learn",
+  "label": "Microsoft Learn — Active Directory Domain Services",
+  "captured": "2026-02-16",
+  "captured_ts": "20260216230807",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-08",
+  "cc_index": "CC-MAIN-2026-08",
+  "warc_file": "crawl-data/CC-MAIN-2026-08/segments/1770395851187.84/warc/CC-MAIN-20260216222850-20260217012850-00175.warc.gz",
+  "warc_digest": "KTDSFBFDLZSA3CIZKIXFOV3244TSA3LJ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f5df4c67bd294fe0137899d3816346ffe0c23a23d1598149ff001e930f8eb104",
+  "body_file": "learn-microsoft-com-en-us-windows-server-identity-ad-ds-manage-group-policy-group-policy-overview.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/automation-scripting/topics/concept/automation-configuring-an-event-policy-to-execute-operational-mode-commands.html",
+  "domain": "juniper-junos",
+  "title": "Configure an Event Policy to Execute Operational Mode Commands | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-05-14",
+  "captured_ts": "20260514031334",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213377624.36/warc/CC-MAIN-20260514002032-20260514032032-00446.warc.gz",
+  "warc_digest": "PTXFYQCEKIST7KSZLFANIAOILGPKXSCV",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "a4d9dd8e6a80f94730e026ae40f8fe5bde185624ab81df626ce4a8a666798e04",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-automation-scripting-topics-concept-automation-configuring-an-2838fb88.md",
+  "harvested": "2026-08-10"
+}

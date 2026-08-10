@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100397_use_commvault_as_objectstore_system.html",
+  "domain": "commvault",
+  "title": "Use Commvault as an ObjectStore System",
+  "label": "Commvault product documentation",
+  "captured": "2023-06-06",
+  "captured_ts": "20230606060203",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "3TGHHDBOREEFDEAGYP6MQXT7IY3QIOWK",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "620881abe97607fba051b8102940c558193756fa88230ee3bc948d68d4ed5bb9",
+  "body_file": "documentation-commvault-com-11-24-essential-100397-use-commvault-as-objectstore-system-html.md",
+  "harvested": "2026-08-10"
+}

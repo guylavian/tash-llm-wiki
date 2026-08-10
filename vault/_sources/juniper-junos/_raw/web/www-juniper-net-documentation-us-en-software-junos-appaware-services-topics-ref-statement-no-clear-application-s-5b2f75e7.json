@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/no-clear-application-system-cache-edit-services.html",
+  "domain": "juniper-junos",
+  "title": "no-clear-application-system-cache | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-06-12",
+  "captured_ts": "20260612150049",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687572760.52/warc/CC-MAIN-20260612133503-20260612163503-00472.warc.gz",
+  "warc_digest": "45LFY2LGHRZ4MOULPNZTMVK7GCYSUQOK",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2f9bf3c4217b78a47783f03773db08226388ce90063491dcd100a857fa5adc42",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-no-clear-application-s-5b2f75e7.md",
+  "harvested": "2026-08-10"
+}

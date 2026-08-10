@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-salt/salt-developer/topics/concept/junos-salt-overview.html",
+  "domain": "juniper-junos",
+  "title": "Understanding Salt for Junos OS | Salt for Junos OS Developer Guide | Juniper Networks TechLibrary",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2021-12-03",
+  "captured_ts": "20211203123209",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "RTISJ3MESDR4KWXMAODYMXC5WQLVESY3",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "2ef9c715f73c35a762f9a908fe4b78f03588fcd5d54e76a465d0a648dc206479",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-salt-salt-developer-topics-concept-junos-salt-overview-html.md",
+  "harvested": "2026-08-10"
+}

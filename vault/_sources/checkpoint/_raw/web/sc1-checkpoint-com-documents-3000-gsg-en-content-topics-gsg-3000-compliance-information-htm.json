@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/3000/GSG/EN/Content/Topics/GSG_3000/Compliance-Information.htm",
+  "domain": "checkpoint",
+  "title": "https://sc1.checkpoint.com/documents/3000/GSG/EN/Content/Topics/GSG_3000/Compliance-Information.htm",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-03-22",
+  "captured_ts": "20230322153354",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "PXOAYSMMMVHTIAIHSE323DHYM25KY63N",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "459a0efdaee3c31db1a0c5d2e08fa314b2af0cfd3d1a2b6ff904e607603cc464",
+  "body_file": "sc1-checkpoint-com-documents-3000-gsg-en-content-topics-gsg-3000-compliance-information-htm.md",
+  "harvested": "2026-08-10"
+}

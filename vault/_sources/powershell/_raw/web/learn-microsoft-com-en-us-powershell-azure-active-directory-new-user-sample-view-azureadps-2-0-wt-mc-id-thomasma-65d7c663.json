@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/active-directory/new-user-sample?view=azureadps-2.0&WT.mc_id=thomasmaurer-blog-thmaure",
+  "domain": "powershell",
+  "title": "Create a new user | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2025-08-25",
+  "captured_ts": "20250825035446",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QYCW7AEQOA5JX26JNKJLNRK6QLYWNML4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d96410fb9f4d281dae1f979ef4f6a021279e31fe56ca6a7aaa7e6591d54838fa",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure-active-directory-new-user-sample-view-azureadps-2-0-wt-mc-id-thomasma-65d7c663.md",
+  "harvested": "2026-08-10"
+}

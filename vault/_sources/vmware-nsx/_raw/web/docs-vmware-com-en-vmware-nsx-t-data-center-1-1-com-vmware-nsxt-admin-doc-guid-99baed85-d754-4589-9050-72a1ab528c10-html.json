@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-99BAED85-D754-4589-9050-72A1AB528C10.html",
+  "domain": "vmware-nsx",
+  "title": "Account Lockout",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-04-14",
+  "captured_ts": "20210414025955",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6QI53EU2P7K4XQDCYHZ2B27EUBLFPPQS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "915fb5c19a7b7569b3de3feb2e867f06bb46529fbbef8cc1f6dfd185a080dcf1",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-99baed85-d754-4589-9050-72a1ab528c10-html.md",
+  "harvested": "2026-08-10"
+}

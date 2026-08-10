@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.16/activate_01.html",
+  "domain": "commvault",
+  "title": "Activate",
+  "label": "Commvault product documentation",
+  "captured": "2024-06-14",
+  "captured_ts": "20240614181745",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "CSU4ROUCUDSA4WUNSVLHNF7BTTPNIOI7",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "bace8ebbc952d38e75401643f6ab1207f631cd6f10c05b66e4399b2d1991bd52",
+  "body_file": "documentation-commvault-com-11-16-activate-01-html.md",
+  "harvested": "2026-08-10"
+}

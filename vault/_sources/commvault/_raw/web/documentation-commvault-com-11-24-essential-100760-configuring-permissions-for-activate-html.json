@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/100760_configuring_permissions_for_activate.html",
+  "domain": "commvault",
+  "title": "Configuring Permissions for Activate",
+  "label": "Commvault product documentation",
+  "captured": "2022-12-06",
+  "captured_ts": "20221206235619",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "NGW6NXSULC6LTWOIHZSKQF7ZI7U7343F",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "087b8c3733b94214872505f25dce8bb22d457e4c3fe3782d20e826fd6c850065",
+  "body_file": "documentation-commvault-com-11-24-essential-100760-configuring-permissions-for-activate-html.md",
+  "harvested": "2026-08-10"
+}

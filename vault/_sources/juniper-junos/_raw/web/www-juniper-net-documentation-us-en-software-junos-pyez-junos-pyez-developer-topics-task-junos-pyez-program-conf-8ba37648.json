@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/task/junos-pyez-program-configuration-data-loading.html",
+  "domain": "juniper-junos",
+  "title": "Use the Junos PyEZ Config Utility to Configure Junos Devices | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2023-04-01",
+  "captured_ts": "20230401080204",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "R2CIHLOAWQ3HHQ2DCEJCMQHZN6UCY44Y",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "c4bb8a5ef5512868571b0a10dc499ba9e43ffa6f2d295a6a62a6024c2a3c45c9",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-task-junos-pyez-program-conf-8ba37648.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.3/com.vmware.nsxt.install.doc/GUID-D7CA778B-6554-4A23-879D-4BC336E01031.html",
+  "domain": "vmware-nsx",
+  "title": "Create a Host Transport Node",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-02-17",
+  "captured_ts": "20220217022137",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VB3AZP4N3XK3D46SLEKQ4KW2O4RD7DBF",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d880c7b11df2383f3c0c2b79afa8627adb015a9daf8b72f3da42628535bb6814",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-3-com-vmware-nsxt-install-doc-guid-d7ca778b-6554-4a23-879d-4bc336e-40189aad.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/architecture/architecture?view=exchserver-2016",
+  "domain": "exchange",
+  "title": "Exchange Server architecture | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-03-10",
+  "captured_ts": "20260310224400",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277908.12/warc/CC-MAIN-20260310210210-20260311000210-00764.warc.gz",
+  "warc_digest": "JEVFXAEY65FRSKRMAEHCVP7OVV4RYHXP",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "f732de8a172a2bcc52845eefa4b52bddf0ce64c59ba016cb599637791834b100",
+  "body_file": "learn-microsoft-com-en-us-exchange-architecture-architecture-view-exchserver-2016.md",
+  "harvested": "2026-08-10"
+}

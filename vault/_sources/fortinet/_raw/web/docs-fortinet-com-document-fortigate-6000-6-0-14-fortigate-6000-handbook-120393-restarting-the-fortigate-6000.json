@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.fortinet.com/document/fortigate-6000/6.0.14/fortigate-6000-handbook/120393/restarting-the-fortigate-6000",
+  "domain": "fortinet",
+  "title": "FortiGate-6000 Handbook | FortiGate-6000 6.0.14 | Fortinet Documentation Library",
+  "label": "Fortinet FortiGate / FortiOS documentation",
+  "captured": "2022-12-09",
+  "captured_ts": "20221209195043",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "R4SKBDGSGUQLWBTSGLOC6RFXZZEJ4VXV",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ae51e47c6fa307a4e29d1ddeb1fdf233713e81a836363d86ebe0b3df74358a57",
+  "body_file": "docs-fortinet-com-document-fortigate-6000-6-0-14-fortigate-6000-handbook-120393-restarting-the-fortigate-6000.md",
+  "harvested": "2026-08-10"
+}

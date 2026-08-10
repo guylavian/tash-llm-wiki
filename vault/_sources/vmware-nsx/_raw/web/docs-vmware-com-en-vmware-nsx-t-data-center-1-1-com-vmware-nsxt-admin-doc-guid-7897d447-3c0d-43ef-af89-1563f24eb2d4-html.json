@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/1.1/com.vmware.nsxt.admin.doc/GUID-7897D447-3C0D-43EF-AF89-1563F24EB2D4.html",
+  "domain": "vmware-nsx",
+  "title": "Firewall Sections and Firewall Rules",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-06-14",
+  "captured_ts": "20210614014833",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "VRQORWK2ODQXYXPRZXG4PW24FBVHJN6Y",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "397c06551499209cea9dea2b8f3c52f15519dba9cfb0a37d7f90430db0f99ce0",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-1-1-com-vmware-nsxt-admin-doc-guid-7897d447-3c0d-43ef-af89-1563f24eb2d4-html.md",
+  "harvested": "2026-08-10"
+}

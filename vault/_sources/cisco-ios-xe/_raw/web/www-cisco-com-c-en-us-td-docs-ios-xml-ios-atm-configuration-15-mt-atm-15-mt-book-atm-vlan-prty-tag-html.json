@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/15-mt/atm-15-mt-book/atm-vlan-prty-tag.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/atm/configuration/15-mt/atm-15-mt-book/atm-vlan-prty-tag.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-01-07",
+  "captured_ts": "20260107124318",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "OHY2EUT5AQXAV4LNUCOQHOWOJE2XTKEG",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b52e583c75c006e675678e7eb621b9ce2a76980bc4e4de685ddb4176aefee111",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-atm-configuration-15-mt-atm-15-mt-book-atm-vlan-prty-tag-html.md",
+  "harvested": "2026-08-10"
+}

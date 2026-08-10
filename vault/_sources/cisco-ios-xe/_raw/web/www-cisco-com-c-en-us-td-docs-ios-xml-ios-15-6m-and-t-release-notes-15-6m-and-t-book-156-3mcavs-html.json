@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-6m-and-t/release/notes/15-6m-and-t-book/156-3MCAVS.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/15-6m-and-t/release/notes/15-6m-and-t-book/156-3MCAVS.html",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2025-08-27",
+  "captured_ts": "20250827171145",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "LVASLFJH6ANM4YBAG57OS6MCMBQLZQWI",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fad0d443915c91323607e2d71423e46771624cbdc66af91dbbe1834e1bd261d3",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-15-6m-and-t-release-notes-15-6m-and-t-book-156-3mcavs-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/appaware-services/topics/ref/statement/local-policy-decision-function.html",
+  "domain": "juniper-junos",
+  "title": "local-policy-decision-function | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-03-11",
+  "captured_ts": "20260311065710",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-12",
+  "cc_index": "CC-MAIN-2026-12",
+  "warc_file": "crawl-data/CC-MAIN-2026-12/segments/1772687277973.85/warc/CC-MAIN-20260311061144-20260311091144-00489.warc.gz",
+  "warc_digest": "NQGUENMWFWFVUFWKPQANDXBQ52QT3K4F",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "086612710966c88c3fae4bd7ab50a03be4dd5e694d90208c188393c036a19001",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-appaware-services-topics-ref-statement-local-policy-decision-6c4a57f7.md",
+  "harvested": "2026-08-10"
+}

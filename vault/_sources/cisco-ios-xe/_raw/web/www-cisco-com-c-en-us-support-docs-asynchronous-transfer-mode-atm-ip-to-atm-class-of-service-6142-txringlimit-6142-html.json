@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/ip-to-atm-class-of-service/6142-txringlimit-6142.html",
+  "domain": "cisco-ios-xe",
+  "title": "https://www.cisco.com/c/en/us/support/docs/asynchronous-transfer-mode-atm/ip-to-atm-class-of-service/6142-txringlimit-6142.html",
+  "label": "Cisco support tech notes & troubleshooting docs",
+  "captured": "2025-11-04",
+  "captured_ts": "20251104064840",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6TCNDMIDZLSCB6NVTVLBTESJJ4WXBTPG",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "906dc5a6d273bf2183252e059f035d2701477474da82982bf407c1a64bb02a8a",
+  "body_file": "www-cisco-com-c-en-us-support-docs-asynchronous-transfer-mode-atm-ip-to-atm-class-of-service-6142-txringlimit-6142-html.md",
+  "harvested": "2026-08-10"
+}

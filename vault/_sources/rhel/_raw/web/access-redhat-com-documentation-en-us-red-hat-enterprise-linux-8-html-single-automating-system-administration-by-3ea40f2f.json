@@ -1,0 +1,20 @@
+{
+  "url": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/automating_system_administration_by_using_rhel_system_roles/index",
+  "domain": "rhel",
+  "title": "https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/8/html-single/automating_system_administration_by_using_rhel_system_roles/index",
+  "label": "RHEL 8 documentation (html-single)",
+  "captured": "2024-05-02",
+  "captured_ts": "20240502125806",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "HECKVMSNIEFS7U4YD4XMPKHTNCO6GFNT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "a70bbf04aa98555622d6bb8430a3384affeed3a1533e64e23cb6a9fb10459ad5",
+  "body_file": "access-redhat-com-documentation-en-us-red-hat-enterprise-linux-8-html-single-automating-system-administration-by-3ea40f2f.md",
+  "harvested": "2026-08-10"
+}

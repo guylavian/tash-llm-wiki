@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/powershell/azure/",
+  "domain": "powershell",
+  "title": "Azure PowerShell Documentation | Microsoft Learn",
+  "label": "Microsoft Learn — PowerShell documentation",
+  "captured": "2024-10-05",
+  "captured_ts": "20241005084119",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "UGWIMC7NPNRXIDWZMV6LYXRYP7FICSHR",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "6ca7fb1fa843e886fe20712aa56d34b981b542dca445368508f6ab350019041a",
+  "body_file": "learn-microsoft-com-en-us-powershell-azure.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/sharepoint/administration/add-a-content-database",
+  "domain": "sharepoint",
+  "title": "Add content databases in SharePoint Server - SharePoint Server | Microsoft Learn",
+  "label": "Microsoft Learn — SharePoint Server documentation",
+  "captured": "2026-04-12",
+  "captured_ts": "20260412044739",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908656.9/warc/CC-MAIN-20260412015729-20260412045729-00079.warc.gz",
+  "warc_digest": "OMZETASSYYKC67DYR6ED64CYN6KDOWWT",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "d4556023ee56c3ae3036eb4f2746216ea32f0a2e240785d3fb9f913d622a789d",
+  "body_file": "learn-microsoft-com-en-us-sharepoint-administration-add-a-content-database.md",
+  "harvested": "2026-08-10"
+}

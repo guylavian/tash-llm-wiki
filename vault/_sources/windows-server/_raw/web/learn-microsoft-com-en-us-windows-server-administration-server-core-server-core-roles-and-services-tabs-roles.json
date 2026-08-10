@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-roles-and-services?tabs=roles",
+  "domain": "windows-server",
+  "title": "Roles, Role Services, and Features included in Windows Server - Server Core | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-06-18",
+  "captured_ts": "20260618155425",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687866462.92/warc/CC-MAIN-20260618132354-20260618162354-00675.warc.gz",
+  "warc_digest": "VVKXJMJKUSWYXBOFIULUTPS2XICTWBBN",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "6d0d54102fdf0d78b09f6dbebef664cc2ccdc0355b6b83e178c64c3d41485da9",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-server-core-server-core-roles-and-services-tabs-roles.md",
+  "harvested": "2026-08-10"
+}

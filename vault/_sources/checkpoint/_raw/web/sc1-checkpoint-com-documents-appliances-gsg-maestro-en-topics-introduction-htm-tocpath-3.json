@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Appliances/GSG_Maestro/EN/Topics/Introduction.htm?tocpath=_____3",
+  "domain": "checkpoint",
+  "title": "Introduction",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2024-10-13",
+  "captured_ts": "20241013220810",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZCMQDTGFDR5A2AWKCEOQUXZST2SGAMDE",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3d828709a456ff594014d107578bdac23a4626d4c76ddc92d714dd00faa92235",
+  "body_file": "sc1-checkpoint-com-documents-appliances-gsg-maestro-en-topics-introduction-htm-tocpath-3.md",
+  "harvested": "2026-08-10"
+}

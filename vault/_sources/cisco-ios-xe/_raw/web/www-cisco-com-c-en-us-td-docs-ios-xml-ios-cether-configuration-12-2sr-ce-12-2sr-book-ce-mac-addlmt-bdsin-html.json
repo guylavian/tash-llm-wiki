@@ -1,0 +1,20 @@
+{
+  "url": "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/cether/configuration/12-2sr/ce-12-2sr-book/ce-mac-addlmt-bdsin.html",
+  "domain": "cisco-ios-xe",
+  "title": "Carrier Ethernet Configuration Guide, Cisco IOS Release 12.2SR - Configuring MAC Address Limiting on Service Instances Bridge Domains and EVC Port Channels [Cisco IOS Software Releases 12.2 SR] - Cisc",
+  "label": "Cisco IOS / IOS XE configuration guides",
+  "captured": "2026-04-11",
+  "captured_ts": "20260411122011",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805908633.72/warc/CC-MAIN-20260411103300-20260411133300-00873.warc.gz",
+  "warc_digest": "QPLRIWDX2G2BR4YI2B4B5FW4OADZZ5EB",
+  "http_status": 200,
+  "content_type": "text/html;charset=utf-8",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2fbd3bb071d2ebc8595782ce63a1fea3139fbaa2a0e5b8835f5b58389c9a4d7c",
+  "body_file": "www-cisco-com-c-en-us-td-docs-ios-xml-ios-cether-configuration-12-2sr-ce-12-2sr-book-ce-mac-addlmt-bdsin-html.md",
+  "harvested": "2026-08-10"
+}

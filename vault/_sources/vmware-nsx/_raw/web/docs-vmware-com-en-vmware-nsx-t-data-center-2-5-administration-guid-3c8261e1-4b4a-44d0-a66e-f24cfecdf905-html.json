@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-3C8261E1-4B4A-44D0-A66E-F24CFECDF905.html",
+  "domain": "vmware-nsx",
+  "title": "Adding Profiles",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-29",
+  "captured_ts": "20220129083443",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YCOZS5A7N7HNS7UP64V7ZXOO47Y3ZDDZ",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "43497b1b1f8547523cdd12bb63cf756d42b9cc90fc3b7a7fcb6057ffa2f4b138",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-3c8261e1-4b4a-44d0-a66e-f24cfecdf905-html.md",
+  "harvested": "2026-08-10"
+}

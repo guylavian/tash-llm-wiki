@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.24/essential/101892_commvault_powershell_module_reference.html",
+  "domain": "commvault",
+  "title": "Commvault PowerShell Module Reference",
+  "label": "Commvault product documentation",
+  "captured": "2022-05-18",
+  "captured_ts": "20220518104033",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YPW2XAN5E43PMZK4RWTVMJY3I2RISSB5",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "3f92725556cb5a867be438b2f8994617e72248c13e68cf66f2599ffbedc82ec7",
+  "body_file": "documentation-commvault-com-11-24-essential-101892-commvault-powershell-module-reference-html.md",
+  "harvested": "2026-08-10"
+}

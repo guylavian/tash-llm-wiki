@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/install-remote-server-administration-tools?WT.mc_id=AZ-MVP-5003430",
+  "domain": "windows-server",
+  "title": "Install and Manage Remote Server Administration Tools in Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-03-13",
+  "captured_ts": "20260313182317",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "SHDQYYTWELK5BOYXWKB33NW7TMTUTN22",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "333cdee591ae635bae9cd05d367fa3d5ba4fa04bbb35707febfd630c3547e46e",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-install-remote-server-administration-tools-wt-mc-id-az-m-e47c2ba1.md",
+  "harvested": "2026-08-10"
+}

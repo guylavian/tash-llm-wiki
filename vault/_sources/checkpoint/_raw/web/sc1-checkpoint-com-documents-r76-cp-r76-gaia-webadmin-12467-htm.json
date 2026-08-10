@@ -1,0 +1,20 @@
+{
+  "url": "http://sc1.checkpoint.com/documents/R76/CP_R76_Gaia_WebAdmin/12467.htm",
+  "domain": "checkpoint",
+  "title": "VPN Commands",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2023-07-16",
+  "captured_ts": "20230716053329",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TS6UYFLMBYCNITFLVJ4TBCKEVH2AKTHG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ec01481f5816f2eb95ad4e5b4e479648eb8436b3e4002141a2c334ceb7844286",
+  "body_file": "sc1-checkpoint-com-documents-r76-cp-r76-gaia-webadmin-12467-htm.md",
+  "harvested": "2026-08-10"
+}

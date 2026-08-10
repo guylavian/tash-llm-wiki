@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.42/software/what_s_new.html?view=saas",
+  "domain": "commvault",
+  "title": "What's new",
+  "label": "Commvault product documentation",
+  "captured": "2026-06-14",
+  "captured_ts": "20260614223359",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-25",
+  "cc_index": "CC-MAIN-2026-25",
+  "warc_file": "crawl-data/CC-MAIN-2026-25/segments/1780687573258.12/warc/CC-MAIN-20260614215252-20260615005252-00382.warc.gz",
+  "warc_digest": "45A3UXCFL33YMW4RD42WYEVTJNYU2UHH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "2c4a11391b5963fa160eff522e7eb4cfca8618dbe6e29e67e942f477ba1e8a5b",
+  "body_file": "documentation-commvault-com-11-42-software-what-s-new-html-view-saas.md",
+  "harvested": "2026-08-10"
+}

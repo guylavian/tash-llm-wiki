@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/client-developer/exchange-web-services/explore-the-ews-managed-api-ews-and-web-services-in-exchange?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Explore the EWS Managed API, EWS, and web services in Exchange | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519041838",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213681532.96/warc/CC-MAIN-20260519025109-20260519055109-00425.warc.gz",
+  "warc_digest": "DCKHARUBY5RDLBUHOTYLSTF75DASDDJG",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "1924d6c8948c735e288edc255c8873cbdb862e38ce4c26909db3da567f3031cf",
+  "body_file": "learn-microsoft-com-en-us-exchange-client-developer-exchange-web-services-explore-the-ews-managed-api-ews-and-we-9dda1c77.md",
+  "harvested": "2026-08-10"
+}

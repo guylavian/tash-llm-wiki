@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-4DC676D9-DE14-403E-A861-3AA2ECA56FDF.html",
+  "domain": "vmware-nsx",
+  "title": "Compliance-Based Configuration",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-24",
+  "captured_ts": "20220124210522",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "O2RM67OSCVXAWURUZEVVYYG4E7YFNK6P",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "da4065e2e661332d4bd4c57d36429a5eff53c85255f37291b6d73decaf67a4b5",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-4dc676d9-de14-403e-a861-3aa2eca56fdf-html.md",
+  "harvested": "2026-08-10"
+}

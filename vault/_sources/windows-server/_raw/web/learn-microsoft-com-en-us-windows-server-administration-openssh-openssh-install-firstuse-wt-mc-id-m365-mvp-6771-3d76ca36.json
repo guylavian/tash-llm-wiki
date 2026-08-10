@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/OpenSSH/openssh_install_firstuse?WT.mc_id=M365-MVP-6771&tabs=powershell&pivots=windows-server-2025",
+  "domain": "windows-server",
+  "title": "Get started with OpenSSH Server for Windows | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-02-14",
+  "captured_ts": "20260214014709",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "ZP7SH7I4SAKY33W6AUZPEXGG4BRCRIPH",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "109c33bccf465a91e8c21700d8a775a705f320a7204f350990767bd6caa3464c",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-openssh-openssh-install-firstuse-wt-mc-id-m365-mvp-6771-3d76ca36.md",
+  "harvested": "2026-08-10"
+}

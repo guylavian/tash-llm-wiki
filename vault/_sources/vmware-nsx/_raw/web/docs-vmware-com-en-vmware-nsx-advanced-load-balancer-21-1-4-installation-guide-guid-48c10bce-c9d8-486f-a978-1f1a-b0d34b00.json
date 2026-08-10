@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-Advanced-Load-Balancer/21.1.4/Installation_Guide/GUID-48C10BCE-C9D8-486F-A978-1F1A75C64BF0.html",
+  "domain": "vmware-nsx",
+  "title": "NSX Advanced Load Balancer DNS",
+  "label": "VMware NSX documentation",
+  "captured": "2023-03-29",
+  "captured_ts": "20230329225824",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "F7F5PYSU2423HLMA5Q4LU6LKH4QFYJMT",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "ef947c3ed06068e29c3c88d5e9895a12f0b3dbf3858afe3d9f7d378cbae4c1a0",
+  "body_file": "docs-vmware-com-en-vmware-nsx-advanced-load-balancer-21-1-4-installation-guide-guid-48c10bce-c9d8-486f-a978-1f1a-b0d34b00.md",
+  "harvested": "2026-08-10"
+}

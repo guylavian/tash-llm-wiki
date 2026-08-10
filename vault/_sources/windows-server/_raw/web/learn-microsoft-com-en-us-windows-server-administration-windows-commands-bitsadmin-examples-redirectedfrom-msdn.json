@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/bitsadmin-examples?redirectedfrom=MSDN",
+  "domain": "windows-server",
+  "title": "bitsadmin examples | Microsoft Learn",
+  "label": "Microsoft Learn — Windows Server documentation",
+  "captured": "2026-07-22",
+  "captured_ts": "20260722232613",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664247554.92/warc/CC-MAIN-20260722221328-20260723011328-00023.warc.gz",
+  "warc_digest": "T7BALWREKKCXVWCKCXZ45LBQEBK3KEWS",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "ccb1368d91178455ca42978bcb98d13abed9644c22b03e6841599a4e25d8956f",
+  "body_file": "learn-microsoft-com-en-us-windows-server-administration-windows-commands-bitsadmin-examples-redirectedfrom-msdn.md",
+  "harvested": "2026-08-10"
+}

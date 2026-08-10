@@ -1,0 +1,20 @@
+{
+  "url": "https://support.checkpoint.com/results/download/120775",
+  "domain": "checkpoint",
+  "title": "Check Point R81.10 EAL4+ Certification Hotfix sk173465",
+  "label": "Check Point Support Center (upstream, public surface only)",
+  "captured": "2023-12-28",
+  "captured_ts": "20231228231856",
+  "archive": "wayback",
+  "index_id": "IA-2023",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KLOAQ37RF5JSWZC2RIH36UHMYGNCZ3S4",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "b744e50a4d09bca293b44078e396183e65fb9b7a39ab39aa37ebc0c38f0a8a68",
+  "body_file": "support-checkpoint-com-results-download-120775.md",
+  "harvested": "2026-08-10"
+}

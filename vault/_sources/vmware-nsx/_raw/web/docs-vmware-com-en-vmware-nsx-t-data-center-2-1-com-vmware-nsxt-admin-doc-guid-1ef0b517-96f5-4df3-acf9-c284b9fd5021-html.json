@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.1/com.vmware.nsxt.admin.doc/GUID-1EF0B517-96F5-4DF3-ACF9-C284B9FD5021.html",
+  "domain": "vmware-nsx",
+  "title": "Configure Switch Address Bindings",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2021-05-11",
+  "captured_ts": "20210511023020",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "KUSBSWJGIBC5LEEW4PDQLM3PKRQGSHMA",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "72aa06d7eb39f372e3a3b61c03663771183e9a651248ba7aaa8a580f987506ef",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-1-com-vmware-nsxt-admin-doc-guid-1ef0b517-96f5-4df3-acf9-c284b9fd5021-html.md",
+  "harvested": "2026-08-10"
+}

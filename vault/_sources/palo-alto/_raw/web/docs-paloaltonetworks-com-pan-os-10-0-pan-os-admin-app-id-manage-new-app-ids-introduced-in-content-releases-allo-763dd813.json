@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/allow-new-app-ids",
+  "domain": "palo-alto",
+  "title": "https://docs.paloaltonetworks.com/pan-os/10-0/pan-os-admin/app-id/manage-new-app-ids-introduced-in-content-releases/allow-new-app-ids",
+  "label": "Palo Alto Networks PAN-OS documentation",
+  "captured": "2025-11-01",
+  "captured_ts": "20251101230811",
+  "archive": "wayback",
+  "index_id": "IA-2025",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Y6TQOUPRA7BFQ3XJVPIYOLOI42WDGA73",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "1399f8c926899978538bd4d5cfcd674baea93614a575a1c32da79790d8acbe80",
+  "body_file": "docs-paloaltonetworks-com-pan-os-10-0-pan-os-admin-app-id-manage-new-app-ids-introduced-in-content-releases-allo-763dd813.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://learn.microsoft.com/en-us/exchange/bypass-a-user-account-from-mailbox-audit-logging-exchange-2013-help?redirectedfrom=MSDN",
+  "domain": "exchange",
+  "title": "Bypass a user account from mailbox audit logging: Exchange 2013 Help | Microsoft Learn",
+  "label": "Microsoft Learn — Exchange Server documentation",
+  "captured": "2026-05-19",
+  "captured_ts": "20260519190706",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-21",
+  "cc_index": "CC-MAIN-2026-21",
+  "warc_file": "crawl-data/CC-MAIN-2026-21/segments/1778213376959.33/warc/CC-MAIN-20260519180627-20260519210627-00321.warc.gz",
+  "warc_digest": "ZY6SD42KXNFPB6O5J47SCT7LOOXK7AR4",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "27e962116541b230cd8643a86602c074e974b451bad4bce5aa3ff26135535154",
+  "body_file": "learn-microsoft-com-en-us-exchange-bypass-a-user-account-from-mailbox-audit-logging-exchange-2013-help-redirecte-f9641d36.md",
+  "harvested": "2026-08-10"
+}

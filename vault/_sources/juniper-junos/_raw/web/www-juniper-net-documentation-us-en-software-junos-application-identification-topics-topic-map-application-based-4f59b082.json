@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos/application-identification/topics/topic-map/application-based-multipath-routing-security.html",
+  "domain": "juniper-junos",
+  "title": "Application-Based Multipath Routing | Junos OS | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-07-20",
+  "captured_ts": "20260720164701",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-30",
+  "cc_index": "CC-MAIN-2026-30",
+  "warc_file": "crawl-data/CC-MAIN-2026-30/segments/1783664238402.89/warc/CC-MAIN-20260720151718-20260720181718-00526.warc.gz",
+  "warc_digest": "LH7NAAG5QVNVCHXBLXXNZCGMPVVE4NMW",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "43df91a3128b7fb4c53f6ccf7b307ed49b13a006fcba6eae6c33617bbb20f816",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-application-identification-topics-topic-map-application-based-4f59b082.md",
+  "harvested": "2026-08-10"
+}

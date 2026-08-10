@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/2.5/administration/GUID-3F163DEE-1EE6-4D80-BEBF-8D109FDB577C.html",
+  "domain": "vmware-nsx",
+  "title": "Tier-0 Logical Router",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2022-01-21",
+  "captured_ts": "20220121011557",
+  "archive": "wayback",
+  "index_id": "IA-2022",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "Z3BPGNPD3ACVJNDG2E22BNCGIJP5STE3",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "4c9813288da9e9978e1ddb30539e703c0aaf3670eab5f922723a6b04deb06882",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-2-5-administration-guid-3f163dee-1ee6-4d80-bebf-8d109fdb577c-html.md",
+  "harvested": "2026-08-10"
+}

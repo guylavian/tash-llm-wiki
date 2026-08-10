@@ -1,0 +1,20 @@
+{
+  "url": "https://documentation.commvault.com/11.22/essential/123637_supported_configurations_for_kubernetes.html",
+  "domain": "commvault",
+  "title": "Supported Configurations for Kubernetes",
+  "label": "Commvault product documentation",
+  "captured": "2021-08-05",
+  "captured_ts": "20210805191040",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "6KGXRHQAH75VTAYAD2KXR6MAHBF7LRZC",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "fe1a2889e0f0859284813f4f9b0909f9489d5a999f47236b88335b2e601a9ce2",
+  "body_file": "documentation-commvault-com-11-22-essential-123637-supported-configurations-for-kubernetes-html.md",
+  "harvested": "2026-08-10"
+}

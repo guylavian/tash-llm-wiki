@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-vSphere-Bitfusion/2.5/Install-Guide/GUID-3962374A-831C-4315-A8DC-A10D38139398.html",
+  "domain": "vmware-vsphere",
+  "title": "Preparing for the vSphere Bitfusion vSphere Bitfusion Deployment",
+  "label": "VMware vSphere documentation (docs.vmware.com)",
+  "captured": "2021-12-07",
+  "captured_ts": "20211207070941",
+  "archive": "wayback",
+  "index_id": "IA-2021",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "YZ6LLXZUFRP4SBT35XRQP4VZT6RGQPXH",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "d226f1e112c5763fa6db2c2af3850d3f46a6cc5f2415b5fadf52413107ded2e8",
+  "body_file": "docs-vmware-com-en-vmware-vsphere-bitfusion-2-5-install-guide-guid-3962374a-831c-4315-a8dc-a10d38139398-html.md",
+  "harvested": "2026-08-10"
+}

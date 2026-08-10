@@ -1,0 +1,20 @@
+{
+  "url": "https://www.juniper.net/documentation/us/en/software/junos-pyez/junos-pyez-developer/topics/concept/junos-pyez-configuration-process-and-data-formats.html",
+  "domain": "juniper-junos",
+  "title": "Use Junos PyEZ to Configure Junos Devices | Junos PyEZ | Juniper Networks",
+  "label": "Juniper Junos OS documentation",
+  "captured": "2026-04-18",
+  "captured_ts": "20260418012442",
+  "archive": "wayback",
+  "index_id": "IA-2026",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "QHC5UXGLPW7RTCQYERGOMTO6IF242WPZ",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "779674d0505a959c7881d7c28d09c437381e1983a410e7c9f8a5364cbf64a7e0",
+  "body_file": "www-juniper-net-documentation-us-en-software-junos-pyez-junos-pyez-developer-topics-concept-junos-pyez-configura-19f08fa5.md",
+  "harvested": "2026-08-10"
+}

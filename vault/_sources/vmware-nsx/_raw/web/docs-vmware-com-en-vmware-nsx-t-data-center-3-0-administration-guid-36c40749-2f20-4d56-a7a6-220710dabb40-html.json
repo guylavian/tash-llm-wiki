@@ -1,0 +1,20 @@
+{
+  "url": "https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-36C40749-2F20-4D56-A7A6-220710DABB40.html",
+  "domain": "vmware-nsx",
+  "title": "Add a DHCP Server Profile",
+  "label": "VMware NSX-T Data Center documentation",
+  "captured": "2024-12-19",
+  "captured_ts": "20241219011251",
+  "archive": "wayback",
+  "index_id": "IA-2024",
+  "cc_index": null,
+  "warc_file": null,
+  "warc_digest": "TYH7YXAYAQPNCYLXGX5XGLNLJEIO76AS",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "extractor": "stdlib",
+  "source": "wayback",
+  "body_sha256": "55d5902da61b7463ae6fca0b501a2811e29e5815baa1b5793cf57272b498ed76",
+  "body_file": "docs-vmware-com-en-vmware-nsx-t-data-center-3-0-administration-guid-36c40749-2f20-4d56-a7a6-220710dabb40-html.md",
+  "harvested": "2026-08-10"
+}

@@ -1,0 +1,20 @@
+{
+  "url": "https://sc1.checkpoint.com/documents/Avanan_Admin_Guide/Topics-Harmony-Email-Collaboration-Admin-Guide/Getting-Started/Activating-O365-Mail/Adding-New-Domain-to-M365.htm?tocpath=Email%20Protection%7COffice%20365%20Mail%7C_____3",
+  "domain": "checkpoint",
+  "title": "Adding a New Domain to Microsoft 365",
+  "label": "Check Point product documentation portal (admin guides, static WebHelp)",
+  "captured": "2026-04-19",
+  "captured_ts": "20260419044708",
+  "archive": "commoncrawl",
+  "index_id": "CC-MAIN-2026-17",
+  "cc_index": "CC-MAIN-2026-17",
+  "warc_file": "crawl-data/CC-MAIN-2026-17/segments/1775805909373.23/warc/CC-MAIN-20260419041722-20260419071722-00315.warc.gz",
+  "warc_digest": "KGRL75HXYOKHQKZUUVVESSSPHGUPYTKX",
+  "http_status": 200,
+  "content_type": "text/html",
+  "extractor": "stdlib",
+  "source": "commoncrawl",
+  "body_sha256": "da18bff1ef436d11a98928d7a6a40fbf43a2644cd5b3b8b53557adf088092ac5",
+  "body_file": "sc1-checkpoint-com-documents-avanan-admin-guide-topics-harmony-email-collaboration-admin-guide-getting-started-a-daa3b7e5.md",
+  "harvested": "2026-08-10"
+}
