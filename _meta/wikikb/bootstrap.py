@@ -13,17 +13,28 @@ WHAT IT CREATES — the minimum a vault needs to be lintable, indexable, and wri
   * the vault root itself,
   * the four synthesis page tiers (`paths.PAGE_DIRS`) — the dirs every scanner walks,
   * the raw tiers `reference/` + `references/` + `_sources/` — where INGEST lands notes,
-  * `taxonomy.md`, the LOAD-BEARING file: with no domains declared, `lint` rejects every page and
-    `index` builds nothing, so a vault without it is not merely empty but unusable. The seed
+  * `_meta/`, the ONE directory every vault-resident metadata file lives in (see paths.py),
+  * `_meta/taxonomy.md`, the LOAD-BEARING file: with no domains declared, `lint` rejects every page
+    and `index` builds nothing, so a vault without it is not merely empty but unusable. The seed
     carries the section headings the parsers read plus the inert ADD-DOMAIN template, and NO
     declared domain — a domain is a human decision (ADD DOMAIN step 2), never bootstrapped.
-  * `.manifest.json`, seeded byte-equivalent to `manifest.load()`'s in-memory default.
+  * `_meta/manifest.json`, seeded byte-equivalent to `manifest.load()`'s in-memory default.
+
+IT ALSO MIGRATES, which is the one thing here that touches an existing file. Metadata used to be
+scattered across the vault root (`taxonomy.md`, `.manifest.json`, `scrape-sources.json`,
+`.scrape-state.json`, `.eval-lock`); as of 2026-08-08 it all lives under `_meta/`. `paths.py` names
+only the NEW locations, so a vault still holding the old ones would look empty of taxonomy — every
+page failing lint as "unknown domain" — which is precisely the silent-empty-vault failure this
+module exists to prevent. So the move happens HERE, before any tool reads: it is a rename, not a
+rewrite; it runs before the seed step (or a fresh seed would shadow the real taxonomy); and if BOTH
+locations somehow hold a file, NEITHER is touched and the collision is reported, because guessing
+which of two taxonomies is authoritative is not a decision a bootstrap gets to make.
 
 WHAT IT WILL NOT DO:
-  * **Never touch an existing file.** Every action is create-if-absent. A vault that already has
-    `taxonomy.md` keeps its own, whatever state it is in — repair is INGEST/LINT's job, not this
-    module's, and silently rewriting a hand-authored taxonomy would destroy the domain declarations
-    the whole wiki validates against.
+  * **Never overwrite content.** Every action is create-if-absent or move-if-the-target-is-free. A
+    vault that already has `_meta/taxonomy.md` keeps its own, whatever state it is in — repair is
+    INGEST/LINT's job, not this module's, and silently rewriting a hand-authored taxonomy would
+    destroy the domain declarations the whole wiki validates against.
   * **Never invent content.** No pages, no domains, no generated indexes (`index.md` /
     `index.<domain>.md` are `wikikb index`'s output — hand-seeding them would create the exact
     stale-generated-index state lint warns about).
@@ -48,7 +59,38 @@ ENV_VAR = "WIKIKB_BOOTSTRAP"          # =0 disables the automatic startup hook (
 # The dirs a vault must have. PAGE_DIRS is imported, not re-listed — adding a fifth page tier there
 # must not require remembering to add it here too (the copy-paste bug paths.py's comment describes).
 RAW_DIRS = ("reference", "references", "_sources")
-REQUIRED_DIRS = tuple(paths.PAGE_DIRS) + RAW_DIRS
+META_DIR = paths.VAULT_META.name          # "_meta" — the vault's metadata directory
+REQUIRED_DIRS = tuple(paths.PAGE_DIRS) + RAW_DIRS + (META_DIR,)
+
+# Where each metadata file USED to sit at the vault root, and where it lives now. Vault-RELATIVE on
+# both sides so this works against an arbitrary --vault root, not only the resolved one; the
+# right-hand sides are asserted against paths.py below, so a future rename there cannot silently
+# leave this table pointing at the old name.
+LEGACY_META = (
+    ("taxonomy.md",         META_DIR + "/taxonomy.md"),
+    (".manifest.json",      META_DIR + "/manifest.json"),
+    ("scrape-sources.json", META_DIR + "/scrape-sources.json"),
+    (".scrape-state.json",  META_DIR + "/scrape-state.json"),
+    (".eval-lock",          META_DIR + "/eval.lock"),
+)
+# The two whose destination an env var can move OUT of the vault entirely. Migrating those would
+# write a file nothing then reads, so they are skipped while the override is in force.
+_ENV_OVERRIDDEN = {"scrape-sources.json": "WIKIKB_SCRAPE_SOURCES",
+                   ".scrape-state.json": "WIKIKB_SCRAPE_STATE"}
+
+# Seeded files, keyed by the SAME vault-relative path the migration targets.
+TAXONOMY_REL = META_DIR + "/taxonomy.md"
+MANIFEST_REL = META_DIR + "/manifest.json"
+
+# The table above is vault-relative strings; paths.py is the authority. Renaming a metadata file
+# there while leaving this table pointing at the old name would migrate a vault into a location
+# nothing reads — the exact silent-empty-vault failure this module exists to prevent — so the two
+# are checked against each other at import, where a mismatch is a startup error rather than a
+# mystery three tools later. (The scrape pair is skipped: an env override legitimately moves it.)
+for _rel, _p in ((TAXONOMY_REL, paths.TAXONOMY), (MANIFEST_REL, paths.MANIFEST),
+                 (META_DIR + "/eval.lock", paths.EVAL_LOCK)):
+    assert paths.WIKI / _rel == _p, "bootstrap layout disagrees with paths.py: %s vs %s" % (_rel, _p)
+del _rel, _p
 
 # Seeded byte-equivalent to manifest.load()'s default so `manifest status` on a fresh vault behaves
 # identically whether or not the file is on disk.
@@ -138,9 +180,30 @@ def vault_root(root=None):
     return Path(root).expanduser().resolve() if root else paths.WIKI
 
 
+def _migrations(vault):
+    """[(legacy_rel, new_rel)] for metadata still sitting at the vault root, plus [(legacy, new)]
+    collisions where BOTH exist. Reads the filesystem; moves nothing."""
+    moves, collisions = [], []
+    for legacy, new in LEGACY_META:
+        env = _ENV_OVERRIDDEN.get(legacy)
+        if env and os.environ.get(env):
+            continue                       # its destination is not in this vault — see _ENV_OVERRIDDEN
+        old_p, new_p = vault / legacy, vault / new
+        if not old_p.is_file():
+            continue                       # already migrated, or never existed
+        if new_p.exists():
+            collisions.append((legacy, new))
+        else:
+            moves.append((legacy, new))
+    return moves, collisions
+
+
 def plan(root=None):
-    """(vault, actions) — what ensure() WOULD create, creating nothing. `actions` is a list of
-    (kind, relpath) with kind in {"root", "dir", "file"}, in creation order."""
+    """(vault, actions) — what ensure() WOULD do, doing nothing. `actions` is a list of
+    (kind, relpath) with kind in {"root", "dir", "move", "file"}, in execution order.
+
+    A "move" carries `legacy -> new` as its relpath so a --dry-run reads as what it is.
+    """
     vault = vault_root(root)
     actions = []
     if not vault.is_dir():
@@ -154,30 +217,58 @@ def plan(root=None):
             if p.exists():
                 raise BootstrapError("%s exists but is not a directory" % p)
             actions.append(("dir", d))
-    # Files are keyed off the resolved paths module so an override (WIKIKB_VAULT_ROOT,
-    # WIKIKB_SCRAPE_SOURCES) can never disagree with what the tools then read.
-    for rel in ("taxonomy.md", ".manifest.json"):
-        if not (vault / rel).exists():
+    # MIGRATE BEFORE SEEDING. Reversing these two would create an empty `_meta/taxonomy.md`, which
+    # then makes the real one at the root look like a collision — and the vault would come up with
+    # no domains declared while its actual taxonomy sat one directory away, untouched.
+    moves, collisions = _migrations(vault)
+    for legacy, new in moves:
+        actions.append(("move", "%s -> %s" % (legacy, new)))
+    for legacy, new in collisions:
+        # Reported, never resolved: two files claiming to be the same metadata is a state a human
+        # has to look at. Neither is touched, and the tool runs on against the NEW one (which is
+        # what paths.py names), so the outcome is at least the documented layout.
+        actions.append(("collision", "%s and %s both exist — left alone; delete the stale one" % (legacy, new)))
+    # A file a MOVE is about to provide is not missing. Testing only `exists()` here would queue a
+    # seed for the very path the migration is about to fill and then write it second — replacing a
+    # real 22 KB taxonomy with the 3 KB empty seed, i.e. silently undeclaring every domain in the
+    # vault. The whole point of migrating before seeding is defeated unless the seed check knows
+    # what the migration is going to do.
+    incoming = {new for _, new in moves}
+    for rel in (TAXONOMY_REL, MANIFEST_REL):
+        if not (vault / rel).exists() and rel not in incoming:
             actions.append(("file", rel))
     return vault, actions
 
 
 def _write_seed(path, rel):
-    if rel == "taxonomy.md":
+    if rel == TAXONOMY_REL:
         path.write_text(TAXONOMY_SEED, encoding="utf-8")
     else:
         path.write_text(json.dumps(MANIFEST_SEED, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def ensure(root=None, dry_run=False):
-    """Create the missing pieces of the vault skeleton. Idempotent; returns (vault, created) where
-    `created` is the list of relpaths acted on (empty ⇒ the vault was already complete).
+    """Create the missing pieces of the vault skeleton and migrate legacy metadata into `_meta/`.
+    Idempotent; returns (vault, created) where `created` is the list of relpaths acted on (empty ⇒
+    the vault was already complete and already migrated).
 
     Raises BootstrapError for a non-directory at a required path, OSError if creation fails.
     """
     vault, actions = plan(root)
     created = []
     for kind, rel in actions:
+        if kind == "collision":
+            created.append(rel)            # reported by the caller; nothing to do
+            continue
+        if kind == "move":
+            legacy, new = rel.split(" -> ", 1)
+            if not dry_run:
+                (vault / new).parent.mkdir(parents=True, exist_ok=True)
+                # os.replace, not copy: the file must exist at exactly one path afterwards, or the
+                # next run sees a collision it did not have. Atomic on POSIX and Windows alike.
+                os.replace(str(vault / legacy), str(vault / new))
+            created.append(rel)
+            continue
         target = vault if rel == "." else vault / rel
         if not dry_run:
             if kind == "file":
@@ -232,16 +323,21 @@ def main():
     except (BootstrapError, OSError) as e:
         print("bootstrap: FAILED: %s" % e)
         sys.exit(2)
-    verb = "would create" if args.dry_run else "created"
     print("bootstrap: vault %s" % vault)
     if not created:
         print("bootstrap: complete — nothing to do")
     else:
         for rel in created:
+            if " and " in rel and "both exist" in rel:
+                verb = "COLLISION:"       # neither file was touched — see plan()
+            elif " -> " in rel:
+                verb = "would move" if args.dry_run else "moved"
+            else:
+                verb = "would create" if args.dry_run else "created"
             print("bootstrap: %s %s" % (verb, "the vault root" if rel == "." else rel))
         if not args.dry_run:
-            print("bootstrap: next: declare a domain in taxonomy.md (CLAUDE.md, Operation: ADD "
-                  "DOMAIN), then `python3 -m wikikb build`")
+            print("bootstrap: next: declare a domain in %s (CLAUDE.md, Operation: ADD "
+                  "DOMAIN), then `python3 -m wikikb build`" % TAXONOMY_REL)
     sys.exit(0)
 
 

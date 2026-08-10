@@ -24,6 +24,12 @@ from concurrent.futures import ThreadPoolExecutor, FIRST_COMPLETED, wait
 
 HERE = pathlib.Path(__file__).resolve().parent
 WIKI = HERE.parent.parent
+sys.path.insert(0, str(HERE.parent))               # <repo>/_meta — so `import wikikb` works standalone
+from wikikb import paths                           # noqa: E402 — must follow the sys.path fix above
+# The eval-freeze lock (the 15:09 rule). Taken from paths so it is the SAME file
+# `paths.eval_lock_error()` checks before a build/crosslink --apply. It was `WIKI / ".eval-lock"`
+# here — the REPO root, not the vault — so the holder wrote one path and the checker read another,
+# and the freeze it is supposed to enforce never fired. Now both name vault/_meta/eval.lock.
 LOCK = threading.Lock()
 MANIFEST_SCHEMA = "run300/2"
 ISOLATION = "manifest-commit-full-copy"
@@ -423,7 +429,7 @@ def main():
     tmp_mp = mp.with_suffix(".tmp")
     tmp_mp.write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     os.replace(tmp_mp, mp)
-    lock = WIKI / ".eval-lock"
+    lock = paths.EVAL_LOCK
     if lock.exists():
         try:
             holder = json.loads(lock.read_text(encoding="utf-8"))

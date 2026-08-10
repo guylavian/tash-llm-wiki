@@ -161,6 +161,15 @@ def build(src, domain):
             "abstract": re.sub(r"\s+", " ", re.sub(r"^#{1,6}\s*", "", stripped, flags=re.M))[:280].strip(),
             "body_status": "fetched",
             "body_file": body_file,
+            # WHICH WATCHLIST SOURCE produced this page (see scrape.py's `source_url`), and which
+            # raw-tier file pair it lives in. Carried through corpus_to_vault so that removing the
+            # source removes every note it harvested — the deletion edge, recorded where both ends
+            # are known. Older sidecars have no `source_url`; falling back to the page URL keeps an
+            # exact-match source traceable and simply leaves a pre-existing prefix harvest attributed
+            # per page, which is honest rather than invented.
+            "origin_kind": "source",
+            "origin_ref": sidecar.get("source_url") or url,
+            "origin_raw": os.path.splitext(sidecar.get("body_file") or "")[0] or None,
         }
         recs.append(rec)
         bodies[body_file] = text

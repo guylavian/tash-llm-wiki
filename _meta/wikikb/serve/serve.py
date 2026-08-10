@@ -45,20 +45,42 @@ Endpoints (all JSON; errors are {"error": "..."} with a non-2xx status):
                                                         carries a per-operation "Try it" panel that
                                                         calls this instance same-origin (Postman /
                                                         Swagger UI still work off /openapi.json)
-    PUT /upload/<domain>/<filename>.pdf             -> {"stored","job_id","status_url"}  (raw body, e.g.
-                                                        `curl -T x.pdf`; opt-in via --allow-upload, default
-                                                        OFF; see do_PUT for the trust boundary). Storing the
-                                                        file also QUEUES the conversion chain — pdf→corpus→
-                                                        immutable reference notes→crosslink — as a background
-                                                        job; poll it at /jobs/<id>. WIKIKB_AUTO_INGEST=0
-                                                        keeps the old store-only behaviour.
+    GET    /files                                   -> The full CRUD for the DOCUMENTS this vault has
+    POST   /files/<domain>/<filename>.pdf              ingested. GET lists them (union of the staging
+    GET    /files/<id>                                 dirs and the origin ledger, with a derived
+    DELETE /files/<id>[?dry_run=true]                  status: pending | ingested | missing); POST
+                                                        stores one (raw body, e.g. `curl --data-binary
+                                                        @x.pdf`; opt-in via --allow-upload, default OFF)
+                                                        and QUEUES the conversion chain — pdf→corpus→
+                                                        immutable reference notes→crosslink — as a
+                                                        background job, poll it at /jobs/<id>
+                                                        (WIKIKB_AUTO_INGEST=0 keeps store-only); GET one
+                                                        adds the notes it produced and the pages citing
+                                                        them; DELETE removes the file AND those notes,
+                                                        its corpus records, and queues a rebuild.
+                                                        `?dry_run=true` runs the same plan and executes
+                                                        none of it. Citing pages are REPORTED, never
+                                                        rewritten — that is Operation: RETRACT.
+                                                        (Was `PUT /upload/<domain>/<file>.pdf` before
+                                                        2026-08-08; the surface grew a full CRUD, so it
+                                                        became a resource collection.)
     POST /ingest/<domain>                           -> {"job_id","status_url"}  (queue the same chain by
                                                         hand: the batch path — drop several PDFs, ingest
                                                         once. Same opt-in as /upload.)
-    GET /jobs                                       -> {"jobs":[...],"stats":{...}}
-    GET /jobs/<id>                                  -> {"id","state","steps","results",...}
+    GET    /jobs                                    -> {"jobs":[...],"stats":{...}}  (stats carries the
+    DELETE /jobs[?running=true]                        queue IN ORDER, so a caller sees its position;
+                                                       DELETE drops the whole queued backlog without a
+                                                       restart, `?running=true` also kills the job in
+                                                       flight. Same --allow-upload gate as the other
+                                                       writes; GET stays open.)
+    GET    /jobs/<id>                               -> {"id","state","steps","results",...}  plus, while
+    DELETE /jobs/<id>                                  RUNNING, a LIVE "log" tail of the current step,
+                                                       "last_output" and "idle_seconds" — a long step
+                                                       (an 18-minute watchlist scrape) is legible as
+                                                       slow rather than indistinguishable from wedged.
+                                                       DELETE cancels it, queued or running.
     GET    /domains                                 -> The full CRUD for the DOMAIN DECLARATIONS in
-    POST   /domains                                    vault/taxonomy.md (what /health lists, what every
+    POST   /domains                                    vault/_meta/taxonomy.md (what /health lists, what every
     GET    /domains/<name>                             page's `domain:` is validated against, what the
     PATCH  /domains/<name>                             router routes to and the Confidence gate reads
     DELETE /domains/<name>[?force=true]                tiers-covered from). GET lists / reads one (+ what
@@ -110,6 +132,7 @@ only posture — PRODUCTION.md already says not to bind a real interface without
 """
 import argparse
 import base64
+import hashlib
 import hmac
 import json
 import os
@@ -120,12 +143,13 @@ from urllib.parse import parse_qs, urlsplit
 
 from wikikb import bootstrap             # vault skeleton creation — called from main(), not at import
 from wikikb import modes
+from wikikb import origins as originsmod  # the file/source -> reference-note ledger behind /files
 from wikikb import paths
 WIKI = str(paths.WIKI)
 sys.dont_write_bytecode = True
 
 from wikikb.build import tags                  # tags.load_domains() — the SAME loader lint.py validates against
-from wikikb.build import domains as domainsmod  # CRUD over the domain declarations in vault/taxonomy.md
+from wikikb.build import domains as domainsmod  # CRUD over the domain declarations in vault/_meta/taxonomy.md
 from wikikb.quality import lint as lintmod      # lint.page_files() — page count, no re-parsing
 from wikikb.retrieval import route as routemod
 from wikikb.retrieval import kb
@@ -150,11 +174,18 @@ PAGE_DIRS = paths.PAGE_DIRS
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 FM_RE = re.compile(r"^---\n(.*?)\n---", re.DOTALL)
 
-# PUT /upload/<domain>/<filename> — same traversal-safe-by-construction idea as SLUG_RE: neither
+# POST /files/<domain>/<filename> — same traversal-safe-by-construction idea as SLUG_RE: neither
 # group's character class contains "/", so a multi-segment or ".."-laden path simply fails to
 # MATCH (falls into the disabled/unknown branch) rather than needing separate sanitizing. Domain
 # membership in the taxonomy is still checked separately (do_upload) since that's semantic, not shape.
-UPLOAD_RE = re.compile(r"^/upload/([a-z0-9][a-z0-9-]*)/([A-Za-z0-9][A-Za-z0-9._-]*\.pdf)$")
+# (Was `PUT /upload/...` until 2026-08-08. It moved because the surface grew from one verb into a
+# resource with a full CRUD — list, read one, delete — and a resource collection is a noun the other
+# three verbs can hang off. POST, not PUT, for the same reason: the caller names a domain and a
+# filename, but the SERVER mints the id everything afterwards addresses.)
+UPLOAD_RE = re.compile(r"^/files/([a-z0-9][a-z0-9-]*)/([A-Za-z0-9][A-Za-z0-9._-]*\.pdf)$")
+# GET/DELETE /files/<id> — 12 hex chars, `origins.origin_id()`'s shape. Distinguished from the
+# two-segment upload path by segment COUNT, not by trying both regexes against the same string.
+FILE_ID_RE = re.compile(r"^/files/([0-9a-f]{12})$")
 # POST /ingest/<domain> — the batch trigger for the same chain an upload queues automatically.
 INGEST_RE = re.compile(r"^/ingest/([a-z0-9][a-z0-9-]*)$")
 # /domains/<name> — GET/PATCH/DELETE one declaration. Same traversal-safe-by-construction shape as
@@ -493,9 +524,104 @@ def _no_such_endpoint():
     return 404, {"error": "no such endpoint"}
 
 
+# --- the FILES resource (BOTH MODES) ------------------------------------------------------------
+# `POST /files/<domain>/<file>.pdf` stores a document; `GET /files` lists them; `GET /files/<id>`
+# reads one with what it produced; `DELETE /files/<id>` removes it AND the reference notes it was
+# converted into. Deliberately the same CRUD-on-one-path shape `/scrape/sources` already has — the
+# two are the same kind of thing (an ORIGIN: something outside the vault that gets converted into
+# it), and giving them different shapes would have been an accident of which was built first.
+#
+# THE DELETE IS THE POINT. Until now removing an ingested document removed nothing it had produced:
+# the notes stayed, indistinguishable from notes nobody could account for, and the only documented
+# way to withdraw them was to retract each citing page by name. `origins.py` records the file->note
+# edge at fold-in time, so deletion can be complete. What it deliberately does NOT do is rewrite
+# synthesis pages that cited those notes — a page's claim and its provenance are authored, so the
+# response REPORTS every dependent page and leaves Operation: RETRACT to a human.
+
+def do_files_list(domain=None):
+    """GET /files — every document in the vault's staging tiers, with what each became.
+
+    A READ, so it is not behind --allow-upload (same rule as GET /scrape/sources): seeing which
+    files exist changes nothing, and it is the first thing anyone debugging "why is my PDF not in
+    the wiki" needs. The listing is the UNION of what is on disk and what the ledger knows, because
+    those answer different halves of the question — see `origins.files_view()`.
+    """
+    if domain and domain not in tags.load_domains():
+        return 400, {"error": "unknown domain: %s (see GET /health)" % domain}
+    items = originsmod.files_view(domain)
+    return 200, {"files": items, "count": len(items),
+                 "by_status": {s: sum(1 for i in items if i["status"] == s)
+                               for s in ("pending", "ingested", "missing")},
+                 "ledger": str(paths.ORIGINS)}
+
+
+def do_file_get(file_id):
+    """GET /files/<id> — one document, what it produced, and what would break if it went.
+
+    `dependents` (the synthesis pages citing its notes) is served on the plain READ, not only on a
+    delete: the blast radius is what someone asks for before they decide, not after. Same reasoning
+    as `GET /domains/<name>` serving `usage`.
+    """
+    row = _file_row(file_id)
+    if row is None:
+        return 404, {"error": "no such file: %s (see GET /files)" % file_id}
+    out = dict(row)
+    out["dependents"] = originsmod.citing_pages(row.get("notes") or [])
+    out["ledger"] = str(paths.ORIGINS)
+    return 200, out
+
+
+def _file_row(file_id):
+    """The merged view row for one id, or None. Merged (not a bare ledger read) so a file that was
+    dropped into the staging dir by hand — never registered, never ingested — is still addressable
+    by the id its path derives."""
+    for item in originsmod.files_view():
+        if item["id"] == file_id:
+            return item
+    return None
+
+
+def do_file_delete(file_id, dry_run=False):
+    """DELETE /files/<id> — remove the document AND everything downstream of it.
+
+    Removes, in order: the reference notes it produced, its corpus records + body files, and the
+    staged file itself. Downstream-before-upstream is deliberate — interrupted halfway, what is left
+    is "raw material not yet ingested", a state the ordinary chain repairs; the reverse order would
+    strand notes in the immutable tier that nothing on disk accounts for.
+
+    `?dry_run=true` runs the SAME plan and executes none of it, so "show me what this would take
+    with it" is not a second code path that could disagree with the real one.
+    """
+    row = _file_row(file_id)
+    if row is None:
+        return 404, {"error": "no such file: %s (see GET /files)" % file_id}
+    if dry_run:
+        out = originsmod.plan(row)
+        out["dry_run"] = True
+        out["note"] = "nothing was deleted — re-send without dry_run to execute"
+        return 200, out
+    out = originsmod.purge(row)
+    out["deleted"] = True
+    # The generated artifacts (routing index, crosslinked `## Sources` blocks, tkg store) still
+    # reference the notes that just went. Queued rather than run inline for the same reason ingest
+    # is: a full build is minutes, far past Handler.timeout.
+    try:
+        job, _ = jobsmod.submit_build(detail={"trigger": "DELETE /files/%s" % file_id})
+        out["job_id"], out["status_url"] = job.id, "/jobs/%s" % job.id
+    except RuntimeError as e:
+        out["rebuild"] = "not queued: %s" % e
+        out["next"] = "run `python3 -m wikikb build` once the backlog drains"
+    if out["dependents"]:
+        out["warning"] = ("%d page(s) still cite the deleted notes — re-source or drop the claim, "
+                          "then bump `updated:` (CLAUDE.md, Operation: RETRACT). The links were NOT "
+                          "rewritten: a claim's provenance is authored, not generated."
+                          % len(out["dependents"]))
+    return 200, out
+
+
 def do_upload(domain, filename, content_length_header, rfile):
-    """PUT /upload/<domain>/<filename> body -> _sources/<domain>/_raw/pdfs/<filename>.
-    Called only once do_PUT has confirmed uploads are enabled and the path matched UPLOAD_RE
+    """POST /files/<domain>/<filename> body -> _sources/<domain>/_raw/pdfs/<filename>.
+    Called only once do_POST has confirmed uploads are enabled and the path matched UPLOAD_RE
     (so domain/filename are already shape-clean); this does the remaining trust-boundary checks:
     domain membership, Content-Length presence/cap, %PDF magic, and a realpath containment
     assert before ever touching the filesystem. Returns (status, json-able-object)."""
@@ -533,11 +659,26 @@ def do_upload(domain, filename, content_length_header, rfile):
     try:
         fd = os.open(target, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o644)
     except FileExistsError:
-        return 409, {"error": "already exists: %s" % filename}
+        return 409, {"error": "already exists: %s (DELETE /files/%s first)"
+                              % (filename, originsmod.origin_id(
+                                  "file", domain, "_sources/%s/_raw/pdfs/%s" % (domain, filename)))}
     with os.fdopen(fd, "wb") as fh:
         fh.write(body)
 
-    out = {"stored": os.path.relpath(target, WIKI)}
+    rel = os.path.relpath(target, WIKI).replace(os.sep, "/")
+    out = {"stored": rel}
+    # Registered BEFORE the conversion is queued, not after it succeeds: a file whose extraction
+    # fails must still be listable and deletable through the API that put it there. An id that only
+    # existed once ingest worked would leave a broken PDF sitting in the raw tier with no handle.
+    try:
+        row = originsmod.register("file", domain, rel, path=None, name=filename,
+                                  bytes=len(body),
+                                  sha256=hashlib.sha256(body).hexdigest())
+        out["id"] = row["id"]
+        out["url"] = "/files/%s" % row["id"]
+    except originsmod.OriginError as e:
+        out["id"] = originsmod.origin_id("file", domain, rel)   # derived, so still addressable
+        out["ledger"] = "not recorded: %s" % e
     # 201 Created, not 202: the resource named in the request-target IS created and durable by the
     # time we answer. The queued conversion is reported as an ADDITIONAL field rather than by
     # downgrading the status, so a client that only cares about the file keeps its old contract.
@@ -594,8 +735,30 @@ def do_jobs():
                  "stats": jobsmod.RUNNER.stats()}
 
 
+def do_jobs_clear(kill_running=False):
+    """DELETE /jobs[?running=true] — drop the whole QUEUED backlog; optionally kill the one in flight.
+
+    The queue is in-memory, so this used to require a restart — which also killed the job that was
+    making progress and threw away every finished job's log. `running` is a separate opt-in because
+    discarding work that has not started and aborting work in flight are different decisions.
+    """
+    out = jobsmod.RUNNER.clear(running=kill_running)
+    out["stats"] = jobsmod.RUNNER.stats()
+    return 200, out
+
+
+def do_job_cancel(job_id):
+    """DELETE /jobs/<id> — cancel one job, whether it is queued or running."""
+    if not JOB_ID_RE.match(job_id or ""):
+        return 400, {"error": "invalid job id"}
+    job = jobsmod.RUNNER.cancel(job_id)
+    if job is None:
+        return 404, {"error": "no such job: %s" % job_id}
+    return 200, job.to_dict()
+
+
 # --- the domain declarations (BOTH MODES) -------------------------------------------------------
-# CRUD over `vault/taxonomy.md`'s `## Domains` blocks — the file `/health`'s `domains` list, every
+# CRUD over `vault/_meta/taxonomy.md`'s `## Domains` blocks — the file `/health`'s `domains` list, every
 # page's `domain:`, the router's vocabulary and the Confidence gate's coverage arm all come from.
 # NOT mode-gated: editing the vault's own configuration opens no socket, so refusing it on a sealed
 # box would be a posture check applied to something that has no posture (the same reasoning that
@@ -745,7 +908,7 @@ def do_scrape_sources_get():
 def do_scrape_sources_add(body):
     """POST /scrape/sources — add a website to the watchlist.
 
-    The domain is validated against vault/taxonomy.md here (in sources.add), not at harvest time:
+    The domain is validated against vault/_meta/taxonomy.md here (in sources.add), not at harvest time:
     an entry naming a domain that does not exist would sit on the list and fail every cron tick
     from then on, with nobody watching. 201 with the stored entry, which is the CANONICAL form —
     the caller can see that `HTTPS://Example.com/a#top` was stored as `https://example.com/a`.
@@ -793,21 +956,70 @@ def do_scrape_sources_update(body):
     return 200, out
 
 
-def do_scrape_sources_remove(url):
-    """DELETE /scrape/sources?url=… — stop watching a website.
+def do_scrape_sources_remove(url, keep_notes=False, dry_run=False):
+    """DELETE /scrape/sources?url=… — stop watching a website AND remove what it harvested.
 
-    It does NOT delete what that source already harvested. The raw tier is immutable ground truth
-    and synthesis pages cite it, so un-watching a site must not silently invalidate every page that
-    cites what it produced; withdrawing the KNOWLEDGE is Operation: RETRACT, an explicitly authored
-    act. The response says so rather than leaving the caller to assume either behaviour.
+    Removing a source now takes its notes with it: the harvested raw files, their corpus records,
+    the reference notes they became, and the source's crawl-history rows (without which a re-added
+    source would harvest nothing, every crawl already marked done — a deletion that looked
+    reversible and was not). This is the same `origins.purge()` DELETE /files/<id> runs; a website
+    and an uploaded document are the same kind of thing, so they get the same semantics.
+
+    It changed on 2026-08-08. The old behaviour kept everything, on the argument that the raw tier is
+    immutable ground truth — but the result was notes that no watchlist entry, and no other record,
+    could account for. Immutability is about not EDITING ground truth, not about being unable to
+    withdraw a source you no longer stand behind.
+
+    `keep_notes=true` restores the old behaviour for the case it was actually right for: retiring a
+    watchlist entry whose harvest you still want. `dry_run=true` reports the blast radius and
+    touches nothing — including the watchlist itself.
     """
+    entry = srcmod.find(url)
+    if entry is None:
+        try:
+            srcmod.normalize(url)
+        except srcmod.SourceError as e:
+            return 400, {"error": str(e)}
+        return 404, {"error": "not on the watchlist: %s" % url}
+    row = originsmod.get(originsmod.origin_id("source", entry.get("domain"), entry["url"]))
+
+    if dry_run:
+        out = originsmod.plan(row) if row else {"notes": [], "raw": [], "corpus_records": [],
+                                                "dependents": [], "scrape_rows": []}
+        out.update({"dry_run": True, "would_remove": entry, "file": str(paths.SCRAPE_SOURCES),
+                    "note": "nothing was deleted, and the source is still on the watchlist"})
+        return 200, out
+
     try:
-        entry = srcmod.remove(url)
+        removed = srcmod.remove(url)
     except srcmod.SourceError as e:
         return (404 if "not on the watchlist" in str(e) else 400), {"error": str(e)}
-    return 200, {"removed": entry, "file": str(paths.SCRAPE_SOURCES),
-                 "note": "already-harvested notes are kept (the raw tier is immutable); to withdraw "
-                         "the knowledge, retract the pages that cite it — CLAUDE.md, Operation: RETRACT"}
+    out = {"removed": removed, "file": str(paths.SCRAPE_SOURCES)}
+    if row is None:
+        out["note"] = ("nothing was harvested under this source (no origin ledger row) — the "
+                       "watchlist entry is all there was to remove")
+        return 200, out
+    if keep_notes:
+        # The row is kept too, not just the files: a row whose origin is no longer on the watchlist
+        # is still the only record of what those notes came from.
+        out["purged"] = False
+        out["kept"] = {"notes": len(row.get("notes") or [])}
+        out["note"] = ("keep_notes=true — the harvested notes stay. To withdraw them later: "
+                       "DELETE /scrape/sources for a re-added source, or retract the citing pages "
+                       "(CLAUDE.md, Operation: RETRACT)")
+        return 200, out
+    purged = originsmod.purge(row)
+    out["purged"] = purged
+    try:
+        job, _ = jobsmod.submit_build(detail={"trigger": "DELETE /scrape/sources", "url": entry["url"]})
+        out["job_id"], out["status_url"] = job.id, "/jobs/%s" % job.id
+    except RuntimeError as e:
+        out["rebuild"] = "not queued: %s" % e
+    if purged["dependents"]:
+        out["warning"] = ("%d page(s) still cite the deleted notes — re-source or drop the claim "
+                          "(CLAUDE.md, Operation: RETRACT). The links were NOT rewritten."
+                          % len(purged["dependents"]))
+    return 200, out
 
 
 def do_scrape_run(body):
@@ -967,6 +1179,12 @@ class Handler(BaseHTTPRequestHandler):
                 status, obj = do_jobs()
             elif path.startswith("/jobs/"):
                 status, obj = do_job(path[len("/jobs/"):])
+            elif path == "/files":
+                # A read, like GET /scrape/sources and GET /domains: it is not behind
+                # --allow-upload, because listing what is already in the vault changes nothing.
+                status, obj = do_files_list(qs.get("domain"))
+            elif FILE_ID_RE.match(path):
+                status, obj = do_file_get(FILE_ID_RE.match(path).group(1))
             elif path == "/domains":
                 status, obj = do_domains_list()
             elif DOMAIN_PATH_RE.match(path):
@@ -1048,6 +1266,21 @@ class Handler(BaseHTTPRequestHandler):
             err = _check_auth(self.headers)
             if err:
                 self._reply(*err)
+                return
+            m = UPLOAD_RE.match(path)
+            if m:
+                # Same opt-in and the same unfingerprintable refusal the surface has always had —
+                # only the verb and the path moved (PUT /upload -> POST /files). The body is read
+                # inside do_upload, which needs the raw stream, so this branch must NOT drain it.
+                if not getattr(self.server, "allow_upload", False):
+                    self._reply(*_no_such_endpoint())
+                    return
+                try:
+                    status, obj = do_upload(m.group(1), m.group(2),
+                                            self.headers.get("Content-Length"), self.rfile)
+                except Exception as e:                  # noqa: BLE001 — never kill the thread
+                    status, obj = 500, {"error": str(e)}
+                self._reply(status, obj)
                 return
             m = INGEST_RE.match(path)
             if m:
@@ -1194,6 +1427,57 @@ class Handler(BaseHTTPRequestHandler):
             err = _check_auth(self.headers)
             self._reply(*(err or (405, {"error": "session termination not supported"})))
             return
+        fm = FILE_ID_RE.match(path)
+        if fm:
+            err = _check_auth(self.headers)
+            if err:
+                self._reply(*err)
+                return
+            # Behind --allow-upload like every other writing path, and this one most of all: it
+            # deletes from the immutable reference tier. Disabled ⇒ the same unfingerprintable 404.
+            if not getattr(self.server, "allow_upload", False):
+                self._reply(*_no_such_endpoint())
+                return
+            qs = {k: v[0] for k, v in parse_qs(parts.query).items()}
+            dry = qs.get("dry_run") in ("1", "true")
+            if self.headers.get("Content-Length") is not None:
+                raw = self._drain_body(MCP_MAX_BYTES)   # keep-alive: a declared body must be drained
+                if raw is None:
+                    return
+                try:
+                    dry = bool(_json_body(raw).get("dry_run", dry))
+                except ValueError as e:
+                    self._reply(400, {"error": "invalid JSON body: %s" % e})
+                    return
+            try:
+                status, obj = do_file_delete(fm.group(1), dry_run=dry)
+            except Exception as e:                      # noqa: BLE001 — never kill the thread
+                status, obj = 500, {"error": str(e)}
+            self._reply(status, obj)
+            return
+        if path == "/jobs" or path.startswith("/jobs/"):
+            err = _check_auth(self.headers)
+            if err:
+                self._reply(*err)
+                return
+            # Same --allow-upload gate as every other write, and for the same reason: cancelling a
+            # job decides what does NOT get written to the vault, which is as much a write-surface
+            # decision as queuing one. GET /jobs stays open, matching the read/write split elsewhere.
+            if not getattr(self.server, "allow_upload", False):
+                self._reply(*_no_such_endpoint())
+                return
+            if self.headers.get("Content-Length") is not None and self._drain_body(MCP_MAX_BYTES) is None:
+                return                          # drain a declared body or the next keep-alive
+            try:                                # request is parsed starting mid-body
+                if path == "/jobs":
+                    qs = {k: v[0] for k, v in parse_qs(parts.query).items()}
+                    status, obj = do_jobs_clear(qs.get("running") in ("1", "true"))
+                else:
+                    status, obj = do_job_cancel(path[len("/jobs/"):])
+            except Exception as e:              # noqa: BLE001 — never kill the thread
+                status, obj = 500, {"error": str(e)}
+            self._reply(status, obj)
+            return
         dm = DOMAIN_PATH_RE.match(path)
         if dm:
             err = _check_auth(self.headers)
@@ -1235,21 +1519,27 @@ class Handler(BaseHTTPRequestHandler):
             # sources?url=…"` is what an operator reaches for, while an API client sends a body.
             # A declared body must still be DRAINED either way, or the next request on a keep-alive
             # connection is parsed starting mid-body.
-            url = {k: v[0] for k, v in parse_qs(parts.query).items()}.get("url")
+            qs = {k: v[0] for k, v in parse_qs(parts.query).items()}
+            url = qs.get("url")
+            keep_notes = qs.get("keep_notes") in ("1", "true")
+            dry = qs.get("dry_run") in ("1", "true")
             if self.headers.get("Content-Length") is not None:
                 raw = self._drain_body(MCP_MAX_BYTES)
                 if raw is None:
                     return
                 try:
-                    url = _json_body(raw).get("url") or url
+                    body = _json_body(raw)
                 except ValueError as e:
                     self._reply(400, {"error": "invalid JSON body: %s" % e})
                     return
+                url = body.get("url") or url
+                keep_notes = bool(body.get("keep_notes", keep_notes))
+                dry = bool(body.get("dry_run", dry))
             if not url:
                 self._reply(400, {"error": "url is required (?url=… or a JSON body {\"url\": …})"})
                 return
             try:
-                status, obj = do_scrape_sources_remove(url)
+                status, obj = do_scrape_sources_remove(url, keep_notes=keep_notes, dry_run=dry)
             except Exception as e:                      # noqa: BLE001 — never kill the thread
                 status, obj = 500, {"error": str(e)}
             self._reply(status, obj)
@@ -1257,29 +1547,13 @@ class Handler(BaseHTTPRequestHandler):
         self._reply(*_no_such_endpoint())
 
     def do_PUT(self):
-        # Defined UNCONDITIONALLY (not only when --allow-upload) — a conditional do_PUT would leak a
-        # stdlib 501 "Unsupported method" for a disabled server, fingerprinting that uploads exist but
-        # are off. The allow-flag check lives INSIDE, and both it and "path doesn't match" fall through
-        # to the SAME _no_such_endpoint() an unknown GET path gives, so the two are indistinguishable.
-        path = urlsplit(self.path).path.rstrip("/") or "/"
+        # Kept as a DEFINED, always-404 handler after the upload moved to `POST /files/...`
+        # (2026-08-08). Deleting it would make the stdlib answer PUT with `501 Unsupported method`,
+        # which is a different response from the 404 every unknown path gets — and a surface that
+        # answers differently is a surface a scanner can distinguish. The same unfingerprintability
+        # rule that put the allow-flag check INSIDE this method is why the method itself stays.
         err = _check_auth(self.headers)
-        if err:
-            self._reply(*err)
-            return
-        if not getattr(self.server, "allow_upload", False):
-            status, obj = _no_such_endpoint()
-            self._reply(status, obj)
-            return
-        m = UPLOAD_RE.match(path)
-        if not m:
-            status, obj = _no_such_endpoint()
-            self._reply(status, obj)
-            return
-        try:
-            status, obj = do_upload(m.group(1), m.group(2), self.headers.get("Content-Length"), self.rfile)
-        except Exception as e:                              # noqa: BLE001 — a bad request must never kill the thread
-            status, obj = 500, {"error": str(e)}
-        self._reply(status, obj)
+        self._reply(*(err or _no_such_endpoint()))
 
 
 def main():
@@ -1291,9 +1565,11 @@ def main():
                          "explicit choice (env WIKIKB_BIND)")
     ap.add_argument("--allow-upload", action="store_true",
                     default=os.environ.get("WIKIKB_ALLOW_UPLOAD", "").strip().lower() in ("1", "true", "yes", "on"),
-                    help="enable PUT /upload/<domain>/<file>.pdf (default OFF; writes only into "
-                         "vault/_sources/<domain>/_raw/pdfs/, never the immutable reference tier; "
-                         "env WIKIKB_ALLOW_UPLOAD=1)")
+                    help="enable the write surface: POST /files/<domain>/<file>.pdf, DELETE "
+                         "/files/<id>, /ingest, /domains writes and /scrape (default OFF). Uploads "
+                         "write only into vault/_sources/<domain>/_raw/pdfs/; DELETE /files/<id> is "
+                         "the one path that removes from the immutable reference tier, and only the "
+                         "notes the named file produced. env WIKIKB_ALLOW_UPLOAD=1")
     args = ap.parse_args()
     # REFUSE TO START on an unresolvable WIKIKB_MODE. Falling back to a default here would mean a
     # typo silently changes the deployment's posture — either quietly disabling the scraper an

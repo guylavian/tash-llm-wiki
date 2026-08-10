@@ -46,7 +46,7 @@ spec:
           # No emptyDir volumes: RESEARCH 3 verified empirically (this repo, this session) that the
           # default GET-only/POST-/mcp surface needs ZERO writable paths — `chmod -R a-w wikikb &&
           # python3 -m wikikb route ...` still exits 0 with the correct answer, writing nothing (the
-          # image also sets PYTHONDONTWRITEBYTECODE=1). PUT /upload (--allow-upload, off by default —
+          # image also sets PYTHONDONTWRITEBYTECODE=1). POST /files (--allow-upload, off by default —
           # not passed in this Deployment's CMD) and `ask ... file_back` would need a writable mount;
           # neither is used here per the baked-in-image architecture (see README's "known limitation").
           #
