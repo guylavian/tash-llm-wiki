@@ -1,0 +1,93 @@
+# GitHub Actions — the status-check surface (SPEC-ci CI-3).
+#
+# Woodpecker is canonical; this exists because the repo lives on GitHub and branch protection
+# can only require statuses it can see. Same rule applies: no logic in YAML. Every step calls
+# `python3 -m wikikb.ci`, which is where the behaviour is defined and probed.
+
+name: CI
+
+on:
+  push:
+    branches: [main, factory]
+  pull_request:
+
+jobs:
+  l0:
+    name: L0 — deterministic gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # CI-7/CI-8/CI-9 walk base..head commit by commit, so the shallow default clone
+          # (depth 1) would hide every commit the gate is meant to inspect.
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # No dependency install step: the toolchain is stdlib-only, which is also the L0
+      # determinism contract (CI-2) — no network, no model, nothing to pin or cache.
+      - name: L0
+        env:
+          PYTHONPATH: _meta
+          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          GITHUB_BASE_REF: ${{ github.base_ref }}
+          GITHUB_EVENT_BEFORE: ${{ github.event.before }}
+          GITHUB_SHA: ${{ github.sha }}
+        run: python3 -m wikikb.ci l0 --range auto
+
+  l1:
+    name: L1 — model eval + baseline ratchet
+    runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: L1 + ratchet
+        env:
+          PYTHONPATH: _meta
+          WIKI_LLM_API_KEY: ${{ secrets.WIKI_LLM_API_KEY }}
+          WIKI_LLM_API_BASE: ${{ secrets.WIKI_LLM_API_BASE }}
+          WIKI_LLM_MODEL: ${{ secrets.WIKI_LLM_MODEL }}
+        run: |
+          python3 -m wikikb.ci l1 | tee /tmp/eval-report.txt
+          python3 -m wikikb.ci ratchet --report /tmp/eval-report.txt --range origin/main..HEAD
+
+  ui:
+    name: UI build + tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install --no-audit --no-fund
+        working-directory: _meta/ui
+      - run: npm test
+        working-directory: _meta/ui
+      # The no-external-resource assertion (SPEC-ui U-2) runs as part of the build.
+      - run: npm run build
+        working-directory: _meta/ui
+
+  image:
+    name: Image build
+    runs-on: ubuntu-latest
+    # Independent of l0 on purpose: the image build is slow, and L0's < 5 min budget is a
+    # promise about how fast a developer learns they broke something.
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: docker buildx build --platform linux/amd64 -t wikikb:${{ github.sha }} --load .
+      - name: Push
+        env:
+          ECR_REPO: ${{ secrets.ECR_REPOSITORY_URL }}
+        run: |
+          if [ -z "$ECR_REPO" ]; then
+            echo "SKIPPED: no credentials — ECR_REPOSITORY_URL unset; image built, not pushed."
+            exit 0
+          fi
+          docker tag wikikb:${{ github.sha }} "$ECR_REPO:${{ github.sha }}"
+          docker push "$ECR_REPO:${{ github.sha }}"

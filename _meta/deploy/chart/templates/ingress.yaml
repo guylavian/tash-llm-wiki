@@ -1,0 +1,41 @@
+{{- if .Values.ingress.enabled }}
+{{- if not .Values.ingress.corpCidrs }}
+{{- fail "ingress.corpCidrs is required (SPEC-deploy D-17): an internal ALB with no source restriction is reachable from the entire VPC. Empty is not a safe default; it is the unsafe one that looks like a safe one." }}
+{{- end }}
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: {{ .Release.Name }}
+  annotations:
+    # D-17: INTERNAL. There is no public ingress in this phase — combined with the static
+    # token (D-18) the model is "corp network only, and then only with the token", which is
+    # exactly why this is scaffold posture and not onboarding-ready.
+    alb.ingress.kubernetes.io/scheme: internal
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/inbound-cidrs: {{ join "," .Values.ingress.corpCidrs | quote }}
+    {{- if .Values.ingress.subnetIds }}
+    # The governed central subnets cannot be tagged by this deployment, so ALB subnet
+    # auto-discovery is unavailable. Name the Terraform-resolved subnet IDs explicitly.
+    alb.ingress.kubernetes.io/subnets: {{ join "," .Values.ingress.subnetIds | quote }}
+    {{- end }}
+    alb.ingress.kubernetes.io/healthcheck-path: /health
+    {{- if .Values.ingress.certificateArn }}
+    alb.ingress.kubernetes.io/certificate-arn: {{ .Values.ingress.certificateArn }}
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS":443}]'
+    {{- end }}
+spec:
+  # ingressClassName, not the kubernetes.io/ingress.class annotation: the annotation is
+  # deprecated and the API server warns on it. Same routing, one less thing that stops working
+  # on a cluster upgrade — this one is EKS 1.36.
+  ingressClassName: alb
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: {{ .Release.Name }}
+                port:
+                  name: http
+{{- end }}

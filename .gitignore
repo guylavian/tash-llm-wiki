@@ -38,3 +38,51 @@ _meta/.venv-*
 deep-research-*.log
 
 # Obsidian per-machine session state (app.json/core-plugins/graph are kept)
+
+# Local runtime config (secrets, host paths) — the committed template is .env.example
+.env
+.env.local
+
+# Rebuildable vault-adjacent state (dense index); see .env HOST_STATE_DIR
+.wiki-state/
+
+# Throwaway blank vault + corpora for exercising the scrape feature from empty
+# (.env HOST_VAULT_DIR / WIKIKB_VAULT_ROOT). Not content — delete freely.
+vault-blank/
+corpora-blank/
+
+# Runtime logs + captured stderr/stdout (serve.err, serve.err.1, serve.out, *.log …).
+# These are per-run process output, never content.
+*.log
+*.log.*
+*.err
+*.err.*
+*.out
+*.out.*
+logs/
+log/
+
+# ...EXCEPT the committed eval goldens, which happen to use the .out extension and are
+# asserted byte-identical by _meta/tests/selftest.py. Never ignore these.
+!_meta/eval/*.out
+# CI scratch — L0 writes its eval report here; the durable record is BASELINE.md
+_meta/eval/*.report.txt
+
+# Terraform — state, provider binaries and FILLED tfvars (they name accounts and CIDRs).
+# example.tfvars is the committed template; anything else is an operator's real environment.
+_meta/deploy/terraform/.terraform/
+_meta/deploy/terraform/*.tfstate*
+_meta/deploy/terraform/*.tfvars
+!_meta/deploy/terraform/example.tfvars
+_meta/specs/DEPLOY-INPUTS.local.md
+
+# Overnight session bookkeeping — status/resume anchors, not content
+OVERNIGHT-STATUS.md
+OVERNIGHT-REPORT.md
+
+# UI build outputs. dist/ is rebuilt by `npm run build` and baked into the image at
+# docker build time; node_modules is never content.
+_meta/ui/node_modules/
+_meta/ui/dist/
+_meta/ui/test/.toStrip.generated.mjs
+_meta/ui/test/.console.generated.mjs

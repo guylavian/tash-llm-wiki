@@ -82,6 +82,50 @@ tags: [federation, concept, v26.6]
 - `sp-farm` — farm topology, service applications, central administration, distributed cache
 - `sp-content` — web applications, site collections, content databases, storage
 - `sp-search` — search service application, crawling, index, query
+<!-- checkpoint areas (notes-first; raw tier fed by the ONLINE scraper from support.checkpoint.com) -->
+- `cp-gateway` — Security Gateway: inspection, blades, NAT, routing, acceleration (SecureXL/CoreXL)
+- `cp-management` — Security Management Server / Multi-Domain, SmartConsole, database, upgrades
+- `cp-policy` — access-control & threat-prevention policy, layers, rulebase, install-policy
+- `cp-vpn` — site-to-site and remote-access VPN, communities, IKE/IPsec, Mobile Access
+- `cp-clustering` — ClusterXL, VRRP, VSX, high availability, load sharing, sync network
+<!-- rhel areas -->
+- `rhel-system` — RHEL base OS: systemd units/targets, boot & GRUB, dnf/rpm packaging, subscription-manager, users & sudo
+- `rhel-storage` — RHEL storage stack: LVM, filesystems (XFS/ext4), Stratis, VDO, multipath, NFS/Samba clients
+- `rhel-networking` — RHEL networking: NetworkManager/nmcli, firewalld/nftables, bonding & teaming, chrony, hostname/DNS resolution
+- `selinux` — SELinux: enforcing/permissive modes, contexts & labels, booleans, policy modules, audit2allow denials
+- `rhel-kernel` — kernel & performance: sysctl tuning, tuned profiles, cgroups, kdump/crash, kernel modules, live patching
+<!-- vmware-vsphere areas -->
+- `vsphere-compute` — ESXi hosts, virtual machines, VM hardware & tools, DRS, vMotion, resource pools, clusters
+- `vsphere-storage` — datastores, VMFS/NFS, vSAN, storage policies (SPBM), VMDK & disk modes, storage vMotion
+- `vsphere-networking` — standard & distributed switches, port groups, VMkernel adapters, NIC teaming, VLANs on vSphere
+- `vsphere-lifecycle` — vCenter Server, vLCM/Update Manager, upgrades & patching, certificates, SSO & permissions
+<!-- vmware-nsx areas -->
+- `nsx-switching` — NSX logical switching: segments, overlay/Geneve encapsulation, transport zones, VNIs, MAC/ARP tables
+- `nsx-routing` — NSX logical routing: Tier-0/Tier-1 gateways, edge nodes & clusters, BGP/OSPF peering, NAT, service interfaces
+- `nsx-security` — distributed firewall, gateway firewall, groups & tags, IDS/IPS, micro-segmentation policy
+- `nsx-platform` — NSX Managers, transport nodes, host preparation, install/upgrade, backup & restore, federation
+<!-- palo-alto areas -->
+- `panos-policy` — PAN-OS security & NAT policy, App-ID, User-ID, security profiles, policy evaluation order
+- `panos-networking` — interfaces & zones, virtual routers, VLAN/Layer-3 deployments, HA pairs, GlobalProtect & IPsec VPN
+- `panos-threat` — threat prevention: antivirus, anti-spyware, vulnerability protection, WildFire, URL filtering, DNS security
+- `panos-panorama` — Panorama management: device groups, templates & stacks, commit/push workflow, log collectors
+<!-- juniper-junos areas -->
+- `junos-platform` — Junos OS fundamentals: configuration hierarchy, candidate config & commit model, CLI operational mode, software upgrades, ZTP
+- `junos-security` — SRX security: zones & security policies, screens, source/destination NAT, IPsec VPN, UTM
+<!-- fortinet areas -->
+- `fortios-policy` — FortiOS firewall policies, virtual IPs & NAT, security profiles (AV/IPS/web filter), policy lookup order
+- `fortios-networking` — FortiGate interfaces & VDOMs, static/dynamic routing, SD-WAN rules, HA clusters (FGCP/FGSP)
+- `fortios-vpn` — IPsec site-to-site and dial-up VPN, SSL-VPN portals & tunnels, ADVPN
+- `fortios-platform` — FortiManager/FortiAnalyzer, firmware upgrade paths, licensing & entitlement, configuration backup
+<!-- f5-big-ip areas -->
+- `bigip-ltm` — BIG-IP LTM: virtual servers, pools & members, health monitors, persistence, SNAT, iRules, SSL profiles
+- `bigip-apm-asm` — BIG-IP APM access policies & SSO, and ASM/Advanced WAF policies, signatures, learning & blocking modes
+- `bigip-platform` — TMOS platform: HA device groups & traffic groups, config sync, upgrades & UCS archives, licensing, vCMP
+<!-- commvault areas -->
+- `backup-policy` — protection plans & storage policies, retention rules, schedules, SLA, auxiliary copy
+- `backup-agents` — iDataAgents & the Virtual Server Agent: file system, database and hypervisor backups, application-aware protection
+- `backup-infrastructure` — CommServe, MediaAgents, deduplication databases, disk & cloud libraries, index servers, network topologies
+- `backup-restore` — restore & recovery: in-place/out-of-place restores, granular recovery, DR of the CommServe, replication & failover
 
 ## Kinds
 - `concept` — broad synthesis / how-something-works (usually topics/)

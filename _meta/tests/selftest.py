@@ -18,11 +18,19 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))     # _meta/tests
 META = os.path.dirname(HERE)                           # _meta
-WIKI = os.path.dirname(META)                           # wiki
 PKG = os.path.join(META, "wikikb")                     # the package dir (was _meta/bin)
-REF = os.path.join(WIKI, "reference")
 PY = sys.executable
 sys.path.insert(0, META)                               # test bootstrap: make `import wikikb` importable
+
+# WIKI/REF come from wikikb.paths — the ONE definition — rather than being re-derived here.
+# This harness used to compute `WIKI = os.path.dirname(META)`, which silently became wrong when
+# content moved under `<repo>/vault/` (2026-08-05): every reference-tier check then pointed at a
+# path that does not exist and reported "0 notes" as a content failure rather than a path bug.
+# Re-deriving paths in a second place is exactly what paths.py exists to prevent, and the test
+# harness is not exempt — it also means WIKIKB_VAULT_ROOT now scopes these checks like everything else.
+from wikikb import paths as _paths                     # noqa: E402 — must follow the sys.path bootstrap
+WIKI = str(_paths.WIKI)
+REF = str(_paths.REFERENCE)
 _ENV = {**os.environ, "PYTHONPATH": META + os.pathsep + os.environ.get("PYTHONPATH", "")}
 checks = []
 
@@ -39,8 +47,14 @@ def run(name, *args, env=None):
     if base == "eval":
         base = "evaluate"
     cmd = ([PY, "-m", "wikikb", base] if base in PKG_TOOLS else [PY, os.path.join(HERE, name)]) + list(args)
-    p = subprocess.run(cmd, capture_output=True, text=True, cwd=META, env=env or _ENV)
-    return p.returncode, p.stdout + p.stderr
+    p = subprocess.run(cmd, capture_output=True, text=True, cwd=META, env=env or _ENV,
+                       errors="replace")
+    # `or ""` because a stream can come back None when the child dies before the pipe is decoded
+    # (seen on Windows, where a tool that writes non-cp1252 output can take the decode down with it).
+    # Bare `p.stdout + p.stderr` then raised TypeError INSIDE the harness, aborting the whole run at
+    # that check and hiding every check after it. A tool that misbehaves must fail its own check, not
+    # the suite; errors="replace" likewise keeps an undecodable byte from masquerading as a crash.
+    return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 
 def check(name, ok, detail=""):
@@ -303,12 +317,88 @@ _rc_up, _out_up = run("upload_probe.py")
 check("upload_probe passes (disabled 404-identical + enabled trust-boundary checklist)",
       _rc_up == 0, _out_up[-300:])
 
+# 18b2. Operation modes (WIKIKB_MODE=airgapped|online) + the ingest job runner. Same real-server-
+# over-a-real-socket pattern as upload_probe: airgapped hides the scrape surface byte-identically to
+# an unknown path (and omits it from /openapi.json), online mounts it at 501, an unknown mode refuses
+# to start, and the runner's coalescing/stop-at-first-failure rules hold. Runs only READ-ONLY steps,
+# so it never mutates the vault.
+_rc_md, _out_md = run("mode_probe.py")
+check("mode_probe passes (airgapped/online split, egress guard, job runner)",
+      _rc_md == 0, _out_md[-300:])
+
+# 18b3. The ONLINE-mode web harvester. mode_probe covers the HTTP posture; this covers what
+# DECIDES the harvest — URL identity, the watchlist file, the Common Crawl plumbing (driven from
+# fixtures), HTML->Markdown, the cron parser, and the scrape job chain's shape. NO network: every
+# network-touching path is fixture-driven or asserted through the mode guard, and every file it
+# writes goes to a temp dir, never the live vault.
+_rc_sc, _out_sc = run("scrape_probe.py")
+check("scrape_probe passes (watchlist, CC plumbing, extraction, cron, job chain)",
+      _rc_sc == 0, _out_sc[-300:])
+
+# 18b4. The domain-declaration CRUD (wikikb/build/domains.py + /domains). Its load-bearing case is
+# the ROUND TRIP: a domain written by domains.py must still be seen by all four modules that parse
+# taxonomy.md independently (tags/route/coverage/index) — a block any one of them stops matching is
+# a domain that lints but cannot route, or routes but has no coverage tier and so silently never
+# fires the gate's H1 arm. Runs entirely inside a temp WIKIKB_VAULT_ROOT; the live vault is untouched.
+_rc_dm, _out_dm = run("domains_probe.py")
+check("domains_probe passes (taxonomy CRUD, four-reader round trip, removal safety, HTTP posture)",
+      _rc_dm == 0, _out_dm[-300:])
+
 # 18c. Phase-3 (fabricated-citation class): answer-side identifier grounding — a distinctive
 # identifier asserted in the ANSWER but absent from the cited context is flagged loudly (+
 # ungrounded_identifiers state field), never served silent. Analogue of gate_probe.py.
 _rc_fp, _out_fp = run("fabrication_probe.py")
 check("fabrication_probe passes (answer-side identifier grounding, query/context exemptions)",
       _rc_fp == 0, _out_fp[-300:])
+
+# 18c. Phase-0 (CI gate): the merge gate's own tests. Asserts every clause in
+# _meta/specs/SPEC-ci.md — the pure checks over literal path lists and commit messages, the
+# exit-code contract over the real CLI, golden citation integrity against this vault, and the
+# spec/probe completeness loop (a clause with no assertion fails the probe). Same
+# probe-as-a-subprocess pattern as cost_probe/gate_probe above.
+_rc_ci, _out_ci = run("ci_probe.py")
+check("ci_probe passes (separation, grammar, sign-off, artifacts, ratchet, goldens, exit codes)",
+      _rc_ci == 0, _out_ci[-300:])
+
+# 18d. Phase-2 (deploy/persistence): the ops layer. Runs entirely on temp git repos and temp
+# vaults — no AWS, no cluster, no network — so it can exercise the cases a real deployment
+# cannot stage: a push rejected twice, a build that must NOT push, a stale instance marker that
+# must not brick a restart. Asserts every clause in _meta/specs/SPEC-deploy.md that is logic
+# rather than wiring (the rest are the drills in _meta/deploy/drills/).
+_rc_ops, _out_ops = run("ops_probe.py")
+check("ops_probe passes (gitsync push policy, reconcile bounds, boot ordering, image posture)",
+      _rc_ops == 0, _out_ops[-300:])
+
+# 18e. Phase-5 (cross-network sync): the git-bundle protocol between the cloud factory and the
+# sealed network. Two temp repos and a transfer directory; no network, no AWS. Every refusal path
+# asserts the target repo is bit-identical afterwards — the property the protocol is built around.
+_rc_sy, _out_sy = run("sync_probe.py")
+check("sync_probe passes (round trip, tamper, ownership, divergence, sign-off, DR)",
+      _rc_sy == 0, _out_sy[-300:])
+
+# 18f. Phase-3 (Bedrock model layer). Runs entirely in BUILD-ONLY: the org SCP denies
+# bedrock:InvokeModel, so the layer is designed to be decidable without invocation — tiers,
+# config rendering, batch planning and budgets are pure, and the one impure seam is a Backend
+# interface the stub implements identically. No live call is made; the probe asserts that too.
+_rc_llm2, _out_llm2 = run("llm_probe.py")
+check("llm_probe passes (tiers, airgapped raise, batch floor/caps, budgets, no profile ids)",
+      _rc_llm2 == 0, _out_llm2[-300:])
+
+# 18g. Phase-4 (growth). Stub backend only — the live run waits on the SCP. The probe leads with
+# the REJECT path: a gate-FAIL must reach no disk at all, including any "review later" pile,
+# because a rejected page parked somewhere is a page someone eventually reads without its banner.
+_rc_gr, _out_gr = run("growth_probe.py")
+check("growth_probe passes (gate-fail never filed, inbox branch, dedupe, dual brakes)",
+      _rc_gr == 0, _out_gr[-300:])
+
+# 18h. Phase-6 (console). The UI's DRIFT ALARM: every path+method the console calls is listed in
+# a generated manifest and checked against the spec openapi.py actually builds — so when serve's
+# API moves, the suite fails here rather than the UI failing in a browser, later, for a user.
+# Also asserts the renderer never reaches innerHTML, which is the guarantee that keeps a scraped
+# (i.e. attacker-influenced) vault page inert.
+_rc_ui, _out_ui = run("ui_contract_probe.py")
+check("ui_contract_probe passes (API contract, mode-awareness, token seam, inert rendering)",
+      _rc_ui == 0, _out_ui[-300:])
 
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
@@ -509,16 +599,20 @@ check("restructure: _meta/bin/ removed, wikikb/ package + 7 subpackages + tests/
 # 36. Restructure (guard): NO bare OR un-grouped sibling import survives — every intra-package import of
 # a module that lives in a subpackage must be `from wikikb.<group> import X`. A bare `import tags` or an
 # un-grouped `from wikikb import tags` would ModuleNotFoundError under `python -m wikikb.<tool>` and,
-# inside a try/except, SILENTLY disable a validator (the exact regression the review caught). `paths`
-# alone is top-level, so `from wikikb import paths` is allowed; bare `import paths` is not.
+# inside a try/except, SILENTLY disable a validator (the exact regression the review caught).
+# `paths`, `modes` and `bootstrap` are the TOP-LEVEL modules — one definition each, no intra-package
+# dependencies beyond paths, imported from everywhere (modes.py is imported by serve/ AND scrape/, so it
+# cannot live in either; bootstrap.py is imported by __main__/serve/mcp for the same reason) — so
+# `from wikikb import paths|modes|bootstrap` is allowed; the bare `import paths|modes|bootstrap` form is not.
 # Built DYNAMICALLY from the tree (not a hand-maintained list) so a NEW module added to any subpackage
-# is automatically covered — no blind spot. paths/__init__/__main__ are top-level package infra, excluded.
+# is automatically covered — no blind spot. The names below are top-level package infra, excluded.
+_TOP_LEVEL = ("__init__.py", "__main__.py", "paths.py", "modes.py", "bootstrap.py")
 _SUBPKG_MODS = tuple(sorted(
     _fn[:-3] for _r, _d, _fs in os.walk(PKG) if "__pycache__" not in _r
     for _fn in _fs
-    if _fn.endswith(".py") and _fn not in ("__init__.py", "__main__.py", "paths.py")))
+    if _fn.endswith(".py") and _fn not in _TOP_LEVEL))
 _alt = "|".join(_SUBPKG_MODS)
-_bare = re.compile(r"^\s*import (%s|paths)\b" % _alt)                 # a bare sibling import (always wrong)
+_bare = re.compile(r"^\s*import (%s|paths|modes|bootstrap)\b" % _alt)  # a bare sibling import (always wrong)
 _ungrouped = re.compile(r"^\s*from wikikb import (%s)\b" % _alt)      # must be `from wikikb.<group> import`
 _bad_sib = []
 for _root, _dirs, _files in os.walk(PKG):
@@ -681,7 +775,7 @@ check("llm routing: complete_routed degrades to single-model when <2 models conf
 
 # 43. openshift brain (ADD DOMAIN): declared in taxonomy, has a routing index, and its raw notes-first
 # tier is grep-retrievable. The whole-loop proof that the new domain stands up like the others.
-_tax = open(os.path.join(META, "taxonomy.md"), encoding="utf-8").read()
+_tax = open(str(_paths.TAXONOMY), encoding="utf-8").read()   # vault-resident since 2026-08-05
 _osh_idx = os.path.join(WIKI, "index.openshift.md")
 _osh_decl = "- domain: openshift" in _tax
 _osh_indexed = os.path.isfile(_osh_idx) and "openshift-overview" in open(_osh_idx, encoding="utf-8").read()
@@ -1589,6 +1683,68 @@ check("MCP-over-HTTP: handshake (init/202-notif/tools-list), GET 405, Origin 403
       "into the legacy path",
       all(v is True for v in _mcp_http.values()) and len(_mcp_http) == 22,
       str(_mcp_http))
+
+# NN+4. VAULT BOOTSTRAP (wikikb/bootstrap.py) — a missing/incomplete vault is CREATED at startup
+# instead of silently serving zero pages (the docker-compose "seed the host directory FIRST or you
+# will serve an empty wiki" trap, turned from a comment into a mechanism). Everything runs on a
+# THROWAWAY path via WIKIKB_VAULT_ROOT; the live vault is never touched. What is pinned:
+#   * fresh path -> root + every paths.PAGE_DIRS tier + the raw tiers + taxonomy.md + .manifest.json;
+#   * idempotence (second run creates NOTHING) and repair (a deleted page dir comes back);
+#   * NEVER overwrites: a hand-authored taxonomy.md survives byte-identical — silently rewriting it
+#     would wipe the domain declarations every page's `domain:` is validated against;
+#   * SEED HYGIENE: the seeded taxonomy declares ZERO domains (a domain is a human ADD-DOMAIN
+#     decision) and contributes no tag vocab beyond ## Kinds — tags.load_taxonomy() harvests every
+#     backticked token under Areas/Kinds/Versions and does NOT skip HTML comments, so one helpful
+#     backticked example in the seed's prose would quietly become a legal tag forever;
+#   * the AUTOMATIC hook: `wikikb lint` on a nonexistent vault self-heals and exits 0, while
+#     WIKIKB_BOOTSTRAP=0 leaves the path untouched (the opt-out is real, not decorative).
+from wikikb import bootstrap as _bs
+from wikikb.build import tags as _tags     # the SAME taxonomy parser lint/index use — no re-implementation
+_bsr = {}
+with _tf.TemporaryDirectory() as _btmp:
+    _bv = os.path.join(_btmp, "nested", "vault")          # parent chain absent too (fresh bind mount)
+    _benv = dict(_ENV, WIKIKB_VAULT_ROOT=_bv)
+
+    def _bsrun(*args, env=None):
+        return subprocess.run([PY, "-m", "wikikb"] + list(args), capture_output=True, text=True,
+                              cwd=META, env=env or _benv, errors="replace")
+    _p1 = _bsrun("bootstrap")
+    _bsr["fresh_exit0"] = _p1.returncode == 0
+    _bsr["fresh_dirs"] = all(os.path.isdir(os.path.join(_bv, _d)) for _d in _bs.REQUIRED_DIRS)
+    _bsr["fresh_files"] = (os.path.isfile(os.path.join(_bv, "taxonomy.md"))
+                           and os.path.isfile(os.path.join(_bv, ".manifest.json")))
+    _bsr["idempotent"] = "nothing to do" in _bsrun("bootstrap").stdout
+    # repair: one tier removed comes back, and ONLY that tier is reported
+    _os_rm = os.path.join(_bv, _paths.PAGE_DIRS[-1])
+    os.rmdir(_os_rm)
+    _p3 = _bsrun("bootstrap")
+    _bsr["repairs_missing_tier"] = os.path.isdir(_os_rm) and _p3.stdout.count("created") == 1
+    # never overwrites a hand-authored taxonomy
+    _tax = os.path.join(_bv, "taxonomy.md")
+    open(_tax, "w", encoding="utf-8").write("# mine\n")
+    _bsrun("bootstrap")
+    _bsr["never_overwrites"] = open(_tax, encoding="utf-8").read() == "# mine\n"
+    # seed hygiene, read straight off the constant (no second copy of the seed text in this test)
+    _sv = os.path.join(_btmp, "seedcheck")
+    os.makedirs(_sv)
+    open(os.path.join(_sv, "taxonomy.md"), "w", encoding="utf-8").write(_bs.TAXONOMY_SEED)
+    _seed_vocab, _seed_syn = _tags.load_taxonomy(os.path.join(_sv, "taxonomy.md"))
+    _bsr["seed_declares_no_domain"] = _tags.load_domains(os.path.join(_sv, "taxonomy.md")) == set()
+    _bsr["seed_vocab_is_kinds_only"] = _seed_vocab == {
+        "concept", "config-option", "cli", "endpoint", "procedure", "troubleshooting",
+        "anti-pattern", "failure-mode"} and _seed_syn == {}
+    # the automatic hook on a tool that is NOT bootstrap
+    _av = os.path.join(_btmp, "auto", "vault")
+    _pl = _bsrun("lint", env=dict(_ENV, WIKIKB_VAULT_ROOT=_av))
+    _bsr["hook_selfheals_lint"] = (_pl.returncode == 0 and os.path.isdir(os.path.join(_av, "topics"))
+                                   and "bootstrap:" in _pl.stderr)
+    _off = os.path.join(_btmp, "off", "vault")
+    _bsrun("lint", env=dict(_ENV, WIKIKB_VAULT_ROOT=_off, WIKIKB_BOOTSTRAP="0"))
+    _bsr["optout_creates_nothing"] = not os.path.exists(_off)
+check("bootstrap: fresh vault created (dirs+taxonomy+manifest), idempotent, repairs a missing tier, "
+      "never overwrites taxonomy, seed declares no domain and adds no tag vocab beyond Kinds, "
+      "hook self-heals `lint` and WIKIKB_BOOTSTRAP=0 opts out",
+      all(_bsr.values()), str(_bsr))
 
 failed = [n for n, ok, _ in checks if not ok]
 print(f"\n{len(checks) - len(failed)}/{len(checks)} checks passed")
