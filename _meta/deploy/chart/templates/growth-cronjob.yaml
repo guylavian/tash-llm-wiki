@@ -1,0 +1,63 @@
+{{- if .Values.growth.enabled }}
+# The nightly growth run (SPEC-growth G-6/G-11).
+#
+# SHIPS SUSPENDED. A schedule that runs against a stub backend produces empty pages on a timer,
+# and the first person to notice would be whoever reads them. Flip growth.suspend to false only
+# once the model layer is live (Phase 3 FULL — the SCP currently denies invocation).
+#
+# It writes to the INBOX branch, never the branch the service serves (G-3): machine-authored
+# pages are proposals, and a human merge is what makes them knowledge.
+#
+# Zero serve changes: this is its own Job invoking the growth CLI.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: {{ .Release.Name }}-growth
+spec:
+  schedule: {{ .Values.growth.schedule | quote }}
+  suspend: {{ .Values.growth.suspend }}
+  concurrencyPolicy: Forbid          # two nights at once would double-spend and race the branch
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 0                # a failed night is reported, not retried into more spend
+      template:
+        spec:
+          restartPolicy: Never
+          enableServiceLinks: false
+          serviceAccountName: {{ .Values.serviceAccount.name }}
+          securityContext:
+            runAsNonRoot: true
+            runAsUser: 10001
+            fsGroup: 10001
+          containers:
+            - name: growth
+              image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+              command: ["python3", "-m", "wikikb.growth", "nightly"]
+              args: ["--branch", {{ .Values.growth.branch | quote }},
+                     "--max-pages", {{ .Values.growth.maxPages | quote }}]
+              env:
+                - name: WIKIKB_MODE
+                  value: {{ .Values.env.mode | quote }}
+                - name: WIKIKB_GIT_BRANCH
+                  value: {{ .Values.growth.branch | quote }}
+                - name: WIKIKB_GIT_URL
+                  value: {{ .Values.git.url | quote }}
+                - name: WIKIKB_VAULT_ROOT
+                  value: /data/vault
+              volumeMounts:
+                - name: vault
+                  mountPath: /data
+                - name: deploy-key
+                  mountPath: /etc/wikikb/deploy-key
+                  readOnly: true
+          volumes:
+            - name: vault
+              persistentVolumeClaim:
+                claimName: {{ .Release.Name }}-vault
+            - name: deploy-key
+              secret:
+                secretName: {{ .Values.secrets.deployKey }}
+                defaultMode: 0400
+{{- end }}

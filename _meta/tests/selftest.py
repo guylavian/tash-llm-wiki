@@ -351,6 +351,55 @@ _rc_fp, _out_fp = run("fabrication_probe.py")
 check("fabrication_probe passes (answer-side identifier grounding, query/context exemptions)",
       _rc_fp == 0, _out_fp[-300:])
 
+# 18c. Phase-0 (CI gate): the merge gate's own tests. Asserts every clause in
+# _meta/specs/SPEC-ci.md — the pure checks over literal path lists and commit messages, the
+# exit-code contract over the real CLI, golden citation integrity against this vault, and the
+# spec/probe completeness loop (a clause with no assertion fails the probe). Same
+# probe-as-a-subprocess pattern as cost_probe/gate_probe above.
+_rc_ci, _out_ci = run("ci_probe.py")
+check("ci_probe passes (separation, grammar, sign-off, artifacts, ratchet, goldens, exit codes)",
+      _rc_ci == 0, _out_ci[-300:])
+
+# 18d. Phase-2 (deploy/persistence): the ops layer. Runs entirely on temp git repos and temp
+# vaults — no AWS, no cluster, no network — so it can exercise the cases a real deployment
+# cannot stage: a push rejected twice, a build that must NOT push, a stale instance marker that
+# must not brick a restart. Asserts every clause in _meta/specs/SPEC-deploy.md that is logic
+# rather than wiring (the rest are the drills in _meta/deploy/drills/).
+_rc_ops, _out_ops = run("ops_probe.py")
+check("ops_probe passes (gitsync push policy, reconcile bounds, boot ordering, image posture)",
+      _rc_ops == 0, _out_ops[-300:])
+
+# 18e. Phase-5 (cross-network sync): the git-bundle protocol between the cloud factory and the
+# sealed network. Two temp repos and a transfer directory; no network, no AWS. Every refusal path
+# asserts the target repo is bit-identical afterwards — the property the protocol is built around.
+_rc_sy, _out_sy = run("sync_probe.py")
+check("sync_probe passes (round trip, tamper, ownership, divergence, sign-off, DR)",
+      _rc_sy == 0, _out_sy[-300:])
+
+# 18f. Phase-3 (Bedrock model layer). Runs entirely in BUILD-ONLY: the org SCP denies
+# bedrock:InvokeModel, so the layer is designed to be decidable without invocation — tiers,
+# config rendering, batch planning and budgets are pure, and the one impure seam is a Backend
+# interface the stub implements identically. No live call is made; the probe asserts that too.
+_rc_llm2, _out_llm2 = run("llm_probe.py")
+check("llm_probe passes (tiers, airgapped raise, batch floor/caps, budgets, no profile ids)",
+      _rc_llm2 == 0, _out_llm2[-300:])
+
+# 18g. Phase-4 (growth). Stub backend only — the live run waits on the SCP. The probe leads with
+# the REJECT path: a gate-FAIL must reach no disk at all, including any "review later" pile,
+# because a rejected page parked somewhere is a page someone eventually reads without its banner.
+_rc_gr, _out_gr = run("growth_probe.py")
+check("growth_probe passes (gate-fail never filed, inbox branch, dedupe, dual brakes)",
+      _rc_gr == 0, _out_gr[-300:])
+
+# 18h. Phase-6 (console). The UI's DRIFT ALARM: every path+method the console calls is listed in
+# a generated manifest and checked against the spec openapi.py actually builds — so when serve's
+# API moves, the suite fails here rather than the UI failing in a browser, later, for a user.
+# Also asserts the renderer never reaches innerHTML, which is the guarantee that keeps a scraped
+# (i.e. attacker-influenced) vault page inert.
+_rc_ui, _out_ui = run("ui_contract_probe.py")
+check("ui_contract_probe passes (API contract, mode-awareness, token seam, inert rendering)",
+      _rc_ui == 0, _out_ui[-300:])
+
 # 19. Phase-2: llm is stdlib-safe and OFF by default (no litellm installed -> inactive, exit 0).
 _rc_llm, _out_llm = run("llm.py", "--status")
 check("llm --status stdlib-safe (off by default, exit 0)", _rc_llm == 0 and "llm:" in _out_llm, _out_llm[:120])

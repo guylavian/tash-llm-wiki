@@ -45,7 +45,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))      # _meta/tests
 META = os.path.dirname(HERE)                            # _meta
 sys.path.insert(0, META)  # test bootstrap: make `import wikikb` importable
 
-VAULT = tempfile.mkdtemp(prefix="wikikb-domains-probe-")
+# realpath, not the raw mkdtemp result: on macOS /var is a symlink to /private/var, and
+# paths.WIKI resolves it (`Path(...).resolve()`). Comparing this probe's unresolved path against
+# the resolved one the code returns failed the "reports what it kept" assertion on macOS only,
+# while passing on Linux — a probe bug that reads exactly like a product bug.
+VAULT = os.path.realpath(tempfile.mkdtemp(prefix="wikikb-domains-probe-"))
 os.environ["WIKIKB_VAULT_ROOT"] = VAULT                 # BEFORE importing wikikb.paths
 os.environ["WIKIKB_MODE"] = "airgapped"                 # the surface is mode-independent; pin it anyway
 

@@ -1,0 +1,6 @@
+apiVersion: v2
+name: wikikb
+description: The llm-wiki service — single-replica, PVC-backed, git-as-truth (SPEC-deploy)
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

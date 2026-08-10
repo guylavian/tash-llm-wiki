@@ -34,3 +34,12 @@ _meta/harvest
 # Uncomment to build a slim, content-free image — PRODUCTION.md's "slim variant", where content
 # updates never trigger an image rebuild. Leave commented for the self-contained/baked image.
 # vault
+
+# Phase 2 (SPEC-deploy D-2): the SERVICE image is code-only. The Dockerfile copies `_meta`
+# explicitly rather than `.`, so this entry is a second line of defence, not the mechanism —
+# but it also keeps the build CONTEXT small, and a 36k-file context on every build is its own
+# tax. A baked vault would be a second source of truth that diverges the first time the
+# running service writes a page.
+vault
+corpora
+_meta/deploy

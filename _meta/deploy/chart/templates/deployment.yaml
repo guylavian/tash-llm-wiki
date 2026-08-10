@@ -1,0 +1,179 @@
+{{- if not .Values.git.branch }}
+{{- fail "git.branch is required (SPEC-deploy D-10): the branch the service pushes content commits to is an operator decision and has no default. Without it the pod would boot, harvest, and have nowhere it is allowed to persist the result." }}
+{{- end }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ .Release.Name }}
+  labels:
+    app: {{ .Release.Name }}
+spec:
+  replicas: {{ .Values.replicaCount }}
+  strategy:
+    # D-4: Recreate, never RollingUpdate. A rolling update starts the new pod before the old
+    # one terminates — two pods, one RWO volume, two concurrent builders. The rollout would
+    # either deadlock on the volume or, worse, succeed and interleave writes.
+    type: Recreate
+  selector:
+    matchLabels:
+      app: {{ .Release.Name }}
+  template:
+    metadata:
+      labels:
+        app: {{ .Release.Name }}
+    spec:
+      # Kubernetes injects Docker-link-style env vars for every Service in the namespace:
+      # a Service named `wikikb` becomes WIKIKB_PORT=tcp://<clusterIP>:80, WIKIKB_SERVICE_HOST,
+      # and friends — and those OVERRIDE the image's own ENV. Our entire configuration namespace
+      # is WIKIKB_*, so the Service and the config collided: the container came up with
+      # WIKIKB_PORT="tcp://172.20.165.115:80" and died on int() before serving a byte.
+      # Nothing here consumes service links (the ops layer talks to 127.0.0.1 and to the git
+      # remote by DNS), so the whole legacy mechanism is switched off rather than worked around
+      # by renaming one variable — the next colliding name would be a fresh outage.
+      enableServiceLinks: false
+      serviceAccountName: {{ .Values.serviceAccount.name }}
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        # fsGroup is what makes the mounted PVC writable by the non-root uid. Without it the
+        # volume mounts root-owned and boot fails on its first git write — presenting as a
+        # confusing git error rather than a permissions one.
+        fsGroup: 10001
+      # Time to finish an in-flight build before SIGKILL. The 30s default is exactly how you
+      # produce the dirty tree that reconcile then has to repair on the next boot (D-13).
+      terminationGracePeriodSeconds: 120
+      {{- if .Values.ui.enabled }}
+      initContainers:
+        # The bundle is baked into the APP image (dist/ sits under _meta/, already COPYed), so it
+        # is versioned with the code that serves it. Copying it into a shared emptyDir is what
+        # lets a stock nginx image serve it without a second image to build, tag and push.
+        - name: ui-assets
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          command: ["sh", "-c", "cp -a /app/_meta/ui/dist/. /ui/"]
+          volumeMounts:
+            - name: ui-assets
+              mountPath: /ui
+      {{- end }}
+      containers:
+        - name: wikikb
+          image: "{{ required "image.repository is required" .Values.image.repository }}:{{ required "image.tag is required (never `latest` — the deploy is tag-pinned)" .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - containerPort: 8642
+              name: http
+          env:
+            - name: WIKIKB_MODE
+              value: {{ .Values.env.mode | quote }}
+            - name: WIKIKB_GIT_BRANCH
+              value: {{ .Values.git.branch | quote }}
+            - name: WIKIKB_GIT_URL
+              value: {{ .Values.git.url | quote }}
+            - name: WIKIKB_GIT_NAME
+              value: {{ .Values.git.name | quote }}
+            - name: WIKIKB_GIT_EMAIL
+              value: {{ .Values.git.email | quote }}
+            - name: WIKIKB_RECONCILE_MAX
+              value: {{ .Values.env.reconcileMax | quote }}
+            - name: WIKIKB_ALLOW_UPLOAD
+              value: {{ .Values.env.allowUpload | quote }}
+            - name: WIKIKB_VAULT_ROOT
+              value: /data/vault
+            {{- if .Values.git.knownHosts }}
+            # Point ssh at BOTH the mounted deploy key and the pinned host keys. The default in
+            # gitsync.GIT_ENV names only the key, which leaves UserKnownHostsFile at ~/.ssh —
+            # a path that does not exist in this image and cannot, since the vault volume is the
+            # only writable mount.
+            - name: WIKIKB_GIT_SSH_COMMAND
+              value: "ssh -i /etc/wikikb/deploy-key/id_ed25519 -o IdentitiesOnly=yes -o UserKnownHostsFile=/etc/wikikb/ssh/known_hosts"
+            {{- end }}
+            - name: WIKIKB_API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Values.secrets.staticToken }}
+                  key: token
+          volumeMounts:
+            - name: vault
+              mountPath: /data
+            - name: deploy-key
+              mountPath: /etc/wikikb/deploy-key
+              readOnly: true
+            {{- if .Values.git.knownHosts }}
+            - name: known-hosts
+              mountPath: /etc/wikikb/ssh
+              readOnly: true
+            {{- end }}
+            # The DERIVED stores. paths.py puts them inside the package (_meta/tkg,
+            # _meta/embeddings), which is root-owned in the image while the process runs as
+            # 10001 — so `build` died on `PermissionError: /app/_meta/tkg` at the tkg step and
+            # took the whole rebuild with it. emptyDir is the honest shape rather than a
+            # workaround: both stores are regenerable and already gitignored, so they are
+            # exactly the kind of state that should not survive a pod.
+            - name: tkg
+              mountPath: /app/_meta/tkg
+            - name: embeddings
+              mountPath: /app/_meta/embeddings
+          readinessProbe:
+            # D-12: ready = vault + git pulled + /health answering. Reconcile is NOT gated on —
+            # a pod with a backlog would never go ready, get killed by this probe, and restart
+            # into the same backlog.
+            httpGet: { path: /health, port: http }
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet: { path: /health, port: http }
+            initialDelaySeconds: 60
+            periodSeconds: 20
+            # Deliberately slacker than readiness: a long reconcile or a large build must not
+            # look like a hung process and trigger a restart loop.
+            failureThreshold: 12
+          resources:
+            {{- toYaml .Values.resources | nindent 12 }}
+        {{- if .Values.ui.enabled }}
+        # U-1: same origin comes from HERE. nginx serves the SPA and proxies /api/ to the API on
+        # localhost inside this pod, so the browser sees one origin and serve/ needs no CORS —
+        # a CORS policy would be a security decision taken in the API to satisfy a UI.
+        - name: ui
+          image: {{ .Values.ui.image | quote }}
+          ports:
+            - containerPort: 8080
+              name: ui
+          volumeMounts:
+            - name: ui-assets
+              mountPath: /usr/share/nginx/html
+              readOnly: true
+            - name: ui-nginx
+              mountPath: /etc/nginx/conf.d
+              readOnly: true
+          readinessProbe:
+            httpGet: { path: /index.html, port: ui }
+            initialDelaySeconds: 3
+            periodSeconds: 10
+          resources:
+            requests: { cpu: 10m, memory: 32Mi }
+            limits: { memory: 128Mi }
+        {{- end }}
+      volumes:
+        - name: vault
+          persistentVolumeClaim:
+            claimName: {{ .Release.Name }}-vault
+        - name: deploy-key
+          secret:
+            secretName: {{ .Values.secrets.deployKey }}
+            defaultMode: 0400
+        {{- if .Values.git.knownHosts }}
+        - name: known-hosts
+          configMap:
+            name: {{ .Release.Name }}-known-hosts
+        {{- end }}
+        - name: tkg
+          emptyDir: {}
+        - name: embeddings
+          emptyDir: {}
+        {{- if .Values.ui.enabled }}
+        - name: ui-assets
+          emptyDir: {}
+        - name: ui-nginx
+          configMap:
+            name: {{ .Release.Name }}-ui-nginx
+        {{- end }}
