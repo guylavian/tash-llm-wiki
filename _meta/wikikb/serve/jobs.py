@@ -20,11 +20,23 @@ DESIGN — the three properties that matter:
   3. BOUNDED EVERYTHING. Queue depth, retained job records, and captured log lines all have caps.
      A job record is held in memory and reachable over HTTP; unbounded output from a chatty
      subprocess would otherwise be a slow memory leak with a network-facing read path.
+  4. A SLOW STEP MUST LOOK SLOW, NOT DEAD. Step output is STREAMED into the job as it arrives
+     (`_run_step`/`_pump`) rather than buffered until the child exits. With one worker, a legitimately
+     long step — a watchlist scrape walking twelve crawl indexes takes ~18 minutes — blocks the whole
+     queue; if it also reports nothing while it does so, "working" and "wedged" are indistinguishable
+     to anyone polling `/jobs/<id>`, and the only available remedy looks like restarting the server.
+  5. THE BACKLOG IS DRAINABLE WITHOUT A RESTART (`cancel` / `clear`). One `POST /scrape` with no
+     domain queues a job per watchlist domain; getting that wrong should cost a DELETE, not a
+     process restart that also kills the job making real progress.
 
 Job state is deliberately IN-MEMORY and lost on restart. The durable record of what was ingested is
 the vault itself plus `.manifest.json` — a job row is progress reporting, not provenance, and
 persisting it would create a second source of truth about ingest history that could disagree with
-the manifest.
+the manifest. NOTE THE COROLLARY, because it is regularly misread: a restart ALREADY discards the
+entire queue, so there is nothing on disk for a startup hook to clean up. A queue that looks like it
+survived a restart is a queue that was RE-SUBMITTED after it (the same `POST /scrape` fanning out
+over the same watchlist) — which is a reason to bound the fan-out or cancel it, never a reason to
+add job cleanup to `bootstrap.py` (which runs in every child step process too).
 """
 import os
 import subprocess
@@ -32,7 +44,7 @@ import sys
 import threading
 import time
 import uuid
-from collections import OrderedDict
+from collections import OrderedDict, deque
 
 from wikikb import paths
 
@@ -41,26 +53,47 @@ MAX_QUEUED = 32            # submissions refused past this (429) rather than que
 MAX_RETAINED = 100         # finished job records kept for polling; oldest evicted first
 MAX_LOG_LINES = 60         # per step, tail-kept — enough to see the failure, bounded against a
 MAX_LOG_CHARS = 8000       # runaway subprocess; both caps apply, whichever bites first
+MAX_LINE_CHARS = 500       # one runaway line must not eat the whole char budget by itself
 # A full chain on a large vault is minutes. Generous ceiling, still finite: a wedged subprocess must
 # not park the single worker forever, because that would silently stall every later job.
 STEP_TIMEOUT = int(os.environ.get("WIKIKB_JOB_TIMEOUT") or 1800)
 
-QUEUED, RUNNING, DONE, FAILED = "queued", "running", "done", "failed"
+QUEUED, RUNNING, DONE, FAILED, CANCELLED = "queued", "running", "done", "failed", "cancelled"
 
 
-def _tail(text):
+def _cap(lines):
     """Last MAX_LOG_LINES lines, also capped at MAX_LOG_CHARS. The TAIL, not the head: when a step
     fails, the traceback and the error summary are at the end."""
-    if not text:
-        return []
-    lines = text.replace("\r\n", "\n").rstrip("\n").split("\n")[-MAX_LOG_LINES:]
     out, total = [], 0
-    for line in reversed(lines):
+    for line in reversed(list(lines)[-MAX_LOG_LINES:]):
         total += len(line) + 1
         if total > MAX_LOG_CHARS:
             break
         out.append(line)
     return list(reversed(out))
+
+
+def _tail(text):
+    """`_cap` over raw combined output. Kept as the text-in entry point."""
+    if not text:
+        return []
+    return _cap(text.replace("\r\n", "\n").rstrip("\n").split("\n"))
+
+
+def _kill(proc):
+    """Terminate, then kill if it will not go. A wedged or cancelled step must not outlive the job
+    that owned it — an orphan `build` would keep writing the generated files the next job rebuilds."""
+    try:
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+            return
+        except subprocess.TimeoutExpired:
+            pass
+        proc.kill()
+        proc.wait(timeout=5)
+    except Exception:                       # noqa: BLE001 — already exited, or no permission to
+        pass                                 # signal it; either way there is nothing left to do
 
 
 def _child_env():
@@ -114,6 +147,16 @@ class Job:
         self.finished = None
         self.results = []                      # [{step, exit, seconds, log:[...]}]
         self.error = None
+        # LIVE progress. `results` only gains an entry when a step ENDS, so a step that legitimately
+        # runs for 18 minutes (a watchlist scrape walking 12 crawl indexes) used to report an empty
+        # `results` and nothing else for its whole duration — from `GET /jobs/<id>` that is
+        # indistinguishable from a wedged worker, which is exactly how "it is stuck on jobs that do
+        # nothing" gets diagnosed. These three fields make a slow step legible as slow.
+        self.log = deque(maxlen=MAX_LOG_LINES)  # tail of the step running RIGHT NOW
+        self.last_output = None                 # epoch of the most recent line — the liveness signal
+        self.cancelled = False
+        self._proc = None                       # the running child, so cancel() can reach it
+        self._proc_lock = threading.Lock()
 
     def to_dict(self):
         d = {
@@ -132,10 +175,19 @@ class Job:
             d["detail"] = self.detail
         if self.error:
             d["error"] = self.error
+        if self.cancelled:
+            d["cancelled"] = True
         if self.state in (RUNNING, QUEUED):
             done_names = {r["step"] for r in self.results}
             pending = [name for name, _ in self.steps if name not in done_names]
             d["current_step"] = pending[0] if pending and self.state == RUNNING else None
+        if self.state == RUNNING:
+            # `idle_seconds` is the number that answers "is it stuck?". It falls back to time-since-
+            # start before the first line arrives, so it is never null while a step is in flight.
+            since = self.last_output or self.started or self.created
+            d["log"] = list(self.log)
+            d["last_output"] = self.last_output
+            d["idle_seconds"] = round(time.time() - since, 1)
         return d
 
 
@@ -193,8 +245,69 @@ class Runner:
 
     def stats(self):
         with self._lock:
+            running = next((j.id for j in self._jobs.values() if j.state == RUNNING), None)
             return {"pending": len(self._pending), "retained": len(self._jobs),
-                    "worker": bool(self._worker and self._worker.is_alive())}
+                    "worker": bool(self._worker and self._worker.is_alive()),
+                    # The queue IN ORDER, so a caller can see its own position instead of inferring
+                    # it — with one worker, position is the only honest ETA available.
+                    "queue": [j.id for j in self._pending], "running": running}
+
+    # --- cancellation -------------------------------------------------------------------------
+    #
+    # WHY THIS EXISTS. The queue is in-memory, so before this the ONLY way to drain a mistaken
+    # fan-out (one `POST /scrape` with no domain queues a job per watchlist domain — 18 of them here,
+    # each walking up to 12 crawl indexes) was to restart the server. That is a bad trade twice over:
+    # it also kills the job currently making real progress, and it loses every finished job's log.
+    # Cancelling is the operation that was actually wanted; restarting was the workaround.
+
+    def cancel(self, job_id):
+        """Cancel ONE job — dropped from the queue if still pending, child killed if running.
+        Returns the Job, or None for an unknown id. A finished job is returned untouched."""
+        with self._lock:
+            job = self._jobs.get(job_id)
+            if job is None:
+                return None
+            if job.state == QUEUED:
+                self._pending = [j for j in self._pending if j is not job]
+                job.cancelled = True
+                job.state = CANCELLED
+                job.finished = time.time()
+                job.error = "cancelled before it started"
+                return job
+            if job.state != RUNNING:
+                return job                     # already done/failed/cancelled — nothing to cancel
+            job.cancelled = True
+            proc = job._proc
+        # Kill OUTSIDE the lock: terminate-then-wait is seconds, and holding the runner lock for it
+        # would block every poll of /jobs for that whole time.
+        if proc is not None:
+            _kill(proc)
+        return job
+
+    def clear(self, running=False):
+        """Drop every QUEUED job. `running=True` also kills the one in flight.
+
+        The default LEAVES the running job alone: it is usually the one doing real work, and killing
+        it is a strictly separate decision from discarding a backlog that has not started.
+        """
+        with self._lock:
+            dropped = list(self._pending)
+            self._pending = []
+            for j in dropped:
+                j.cancelled = True
+                j.state = CANCELLED
+                j.finished = time.time()
+                j.error = "cancelled: queue cleared"
+            live = None
+            if running:
+                live = next((j for j in self._jobs.values() if j.state == RUNNING), None)
+                if live is not None:
+                    live.cancelled = True
+            proc = live._proc if live is not None else None
+        if proc is not None:
+            _kill(proc)
+        return {"cancelled": [j.id for j in dropped],
+                "killed_running": live.id if live is not None else None}
 
     # --- internals ----------------------------------------------------------------------------
 
@@ -206,7 +319,7 @@ class Runner:
         for jid, j in list(self._jobs.items()):
             if len(self._jobs) <= MAX_RETAINED:
                 break
-            if j.state in (DONE, FAILED):
+            if j.state in (DONE, FAILED, CANCELLED):
                 del self._jobs[jid]
 
     def _ensure_worker_locked(self):
@@ -237,18 +350,21 @@ class Runner:
 
     def _run_job(self, job):
         for name, argv in job.steps:
+            if job.cancelled:                  # cancelled between two steps — stop before the next
+                job.state = CANCELLED
+                job.error = "cancelled before step %r" % name
+                return
             t0 = time.time()
-            cmd = [sys.executable, "-m", "wikikb"] + argv
-            try:
-                p = subprocess.run(cmd, cwd=str(paths.META), env=_child_env(),
-                                   capture_output=True, text=True, errors="replace",
-                                   timeout=STEP_TIMEOUT)
-                rc, out = p.returncode, (p.stdout or "") + (p.stderr or "")
-            except subprocess.TimeoutExpired:
-                rc, out = -1, "step exceeded WIKIKB_JOB_TIMEOUT (%ds)" % STEP_TIMEOUT
+            rc, lines = self._run_step(job, argv)
             job.results.append({"step": name, "exit": rc, "seconds": round(time.time() - t0, 1),
-                                "log": _tail(out)})
+                                "log": _cap(lines)})
             if rc != 0:
+                if job.cancelled:
+                    # A cancelled step exits non-zero because we killed it. Reporting that as
+                    # `failed` would make a deliberate act look like a broken chain.
+                    job.state = CANCELLED
+                    job.error = "cancelled during step %r" % name
+                    return
                 job.state = FAILED
                 # The chain STOPS at the first failure — same contract as `wikikb build`. Continuing
                 # past a failed pdf_to_corpus would run corpus_to_vault against a stale index and
@@ -256,6 +372,68 @@ class Runner:
                 job.error = "step %r failed (exit %d)" % (name, rc)
                 return
         job.state = DONE
+
+    def _run_step(self, job, argv):
+        """Run one step, STREAMING its combined output into `job.log` as each line arrives.
+
+        This used to be `subprocess.run(capture_output=True)`, which holds every byte until the child
+        EXITS. For the short steps that shape was invisible; for the long ones it was the whole
+        problem — an 18-minute scrape reported nothing at all until it was over, so "working" and
+        "wedged" looked identical to anyone polling `/jobs/<id>`. Reading line by line costs one
+        extra thread per step and turns that into a live tail plus an `idle_seconds` clock.
+
+        Returns (exit_code, lines). The pipe is the ONLY thing that changed: cwd, env, the timeout
+        and the merged stdout+stderr all keep their previous meaning.
+        """
+        cmd = [sys.executable, "-m", "wikikb"] + argv
+        job.log.clear()                        # the buffer is per-STEP; results[] keeps the history
+        job.last_output = None
+        try:
+            proc = subprocess.Popen(cmd, cwd=str(paths.META), env=_child_env(),
+                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                    text=True, encoding="utf-8", errors="replace", bufsize=1)
+        except OSError as e:                   # a step that cannot even start is a failed step, not
+            return -1, ["could not start step: %s" % e]     # a dead worker
+        with job._proc_lock:
+            job._proc = proc
+        pump = threading.Thread(target=self._pump, args=(job, proc),
+                                name="wikikb-job-log", daemon=True)
+        pump.start()
+        try:
+            rc = proc.wait(timeout=STEP_TIMEOUT)
+        except subprocess.TimeoutExpired:
+            _kill(proc)
+            rc = -1
+            job.log.append("step exceeded WIKIKB_JOB_TIMEOUT (%ds) — killed" % STEP_TIMEOUT)
+        pump.join(timeout=5)                   # let the last buffered lines land in the log
+        with job._proc_lock:
+            job._proc = None
+        if job.cancelled:
+            job.log.append("cancelled by request")
+        return rc, list(job.log)
+
+    @staticmethod
+    def _pump(job, proc):
+        """Drain the child's merged stdout/stderr into the job's bounded ring buffer.
+
+        Bounded by construction: `job.log` is a deque with maxlen, and each line is truncated, so a
+        chatty step costs a fixed amount of memory however long it runs — the same reason the old
+        capped `_tail` existed, applied continuously instead of once at the end.
+        """
+        try:
+            for line in proc.stdout:
+                line = line.rstrip("\r\n")
+                if len(line) > MAX_LINE_CHARS:
+                    line = line[:MAX_LINE_CHARS] + " …[truncated]"
+                job.log.append(line)
+                job.last_output = time.time()
+        except (OSError, ValueError):
+            pass                               # pipe closed under us by _kill — expected on cancel
+        finally:
+            try:
+                proc.stdout.close()
+            except Exception:                  # noqa: BLE001 — already closed; nothing to report
+                pass
 
 
 RUNNER = Runner()
@@ -307,6 +485,22 @@ def submit_ingest(domain, detail=None):
     """Queue the ingest chain for `domain`. Returns (job, coalesced)."""
     return RUNNER.submit(Job("ingest", ingest_steps(domain), domain=domain, detail=detail,
                              coalesce_key=("ingest", domain)))
+
+
+def submit_build(detail=None):
+    """Queue a bare `build` — the regen chain with no conversion in front of it.
+
+    What a DELETION needs. Purging an origin removes reference notes directly, which leaves the
+    generated artifacts (the routing index, the crosslinked `## Sources` blocks, the tkg store)
+    describing files that are gone. Those are all `build`'s output, so regenerating them is the
+    whole repair — there is nothing to re-convert, and running the full ingest chain would be
+    minutes of extraction work to reach the same place.
+
+    Coalesced on a single global key: `build` reads the WHOLE vault, so two queued builds do
+    byte-identical work, and deleting five files in a row should cost one rebuild, not five.
+    """
+    return RUNNER.submit(Job("build", [("build", ["build"])], detail=detail,
+                             coalesce_key=("build", None)))
 
 
 # --- the scrape chain (ONLINE MODE) --------------------------------------------------------------

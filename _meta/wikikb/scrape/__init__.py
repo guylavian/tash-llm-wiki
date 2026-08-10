@@ -7,7 +7,7 @@ instance is harmless — it is the CALL that is refused, not the import (see mod
 
 Six modules, split along the line between "decides what to fetch" and "fetches":
 
-    sources.py       the watchlist (vault/scrape-sources.json): add/remove/list, URL
+    sources.py       the watchlist (vault/_meta/scrape-sources.json): add/remove/list, URL
                      canonicalization, SURT keys. No network.
     commoncrawl.py   collinfo.json -> the newest crawl; the CDX index lookup (HTTP API, falling back
                      to a range-searched cluster.idx on data.commoncrawl.org); the ranged WARC fetch.

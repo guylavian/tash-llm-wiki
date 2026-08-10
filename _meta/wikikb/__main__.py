@@ -18,10 +18,11 @@ import sys
 # tool name -> subpackage ("" = the module lives at the top of the package, next to paths.py)
 TOOLS = {
     "bootstrap": "",       # create/repair the vault skeleton (also runs automatically, see above)
+    "files": "",           # CRUD over ingested DOCUMENTS (mirrors /files); --remove takes their notes too
     "backfill": "build",
     "build": "build",      # the whole regen chain: tags -> crosslink -> index -> tkg -> lint
     "crosslink": "build",
-    "domains": "build",    # CRUD over the domain declarations in vault/taxonomy.md (mirrors /domains)
+    "domains": "build",    # CRUD over the domain declarations in vault/_meta/taxonomy.md (mirrors /domains)
     "graphlinks": "build",  # writes Graphify's computed communities back as graph_community: frontmatter
     "index": "build",
     "card": "build",         # QUERY protocol card generator (F4, 100k-budget plan)

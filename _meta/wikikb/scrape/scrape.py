@@ -12,7 +12,8 @@
     python3 -m wikikb scrape --list                              # what is configured
     python3 -m wikikb scrape --add https://… --domain keycloak --label "…" --match prefix
     python3 -m wikikb scrape --update https://… --disable        # partial: only what you pass
-    python3 -m wikikb scrape --remove https://…                  # harvested notes are KEPT
+    python3 -m wikikb scrape --remove https://…                  # + everything it harvested
+    python3 -m wikikb scrape --remove https://… --keep-notes     # watchlist entry only
 
 WHAT IT DOES, AND WHERE IT STOPS. A harvest asks EVERY enabled web index (`archives.py`:
 Common Crawl, the Internet Archive, arquivo.pt, vefsafn.is) whether the URL is captured, pulls the
@@ -62,6 +63,7 @@ import urllib.request
 from urllib.parse import urlsplit
 
 from wikikb import modes
+from wikikb import origins as originsmod   # the source -> reference-note ledger --remove purges through
 from wikikb import paths
 from wikikb.scrape import archives as archmod
 from wikikb.scrape import commoncrawl as cc
@@ -142,13 +144,19 @@ def _capture_date(ts):
     return "%s-%s-%s" % (s[0:4], s[4:6], s[6:8]) if len(s) >= 8 else time.strftime("%Y-%m-%d")
 
 
-def _write_note(domain, url, title, markdown, meta, label=None, dry_run=False):
+def _write_note(domain, url, title, markdown, meta, label=None, dry_run=False, source_url=None):
     """Write `<slug>.md` + `<slug>.json` and return the result row.
 
     The Markdown file holds ONLY the document body — no frontmatter. It is raw material, and the
     frontmatter contract belongs to the reference note `corpus_to_vault` generates downstream; two
     frontmatter blocks in one pipeline would mean two places to keep the same provenance correct.
     Everything a later stage needs is in the sidecar.
+
+    `source_url` is the WATCHLIST ENTRY this page came from, which for `match: prefix` is not `url`
+    — one source can harvest twenty pages, each under its own URL. Recording it here is what lets
+    removing that one watchlist entry take all twenty notes with it (`origins.py`); without it the
+    only recoverable link would be "same host", which is a guess, and a guess is not something to
+    delete on.
     """
     stem = srcmod.slug_for(url)
     d = raw_dir(domain)
@@ -188,6 +196,9 @@ def _write_note(domain, url, title, markdown, meta, label=None, dry_run=False):
                         % (prior.get("captured"), prior.get("archive") or "commoncrawl")}
     sidecar = {
         "url": url,
+        # The watchlist entry that produced this page. Equal to `url` for an `exact` source; the
+        # PREFIX root for a prefix one. See the docstring — this is the deletion edge.
+        "source_url": source_url or url,
         "domain": domain,
         "title": title or url,
         "label": label or title or url,
@@ -313,7 +324,10 @@ def fetch(url, domain=None, match="exact", direct=False, index_id=None, label=No
                                  "served, so no archive will hold this body — harvest the site's "
                                  "static doc portal instead"})
             continue
-        rows.append(_write_note(domain, got_url, title, markdown, meta, label=label, dry_run=dry_run))
+        # `canon`, not `got_url`: the note records which SOURCE it came from, and for a prefix
+        # harvest those differ on every page but the root.
+        rows.append(_write_note(domain, got_url, title, markdown, meta, label=label,
+                                dry_run=dry_run, source_url=canon))
     return rows
 
 
@@ -521,7 +535,7 @@ def _print_rows(rows):
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--domain", help="target domain (must be declared in vault/taxonomy.md)")
+    ap.add_argument("--domain", help="target domain (must be declared in vault/_meta/taxonomy.md)")
     ap.add_argument("--url", action="append", default=[],
                     help="harvest this URL (repeatable); need not be on the watchlist")
     ap.add_argument("--all", action="store_true", help="harvest every enabled watchlist source")
@@ -530,7 +544,11 @@ def main():
     # socket, and an operator preparing a watchlist on an airgapped machine must not be refused.
     ap.add_argument("--list", action="store_true", help="print the watchlist and exit")
     ap.add_argument("--add", metavar="URL", help="add URL to the watchlist (needs --domain)")
-    ap.add_argument("--remove", metavar="URL", help="remove URL from the watchlist (harvested notes are kept)")
+    ap.add_argument("--remove", metavar="URL",
+                    help="remove URL from the watchlist AND purge every note it harvested "
+                         "(reference notes, raw files, corpus records, crawl history)")
+    ap.add_argument("--keep-notes", action="store_true",
+                    help="with --remove: drop the watchlist entry only, keep what it harvested")
     ap.add_argument("--update", metavar="URL",
                     help="update URL's entry — only the flags you also pass change "
                          "(--domain/--label/--match/--enable/--disable/--direct/--no-direct)")
@@ -631,10 +649,30 @@ def main():
                          "  (%s)" % e["match"] if e["match"] != "exact" else "",
                          ",".join(e.get("archives") or archmod.DEFAULT_ARCHIVES)))
             elif args.remove:
+                # Find the origin row BEFORE the watchlist entry goes: the row is keyed by the
+                # canonical url + domain, and the entry is where the domain comes from.
+                found = srcmod.find(args.remove)
+                row = (originsmod.get(originsmod.origin_id("source", found.get("domain"), found["url"]))
+                       if found else None)
                 e = srcmod.remove(args.remove)
-                print("removed %s  [%s]\n        already-harvested notes are KEPT (the raw tier is "
-                      "immutable) — to withdraw the knowledge, retract the pages citing it"
-                      % (e["url"], e.get("domain")))
+                print("removed %s  [%s]" % (e["url"], e.get("domain")))
+                if row is None:
+                    print("        nothing was harvested under it — the watchlist entry was all "
+                          "there was to remove")
+                elif args.keep_notes:
+                    print("        --keep-notes: its %d harvested note(s) STAY. Withdraw them later "
+                          "by retracting the citing pages (CLAUDE.md, Operation: RETRACT)."
+                          % len(row.get("notes") or []))
+                else:
+                    p = originsmod.purge(row)
+                    print("        purged %d reference note(s), %d raw file(s), %d corpus record(s), "
+                          "%d crawl-history row(s)"
+                          % (p["removed"]["notes"], p["removed"]["raw"],
+                             p["removed"]["corpus_records"], p["removed"]["scrape_rows"]))
+                    for dep in p["dependents"]:
+                        print("        WARNING: %s still cites %s — re-source or drop the claim"
+                              % (dep["page"], ", ".join(dep["notes"])))
+                    print("        NEXT: python3 -m wikikb build   (regenerate the index/crosslinks)")
             else:
                 # Only what was actually passed: `--match` carries an argparse default, so it is
                 # forwarded ONLY when the user typed it, or every update would silently reset match.

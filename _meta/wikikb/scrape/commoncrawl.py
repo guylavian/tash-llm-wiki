@@ -147,7 +147,7 @@ def _size(url):
 def collections(force=False):
     """The crawl list from collinfo.json, newest first. Cached IN THE VAULT with a TTL.
 
-    The cache lives in `vault/.scrape-state.json` alongside the harvest ledger, so everything this
+    The cache lives in `vault/_meta/scrape-state.json` alongside the harvest ledger, so everything this
     vault knows about Common Crawl travels with a vault copy — including, on a box that cannot reach
     the network yet, the list of crawls it was working through.
     """

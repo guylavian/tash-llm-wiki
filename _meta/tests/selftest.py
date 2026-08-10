@@ -344,6 +344,32 @@ _rc_dm, _out_dm = run("domains_probe.py")
 check("domains_probe passes (taxonomy CRUD, four-reader round trip, removal safety, HTTP posture)",
       _rc_dm == 0, _out_dm[-300:])
 
+# 18b5. The HTTP surface as a WHOLE. The probes above each own a feature's endpoints, so nothing
+# owned the question "is every endpoint covered?" — and the read endpoints that shipped with the
+# original server (/search, /expand, /page/<slug>, /docs) turned out never to be requested over a
+# socket by anything. Its load-bearing case is the CENSUS: serve.py's dispatchers are AST-parsed for
+# every path they can match and diffed against a table naming the probe that covers each, so adding
+# an endpoint without a test fails here instead of shipping untested. It also covers the gaps that
+# census first found — the read surface, the two MCP method declines, the scrape watchlist CRUD in
+# its working (not merely hidden) form, and the DELETE half of /jobs. Read cases run against the
+# live vault read-only; every write case runs in a temp WIKIKB_VAULT_ROOT. No network.
+_rc_ep, _out_ep = run("endpoints_probe.py")
+check("endpoints_probe passes (endpoint census + the read/MCP/scrape-CRUD/job-control gaps)",
+      _rc_ep == 0, _out_ep[-400:])
+
+# 18b6. The ORIGIN trace and complete deletion (wikikb/origins.py). endpoints_probe owns the HTTP
+# shape of /files; this owns what a DELETE actually MEANS. Its subject spans four modules and three
+# file formats — `pdf_to_corpus`/`web_to_corpus` stamp each corpus record with the file or URL it
+# came from, `corpus_to_vault` turns those stamps into the origin->notes mapping as it names the
+# notes, and `origins.purge()` deletes on the strength of it — so the cases drive the REAL chain
+# end to end rather than asserting any one link. The two that must never regress: only the named
+# origin's notes go (a neighbour document survives untouched), and a record with NO origin stamp
+# (every note harvested before the trace existed) belongs to nobody and can never be swept up.
+# Temp vaults only, via WIKIKB_VAULT_ROOT — this probe's subject is a delete path.
+_rc_or, _out_or = run("origins_probe.py")
+check("origins_probe passes (file/source -> note trace, scoped purge, untraceable notes safe)",
+      _rc_or == 0, _out_or[-400:])
+
 # 18c. Phase-3 (fabricated-citation class): answer-side identifier grounding — a distinctive
 # identifier asserted in the ANSWER but absent from the cited context is flagged loudly (+
 # ungrounded_identifiers state field), never served silent. Analogue of gate_probe.py.
@@ -551,19 +577,27 @@ check("restructure: _meta/bin/ removed, wikikb/ package + 7 subpackages + tests/
 # a module that lives in a subpackage must be `from wikikb.<group> import X`. A bare `import tags` or an
 # un-grouped `from wikikb import tags` would ModuleNotFoundError under `python -m wikikb.<tool>` and,
 # inside a try/except, SILENTLY disable a validator (the exact regression the review caught).
-# `paths`, `modes` and `bootstrap` are the TOP-LEVEL modules — one definition each, no intra-package
-# dependencies beyond paths, imported from everywhere (modes.py is imported by serve/ AND scrape/, so it
-# cannot live in either; bootstrap.py is imported by __main__/serve/mcp for the same reason) — so
-# `from wikikb import paths|modes|bootstrap` is allowed; the bare `import paths|modes|bootstrap` form is not.
+# `paths`, `modes`, `bootstrap`, `origins` and `files` are the TOP-LEVEL modules — one definition
+# each, no intra-package dependencies beyond paths, imported from everywhere (modes.py is imported by
+# serve/ AND scrape/, so it cannot live in either; bootstrap.py is imported by __main__/serve/mcp for
+# the same reason; origins.py is imported by corpus/ AND scrape/ AND serve/, which is that argument a
+# third time — the file->note ledger is what all three of them write into) — so
+# `from wikikb import <one of those>` is allowed; the bare `import <same>` form is not. files.py is the
+# CLI over origins.py and sits beside it for the same reason bootstrap.py does: it is dispatched, not
+# owned by any one concern subpackage.
 # Built DYNAMICALLY from the tree (not a hand-maintained list) so a NEW module added to any subpackage
 # is automatically covered — no blind spot. The names below are top-level package infra, excluded.
-_TOP_LEVEL = ("__init__.py", "__main__.py", "paths.py", "modes.py", "bootstrap.py")
+_TOP_LEVEL = ("__init__.py", "__main__.py", "paths.py", "modes.py", "bootstrap.py",
+              "origins.py", "files.py")
 _SUBPKG_MODS = tuple(sorted(
     _fn[:-3] for _r, _d, _fs in os.walk(PKG) if "__pycache__" not in _r
     for _fn in _fs
     if _fn.endswith(".py") and _fn not in _TOP_LEVEL))
 _alt = "|".join(_SUBPKG_MODS)
-_bare = re.compile(r"^\s*import (%s|paths|modes|bootstrap)\b" % _alt)  # a bare sibling import (always wrong)
+# The bare-import ban covers the SAME set, DERIVED from _TOP_LEVEL — adding a name above must
+# not silently leave the bare form of it permitted.
+_TOP_ALT = "|".join(_t[:-3] for _t in _TOP_LEVEL if not _t.startswith("__"))
+_bare = re.compile(r"^\s*import (%s|%s)\b" % (_alt, _TOP_ALT))  # a bare sibling import (always wrong)
 _ungrouped = re.compile(r"^\s*from wikikb import (%s)\b" % _alt)      # must be `from wikikb.<group> import`
 _bad_sib = []
 for _root, _dirs, _files in os.walk(PKG):
@@ -1639,7 +1673,13 @@ check("MCP-over-HTTP: handshake (init/202-notif/tools-list), GET 405, Origin 403
 # instead of silently serving zero pages (the docker-compose "seed the host directory FIRST or you
 # will serve an empty wiki" trap, turned from a comment into a mechanism). Everything runs on a
 # THROWAWAY path via WIKIKB_VAULT_ROOT; the live vault is never touched. What is pinned:
-#   * fresh path -> root + every paths.PAGE_DIRS tier + the raw tiers + taxonomy.md + .manifest.json;
+#   * fresh path -> root + every paths.PAGE_DIRS tier + the raw tiers + _meta/ + the two seeded
+#     metadata files (paths.TAXONOMY / paths.MANIFEST — under vault/_meta/ since 2026-08-08);
+#   * MIGRATION of a pre-2026-08-08 vault (metadata at the vault root) into _meta/, and — the case
+#     that actually bit — the seed step must NOT then write over what the move just delivered. Testing
+#     `exists()` alone queued a seed for the very path the migration was about to fill and wrote it
+#     second, replacing a real 22 KB taxonomy with the 3 KB empty one and silently undeclaring every
+#     domain in the vault;
 #   * idempotence (second run creates NOTHING) and repair (a deleted page dir comes back);
 #   * NEVER overwrites: a hand-authored taxonomy.md survives byte-identical — silently rewriting it
 #     would wipe the domain declarations every page's `domain:` is validated against;
@@ -1662,8 +1702,10 @@ with _tf.TemporaryDirectory() as _btmp:
     _p1 = _bsrun("bootstrap")
     _bsr["fresh_exit0"] = _p1.returncode == 0
     _bsr["fresh_dirs"] = all(os.path.isdir(os.path.join(_bv, _d)) for _d in _bs.REQUIRED_DIRS)
-    _bsr["fresh_files"] = (os.path.isfile(os.path.join(_bv, "taxonomy.md"))
-                           and os.path.isfile(os.path.join(_bv, ".manifest.json")))
+    # Derived from bootstrap's own layout constants, not spelled out here: a rename there must not
+    # leave this test asserting the old location and passing while the tools read somewhere else.
+    _bsr["fresh_files"] = (os.path.isfile(os.path.join(_bv, _bs.TAXONOMY_REL))
+                           and os.path.isfile(os.path.join(_bv, _bs.MANIFEST_REL)))
     _bsr["idempotent"] = "nothing to do" in _bsrun("bootstrap").stdout
     # repair: one tier removed comes back, and ONLY that tier is reported
     _os_rm = os.path.join(_bv, _paths.PAGE_DIRS[-1])
@@ -1671,7 +1713,7 @@ with _tf.TemporaryDirectory() as _btmp:
     _p3 = _bsrun("bootstrap")
     _bsr["repairs_missing_tier"] = os.path.isdir(_os_rm) and _p3.stdout.count("created") == 1
     # never overwrites a hand-authored taxonomy
-    _tax = os.path.join(_bv, "taxonomy.md")
+    _tax = os.path.join(_bv, _bs.TAXONOMY_REL)
     open(_tax, "w", encoding="utf-8").write("# mine\n")
     _bsrun("bootstrap")
     _bsr["never_overwrites"] = open(_tax, encoding="utf-8").read() == "# mine\n"
@@ -1689,12 +1731,38 @@ with _tf.TemporaryDirectory() as _btmp:
     _pl = _bsrun("lint", env=dict(_ENV, WIKIKB_VAULT_ROOT=_av))
     _bsr["hook_selfheals_lint"] = (_pl.returncode == 0 and os.path.isdir(os.path.join(_av, "topics"))
                                    and "bootstrap:" in _pl.stderr)
+    # MIGRATION: a pre-2026-08-08 vault, with its metadata at the root. The content must arrive in
+    # _meta/ UNCHANGED (a move, not a rewrite) and the legacy path must be gone — one file, one place,
+    # or the next run sees a collision it did not have.
+    _mv = os.path.join(_btmp, "legacy", "vault")
+    os.makedirs(_mv)
+    open(os.path.join(_mv, "taxonomy.md"), "w", encoding="utf-8").write("# REAL TAXONOMY\n")
+    open(os.path.join(_mv, ".manifest.json"), "w", encoding="utf-8").write('{"real": true}\n')
+    _bsrun("bootstrap", env=dict(_ENV, WIKIKB_VAULT_ROOT=_mv))
+    _bsr["migrates_legacy_metadata"] = (
+        not os.path.exists(os.path.join(_mv, "taxonomy.md"))
+        and open(os.path.join(_mv, _bs.TAXONOMY_REL), encoding="utf-8").read() == "# REAL TAXONOMY\n"
+        and open(os.path.join(_mv, _bs.MANIFEST_REL), encoding="utf-8").read() == '{"real": true}\n')
+    # ...and a second run neither moves nor seeds anything.
+    _bsr["migration_is_idempotent"] = "nothing to do" in _bsrun(
+        "bootstrap", env=dict(_ENV, WIKIKB_VAULT_ROOT=_mv)).stdout
+    # A COLLISION (both locations hold a file) is reported and NEITHER is touched: guessing which of
+    # two taxonomies is authoritative is not a decision a bootstrap gets to make.
+    open(os.path.join(_mv, "taxonomy.md"), "w", encoding="utf-8").write("# STALE COPY\n")
+    _pc = _bsrun("bootstrap", env=dict(_ENV, WIKIKB_VAULT_ROOT=_mv))
+    _bsr["collision_reported_not_resolved"] = (
+        "COLLISION" in _pc.stdout
+        and open(os.path.join(_mv, "taxonomy.md"), encoding="utf-8").read() == "# STALE COPY\n"
+        and open(os.path.join(_mv, _bs.TAXONOMY_REL), encoding="utf-8").read() == "# REAL TAXONOMY\n")
+
     _off = os.path.join(_btmp, "off", "vault")
     _bsrun("lint", env=dict(_ENV, WIKIKB_VAULT_ROOT=_off, WIKIKB_BOOTSTRAP="0"))
     _bsr["optout_creates_nothing"] = not os.path.exists(_off)
-check("bootstrap: fresh vault created (dirs+taxonomy+manifest), idempotent, repairs a missing tier, "
-      "never overwrites taxonomy, seed declares no domain and adds no tag vocab beyond Kinds, "
-      "hook self-heals `lint` and WIKIKB_BOOTSTRAP=0 opts out",
+check("bootstrap: fresh vault created (dirs + _meta/{taxonomy,manifest}), idempotent, repairs a "
+      "missing tier, never overwrites taxonomy, MIGRATES a legacy root-level layout into _meta/ "
+      "without re-seeding over it (and reports a collision rather than resolving it), seed declares "
+      "no domain and adds no tag vocab beyond Kinds, hook self-heals `lint` and "
+      "WIKIKB_BOOTSTRAP=0 opts out",
       all(_bsr.values()), str(_bsr))
 
 failed = [n for n, ok, _ in checks if not ok]

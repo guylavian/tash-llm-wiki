@@ -125,7 +125,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             {"name": "answers", "description": "Gated, cited synthesis."},
             {"name": "ingest", "description": "Write surface — opt-in, off by default."},
             {"name": "jobs", "description": "Background conversion jobs queued by the write surface."},
-            {"name": "taxonomy", "description": "The domain declarations in vault/taxonomy.md — what "
+            {"name": "taxonomy", "description": "The domain declarations in vault/_meta/taxonomy.md — what "
                                                 "every page's `domain:` is validated against."},
             {"name": "scrape", "description": "Web harvest — ONLINE MODE ONLY."},
             {"name": "meta", "description": "Health and machine-readable description."},
@@ -160,11 +160,11 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                          "scrape": {"type": "boolean",
                                                     "description": "true only in online mode"}}},
                     "uploads": {"type": "boolean",
-                                "description": "PUT /upload enabled on this process (--allow-upload)"},
+                                "description": "the write surface (POST/DELETE /files, /ingest, …) is enabled on this process (--allow-upload)"},
                     "auto_ingest": {"type": "boolean",
                                     "description": "an upload also queues the conversion chain"},
                     "domains": {"type": "array", "items": {"type": "string"},
-                                "description": "domains declared in vault/taxonomy.md"},
+                                "description": "domains declared in vault/_meta/taxonomy.md"},
                     "pages": {"type": "integer", "description": "synthesis pages discovered in the vault"},
                 },
             }, example={
@@ -432,28 +432,105 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
         }
     }
 
-    spec["paths"]["/upload/{domain}/{filename}"] = {
-        "put": {
-            "tags": ["ingest"], "operationId": "putUpload",
-            "summary": "Upload a PDF into the raw tier (opt-in)",
+    spec.setdefault("components", {}).setdefault("schemas", {})["VaultFile"] = {
+        "type": "object",
+        "description": ("One document this vault has ingested (or is about to). Merged from the "
+                        "staging directory and the origin ledger — see GET /files."),
+        "required": ["id", "kind", "domain", "ref", "status", "notes"],
+        "properties": {
+            "id": {"type": "string", "description":
+                   "12 hex chars, DERIVED from kind+domain+path — so a file copied into the staging "
+                   "dir by hand gets the same id as one uploaded here, and is equally deletable",
+                   "example": "3f9a1c2b7d40"},
+            "kind": {"type": "string", "const": "file"},
+            "domain": {"type": "string"},
+            "ref": {"type": "string", "description": "path relative to the vault root"},
+            "name": {"type": "string"}, "bytes": {"type": "integer"},
+            "sha256": {"type": "string", "description": "present when it was uploaded through this API"},
+            "status": {"type": "string", "enum": ["pending", "ingested", "missing"],
+                       "description": "DERIVED, never stored: pending = staged but produced no notes "
+                                      "(not ingested yet, or extraction failed); ingested = produced "
+                                      "notes; missing = the ledger knows its notes but the file is "
+                                      "gone from the staging tier"},
+            "on_disk": {"type": "boolean"},
+            "notes": {"type": "array", "items": {"type": "string"},
+                      "description": "the reference notes this document became — what DELETE removes"},
+            "note_count": {"type": "integer"},
+            "corpus_urls": {"type": "array", "items": {"type": "string"}},
+            "added": {"type": "string", "format": "date"},
+            "updated": {"type": "string", "format": "date"},
+        },
+    }
+    _FILE_EXAMPLE = {
+        "id": "3f9a1c2b7d40", "kind": "file", "domain": "keycloak",
+        "ref": "_sources/keycloak/_raw/pdfs/server-guide.pdf", "name": "server-guide.pdf",
+        "bytes": 2418122, "status": "ingested", "on_disk": True, "note_count": 9,
+        "notes": ["reference/keycloak/keycloak-server-guide-installation.md",
+                  "reference/keycloak/keycloak-server-guide-clustering.md"],
+        "added": "2026-08-08", "updated": "2026-08-08",
+    }
+    _files_write_note = ("**Part of the one write surface.** Enable with `--allow-upload` / "
+                         "`WIKIKB_ALLOW_UPLOAD=1`; disabled, the response is byte-identical to an "
+                         "unknown path, never a 403, so the surface is not fingerprintable.")
+
+    spec["paths"]["/files"] = {
+        "get": {
+            "tags": ["ingest"], "operationId": "listFiles",
+            "summary": "Every document this vault holds, and what each became",
             "description": (
-                "**Disabled by default.** Enable with `--allow-upload` / `WIKIKB_ALLOW_UPLOAD=1`. When "
-                "disabled the response is byte-identical to an unknown path, so the surface is not "
-                "fingerprintable.\n\n"
-                "Body is the RAW file (`curl -T file.pdf ...`), not multipart. Stores only under "
-                "`vault/_sources/<domain>/_raw/pdfs/` — never the immutable reference tier.\n\n"
+                "A READ — **not** behind `--allow-upload`, like `GET /scrape/sources`: listing what "
+                "is already in the vault changes nothing, and it is the first thing anyone debugging "
+                "\"why is my PDF not in the wiki\" needs.\n\n"
+                "The listing is the UNION of the staging directories and the origin ledger, because "
+                "those answer different halves of the question: the disk knows what is *there*, the "
+                "ledger knows what each file *produced*. A file with no ledger row has not been "
+                "ingested; a row with no file had its raw material removed out from under it. Both "
+                "are real states, and neither is visible from one source alone — hence `status`."),
+            "parameters": [_q("domain", "Restrict to one domain.", False, example="keycloak")],
+            "responses": {
+                "200": _json_response("The documents.", {
+                    "type": "object", "required": ["files", "count", "by_status"],
+                    "properties": {
+                        "files": {"type": "array",
+                                  "items": {"$ref": "#/components/schemas/VaultFile"}},
+                        "count": {"type": "integer"},
+                        "by_status": {"type": "object", "additionalProperties": {"type": "integer"}},
+                        "ledger": {"type": "string", "description": "resolved path of origins.json"}},
+                }, example={"files": [_FILE_EXAMPLE], "count": 1,
+                            "by_status": {"pending": 0, "ingested": 1, "missing": 0},
+                            "ledger": "/data/vault/_meta/origins.json"}),
+                **_errors((400, "Unknown domain.")),
+            },
+        }
+    }
+
+    spec["paths"]["/files/{domain}/{filename}"] = {
+        "post": {
+            "tags": ["ingest"], "operationId": "postFile",
+            "summary": "Store a PDF and queue its conversion (opt-in)",
+            "description": (
+                f"{_files_write_note}\n\n"
+                "Body is the RAW file (`curl --data-binary @file.pdf ...`), not multipart. Stores "
+                "only under `vault/_sources/<domain>/_raw/pdfs/` — never the immutable reference "
+                "tier.\n\n"
                 "Storing the file also QUEUES the conversion chain in the background — "
                 "`pdf_to_corpus --append` → `corpus_to_vault` → `build` (whose crosslink step is what "
                 "links the new document to the other Markdown files) — and returns a `job_id`; poll "
                 "`GET /jobs/{id}`. The response is 201, not 202, because the file itself is durable "
                 "by the time it answers; the job is reported alongside.\n\n"
-                "Set `WIKIKB_AUTO_INGEST=0` for the old store-only behaviour and drive the chain with "
+                "The returned `id` is what `GET /files/{id}` and `DELETE /files/{id}` address, and it "
+                "is recorded BEFORE the conversion runs — a document whose extraction fails is still "
+                "listable and still deletable.\n\n"
+                "Set `WIKIKB_AUTO_INGEST=0` for store-only behaviour and drive the chain with "
                 "`POST /ingest/{domain}` instead — the batch path when several PDFs should share one "
                 "`build`. Note that synthesis pages are NOT written by the chain: it lands the "
                 "document as an immutable reference note, and the citation contract is applied when a "
-                "page is authored against it."),
+                "page is authored against it.\n\n"
+                "_Was `PUT /upload/{domain}/{filename}` before 2026-08-08. The surface grew a full "
+                "CRUD (list, read one, delete), so it became a resource collection; POST rather than "
+                "PUT because the SERVER mints the id everything afterwards addresses._"),
             "parameters": [
-                _path_param("domain", "Target domain; must be declared in vault/taxonomy.md.",
+                _path_param("domain", "Target domain; must be declared in the vault taxonomy.",
                             example="keycloak"),
                 _path_param("filename", "Destination filename. Must end in `.pdf`.",
                             pattern=r"^[A-Za-z0-9][A-Za-z0-9._-]*\.pdf$", example="server-guide.pdf"),
@@ -466,9 +543,11 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             "responses": {
                 "201": _json_response("Stored (and, unless auto-ingest is off, conversion queued).", {
                     "type": "object",
-                    "required": ["stored", "ingest"],
+                    "required": ["stored", "id", "ingest"],
                     "properties": {
                         "stored": {"type": "string", "description": "path relative to the vault root"},
+                        "id": {"type": "string", "description": "address it at /files/{id}"},
+                        "url": {"type": "string", "example": "/files/3f9a1c2b7d40"},
                         "ingest": {"type": "string",
                                    "description": "queued | coalesced into pending job | disabled | not queued"},
                         "job_id": {"type": "string", "description": "present when a job was queued"},
@@ -476,19 +555,103 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                         "next": {"type": "string", "description": "what to do next, in words"}},
                 }, example={
                     "stored": "_sources/keycloak/_raw/pdfs/server-guide.pdf",
+                    "id": "3f9a1c2b7d40", "url": "/files/3f9a1c2b7d40",
                     "ingest": "queued", "job_id": "9f2c1a0b4d7e", "status_url": "/jobs/9f2c1a0b4d7e",
-                    "next": "poll GET /jobs/9f2c1a0b4d7e until state=done",
+                    "next": "GET /jobs/9f2c1a0b4d7e",
                 }),
                 **_errors(
-                    (404, "Uploads disabled, or path shape not matched (deliberately indistinguishable)."),
+                    (404, "Write surface disabled, or path shape not matched (indistinguishable)."),
                     (400, "Unknown domain, bad Content-Length, or a short read."),
-                    (409, "A file of that name already exists — the raw tier is immutable."),
+                    (409, "A file of that name is already staged — DELETE /files/{id} first."),
                     (411, "Content-Length required."),
                     (413, "Body exceeds the 50 MB cap."),
                     (415, "Body is not a PDF (magic-byte check)."),
                 ),
             },
         }
+    }
+
+    spec["paths"]["/files/{id}"] = {
+        "get": {
+            "tags": ["ingest"], "operationId": "getFile",
+            "summary": "One document, its notes, and what depends on them",
+            "description": (
+                "A READ, open like `GET /files`.\n\n"
+                "`dependents` — the synthesis pages citing the notes this document produced — is "
+                "served here and not only on a refused delete: the blast radius is what someone asks "
+                "for BEFORE they decide, not after. Same reasoning as `GET /domains/{name}` serving "
+                "`usage`."),
+            "parameters": [_path_param("id", "The document id from GET /files.",
+                                       pattern="^[0-9a-f]{12}$", example="3f9a1c2b7d40")],
+            "responses": {
+                "200": _json_response("The document.", {
+                    "allOf": [{"$ref": "#/components/schemas/VaultFile"},
+                              {"type": "object", "properties": {
+                                  "dependents": {"type": "array", "items": {
+                                      "type": "object",
+                                      "properties": {"page": {"type": "string"},
+                                                     "notes": {"type": "array",
+                                                               "items": {"type": "string"}}},
+                                      "description": "a synthesis page citing this document's notes"}}}}],
+                }, example=dict(_FILE_EXAMPLE,
+                                dependents=[{"page": "topics/keycloak-clustering",
+                                             "notes": ["keycloak-server-guide-clustering"]}])),
+                **_errors((404, "No such document.")),
+            },
+        },
+        "delete": {
+            "tags": ["ingest"], "operationId": "deleteFile",
+            "summary": "Delete a document AND the notes it produced",
+            "description": (
+                f"{_files_write_note}\n\n"
+                "**This is the one path that removes from the immutable reference tier**, and only "
+                "the notes the named document produced — the edge was recorded at fold-in time by "
+                "the step that named them (`corpus_to_vault`), never guessed from slug shapes.\n\n"
+                "Removes, in order: the reference notes, the corpus records + their body files, then "
+                "the staged file itself. Downstream-before-upstream is deliberate — interrupted "
+                "halfway, what is left is \"raw material not yet ingested\", a state `POST "
+                "/ingest/{domain}` repairs; the reverse order would strand notes in the immutable "
+                "tier that nothing on disk accounts for. A `build` is then queued to regenerate the "
+                "routing index, the crosslinked `## Sources` blocks and the tkg store.\n\n"
+                "**Citing pages are REPORTED, never rewritten.** A page's claim and its provenance "
+                "are authored, so `dependents` comes back with a warning and Operation: RETRACT is "
+                "left to a human. A dangling citation you were told about beats a silent edit to "
+                "someone's prose.\n\n"
+                "`?dry_run=true` runs the SAME plan and executes none of it — not a second code path "
+                "that could disagree with the real one."),
+            "parameters": [
+                _path_param("id", "The document id from GET /files.",
+                            pattern="^[0-9a-f]{12}$", example="3f9a1c2b7d40"),
+                _q("dry_run", "Report the blast radius, delete nothing.", False,
+                   {"type": "boolean", "default": False}),
+            ],
+            "responses": {
+                "200": _json_response("Deleted (or, with dry_run, what would be).", {
+                    "type": "object",
+                    "properties": {
+                        "deleted": {"type": "boolean"},
+                        "dry_run": {"type": "boolean", "description": "present only on a dry run"},
+                        "notes": {"type": "array", "items": {"type": "string"}},
+                        "raw": {"type": "array", "items": {"type": "string"}},
+                        "corpus_records": {"type": "array", "items": {"type": "string"}},
+                        "removed": {"type": "object",
+                                    "additionalProperties": {"type": "integer"},
+                                    "description": "count actually removed per category"},
+                        "dependents": {"type": "array", "items": {"type": "object"},
+                                       "description": "pages left citing the deleted notes"},
+                        "warning": {"type": "string", "description": "present when dependents is non-empty"},
+                        "job_id": {"type": "string", "description": "the queued rebuild"},
+                        "status_url": {"type": "string"}},
+                }, example={
+                    "deleted": True, "id": "3f9a1c2b7d40", "kind": "file", "domain": "keycloak",
+                    "notes": ["reference/keycloak/keycloak-server-guide-clustering.md"],
+                    "raw": ["_sources/keycloak/_raw/pdfs/server-guide.pdf"],
+                    "removed": {"notes": 9, "raw": 1, "corpus_records": 9, "corpus_bodies": 9,
+                                "scrape_rows": 0},
+                    "dependents": [], "job_id": "7c31ab90ef22", "status_url": "/jobs/7c31ab90ef22"}),
+                **_errors((404, "No such document, or the write surface is disabled.")),
+            },
+        },
     }
 
     spec["paths"]["/ingest/{domain}"] = {
@@ -506,7 +669,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                 "Takes no request body. A submission for a domain that already has a QUEUED job "
                 "returns that job (`coalesced: true`) instead of a duplicate — the chain reads the "
                 "whole directory, so the pending job will see the new files anyway."),
-            "parameters": [_path_param("domain", "Domain to ingest; must be declared in vault/taxonomy.md.",
+            "parameters": [_path_param("domain", "Domain to ingest; must be declared in vault/_meta/taxonomy.md.",
                                        example="keycloak")],
             "responses": {
                 "202": _json_response("Job queued.", {
@@ -535,8 +698,11 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
         "required": ["id", "kind", "state", "created", "steps", "results"],
         "properties": {
             "id": {"type": "string", "description": "12 hex chars"},
-            "kind": {"type": "string", "enum": ["ingest", "scrape"]},
-            "state": {"type": "string", "enum": ["queued", "running", "done", "failed"]},
+            "kind": {"type": "string", "enum": ["ingest", "scrape", "build"],
+                     "description": "`build` is the bare regen chain a DELETE /files/{id} queues"},
+            "state": {"type": "string",
+                      "enum": ["queued", "running", "done", "failed", "cancelled"]},
+            "cancelled": {"type": "boolean", "description": "present only when it was cancelled"},
             "domain": {"type": "string", "description": "present when the job is domain-scoped"},
             "detail": {"type": "object", "additionalProperties": True,
                        "description": "what triggered it (and, for a scrape, the URLs)"},
@@ -547,6 +713,16 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                       "description": "step names in execution order"},
             "current_step": {"type": ["string", "null"],
                              "description": "present only while queued/running"},
+            "log": {"type": "array", "items": {"type": "string"},
+                    "description": "LIVE tail of the step running right now (present only while "
+                                   "`running`). Streamed as the step produces it, so a long step "
+                                   "reports progress instead of nothing until it exits."},
+            "last_output": {"type": ["number", "null"],
+                            "description": "epoch seconds of the most recent log line (running only)"},
+            "idle_seconds": {"type": "number",
+                             "description": "seconds since the last log line — the number that "
+                                            "answers 'is it stuck?'. Falls back to time-since-start "
+                                            "before the first line arrives (running only)."},
             "results": {"type": "array", "description": "one entry per COMPLETED step",
                         "items": {"type": "object", "properties": {
                             "step": {"type": "string"}, "exit": {"type": "integer"},
@@ -558,7 +734,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
     }
     _JOB_EXAMPLE = {
         "id": "9f2c1a0b4d7e", "kind": "ingest", "state": "done", "domain": "keycloak",
-        "detail": {"trigger": "PUT /upload"},
+        "detail": {"trigger": "POST /files"},
         "created": 1786100000.4, "started": 1786100000.6, "finished": 1786100061.2,
         "steps": ["pdf_to_corpus", "corpus_to_vault", "build"],
         "results": [
@@ -574,7 +750,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             "summary": "Recent jobs (newest first)",
             "description": ("Job state is IN-MEMORY and lost on restart: it is progress reporting, not "
                             "provenance. The durable record of what was ingested is the vault plus "
-                            "`.manifest.json`.\n\nTakes no input."),
+                            "`_meta/manifest.json`.\n\nTakes no input."),
             "responses": {"200": _json_response("Recent jobs plus runner stats.", {
                 "type": "object",
                 "required": ["jobs", "stats"],
@@ -584,10 +760,46 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                    "retained": {"type": "integer",
                                                 "description": "records held in memory (oldest finished "
                                                                "ones are evicted)"},
-                                   "worker": {"type": "boolean", "description": "the single worker is alive"}}}},
+                                   "worker": {"type": "boolean", "description": "the single worker is alive"},
+                                   "queue": {"type": "array", "items": {"type": "string"},
+                                             "description": "queued job ids IN EXECUTION ORDER. With a "
+                                                            "single worker, position in this list is the "
+                                                            "only honest ETA there is."},
+                                   "running": {"type": ["string", "null"],
+                                               "description": "id of the job in flight, if any"}}}},
             }, example={"jobs": [_JOB_EXAMPLE],
-                        "stats": {"pending": 0, "retained": 1, "worker": True}})},
-        }
+                        "stats": {"pending": 0, "retained": 1, "worker": True,
+                                  "queue": [], "running": None}})},
+        },
+        "delete": {
+            "tags": ["jobs"], "operationId": "clearJobs",
+            "summary": "Drop the queued backlog (optionally kill the running job)",
+            "description": (
+                "Cancels every QUEUED job. The one already RUNNING is left alone unless "
+                "`?running=true`, because discarding work that has not started and aborting work in "
+                "flight are different decisions.\n\n"
+                "WHY IT EXISTS: one `POST /scrape` with no domain queues a job per watchlist domain, "
+                "each of which may walk up to twelve crawl indexes — a mistaken fan-out is hours of "
+                "serialized work. The queue is in-memory, so before this the only way to drain it was "
+                "restarting the server, which ALSO killed the job making real progress and discarded "
+                "every finished job's log.\n\n"
+                "Shares `--allow-upload` with the other write paths: cancelling decides what does not "
+                "get written to the vault. Disabled ⇒ indistinguishable from an unknown path."),
+            "parameters": [{"name": "running", "in": "query", "required": False,
+                            "description": "also kill the job currently in flight",
+                            "schema": {"type": "boolean", "default": False}}],
+            "responses": {"200": _json_response("What was cancelled.", {
+                "type": "object",
+                "properties": {"cancelled": {"type": "array", "items": {"type": "string"},
+                                             "description": "ids dropped from the queue"},
+                               "killed_running": {"type": ["string", "null"],
+                                                  "description": "id of the job killed, if any"},
+                               "stats": {"type": "object", "additionalProperties": True}},
+            }, example={"cancelled": ["3b71c0de19aa", "86d93ab93c94"], "killed_running": None,
+                        "stats": {"pending": 0, "retained": 3, "worker": True,
+                                  "queue": [], "running": "1ac145a90999"}}),
+                **_errors((404, "Uploads are disabled on this instance."))},
+        },
     }
 
     spec["paths"]["/jobs/{id}"] = {
@@ -605,7 +817,27 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             "responses": {"200": _json_response("The job.", _JOB, example=_JOB_EXAMPLE),
                           **_errors((400, "Malformed job id."),
                                     (404, "No such job, or its record has been evicted."))},
-        }
+        },
+        "delete": {
+            "tags": ["jobs"], "operationId": "cancelJob",
+            "summary": "Cancel one job, queued or running",
+            "description": (
+                "A QUEUED job is dropped from the queue; a RUNNING one has its child process "
+                "terminated (then killed if it will not go — an orphaned `build` would keep writing "
+                "the generated files the next job rebuilds). The job ends in state `cancelled`, not "
+                "`failed`: the non-zero exit came from us killing it, and reporting a deliberate act "
+                "as a broken chain would send the next reader hunting a bug.\n\n"
+                "Already-finished jobs are returned untouched. Shares `--allow-upload` with the "
+                "other write paths."),
+            "parameters": [{"name": "id", "in": "path", "required": True,
+                            "description": "The 12-hex-char job id.",
+                            "schema": {"type": "string", "pattern": "^[0-9a-f]{12}$"},
+                            "example": "9f2c1a0b4d7e"}],
+            "responses": {"200": _json_response("The cancelled job.", _JOB),
+                          **_errors((400, "Malformed job id."),
+                                    (404, "No such job, its record has been evicted, or uploads "
+                                          "are disabled."))},
+        },
     }
 
     # --- the domain declarations (BOTH modes) ---------------------------------------------------
@@ -614,7 +846,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
     # in the other direction.
     spec.setdefault("components", {}).setdefault("schemas", {})["Domain"] = {
         "type": "object", "required": ["domain", "areas", "shape", "sources", "tiers-covered"],
-        "description": "One `### <name>` block under `## Domains` in vault/taxonomy.md.",
+        "description": "One `### <name>` block under `## Domains` in vault/_meta/taxonomy.md.",
         "properties": {
             "domain": {"type": "string", "pattern": "^[a-z][a-z0-9-]+$",
                        "description": "kebab-case, 2+ chars. This is the value every page's "
@@ -666,7 +898,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             "tags": ["taxonomy"], "operationId": "listDomains",
             "summary": "List the declared domains",
             "description": (
-                "Every `### <name>` block in `vault/taxonomy.md`, plus the flat `## Areas` "
+                "Every `### <name>` block in `vault/_meta/taxonomy.md`, plus the flat `## Areas` "
                 "vocabulary and the legal `shape`/`tiers-covered` values — everything needed to "
                 "compose a POST, so discovering the legal values costs no second round trip.\n\n"
                 "A **read**: open even when the write surface is disabled. Takes no input."),
@@ -684,7 +916,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                          "areas": {"cp-gateway": "Security Gateway: inspection, blades, NAT"},
                          "shapes": ["notes-first", "corpus-backed"],
                          "tiers": ["conceptual", "support-kb", "scenarios"],
-                         "file": "/data/vault/taxonomy.md"})},
+                         "file": "/data/vault/_meta/taxonomy.md"})},
         },
         "post": {
             "tags": ["taxonomy"], "operationId": "addDomain",
@@ -731,7 +963,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                             "description": "the ADD-DOMAIN steps this call did NOT do"}}},
                     example={"added": dict(_DOMAIN_EXAMPLE, created=["_sources/checkpoint",
                                                                      "_sources/checkpoint/README.md"]),
-                             "file": "/data/vault/taxonomy.md",
+                             "file": "/data/vault/_meta/taxonomy.md",
                              "next": "write the overview topic, its first entity and "
                                      "checkpoint-implementation-review, then run "
                                      "`python3 -m wikikb build`"}),
@@ -772,7 +1004,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                         "reference_notes": 12, "source_notes": 1,
                                         "scrape_sources": 1,
                                         "index": "/data/vault/index.checkpoint.md"},
-                                 file="/data/vault/taxonomy.md")),
+                                 file="/data/vault/_meta/taxonomy.md")),
                 **_errors((404, "No such domain.")),
             },
         },
@@ -817,7 +1049,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                    "file": {"type": "string"}, "note": {"type": "string"}}},
                     example={"updated": dict(_DOMAIN_EXAMPLE,
                                              **{"tiers-covered": ["conceptual", "support-kb"]}),
-                             "changed": ["tiers-covered"], "file": "/data/vault/taxonomy.md"}),
+                             "changed": ["tiers-covered"], "file": "/data/vault/_meta/taxonomy.md"}),
                 **_errors((400, "Nothing to update, an attempt to rename, an unknown field, or an "
                                 "invalid area/tier/shape value."),
                           (404, "No such domain — or the write surface is disabled.")),
@@ -856,7 +1088,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                              "kept": ["/data/vault/reference/checkpoint",
                                       "/data/vault/_sources/checkpoint"],
                              "removed_generated": ["index.checkpoint.md"],
-                             "file": "/data/vault/taxonomy.md",
+                             "file": "/data/vault/_meta/taxonomy.md",
                              "note": "the immutable reference/ and _sources/ tiers and every page are "
                                      "KEPT — to withdraw what this domain knows, retract the pages"}),
                 **_errors((400, "Malformed request."),
@@ -876,7 +1108,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
             "properties": {
                 "url": {"type": "string", "description": "http(s) only; stored canonicalized "
                                                          "(lowercased host, no fragment)"},
-                "domain": {"type": "string", "description": "must be declared in vault/taxonomy.md"},
+                "domain": {"type": "string", "description": "must be declared in vault/_meta/taxonomy.md"},
                 "label": {"type": ["string", "null"],
                           "description": "human label used in the web: provenance token"},
                 "match": {"type": "string", "enum": ["exact", "prefix"], "default": "exact"},
@@ -944,7 +1176,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                     "documents where one yielded 21. Each source is therefore harvested against every "
                     "crawl it has not been processed against yet, newest first, and the results "
                     "accumulate.\n\n"
-                    "A **ledger** in `vault/.scrape-state.json` records every (source, crawl) pair — "
+                    "A **ledger** in `vault/_meta/scrape-state.json` records every (source, crawl) pair — "
                     "including crawls that held nothing, since a published crawl is immutable and "
                     "will never hold anything later. So the first runs walk the history and every "
                     "later run touches only the crawls published since (about one a month). Each run "
@@ -1006,7 +1238,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                        "note": {"type": "string"}, "file": {"type": "string"}}},
                         example={"queued": [],
                                  "note": "watchlist is empty — add one with POST /scrape/sources",
-                                 "file": "/data/vault/scrape-sources.json"}),
+                                 "file": "/data/vault/_meta/scrape-sources.json"}),
                     **_errors((400, "Unknown domain, bad URL, bad match, or invalid JSON body."),
                               (404, "Uploads are disabled, or this instance is airgapped."),
                               (429, "Job queue full."))},
@@ -1033,7 +1265,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                           "description": "pinned Common Crawl index, if any"},
                             "state_file": {"type": "string",
                                            "description": "the vault-resident harvest ledger "
-                                                          "(vault/.scrape-state.json)"},
+                                                          "(vault/_meta/scrape-state.json)"},
                             "crawls_published": {"type": ["integer", "null"],
                                                  "description": "Common Crawl crawls known to this "
                                                                 "vault — the denominator for each "
@@ -1044,16 +1276,16 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                             "sources": {"type": "array",
                                         "items": {"$ref": "#/components/schemas/ScrapeSource"}},
                             "cron": _CRON_STATUS}},
-                        example={"file": "/data/vault/scrape-sources.json", "exists": True,
+                        example={"file": "/data/vault/_meta/scrape-sources.json", "exists": True,
                                  "extractor": "stdlib", "lookup_backend": "auto", "index_pin": None,
-                                 "state_file": "/data/vault/.scrape-state.json",
+                                 "state_file": "/data/vault/_meta/scrape-state.json",
                                  "crawls_published": 126, "ledger_error": None,
                                  "sources": [_SOURCE_EXAMPLE], "cron": _CRON_EXAMPLE}),
                         **_errors((404, "This instance is airgapped."))}},
             "post": {"tags": ["scrape"], "operationId": "addScrapeSource",
                      "summary": "Add a website to the watchlist (ONLINE MODE ONLY)",
                      "description": (f"{_online_note}\n\n{_write_note}\n\nThe `domain` is validated "
-                                     "against `vault/taxonomy.md` HERE rather than at harvest time — "
+                                     "against `vault/_meta/taxonomy.md` HERE rather than at harvest time — "
                                      "an entry naming a domain that does not exist would otherwise "
                                      "sit on the list and fail every cron tick unattended. The "
                                      "response echoes the **canonical** stored URL, so you can see "
@@ -1069,7 +1301,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                          "properties": {"added": {"$ref": "#/components/schemas/ScrapeSource"},
                                         "file": {"type": "string"},
                                         "next": {"type": "string"}}},
-                         example={"added": _SOURCE_EXAMPLE, "file": "/data/vault/scrape-sources.json",
+                         example={"added": _SOURCE_EXAMPLE, "file": "/data/vault/_meta/scrape-sources.json",
                                   "next": "POST /scrape  (harvest now) — or wait for the cron: GET /scrape/cron"}),
                          **_errors((400, "Bad URL, unknown domain, duplicate, or list full."),
                                    (404, "Uploads are disabled, or this instance is airgapped."))}},
@@ -1097,7 +1329,7 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                               "url": {"type": "string",
                                       "description": "selects the entry; not itself patchable"},
                               "domain": {"type": "string",
-                                         "description": "must be declared in vault/taxonomy.md"},
+                                         "description": "must be declared in vault/_meta/taxonomy.md"},
                               "label": {"type": ["string", "null"]},
                               "match": {"type": "string", "enum": ["exact", "prefix"]},
                               "enabled": {"type": "boolean"},
@@ -1116,29 +1348,56 @@ def build_spec(mcp_path="/mcp", auth_required=False, vault=None, version="1.2.0"
                                            "description": "present on a no-op, and when `domain` moved"}}},
                               example={"updated": dict(_SOURCE_EXAMPLE, enabled=False),
                                        "changed": ["enabled"],
-                                       "file": "/data/vault/scrape-sources.json"}),
+                                       "file": "/data/vault/_meta/scrape-sources.json"}),
                           **_errors((400, "No url, nothing to update, an unpatchable/unknown field, "
                                           "a bad match value, or an undeclared domain."),
                                     (404, "Not on the watchlist, uploads disabled, or airgapped."))}},
             "delete": {"tags": ["scrape"], "operationId": "removeScrapeSource",
-                       "summary": "Remove a website from the watchlist (ONLINE MODE ONLY)",
-                       "description": (f"{_online_note}\n\n{_write_note}\n\n**Already-harvested notes "
-                                       "are kept.** The raw tier is immutable ground truth and "
-                                       "synthesis pages cite it, so un-watching a site must not "
-                                       "silently invalidate every page citing what it produced; "
-                                       "withdrawing the knowledge is Operation: RETRACT."),
-                       "parameters": [_q("url", "The source URL to remove (or send it in a JSON body).",
-                                         True, example="https://www.keycloak.org/docs/latest/server_admin/")],
-                       "responses": {"200": _json_response("Removed from the watchlist.", {
+                       "summary": "Remove a website from the watchlist AND what it harvested (ONLINE MODE ONLY)",
+                       "description": (f"{_online_note}\n\n{_write_note}\n\n"
+                                       "**Removing a source now takes its notes with it** — the "
+                                       "harvested raw files, their corpus records, the reference "
+                                       "notes they became, and the source's crawl-history rows "
+                                       "(without which a re-added source would harvest nothing, "
+                                       "every crawl already marked done: a deletion that looked "
+                                       "reversible and was not). Same `origins.purge()` "
+                                       "`DELETE /files/{id}` runs — a website and an uploaded "
+                                       "document are the same kind of thing, so they get the same "
+                                       "semantics.\n\n"
+                                       "_Changed 2026-08-08. The old behaviour kept everything, on "
+                                       "the argument that the raw tier is immutable ground truth — "
+                                       "but the result was notes no watchlist entry and no other "
+                                       "record could account for. Immutability is about not EDITING "
+                                       "ground truth, not about being unable to withdraw a source._"
+                                       "\n\n**Citing pages are reported, never rewritten** "
+                                       "(Operation: RETRACT). `keep_notes=true` restores the old "
+                                       "behaviour; `dry_run=true` reports the blast radius and "
+                                       "leaves even the watchlist untouched."),
+                       "parameters": [
+                           _q("url", "The source URL to remove (or send it in a JSON body).",
+                              True, example="https://www.keycloak.org/docs/latest/server_admin/"),
+                           _q("keep_notes", "Drop the watchlist entry only; keep what it harvested.",
+                              False, {"type": "boolean", "default": False}),
+                           _q("dry_run", "Report what would go; change nothing.",
+                              False, {"type": "boolean", "default": False})],
+                       "responses": {"200": _json_response("Removed (or, with dry_run, what would be).", {
                            "type": "object", "required": ["removed", "file"],
                            "properties": {"removed": {"$ref": "#/components/schemas/ScrapeSource"},
                                           "file": {"type": "string"},
-                                          "note": {"type": "string",
-                                                   "description": "restates that harvested notes are kept"}}},
-                           example={"removed": _SOURCE_EXAMPLE, "file": "/data/vault/scrape-sources.json",
-                                    "note": "already-harvested notes are kept (the raw tier is immutable); "
-                                            "to withdraw the knowledge, retract the pages that cite it "
-                                            "— CLAUDE.md, Operation: RETRACT"}),
+                                          "purged": {"description": "the executed purge plan, or "
+                                                                    "false under keep_notes"},
+                                          "job_id": {"type": "string", "description": "the queued rebuild"},
+                                          "warning": {"type": "string",
+                                                      "description": "present when pages still cite "
+                                                                     "the deleted notes"},
+                                          "note": {"type": "string"}}},
+                           example={"removed": _SOURCE_EXAMPLE,
+                                    "file": "/data/vault/_meta/scrape-sources.json",
+                                    "purged": {"removed": {"notes": 21, "raw": 42,
+                                                           "corpus_records": 21, "corpus_bodies": 21,
+                                                           "scrape_rows": 1},
+                                               "dependents": []},
+                                    "job_id": "7c31ab90ef22"}),
                                      **_errors((400, "Missing or invalid url."),
                                                (404, "Not on the watchlist, uploads disabled, or airgapped."))}},
         }

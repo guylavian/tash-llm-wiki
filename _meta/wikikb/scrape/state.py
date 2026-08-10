@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """state.py — the harvest LEDGER: which crawl has been processed for which source. stdlib, no network.
 
-Lives in the vault (`vault/.scrape-state.json`, hidden like `.manifest.json`) because it is the
+Lives in the vault (`vault/_meta/scrape-state.json`, hidden like `.manifest.json`) because it is the
 scraper's MEMORY, and memory is data. Copy the vault to another machine and the far end resumes
 exactly where this one stopped instead of re-downloading a decade of Common Crawl.
 

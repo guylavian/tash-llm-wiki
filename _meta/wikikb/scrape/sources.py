@@ -5,7 +5,7 @@ stdlib only, no network. Importing this module opens nothing and reads nothing; 
 is an explicit call. The network lives in `commoncrawl.py` / `scrape.py`, behind
 `modes.require_online()`.
 
-THE FILE (`vault/scrape-sources.json`, override with `WIKIKB_SCRAPE_SOURCES`):
+THE FILE (`vault/_meta/scrape-sources.json`, override with `WIKIKB_SCRAPE_SOURCES`):
 
     {
       "version": 1,
@@ -25,10 +25,11 @@ THE FILE (`vault/scrape-sources.json`, override with `WIKIKB_SCRAPE_SOURCES`):
 
 WHY IT IS VAULT-RESIDENT AND WHY IT IS CONFIG-ONLY — the two decisions worth writing down:
 
-  * Vault-resident (next to taxonomy.md, not under _meta/) because it describes the CONTENT: "this
-    knowledge base tracks these upstream pages". A vault copied to another machine that silently
-    stopped refreshing the sources it believes it is watching is the same class of failure that
-    moved taxonomy.md into the vault in the first place.
+  * Vault-resident (in the vault's own `_meta/`, beside taxonomy.md — NOT the repo-root `_meta/`,
+    which holds code) because it describes the CONTENT: "this knowledge base tracks these upstream
+    pages". A vault copied to another machine that silently stopped refreshing the sources it
+    believes it is watching is the same class of failure that moved taxonomy.md into the vault in
+    the first place.
   * CONFIG ONLY — no `last_scraped`, no `last_digest`, no run counters. This file is hand-editable
     in Obsidian AND rewritten by the API, so a scraper that also wrote fetch state into it would
     race a human's edit and lose it. Per-URL state lives in the raw-tier sidecar the harvest
@@ -248,7 +249,7 @@ def add(url, domain, label=None, match="exact", enabled=True, direct=False, toda
         archives=None):
     """Add one source. Returns the stored entry. Raises SourceError on anything invalid.
 
-    The domain is validated against `vault/taxonomy.md` HERE rather than at harvest time on purpose:
+    The domain is validated against `vault/_meta/taxonomy.md` HERE rather than at harvest time on purpose:
     an entry naming a domain that does not exist would pass config, sit on the watchlist, and then
     fail every cron tick from then on with an error nobody is watching. Fail at write time, where a
     human is present to read the message. `archives` follows the same rule.
@@ -259,7 +260,7 @@ def add(url, domain, label=None, match="exact", enabled=True, direct=False, toda
     archives = _validate_archives(archives)
     known = _known_domains()
     if domain not in known:
-        raise SourceError("unknown domain %r — declare it in vault/taxonomy.md first (known: %s)"
+        raise SourceError("unknown domain %r — declare it in vault/_meta/taxonomy.md first (known: %s)"
                           % (domain, ", ".join(sorted(known)) or "none"))
     doc = load(path)
     for s in doc["sources"]:
@@ -284,12 +285,14 @@ def add(url, domain, label=None, match="exact", enabled=True, direct=False, toda
 
 
 def remove(url, path=None):
-    """Remove one source by URL (canonical compare). Returns the removed entry.
+    """Remove one source's WATCHLIST ENTRY by URL (canonical compare). Returns the removed entry.
 
-    Removing a source does NOT delete anything it already harvested. That is deliberate: the raw
-    tier is immutable ground truth and synthesis pages cite it, so un-watching a site must not
-    silently invalidate every page that cites what it produced. Withdrawing the KNOWLEDGE is
-    Operation: RETRACT, a separate and explicitly authored act.
+    THIS FUNCTION IS CONFIG-ONLY — it edits this file and nothing else, matching the rest of the
+    module. Deleting what the source HARVESTED is `origins.purge()`, driven by the callers
+    (`DELETE /scrape/sources`, `wikikb scrape --remove`), which do both by default as of 2026-08-08.
+    The split is deliberate: this module knows about a JSON list, not about reference notes, and a
+    watchlist writer that reached into the immutable tier would be the wrong thing in the wrong
+    place. See `serve.do_scrape_sources_remove` for the policy and the `keep_notes` opt-out.
     """
     canon = normalize(url)
     doc = load(path)
@@ -354,7 +357,7 @@ def update(url, path=None, **fields):
     if "domain" in fields:
         known = _known_domains()
         if fields["domain"] not in known:
-            raise SourceError("unknown domain %r — declare it in vault/taxonomy.md first (known: %s)"
+            raise SourceError("unknown domain %r — declare it in vault/_meta/taxonomy.md first (known: %s)"
                               % (fields["domain"], ", ".join(sorted(known)) or "none"))
 
     doc = load(path)

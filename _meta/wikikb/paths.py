@@ -55,31 +55,55 @@ PAGELINK_RE = _re.compile(r"\[\[([a-z0-9][a-z0-9-]*)(?:\|[^\]\n]*)?\]\]")
 
 REFERENCE = WIKI / "reference"             # in-vault corpus tier (reference/<domain>/)
 REFERENCES = WIKI / "references"           # curated reference guides (ref: tier — folded into the vault 2026-07-07)
-# --- vault-resident DATA (travels with a `vault/` copy) --------------------
-# taxonomy.md and .manifest.json moved out of `_meta/` on 2026-08-05. Both describe the
-# CONTENT, not the toolchain: taxonomy declares the domains every page's `domain:` is
-# validated against (without it lint rejects every page and index builds nothing), and the
-# manifest is the ingest ledger for the notes in this vault. Under `_meta/` they were left
-# behind whenever the vault moved — the exact failure that makes a "just copy the folder"
-# migration silently produce an unlintable, unindexable wiki on the far end.
-TAXONOMY = WIKI / "taxonomy.md"
-MANIFEST = WIKI / ".manifest.json"
-# The ONLINE-mode scrape watchlist: which websites get harvested into which domain. Vault-resident
-# for the same reason taxonomy.md is — it describes the CONTENT ("this vault tracks these upstream
-# pages"), not the toolchain, so a copied vault must carry it or the far end silently stops
-# refreshing sources it believes it is watching. Hand-editable AND API-managed (POST/DELETE
-# /scrape/sources); it holds CONFIG ONLY. Per-URL fetch STATE (last digest, last fetch date) lives
-# in the raw-tier sidecars next to the harvested Markdown, so the scraper never rewrites a file a
-# human may be editing.
+# --- vault-resident METADATA: ONE directory, `vault/_meta/` ----------------
+#
+# THE RULE (2026-08-08): a file inside the vault is either a NOTE or it is METADATA, and every
+# metadata file lives under `vault/_meta/`. Nothing else sits at the vault root but the page tiers,
+# the raw tiers and the generated `index*.md` routing notes — so "what in here is content?" is
+# answerable by looking, not by knowing which dotfiles to ignore.
+#
+# It replaces a scatter that had grown one file at a time: `taxonomy.md` beside the pages,
+# `.manifest.json` / `.scrape-state.json` / `.eval-lock` hidden at the root (hidden from Obsidian,
+# but still in everyone's way), `scrape-sources.json` visible at the root, and
+# `reference.lock.json` ALREADY under `_meta/` — five conventions for one kind of file. Hiding by
+# dotfile also cost more than it bought: a `.`-prefixed name is invisible in Obsidian *and* in a
+# casual `ls`, which is how "where does the scrape ledger live?" became a code-reading exercise.
+#
+# These are still VAULT-RESIDENT, which is the property that matters and is unchanged: they
+# describe the CONTENT, not the toolchain, so **copying `vault/` still carries the whole knowledge
+# base**. (`_meta/` at the REPO root is the opposite — code and regenerable stores, safe to leave
+# behind. Same name, two directories, deliberately: one holds the vault's metadata, the other holds
+# the toolchain's.) Nothing here is regenerable from the pages, which is why none of it lives beside
+# the code.
+#
+# Legacy vaults are MIGRATED, not guessed at: `bootstrap.migrate_meta()` moves the old paths into
+# `_meta/` before any tool reads them, so these constants have exactly one value and no reader has
+# to know both layouts.
+VAULT_META = WIKI / "_meta"                # every vault-resident metadata file, in one place
+TAXONOMY = VAULT_META / "taxonomy.md"
+MANIFEST = VAULT_META / "manifest.json"
+# The ONLINE-mode scrape watchlist: which websites get harvested into which domain. Hand-editable
+# AND API-managed (POST/PATCH/DELETE /scrape/sources); it holds CONFIG ONLY. Per-URL fetch STATE
+# (last digest, last fetch date) lives in the raw-tier sidecars next to the harvested Markdown, so
+# the scraper never rewrites a file a human may be editing.
 SCRAPE_SOURCES = (Path(_env.environ["WIKIKB_SCRAPE_SOURCES"]).resolve()
-                  if _env.environ.get("WIKIKB_SCRAPE_SOURCES") else WIKI / "scrape-sources.json")
+                  if _env.environ.get("WIKIKB_SCRAPE_SOURCES") else VAULT_META / "scrape-sources.json")
 # The scrape LEDGER: which Common Crawl index has already been harvested for which source, plus a
-# cached copy of the crawl list. VAULT-RESIDENT (like .manifest.json, and hidden for the same
-# reason) because it is the harvest's memory: a published crawl is IMMUTABLE, so "index X is done
-# for source Y" is permanently true and is worth carrying between machines. Copy the vault and the
-# far end resumes where this one stopped instead of re-downloading a decade of crawls.
+# cached copy of the crawl list. It is the harvest's memory: a published crawl is IMMUTABLE, so
+# "index X is done for source Y" is permanently true and is worth carrying between machines. Copy
+# the vault and the far end resumes where this one stopped instead of re-downloading a decade of
+# crawls.
 SCRAPE_STATE = (Path(_env.environ["WIKIKB_SCRAPE_STATE"]).resolve()
-                if _env.environ.get("WIKIKB_SCRAPE_STATE") else WIKI / ".scrape-state.json")
+                if _env.environ.get("WIKIKB_SCRAPE_STATE") else VAULT_META / "scrape-state.json")
+# The ORIGIN ledger: which uploaded file / watchlist source produced which reference notes. It is
+# what makes a deletion complete — remove the origin and the notes it converted into go with it
+# (wikikb/origins.py). Vault-resident because the notes it accounts for are, and because a vault
+# copied without it would hold notes nothing can trace back to what produced them.
+ORIGINS = VAULT_META / "origins.json"
+# Integrity baseline for the immutable reference tier (sha256 per managed note) — written by
+# `corpus_to_vault --lock`, checked by `--verify`. Already lived under `_meta/`; named here so it
+# stops being the one metadata path a module hardcodes for itself.
+REFERENCE_LOCK = VAULT_META / "reference.lock.json"
 # --- code-resident / REGENERABLE (safe to leave behind) --------------------
 EVAL = META / "eval"                       # eval + gate cases + committed goldens
 MODELS = META / "models"                   # vendored embedding model(s) / tokenizers
@@ -98,7 +122,7 @@ LLM_CONFIG = META / "llm.config.yaml"
 import json as _json
 import os as _os
 
-EVAL_LOCK = WIKI / ".eval-lock"
+EVAL_LOCK = VAULT_META / "eval.lock"
 
 
 def eval_lock_error():

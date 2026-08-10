@@ -282,6 +282,26 @@ def sections(pages, min_pages=2):
     return out
 
 
+def origin_ref(src, filename):
+    """The ORIGIN stamp for a document: its path relative to the vault root when it lives inside the
+    vault (the normal case — `_sources/<domain>/_raw/pdfs/x.pdf`), else the absolute path.
+
+    This is what lets a file be deleted WITH the notes it became (`wikikb/origins.py`): the record
+    carries it into `corpus_to_vault`, which is what names the note, so the edge file->note is
+    recorded by the one step that knows both ends. Vault-relative because the vault is the portable
+    unit — an absolute path baked into the corpus would stop resolving the moment the vault moved.
+    """
+    full = os.path.join(src, filename)
+    wiki = str(paths.WIKI)
+    try:
+        rel = os.path.relpath(os.path.realpath(full), os.path.realpath(wiki))
+    except ValueError:                    # different drive on Windows — no relative path exists
+        return os.path.abspath(full)
+    if rel.startswith(".."):
+        return os.path.abspath(full)      # harvested from outside the vault; keep it unambiguous
+    return rel.replace(os.sep, "/")
+
+
 def build(src, domain, url_base, family, version, guide, kind, chunk_pages,
           split_sections=False, min_section_pages=2):
     stems = {}                                    # stem -> has_txt
@@ -346,6 +366,15 @@ def build(src, domain, url_base, family, version, guide, kind, chunk_pages,
                                    re.sub(r"<!-- p\.\d+ -->", " ", body))[:280].strip(),
                 "body_status": "fetched",
                 "body_file": body_file,
+                # Which document this record came out of. A big PDF splits into many records, so
+                # this is many-to-one — and it is the whole reason deleting the file can take all
+                # of its notes with it instead of leaving the other N-1 behind (origins.py).
+                "origin_kind": "file",
+                # The .pdf when there is one, even though a .txt sibling wins for EXTRACTION: the
+                # PDF is the document a person uploaded and expects to delete. `origins.raw_files()`
+                # takes the .txt sibling along with it, so the pair is removed either way.
+                "origin_ref": origin_ref(src, stem + (".pdf" if os.path.isfile(
+                    os.path.join(src, stem + ".pdf")) else ".txt")),
             }
             if version:
                 rec["version"] = version

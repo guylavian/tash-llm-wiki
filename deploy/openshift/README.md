@@ -212,7 +212,7 @@ would break the real consumer while every modern check still passed.
 
 ## Known limitation (by design)
 
-`PUT /upload` (opt-in `--allow-upload`, not passed in this Deployment's CMD) and `ask ... file_back`
+`POST /files/<domain>/<file>.pdf` (opt-in `--allow-upload`, not passed in this Deployment's CMD) and `ask ... file_back`
 both need a writable vault mount. Neither is used here — the baked-in-image architecture means a
 content contribution goes through git + a new image build (§4), not a live write to a read-only pod.
 Calling `file_back: true` against this deployment will error (read-only filesystem); that's expected.

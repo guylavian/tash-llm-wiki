@@ -94,7 +94,7 @@ serve. An unknown `WIKIKB_MODE` **refuses to start** rather than guessing a defa
 
 ### The web scraper (online mode)
 
-You keep a **watchlist** of websites (`vault/scrape-sources.json`, one entry per URL with
+You keep a **watchlist** of websites (`vault/_meta/scrape-sources.json`, one entry per URL with
 its target `domain:`). Each source is harvested against **every Common Crawl index it has not
 been processed against yet**, newest first; each captured page's archived WARC record is
 range-fetched, extracted to Markdown, and folded into the vault by the *same* chain a PDF
@@ -110,7 +110,7 @@ between crawls. Measured on `support.checkpoint.com` — 3 of 4 pages appear in 
 newest crawl, and four crawls yielded **81 documents where the newest alone yielded 21**.
 Harvesting one index gets you a thin, arbitrary slice.
 
-A **ledger** at `vault/.scrape-state.json` records every (source, crawl) pair already
+A **ledger** at `vault/_meta/scrape-state.json` records every (source, crawl) pair already
 processed — including crawls that held *nothing*, because a published crawl is immutable and
 will never hold anything later. So the first runs walk the history (126 crawls, back to 2008)
 and every later run touches only what has been published since, roughly one crawl a month.

@@ -3,7 +3,7 @@
 
 Importing this module opens nothing and reads nothing; every entry point is an explicit call.
 
-THE FILE IS `vault/taxonomy.md` — `paths.TAXONOMY`, so it follows `WIKIKB_VAULT_ROOT` and travels
+THE FILE IS `vault/_meta/taxonomy.md` — `paths.TAXONOMY`, so it follows `WIKIKB_VAULT_ROOT` and travels
 with a copied vault, exactly like `scrape-sources.json`. Nothing about a domain is stored under
 `_meta/`: a domain declaration describes the CONTENT ("this knowledge base covers these
 technologies"), and a vault copied without it lints every page as an unknown domain and indexes

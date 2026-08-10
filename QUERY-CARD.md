@@ -108,7 +108,7 @@ returning a QUERY answer, run this **deterministic checklist** — compute every
 
 **Inputs** (per page used; provenance from the flat `provenance_*` keys):
 `q_tier` = the question's tier-class (`conceptual` | `support-kb` | `scenarios`) ·
-`covered` = the routed domain's `tiers-covered:` (`vault/taxonomy.md`) ·
+`covered` = the routed domain's `tiers-covered:` (`vault/_meta/taxonomy.md`) ·
 `extracted` = `provenance_extracted` (0 if absent) · `inferred` = `provenance_inferred` ·
 `status`.
 
@@ -184,7 +184,7 @@ If the search genuinely yields no clear answer after real effort, say so explici
 presenting a guess as settled fact.
 
 **Scope: this protocol is domain-agnostic.** It binds for EVERY domain declared in
-`vault/taxonomy.md` (keycloak, openshift/kubernetes, active-directory, cisco-ios-xe, and
+`vault/_meta/taxonomy.md` (keycloak, openshift/kubernetes, active-directory, cisco-ios-xe, and
 any domain added later via ADD DOMAIN). A query is never exempt because its domain has a
 sibling skill, its corpus lives in a different `vault/reference/<domain>/` tree, or the answer
 "seems general knowledge." If a question touches a wiki domain, the protocol is active.
